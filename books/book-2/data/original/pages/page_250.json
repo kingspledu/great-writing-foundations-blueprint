@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_250",
+  "page_number": 250,
+  "printed_page": 232,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 11 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_250.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.091
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Essay 2",
+      "normalized_text": "ExampIe Essay 2",
+      "position": {
+        "x": 26.44,
+        "y": 16.08,
+        "width": 35.11,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Benefits of Being Bilingual",
+      "normalized_text": "The Benefits of Being Bilingual",
+      "position": {
+        "x": 55.83,
+        "y": 29.4,
+        "width": 61.76,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 26.65,
+        "y": 41.46,
+        "width": 1.48,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lhe Vieira family moved to the United States in 2001. At that",
+      "normalized_text": "lhe Vieira family moved to the United States in 2001. At that",
+      "position": {
+        "x": 42.72,
+        "y": 41.04,
+        "width": 93.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "time, they made a decision. They decided t0 stop speaking Portuguese at",
+      "normalized_text": "time, they made a decision. They decided t0 stop speaking Portuguese at",
+      "position": {
+        "x": 31.72,
+        "y": 48.02,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "home and only communicate in English. 111ey were, in fact, living in an",
+      "normalized_text": "home and only communicate in English. 111ey were, in fact, living in an",
+      "position": {
+        "x": 31.72,
+        "y": 55.21,
+        "width": 108.71,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "English-speaking country. The Vieira children are adults now, and from",
+      "normalized_text": "English-speaking country. The Vieira children are adults now, and from",
+      "position": {
+        "x": 31.72,
+        "y": 62.19,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "time tO time they travel tO Portugal t0 visit old family and friends. There is",
+      "normalized_text": "time tO time they travel tO Portugal t0 visit old family and friends. There is",
+      "position": {
+        "x": 31.72,
+        "y": 69.17,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a problem, however. Mr. and Mrs. Vieira's children cannot",
+      "normalized_text": "a problem, however. Mr. and Mrs. Vieira's children cannot",
+      "position": {
+        "x": 31.72,
+        "y": 76.36,
+        "width": 88.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with their relatives. This particular event happens frequently 궤 over the",
+      "normalized_text": "with their relatives. This particular event happens frequently 궤 over the",
+      "position": {
+        "x": 31.51,
+        "y": 83.34,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "world. When pe叩le imnugrate tO new lands, many Of them begin t0",
+      "normalized_text": "world. When pe叩le imnugrate tO new lands, many Of them begin t0",
+      "position": {
+        "x": 31.72,
+        "y": 90.53,
+        "width": 104.48,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "disregard not only their cultural traditions but also their native language•",
+      "normalized_text": "disregard not only their cultural traditions but also their native language•",
+      "position": {
+        "x": 31.72,
+        "y": 97.52,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Over time, they lose the many benefits t0 bemg bilingual.",
+      "normalized_text": "Over time, they lose the many benefits t0 bemg bilingual.",
+      "position": {
+        "x": 31.72,
+        "y": 104.5,
+        "width": 87.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2",
+      "normalized_text": "2",
+      "position": {
+        "x": 26.44,
+        "y": 112.75,
+        "width": 1.9,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "One 0f the most basic advantages ofbeing bilingual is being able",
+      "normalized_text": "One 0f the most basic advantages ofbeing bilingual is being able",
+      "position": {
+        "x": 42.72,
+        "y": 112.32,
+        "width": 100.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO communicate with more people around the world. Pe叩le dO not",
+      "normalized_text": "tO communicate with more people around the world. Pe叩le dO not",
+      "position": {
+        "x": 31.72,
+        "y": 119.3,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have tO rely 예 others tO automatically know their own language or use",
+      "normalized_text": "have tO rely 예 others tO automatically know their own language or use",
+      "position": {
+        "x": 31.72,
+        "y": 126.5,
+        "width": 109.98,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an interpreter t0 get their message across. 'lhese bilingual people are",
+      "normalized_text": "an interpreter t0 get their message across. 'lhese bilingual people are",
+      "position": {
+        "x": 31.72,
+        "y": 133.48,
+        "width": 105.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "independent and self-reliant. ln contrast, people whO are monolingual",
+      "normalized_text": "independent and self-reliant. ln contrast, people whO are monolingual",
+      "position": {
+        "x": 31.51,
+        "y": 140.46,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "muSt put all their trust in others in Order tO make communication",
+      "normalized_text": "muSt put all their trust in others in Order tO make communication",
+      "position": {
+        "x": 31.72,
+        "y": 147.65,
+        "width": 102.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "happen• Bilinguals are masters 0f their own words and ideas.",
+      "normalized_text": "happen• Bilinguals are masters 0f their own words and ideas.",
+      "position": {
+        "x": 31.51,
+        "y": 154.63,
+        "width": 94.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3",
+      "normalized_text": "3",
+      "position": {
+        "x": 26.44,
+        "y": 165.21,
+        "width": 1.69,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Speaking a second language also aⅡ이`조 people t0 experience",
+      "normalized_text": "Speaking a second language also aⅡ이`조 people t0 experience",
+      "position": {
+        "x": 42.51,
+        "y": 164.99,
+        "width": 94.11,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "another culture. Even if these people have never visited another country,",
+      "normalized_text": "another culture. Even if these people have never visited another country,",
+      "position": {
+        "x": 31.51,
+        "y": 171.97,
+        "width": 112.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bilingualism enhances cultural and social awareness Of another group",
+      "normalized_text": "bilingualism enhances cultural and social awareness Of another group",
+      "position": {
+        "x": 31.51,
+        "y": 178.95,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0f people. ldiomatic expressions, vocabulary, and even jokes “11 have",
+      "normalized_text": "0f people. ldiomatic expressions, vocabulary, and even jokes “11 have",
+      "position": {
+        "x": 31.51,
+        "y": 186.15,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a powerful impact 011 a understanding Of another culture. For",
+      "normalized_text": "a powerful impact 011 a understanding Of another culture. For",
+      "position": {
+        "x": 31.51,
+        "y": 193.13,
+        "width": 108.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "example, a person whO speaks American English knows the expression",
+      "normalized_text": "example, a person whO speaks American English knows the expression",
+      "position": {
+        "x": 31.51,
+        "y": 200.32,
+        "width": 110.19,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"to put your J0hn Hancock*” on something, which means t0 sign your",
+      "normalized_text": "\"to put your J0hn Hancock*” on something, which means t0 sign your",
+      "position": {
+        "x": 31.51,
+        "y": 207.3,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "name. However, 01ⅱy pe叩le whO know about JOhn Hancocks role in",
+      "normalized_text": "name. However, 01ⅱy pe叩le whO know about JOhn Hancocks role in",
+      "position": {
+        "x": 31.51,
+        "y": 214.28,
+        "width": 107.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the signing ofthe Declaration oflndependence can fully understand",
+      "normalized_text": "the signing ofthe Declaration oflndependence can fully understand",
+      "position": {
+        "x": 31.51,
+        "y": 221.47,
+        "width": 106.38,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the literal meaning and historical significance 0f this expression. 'lhus,",
+      "normalized_text": "the literal meaning and historical significance 0f this expression. 'lhus,",
+      "position": {
+        "x": 31.51,
+        "y": 228.45,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "becoming bilingual clearly increases knowledge Of a new culture.",
+      "normalized_text": "becoming bilingual clearly increases knowledge Of a new culture.",
+      "position": {
+        "x": 31.51,
+        "y": 235.64,
+        "width": 100.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "232",
+      "normalized_text": "232",
+      "position": {
+        "x": 8.04,
+        "y": 265.89,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 11 • Paragraphs in an Essay: Putting lt AII Together",
+      "normalized_text": "UNIT 11 • Paragraphs in an Essay: Putting lt AII Together",
+      "position": {
+        "x": 17.98,
+        "y": 265.68,
+        "width": 85.44,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

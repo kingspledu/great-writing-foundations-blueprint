@@ -1,0 +1,537 @@
+{
+  "page_id": "PAGE_204",
+  "page_number": 204,
+  "printed_page": 186,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 9 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_204.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.386
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 68",
+      "normalized_text": "ExampIe Paragraph 68",
+      "position": {
+        "x": 26.01,
+        "y": 12.9,
+        "width": 48.22,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An A+ for School Uniforms",
+      "normalized_text": "An A+ for School Uniforms",
+      "position": {
+        "x": 58.79,
+        "y": 26.44,
+        "width": 54.99,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "School uniforms should be mandatory for all students for a number",
+      "normalized_text": "School uniforms should be mandatory for all students for a number",
+      "position": {
+        "x": 42.51,
+        "y": 38.08,
+        "width": 102.15,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "mandatory: obligatory,",
+      "normalized_text": "mandatory: obligatory,",
+      "position": {
+        "x": 154.81,
+        "y": 38.5,
+        "width": 32.36,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something that must",
+      "normalized_text": "something that must",
+      "position": {
+        "x": 157.98,
+        "y": 42.52,
+        "width": 28.34,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of important reasons. First Of 궤, uniforms make everyone equal. ln this way,",
+      "normalized_text": "Of important reasons. First Of 궤, uniforms make everyone equal. ln this way,",
+      "position": {
+        "x": 31.3,
+        "y": 45.06,
+        "width": 114.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "be done",
+      "normalized_text": "be done",
+      "position": {
+        "x": 157.98,
+        "y": 46.33,
+        "width": 11.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "kids with a 10t ofnice thmgs can be on the same level as those with fewer",
+      "normalized_text": "kids with a 10t ofnice thmgs can be on the same level as those with fewer",
+      "position": {
+        "x": 31.3,
+        "y": 52.04,
+        "width": 108.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things. ln addition, getting ready for school every morning can be much",
+      "normalized_text": "things. ln addition, getting ready for school every morning can be much",
+      "position": {
+        "x": 31.3,
+        "y": 59.23,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "faster and easier. Many kids waste time choosing what tO wear tO school,",
+      "normalized_text": "faster and easier. Many kids waste time choosing what tO wear tO school,",
+      "position": {
+        "x": 31.3,
+        "y": 66.21,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and they and their parents are often unhappywith their final choice. Most",
+      "normalized_text": "and they and their parents are often unhappywith their final choice. Most",
+      "position": {
+        "x": 31.3,
+        "y": 73.19,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "important, some studies show that scho이 uniforms make students perform",
+      "normalized_text": "important, some studies show that scho이 uniforms make students perform",
+      "position": {
+        "x": 31.3,
+        "y": 80.38,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a study: a research",
+      "normalized_text": "a study: a research",
+      "position": {
+        "x": 154.6,
+        "y": 80.59,
+        "width": 26.44,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "report",
+      "normalized_text": "report",
+      "position": {
+        "x": 157.98,
+        "y": 84.82,
+        "width": 8.25,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "better in school. Some people might say that umforms take away personal",
+      "normalized_text": "better in school. Some people might say that umforms take away personal",
+      "position": {
+        "x": 31.09,
+        "y": 87.36,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO pe『form: tO produce",
+      "normalized_text": "tO pe『form: tO produce",
+      "position": {
+        "x": 154.6,
+        "y": 90.53,
+        "width": 32.99,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "freedom, but students stil have many Other ways t0 express themselves and",
+      "normalized_text": "freedom, but students stil have many Other ways t0 express themselves and",
+      "position": {
+        "x": 31.09,
+        "y": 94.34,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "work; 10 dO",
+      "normalized_text": "work; 10 dO",
+      "position": {
+        "x": 157.77,
+        "y": 94.34,
+        "width": 15.86,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "their individuality. For a11 these reasons, I believe the benefits Of mandatory",
+      "normalized_text": "their individuality. For a11 these reasons, I believe the benefits Of mandatory",
+      "position": {
+        "x": 31.09,
+        "y": 101.53,
+        "width": 113.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "school uniforms are 50 Strong that we should require them immediately.",
+      "normalized_text": "school uniforms are 50 Strong that we should require them immediately.",
+      "position": {
+        "x": 31.09,
+        "y": 108.51,
+        "width": 107.65,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 25.8,
+        "y": 116.34,
+        "width": 24.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the authods opinion about school uniforms?",
+      "normalized_text": "1. What is the authods opinion about school uniforms?",
+      "position": {
+        "x": 26.01,
+        "y": 123.11,
+        "width": 86.29,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. The author gives three reasons t0 support the opⅱⅱ이1. Write them here",
+      "normalized_text": "2. The author gives three reasons t0 support the opⅱⅱ이1. Write them here",
+      "position": {
+        "x": 25.8,
+        "y": 148.49,
+        "width": 115.26,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "18",
+      "normalized_text": "18",
+      "position": {
+        "x": 7.61,
+        "y": 262.51,
+        "width": 3.6,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 9 • Opinion Paragraphs",
+      "normalized_text": "UNIT 9 • Opinion Paragraphs",
+      "position": {
+        "x": 16.92,
+        "y": 262.3,
+        "width": 44.2,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_204_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 179.8,
+      "width_mm": 209.8,
+      "height_mm": 93.92,
+      "coverage_ratio": 0.343
+    }
+  ]
+}

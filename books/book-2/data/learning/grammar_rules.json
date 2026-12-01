@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_003",
+  "grammar_scope_and_sequence": [
+    {
+      "unit": 1,
+      "topic": "Paragraphs",
+      "subtopics": [
+        "Simple Present",
+        "Subject-Verb Agreement"
+      ]
+    },
+    {
+      "unit": 2,
+      "topic": "Developing Ideas for Writing a Paragraph",
+      "subtopics": [
+        "Descriptive Adjectives",
+        "Subject/Object Pronouns"
+      ]
+    },
+    {
+      "unit": 3,
+      "topic": "Topic Sentences",
+      "subtopics": [
+        "Commas",
+        "Complex Sentences"
+      ]
+    },
+    {
+      "unit": 4,
+      "topic": "Supporting and Concluding Sentences",
+      "subtopics": [
+        "Pronoun Reference",
+        "Sentence Fragments"
+      ]
+    },
+    {
+      "unit": 5,
+      "topic": "Paragraph Review",
+      "subtopics": [
+        "Articles",
+        "Proofreading Review"
+      ]
+    },
+    {
+      "unit": 6,
+      "topic": "Definition Paragraphs",
+      "subtopics": [
+        "Adjective Clauses",
+        "Simple Adjective Clauses"
+      ]
+    },
+    {
+      "unit": 7,
+      "topic": "Process Paragraphs",
+      "subtopics": [
+        "Sequence Words",
+        "Imperatives"
+      ]
+    },
+    {
+      "unit": 8,
+      "topic": "Descriptive Paragraphs",
+      "subtopics": [
+        "Adjectives",
+        "Prepositions of Location",
+        "Denotation/Connotation"
+      ]
+    },
+    {
+      "unit": 9,
+      "topic": "Opinion Paragraphs",
+      "subtopics": [
+        "Word Forms",
+        "Fact vs. Opinion"
+      ]
+    },
+    {
+      "unit": 10,
+      "topic": "Narrative Paragraphs",
+      "subtopics": [
+        "Simple Past vs. Past Progressive"
+      ]
+    },
+    {
+      "unit": 11,
+      "topic": "Paragraphs in an Essay: Putting It All Together",
+      "subtopics": [
+        "Essay Connectors & Transitions"
+      ]
+    }
+  ],
+  "presentation_rules": {
+    "rule_explanation_max_words": 90,
+    "always_pair_rule_with_table": true,
+    "bold_target_forms_in_examples": true
+  }
+}

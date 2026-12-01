@@ -1,0 +1,767 @@
+{
+  "page_id": "PAGE_262",
+  "page_number": 262,
+  "printed_page": 244,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_262.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.11
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Understanding the Writing Process:",
+      "normalized_text": "Understanding the Writing Process:",
+      "position": {
+        "x": 27.92,
+        "y": 14.17,
+        "width": 124.36,
+        "height": 6.98,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "The Seven Steps",
+      "normalized_text": "The Seven Steps",
+      "position": {
+        "x": 27.49,
+        "y": 22.21,
+        "width": 57.53,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This section can be studied at any time during the course. You will want t0 refer t0 the seven",
+      "normalized_text": "This section can be studied at any time during the course. You will want t0 refer t0 the seven",
+      "position": {
+        "x": 38.7,
+        "y": 30.88,
+        "width": 142.97,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "steps many times as you wnte your paragraphs•",
+      "normalized_text": "steps many times as you wnte your paragraphs•",
+      "position": {
+        "x": 27.49,
+        "y": 35.75,
+        "width": 73.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Assignment",
+      "normalized_text": "The Assignment",
+      "position": {
+        "x": 27.49,
+        "y": 46.75,
+        "width": 46.74,
+        "height": 5.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmagine that you have been given the f0110`ⅵng assignment: Write “ definition paragraph about",
+      "normalized_text": "lmagine that you have been given the f0110`ⅵng assignment: Write “ definition paragraph about",
+      "position": {
+        "x": 38.7,
+        "y": 53.52,
+        "width": 146.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an everyday item.",
+      "normalized_text": "an everyday item.",
+      "position": {
+        "x": 27.71,
+        "y": 58.59,
+        "width": 26.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What should you dO first? What should you d0 second, third, and SO 예? There are many ways t0",
+      "normalized_text": "What should you dO first? What should you d0 second, third, and SO 예? There are many ways t0",
+      "position": {
+        "x": 38.7,
+        "y": 62.82,
+        "width": 150.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "write, but most good writers follow certain general steps in the writing process•",
+      "normalized_text": "write, but most good writers follow certain general steps in the writing process•",
+      "position": {
+        "x": 27.49,
+        "y": 67.48,
+        "width": 122.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "LOOk at this list 0f steps. Which ones d0 you usually dO? Which ones have you never done?",
+      "normalized_text": "LOOk at this list 0f steps. Which ones d0 you usually dO? Which ones have you never done?",
+      "position": {
+        "x": 38.7,
+        "y": 71.92,
+        "width": 140.43,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 1: Choose a topic.",
+      "normalized_text": "STEP 1: Choose a topic.",
+      "position": {
+        "x": 44.84,
+        "y": 78.9,
+        "width": 37.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 2: Brainstorm.",
+      "normalized_text": "STEP 2: Brainstorm.",
+      "position": {
+        "x": 44.84,
+        "y": 85.04,
+        "width": 31.51,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 3: Outline.",
+      "normalized_text": "STEP 3: Outline.",
+      "position": {
+        "x": 44.84,
+        "y": 90.96,
+        "width": 25.8,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 4: Write the first draft.",
+      "normalized_text": "STEP 4: Write the first draft.",
+      "position": {
+        "x": 44.84,
+        "y": 96.88,
+        "width": 43.99,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 5: Get feedback from a peer•",
+      "normalized_text": "STEP 5: Get feedback from a peer•",
+      "position": {
+        "x": 44.84,
+        "y": 102.8,
+        "width": 52.87,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 6: Revise the first draft.",
+      "normalized_text": "STEP 6: Revise the first draft.",
+      "position": {
+        "x": 44.84,
+        "y": 108.73,
+        "width": 45.26,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 7: Proofread the final draft.",
+      "normalized_text": "STEP 7: Proofread the final draft.",
+      "position": {
+        "x": 44.84,
+        "y": 114.65,
+        "width": 51.6,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOW you will see how one student went through a11 the Steps tO dO the assignment. First, read the",
+      "normalized_text": "NOW you will see how one student went through a11 the Steps tO dO the assignment. First, read the",
+      "position": {
+        "x": 38.7,
+        "y": 121.21,
+        "width": 150.58,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "final paragraph that Susan gave her teacher. Read the teacher's comments as well.",
+      "normalized_text": "final paragraph that Susan gave her teacher. Read the teacher's comments as well.",
+      "position": {
+        "x": 27.92,
+        "y": 125.86,
+        "width": 125.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 44",
+      "normalized_text": "ExampIe Paragraph 44",
+      "position": {
+        "x": 27.71,
+        "y": 139.19,
+        "width": 48.22,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Gumbo",
+      "normalized_text": "Gumbo",
+      "position": {
+        "x": 80.58,
+        "y": 153.15,
+        "width": 15.02,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The dictionary definition Of gumbo does not make gumbO sound",
+      "normalized_text": "The dictionary definition Of gumbo does not make gumbO sound",
+      "position": {
+        "x": 44.2,
+        "y": 167.11,
+        "width": 100.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "as delicious as it really is. The dictionary defines gumbo as a \"thick soup",
+      "normalized_text": "as delicious as it really is. The dictionary defines gumbo as a \"thick soup",
+      "position": {
+        "x": 33.42,
+        "y": 174.09,
+        "width": 111.46,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "made in south Louisiana:” However, anyone who has tasted this delicious",
+      "normalized_text": "made in south Louisiana:” However, anyone who has tasted this delicious",
+      "position": {
+        "x": 33.42,
+        "y": 181.28,
+        "width": 112.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dish knows that this definition is t00 bland t0 describe gumbO•",
+      "normalized_text": "dish knows that this definition is t00 bland t0 describe gumbO•",
+      "position": {
+        "x": 33.42,
+        "y": 188.26,
+        "width": 96.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is true that gumbo is a thick soup, but it is much more than that.",
+      "normalized_text": "lt is true that gumbo is a thick soup, but it is much more than that.",
+      "position": {
+        "x": 33.42,
+        "y": 195.24,
+        "width": 101.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Gumbo, 01W Ofthe most p叩ular Of all Cajun dl.shes, is made with",
+      "normalized_text": "Gumbo, 01W Ofthe most p叩ular Of all Cajun dl.shes, is made with",
+      "position": {
+        "x": 33.42,
+        "y": 202.43,
+        "width": 101.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "different kinds Of seafood or meat mixed with vegetables, such as green",
+      "normalized_text": "different kinds Of seafood or meat mixed with vegetables, such as green",
+      "position": {
+        "x": 33.42,
+        "y": 209.41,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "peppers and onions. For example, seafood gumbO contains shrimp and",
+      "normalized_text": "peppers and onions. For example, seafood gumbO contains shrimp and",
+      "position": {
+        "x": 33.42,
+        "y": 216.4,
+        "width": 109.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "crab. Other kinds Of gumbo include chicken, sausage or turkey. Regardless",
+      "normalized_text": "crab. Other kinds Of gumbo include chicken, sausage or turkey. Regardless",
+      "position": {
+        "x": 33.42,
+        "y": 223.59,
+        "width": 115.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the ingredients in gumbo, this regional delicacy is very delicious.",
+      "normalized_text": "the ingredients in gumbo, this regional delicacy is very delicious.",
+      "position": {
+        "x": 37.43,
+        "y": 230.57,
+        "width": 99.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Teacher comments:",
+      "normalized_text": "Teacher comments:",
+      "position": {
+        "x": 28.13,
+        "y": 241.57,
+        "width": 34.05,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "IOO/A•",
+      "normalized_text": "IOO/A•",
+      "position": {
+        "x": 34.9,
+        "y": 250.66,
+        "width": 11.63,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Excellent paragraph!",
+      "normalized_text": "Excellent paragraph!",
+      "position": {
+        "x": 54.35,
+        "y": 250.45,
+        "width": 32.57,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "I enjoyed reading about gumbo. Your paragraph is very well written. AII the sentenceS relate tO",
+      "normalized_text": "I enjoyed reading about gumbo. Your paragraph is very well written. AII the sentenceS relate tO",
+      "position": {
+        "x": 34.68,
+        "y": 254.47,
+        "width": 149.31,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "one single topic. I really like the fact that you used SO many connectors—however, such aS.",
+      "normalized_text": "one single topic. I really like the fact that you used SO many connectors—however, such aS.",
+      "position": {
+        "x": 28.13,
+        "y": 258.7,
+        "width": 144.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "244 Brief Writer's Handbook with Activities",
+      "normalized_text": "244 Brief Writer's Handbook with Activities",
+      "position": {
+        "x": 9.94,
+        "y": 265.89,
+        "width": 68.1,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

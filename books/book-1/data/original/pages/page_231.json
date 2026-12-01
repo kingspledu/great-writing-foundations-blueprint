@@ -1,0 +1,607 @@
+{
+  "page_id": "PAGE_231",
+  "page_number": 231,
+  "printed_page": 215,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_231.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.065
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 10",
+      "normalized_text": "ACTIVITY 10",
+      "position": {
+        "x": 25.38,
+        "y": 10.79,
+        "width": 24.32,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine each underlined pair of sentences using the connectors and, but, or 50. Remember t0 add a comma",
+      "normalized_text": "Combine each underlined pair of sentences using the connectors and, but, or 50. Remember t0 add a comma",
+      "position": {
+        "x": 23.48,
+        "y": 17.99,
+        "width": 160.73,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "before the connectmg word. YO나 may have tO delete SOme words. Then rewrite the sentences 011 the lines.",
+      "normalized_text": "before the connectmg word. YO나 may have tO delete SOme words. Then rewrite the sentences 011 the lines.",
+      "position": {
+        "x": 23.48,
+        "y": 22.44,
+        "width": 159.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 71",
+      "normalized_text": "ExampIe Paragraph 71",
+      "position": {
+        "x": 137.05,
+        "y": 38.73,
+        "width": 47.59,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My First Car",
+      "normalized_text": "My First Car",
+      "position": {
+        "x": 70.64,
+        "y": 52.7,
+        "width": 25.17,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My first car was the best car in the world. lt was a Mustang•",
+      "normalized_text": "My first car was the best car in the world. lt was a Mustang•",
+      "position": {
+        "x": 39.76,
+        "y": 64.13,
+        "width": 91.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 My Mustane was bright blue. lt was verv powerful. AII my friends",
+      "normalized_text": "1 My Mustane was bright blue. lt was verv powerful. AII my friends",
+      "position": {
+        "x": 30.45,
+        "y": 71.12,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "were jealous when they saw it. 2 lheywanted t0 drive it. I told them",
+      "normalized_text": "were jealous when they saw it. 2 lheywanted t0 drive it. I told them",
+      "position": {
+        "x": 28.97,
+        "y": 78.1,
+        "width": 107.65,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "jealous: feeling angry or",
+      "normalized_text": "jealous: feeling angry or",
+      "position": {
+        "x": 151.43,
+        "y": 78.74,
+        "width": 34.05,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "unhappy because you wi「sh",
+      "normalized_text": "unhappy because you wi「sh",
+      "position": {
+        "x": 155.02,
+        "y": 82.55,
+        "width": 36.38,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they could 1원)t. 1 said that they could be passengers or pedestrians.",
+      "normalized_text": "they could 1원)t. 1 said that they could be passengers or pedestrians.",
+      "position": {
+        "x": 28.97,
+        "y": 85.3,
+        "width": 104.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you had something that",
+      "normalized_text": "you had something that",
+      "position": {
+        "x": 154.81,
+        "y": 86.57,
+        "width": 32.57,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "someone else has",
+      "normalized_text": "someone else has",
+      "position": {
+        "x": 154.81,
+        "y": 90.38,
+        "width": 24.11,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3 My friends did 110t want tO walk. They always ch()교 10 be passengers.",
+      "normalized_text": "3 My friends did 110t want tO walk. They always ch()교 10 be passengers.",
+      "position": {
+        "x": 30.24,
+        "y": 92.29,
+        "width": 110.19,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a passenger: a pe爲이1 년.'hO rides",
+      "normalized_text": "a passenger: a pe爲이1 년.'hO rides",
+      "position": {
+        "x": 151.64,
+        "y": 96.52,
+        "width": 45.26,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "However, the best thing about my car was the way it made me feel.",
+      "normalized_text": "However, the best thing about my car was the way it made me feel.",
+      "position": {
+        "x": 29.19,
+        "y": 99.48,
+        "width": 101.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in any type Of transportation",
+      "normalized_text": "in any type Of transportation",
+      "position": {
+        "x": 154.81,
+        "y": 100.33,
+        "width": 38.7,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4 Every weekend, 1 drove tO the movie theater in that car. Every",
+      "normalized_text": "4 Every weekend, 1 drove tO the movie theater in that car. Every",
+      "position": {
+        "x": 30.24,
+        "y": 106.26,
+        "width": 98.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a pedestrian: a person WhO",
+      "normalized_text": "a pedestrian: a person WhO",
+      "position": {
+        "x": 151.64,
+        "y": 106.26,
+        "width": 38.91,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "watks",
+      "normalized_text": "watks",
+      "position": {
+        "x": 154.81,
+        "y": 110.28,
+        "width": 7.4,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "weekend. my friends rode with me. We felt like movie stars because",
+      "normalized_text": "weekend. my friends rode with me. We felt like movie stars because",
+      "position": {
+        "x": 29.19,
+        "y": 113.66,
+        "width": 103.63,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "everyone stared at us in my beautiful blue car. will never forget the fun",
+      "normalized_text": "everyone stared at us in my beautiful blue car. will never forget the fun",
+      "position": {
+        "x": 29.19,
+        "y": 120.86,
+        "width": 111.24,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO stare: 10 100k at someone 아",
+      "normalized_text": "tO stare: 10 100k at someone 아",
+      "position": {
+        "x": 151.64,
+        "y": 121.07,
+        "width": 43.36,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5이11하hing for a |이19 time",
+      "normalized_text": "5이11하hing for a |이19 time",
+      "position": {
+        "x": 154.81,
+        "y": 125.09,
+        "width": 35.32,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that 1 had in that 교 car.",
+      "normalized_text": "that 1 had in that 교 car.",
+      "position": {
+        "x": 29.19,
+        "y": 127.85,
+        "width": 39.34,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 24.11,
+        "y": 155.57,
+        "width": 2.54,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 24.11,
+        "y": 172.51,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 24.11,
+        "y": 189.44,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "215",
+      "normalized_text": "215",
+      "position": {
+        "x": 197.32,
+        "y": 261.83,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

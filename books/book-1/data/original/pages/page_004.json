@@ -1,0 +1,347 @@
+{
+  "page_id": "PAGE_004",
+  "page_number": 4,
+  "printed_page": "iv",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "table_of_contents",
+  "pedagogical_purpose": "Table of Contents.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_004.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.016
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Order Of Adjectives 239",
+      "normalized_text": "Order Of Adjectives 239",
+      "position": {
+        "x": 48.85,
+        "y": 11.64,
+        "width": 45.47,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Quantifiers 240",
+      "normalized_text": "Quantifiers 240",
+      "position": {
+        "x": 49.07,
+        "y": 18.2,
+        "width": 30.67,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The prepositions At, On, and ln",
+      "normalized_text": "The prepositions At, On, and ln",
+      "position": {
+        "x": 48.85,
+        "y": 24.76,
+        "width": 56.47,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "240",
+      "normalized_text": "240",
+      "position": {
+        "x": 109.55,
+        "y": 24.98,
+        "width": 6.34,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "More Prepositions 242",
+      "normalized_text": "More Prepositions 242",
+      "position": {
+        "x": 49.28,
+        "y": 31.75,
+        "width": 43.14,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing Your Writing 242",
+      "normalized_text": "Editing Your Writing 242",
+      "position": {
+        "x": 49.28,
+        "y": 38.31,
+        "width": 47.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Connectors 244",
+      "normalized_text": "Connectors 244",
+      "position": {
+        "x": 49.28,
+        "y": 45.3,
+        "width": 30.67,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Academic Word List 245",
+      "normalized_text": "Academic Word List 245",
+      "position": {
+        "x": 49.28,
+        "y": 51.86,
+        "width": 46.11,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Useful Vocabulary for Better Writing 247",
+      "normalized_text": "Useful Vocabulary for Better Writing 247",
+      "position": {
+        "x": 49.7,
+        "y": 58.42,
+        "width": 76.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "APPENDICES 251",
+      "normalized_text": "APPENDICES 251",
+      "position": {
+        "x": 28.34,
+        "y": 66.89,
+        "width": 35.32,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Appendix 1: Building Better Sentences 252",
+      "normalized_text": "Appendix 1: Building Better Sentences 252",
+      "position": {
+        "x": 49.49,
+        "y": 73.24,
+        "width": 79.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Appendix 2: Extra Writing Activities 258",
+      "normalized_text": "Appendix 2: Extra Writing Activities 258",
+      "position": {
+        "x": 49.7,
+        "y": 80.01,
+        "width": 74.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Appendix 3: Peer Editing Sheet Sample 267",
+      "normalized_text": "Appendix 3: Peer Editing Sheet Sample 267",
+      "position": {
+        "x": 49.7,
+        "y": 86.57,
+        "width": 80.58,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "INDEX",
+      "normalized_text": "INDEX",
+      "position": {
+        "x": 28.76,
+        "y": 95.25,
+        "width": 12.27,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "268",
+      "normalized_text": "268",
+      "position": {
+        "x": 45.47,
+        "y": 95.04,
+        "width": 6.77,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "iv Contents",
+      "normalized_text": "iv Contents",
+      "position": {
+        "x": 12.27,
+        "y": 263.73,
+        "width": 19.25,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

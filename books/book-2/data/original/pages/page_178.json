@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_178",
+  "page_number": 178,
+  "printed_page": 160,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_178.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.412
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 26.65,
+        "y": 115.28,
+        "width": 24.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. From the information in this paragraph, how dO you think the writer feels about the subway?",
+      "normalized_text": "1. From the information in this paragraph, how dO you think the writer feels about the subway?",
+      "position": {
+        "x": 27.07,
+        "y": 122.05,
+        "width": 148.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Which of the five senses does the writer use t0 describe this place? Give examples from the",
+      "normalized_text": "2. Which of the five senses does the writer use t0 describe this place? Give examples from the",
+      "position": {
+        "x": 26.86,
+        "y": 139.61,
+        "width": 144.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph tO support your answer.",
+      "normalized_text": "paragraph tO support your answer.",
+      "position": {
+        "x": 31.51,
+        "y": 144.48,
+        "width": 53.3,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What verb tense is used in this paragraph? Why do you think the writer uses that tense?",
+      "normalized_text": "3. What verb tense is used in this paragraph? Why do you think the writer uses that tense?",
+      "position": {
+        "x": 26.86,
+        "y": 193.13,
+        "width": 140.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Descriptive Paragraph 2",
+      "normalized_text": "Descriptive Paragraph 2",
+      "position": {
+        "x": 27.07,
+        "y": 219.78,
+        "width": 54.78,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "11k paragraph on the next page describes a memory about a dangerous storm.",
+      "normalized_text": "11k paragraph on the next page describes a memory about a dangerous storm.",
+      "position": {
+        "x": 37.65,
+        "y": 226.34,
+        "width": 121.18,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions",
+      "normalized_text": "Preview Questions",
+      "position": {
+        "x": 26.86,
+        "y": 236.07,
+        "width": 34.05,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What are some dangerous kinds ofweather?",
+      "normalized_text": "1. What are some dangerous kinds ofweather?",
+      "position": {
+        "x": 27.07,
+        "y": 242.84,
+        "width": 72.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "2. Have you ever experienced these kinds ofweather? How did you feel?",
+      "normalized_text": "2. Have you ever experienced these kinds ofweather? How did you feel?",
+      "position": {
+        "x": 26.86,
+        "y": 250.66,
+        "width": 112.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "3. When you think Of these kinds ofweather, what sensory adjectives come t0 mind?",
+      "normalized_text": "3. When you think Of these kinds ofweather, what sensory adjectives come t0 mind?",
+      "position": {
+        "x": 26.86,
+        "y": 258.28,
+        "width": 131.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "160",
+      "normalized_text": "160",
+      "position": {
+        "x": 8.88,
+        "y": 265.89,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Descriptive Paragraphs",
+      "normalized_text": "UNIT 8 • Descriptive Paragraphs",
+      "position": {
+        "x": 18.4,
+        "y": 265.68,
+        "width": 48.43,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_178_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 95.61,
+      "coverage_ratio": 0.349
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "page_id": "PAGE_121",
+  "page_number": 121,
+  "printed_page": 105,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_121.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.062
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 45",
+      "normalized_text": "Example Paragraph 45",
+      "position": {
+        "x": 136.2,
+        "y": 12.91,
+        "width": 48.01,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "llle Top of the CIass",
+      "normalized_text": "llle Top of the CIass",
+      "position": {
+        "x": 83.54,
+        "y": 26.67,
+        "width": 40.18,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln 2006, Fatima Al-Otaibi was the top student at the lJniversity Of North Carolina.",
+      "normalized_text": "ln 2006, Fatima Al-Otaibi was the top student at the lJniversity Of North Carolina.",
+      "position": {
+        "x": 30.24,
+        "y": 38.1,
+        "width": 154.18,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4",
+      "normalized_text": "ACTIVITY 4",
+      "position": {
+        "x": 25.8,
+        "y": 131.66,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing about an lmportant Person",
+      "normalized_text": "Writing about an lmportant Person",
+      "position": {
+        "x": 52.66,
+        "y": 131.23,
+        "width": 76.77,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Think Of an important person whO lived in the past, such as a famous politician, singer, artist, or athlete.",
+      "normalized_text": "Think Of an important person whO lived in the past, such as a famous politician, singer, artist, or athlete.",
+      "position": {
+        "x": 23.69,
+        "y": 138.85,
+        "width": 159.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt could be a member ofyour family or a friend. 대owever, this person 5110uld not be alive.) Answer the",
+      "normalized_text": "lt could be a member ofyour family or a friend. 대owever, this person 5110uld not be alive.) Answer the",
+      "position": {
+        "x": 23.69,
+        "y": 143.3,
+        "width": 159.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "questions using complete sentences.",
+      "normalized_text": "questions using complete sentences.",
+      "position": {
+        "x": 23.69,
+        "y": 147.95,
+        "width": 55.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. WhO was this person?",
+      "normalized_text": "1. WhO was this person?",
+      "position": {
+        "x": 23.9,
+        "y": 155.78,
+        "width": 38.49,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Where was the person born?",
+      "normalized_text": "2. Where was the person born?",
+      "position": {
+        "x": 23.69,
+        "y": 173.35,
+        "width": 48.85,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What was the person's job?",
+      "normalized_text": "3. What was the person's job?",
+      "position": {
+        "x": 23.9,
+        "y": 191.13,
+        "width": 45.89,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Why is the person important t0 you? What did he or she do?",
+      "normalized_text": "4. Why is the person important t0 you? What did he or she do?",
+      "position": {
+        "x": 23.69,
+        "y": 208.7,
+        "width": 97.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. HOW do you feel when you think about this person? Why?",
+      "normalized_text": "5. HOW do you feel when you think about this person? Why?",
+      "position": {
+        "x": 23.9,
+        "y": 241.93,
+        "width": 93.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "105",
+      "normalized_text": "105",
+      "position": {
+        "x": 197.11,
+        "y": 262.89,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,587 @@
+{
+  "page_id": "PAGE_269",
+  "page_number": 269,
+  "printed_page": 253,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_269.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.053
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "Here are some Other strategies for building better sentences.",
+      "normalized_text": "Here are some Other strategies for building better sentences.",
+      "position": {
+        "x": 23.26,
+        "y": 11.22,
+        "width": 92.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Use connectors and transition words.",
+      "normalized_text": "7. Use connectors and transition words.",
+      "position": {
+        "x": 24.96,
+        "y": 17.99,
+        "width": 62.18,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Use pronouns t0 replace frequently used nouns.",
+      "normalized_text": "8. Use pronouns t0 replace frequently used nouns.",
+      "position": {
+        "x": 24.96,
+        "y": 24.34,
+        "width": 78.25,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. Use possessive adjectives and prOnOuns.",
+      "normalized_text": "9. Use possessive adjectives and prOnOuns.",
+      "position": {
+        "x": 24.96,
+        "y": 30.69,
+        "width": 66.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Study the followmg example:",
+      "normalized_text": "Study the followmg example:",
+      "position": {
+        "x": 30.24,
+        "y": 37.04,
+        "width": 44.2,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The shoes were fo usan's mother",
+      "normalized_text": "The shoes were fo usan's mother",
+      "position": {
+        "x": 42.09,
+        "y": 47.84,
+        "width": 52.66,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmproved, Longer Sentence:",
+      "normalized_text": "lmproved, Longer Sentence:",
+      "position": {
+        "x": 23.26,
+        "y": 54.4,
+        "width": 45.05,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Susan went tO the mall because She wanted tO buy new shoes for her mother.",
+      "normalized_text": "Susan went tO the mall because She wanted tO buy new shoes for her mother.",
+      "position": {
+        "x": 42.3,
+        "y": 60.54,
+        "width": 121.18,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "practices",
+      "normalized_text": "practices",
+      "position": {
+        "x": 23.26,
+        "y": 69.21,
+        "width": 20.09,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Follow these steps for each practice:",
+      "normalized_text": "Follow these steps for each practice:",
+      "position": {
+        "x": 34.26,
+        "y": 74.51,
+        "width": 54.99,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Step 1: Read the sentences. Circle the most important information in each sentence.",
+      "normalized_text": "Step 1: Read the sentences. Circle the most important information in each sentence.",
+      "position": {
+        "x": 23.26,
+        "y": 80.86,
+        "width": 130.49,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Step 2: Write an original sentence from the information you circled. Use the strategies listed 이1 pages",
+      "normalized_text": "Step 2: Write an original sentence from the information you circled. Use the strategies listed 이1 pages",
+      "position": {
+        "x": 23.26,
+        "y": 87.21,
+        "width": 155.45,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "252-253. Remember that there is more than one way t0 combine sentences.",
+      "normalized_text": "252-253. Remember that there is more than one way t0 combine sentences.",
+      "position": {
+        "x": 35.95,
+        "y": 91.86,
+        "width": 115.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Practice 1 Unit 1",
+      "normalized_text": "Practice 1 Unit 1",
+      "position": {
+        "x": 23.26,
+        "y": 99.27,
+        "width": 26.65,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Tina works",
+      "normalized_text": "2. Tina works",
+      "position": {
+        "x": 27.92,
+        "y": 112.61,
+        "width": 23.48,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. The workisat ashington Central B田1",
+      "normalized_text": "3. The workisat ashington Central B田1",
+      "position": {
+        "x": 27.92,
+        "y": 119.38,
+        "width": 66.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My friend Tina works at Washinqton Central Bank.",
+      "normalized_text": "My friend Tina works at Washinqton Central Bank.",
+      "position": {
+        "x": 37.43,
+        "y": 128.06,
+        "width": 91.15,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B. 1. There are boxes.",
+      "normalized_text": "B. 1. There are boxes.",
+      "position": {
+        "x": 23.69,
+        "y": 145.2,
+        "width": 34.47,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. The boxes are the table.",
+      "normalized_text": "2. The boxes are the table.",
+      "position": {
+        "x": 27.92,
+        "y": 151.97,
+        "width": 46.11,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. The boxes are heavy.",
+      "normalized_text": "3. The boxes are heavy.",
+      "position": {
+        "x": 27.92,
+        "y": 158.54,
+        "width": 36.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "C. 1. Caroline attends classes.",
+      "normalized_text": "C. 1. Caroline attends classes.",
+      "position": {
+        "x": 23.48,
+        "y": 183.09,
+        "width": 46.95,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. The classes are at Jefferson Community C011ege.",
+      "normalized_text": "2. The classes are at Jefferson Community C011ege.",
+      "position": {
+        "x": 27.92,
+        "y": 189.65,
+        "width": 79.1,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. The classes are 011 Wednesdays.",
+      "normalized_text": "3. The classes are 011 Wednesdays.",
+      "position": {
+        "x": 27.92,
+        "y": 196.42,
+        "width": 53.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "D. 1. Tuscany is a region•",
+      "normalized_text": "D. 1. Tuscany is a region•",
+      "position": {
+        "x": 23.26,
+        "y": 222.46,
+        "width": 39.97,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. This is in ltaly.",
+      "normalized_text": "2. This is in ltaly.",
+      "position": {
+        "x": 27.92,
+        "y": 229.02,
+        "width": 38.49,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. This region is beautiful.",
+      "normalized_text": "3. This region is beautiful.",
+      "position": {
+        "x": 28.13,
+        "y": 235.79,
+        "width": 41.45,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Building Better Sentences",
+      "normalized_text": "Building Better Sentences",
+      "position": {
+        "x": 154.18,
+        "y": 263.1,
+        "width": 38.49,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "253",
+      "normalized_text": "253",
+      "position": {
+        "x": 196.48,
+        "y": 263.31,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

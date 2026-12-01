@@ -1,0 +1,606 @@
+{
+  "page_id": "PAGE_135",
+  "page_number": 135,
+  "printed_page": 119,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_135.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.371
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 16",
+      "normalized_text": "ACTIVITY 16",
+      "position": {
+        "x": 25.38,
+        "y": 11.22,
+        "width": 24.32,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentifying Sentence Types",
+      "normalized_text": "ldentifying Sentence Types",
+      "position": {
+        "x": 54.99,
+        "y": 11.01,
+        "width": 59.01,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentify each sentence as a simple (9, compound (CD), or complex (CX) sentence. lfthe sentence is",
+      "normalized_text": "ldentify each sentence as a simple (9, compound (CD), or complex (CX) sentence. lfthe sentence is",
+      "position": {
+        "x": 23.48,
+        "y": 18.41,
+        "width": 154.6,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COmpOund or complex, insert a comma where it iS neCeSsary.",
+      "normalized_text": "COmpOund or complex, insert a comma where it iS neCeSsary.",
+      "position": {
+        "x": 23.48,
+        "y": 23.07,
+        "width": 93.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5",
+      "normalized_text": "5",
+      "position": {
+        "x": 36.17,
+        "y": 29.63,
+        "width": 2.54,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Alexi and Juan finished their essays last night.",
+      "normalized_text": "Alexi and Juan finished their essays last night.",
+      "position": {
+        "x": 46.74,
+        "y": 30.9,
+        "width": 70.64,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 25.38,
+        "y": 39.79,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CD",
+      "normalized_text": "CD",
+      "position": {
+        "x": 33.63,
+        "y": 38.31,
+        "width": 5.08,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Karl saw a movie this weekend, but he thought was really boring.",
+      "normalized_text": "Karl saw a movie this weekend, but he thought was really boring.",
+      "position": {
+        "x": 46.95,
+        "y": 39.79,
+        "width": 103.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 25.38,
+        "y": 48.89,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CX",
+      "normalized_text": "CX",
+      "position": {
+        "x": 34.05,
+        "y": 47.2,
+        "width": 4.65,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Before Mahmood left class, he spoke t0 the teacher about his homework.",
+      "normalized_text": "Before Mahmood left class, he spoke t0 the teacher about his homework.",
+      "position": {
+        "x": 46.95,
+        "y": 48.47,
+        "width": 112.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Amy expected tO take a test tOday but she was wrong.",
+      "normalized_text": "Amy expected tO take a test tOday but she was wrong.",
+      "position": {
+        "x": 46.74,
+        "y": 57.57,
+        "width": 82.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The students did not have any questions after the teacher gave the assignment.",
+      "normalized_text": "The students did not have any questions after the teacher gave the assignment.",
+      "position": {
+        "x": 46.95,
+        "y": 66.25,
+        "width": 120.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My friends and 1 went down t0 the cafeteria and had lunch.",
+      "normalized_text": "My friends and 1 went down t0 the cafeteria and had lunch.",
+      "position": {
+        "x": 46.95,
+        "y": 75.14,
+        "width": 91.36,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We arrived at school early enough t0 get a coffee before class.",
+      "normalized_text": "We arrived at school early enough t0 get a coffee before class.",
+      "position": {
+        "x": 46.95,
+        "y": 84.03,
+        "width": 93.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "can study here or we can 80 t0 the library.",
+      "normalized_text": "can study here or we can 80 t0 the library.",
+      "position": {
+        "x": 52.87,
+        "y": 92.92,
+        "width": 64.08,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 got a horrible grade 이1 my first test but a good one this time.",
+      "normalized_text": "1 got a horrible grade 이1 my first test but a good one this time.",
+      "position": {
+        "x": 46.95,
+        "y": 101.6,
+        "width": 95.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10.",
+      "normalized_text": "10.",
+      "position": {
+        "x": 23.9,
+        "y": 110.7,
+        "width": 4.44,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When Karen wanted information for her report she went 10 the library.",
+      "normalized_text": "When Karen wanted information for her report she went 10 the library.",
+      "position": {
+        "x": 46.95,
+        "y": 110.49,
+        "width": 109.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "11.",
+      "normalized_text": "11.",
+      "position": {
+        "x": 23.9,
+        "y": 119.59,
+        "width": 4.44,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We cannot take a break until we finish the project.",
+      "normalized_text": "We cannot take a break until we finish the project.",
+      "position": {
+        "x": 46.95,
+        "y": 119.38,
+        "width": 77.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "12.",
+      "normalized_text": "12.",
+      "position": {
+        "x": 23.9,
+        "y": 128.48,
+        "width": 4.44,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Everyone but RICky came t0 the study group•",
+      "normalized_text": "Everyone but RICky came t0 the study group•",
+      "position": {
+        "x": 46.95,
+        "y": 128.27,
+        "width": 68.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "13.",
+      "normalized_text": "13.",
+      "position": {
+        "x": 23.9,
+        "y": 137.16,
+        "width": 4.44,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "S飜1 began tO study as soon as he got tO the library.",
+      "normalized_text": "S飜1 began tO study as soon as he got tO the library.",
+      "position": {
+        "x": 47.16,
+        "y": 137.16,
+        "width": 78.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "14.",
+      "normalized_text": "14.",
+      "position": {
+        "x": 23.9,
+        "y": 146.05,
+        "width": 4.44,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ying decided t0 ask a friend t0 edit her paper and she liked her friend's comments.",
+      "normalized_text": "Ying decided t0 ask a friend t0 edit her paper and she liked her friend's comments.",
+      "position": {
+        "x": 46.95,
+        "y": 145.84,
+        "width": 126.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_135_02",
+      "type": "photo_or_illustration",
+      "x_mm": 23.26,
+      "y_mm": 9.74,
+      "width_mm": 90.73,
+      "height_mm": 23.07,
+      "coverage_ratio": 0.036
+    },
+    {
+      "region_id": "IMG_135_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 155.36,
+      "width_mm": 206.84,
+      "height_mm": 119.38,
+      "coverage_ratio": 0.428
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "page_id": "PAGE_108",
+  "page_number": 108,
+  "printed_page": 90,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Unit 4 Building Better Sentences workshop.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_108.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.481
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 32",
+      "normalized_text": "ExampIe Paragraph 32",
+      "position": {
+        "x": 25.17,
+        "y": 122.9,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Four Ways tO C00k an Egg",
+      "normalized_text": "Four Ways tO C00k an Egg",
+      "position": {
+        "x": 59.01,
+        "y": 136.44,
+        "width": 52.45,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are four easy ways t0 prepare a delicious egg• Some people",
+      "normalized_text": "There are four easy ways t0 prepare a delicious egg• Some people",
+      "position": {
+        "x": 41.45,
+        "y": 148.07,
+        "width": 99.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "believe that brown eggs taste better than white eggs. The first and",
+      "normalized_text": "believe that brown eggs taste better than white eggs. The first and",
+      "position": {
+        "x": 30.45,
+        "y": 155.05,
+        "width": 100.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "probably the easiest way is t0 boil an egg• Just drop the egg intO a pot Of",
+      "normalized_text": "probably the easiest way is t0 boil an egg• Just drop the egg intO a pot Of",
+      "position": {
+        "x": 30.45,
+        "y": 162.03,
+        "width": 110.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "water and boil it for five minutes. Another easy way is t0 scramble an",
+      "normalized_text": "water and boil it for five minutes. Another easy way is t0 scramble an",
+      "position": {
+        "x": 30.45,
+        "y": 169.22,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO scramble: tO mix,",
+      "normalized_text": "tO scramble: tO mix,",
+      "position": {
+        "x": 153.54,
+        "y": 169.44,
+        "width": 28.13,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "blend",
+      "normalized_text": "blend",
+      "position": {
+        "x": 156.72,
+        "y": 173.45,
+        "width": 7.61,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "egg• All you need is a fork tO beat the egg mixture before you put it int0",
+      "normalized_text": "egg• All you need is a fork tO beat the egg mixture before you put it int0",
+      "position": {
+        "x": 30.45,
+        "y": 176.2,
+        "width": 111.03,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a mixture: the",
+      "normalized_text": "a mixture: the",
+      "position": {
+        "x": 153.54,
+        "y": 179.38,
+        "width": 20.51,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the hot frying A third way is t0 fry an egg \"over easy.\" lhis involves",
+      "normalized_text": "the hot frying A third way is t0 fry an egg \"over easy.\" lhis involves",
+      "position": {
+        "x": 30.45,
+        "y": 183.4,
+        "width": 111.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ingredients after they",
+      "normalized_text": "ingredients after they",
+      "position": {
+        "x": 156.93,
+        "y": 183.19,
+        "width": 28.76,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have been rnvxed",
+      "normalized_text": "have been rnvxed",
+      "position": {
+        "x": 156.93,
+        "y": 187.2,
+        "width": 22.63,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "breaking the egg intO the pan without breaking the yolk. After a few",
+      "normalized_text": "breaking the egg intO the pan without breaking the yolk. After a few",
+      "position": {
+        "x": 30.45,
+        "y": 190.38,
+        "width": 105.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "together",
+      "normalized_text": "together",
+      "position": {
+        "x": 156.72,
+        "y": 191.01,
+        "width": 11.84,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to involve: 10 include",
+      "normalized_text": "to involve: 10 include",
+      "position": {
+        "x": 153.54,
+        "y": 196.93,
+        "width": 30.03,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "moments, turn the egg over tO COOk it 011 the Other side. Finally, poaching",
+      "normalized_text": "moments, turn the egg over tO COOk it 011 the Other side. Finally, poaching",
+      "position": {
+        "x": 30.45,
+        "y": 197.57,
+        "width": 114.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "or contaln aS a",
+      "normalized_text": "or contaln aS a",
+      "position": {
+        "x": 156.72,
+        "y": 201.38,
+        "width": 19.88,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an egg involves cooking the egg in a small dish that is sitting in boiling",
+      "normalized_text": "an egg involves cooking the egg in a small dish that is sitting in boiling",
+      "position": {
+        "x": 30.45,
+        "y": 204.55,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "necessary part 하",
+      "normalized_text": "necessary part 하",
+      "position": {
+        "x": 156.93,
+        "y": 204.76,
+        "width": 22.84,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something",
+      "normalized_text": "something",
+      "position": {
+        "x": 156.72,
+        "y": 208.57,
+        "width": 14.38,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "water. Break the egg intO a small metal cup that is sitting in a pan ofvery",
+      "normalized_text": "water. Break the egg intO a small metal cup that is sitting in a pan ofvery",
+      "position": {
+        "x": 30.45,
+        "y": 211.53,
+        "width": 112.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a yolk: the yellow part",
+      "normalized_text": "a yolk: the yellow part",
+      "position": {
+        "x": 153.54,
+        "y": 214.7,
+        "width": 31.09,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hot, shallow water. Poaching 기1 egg takes 예ly four tO five minutes.",
+      "normalized_text": "hot, shallow water. Poaching 기1 egg takes 예ly four tO five minutes.",
+      "position": {
+        "x": 30.45,
+        "y": 218.72,
+        "width": 104.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of an egg",
+      "normalized_text": "Of an egg",
+      "position": {
+        "x": 156.93,
+        "y": 218.51,
+        "width": 12.9,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO poach: tO COOk ln",
+      "normalized_text": "tO poach: tO COOk ln",
+      "position": {
+        "x": 153.54,
+        "y": 224.65,
+        "width": 28.34,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hOt water or Other",
+      "normalized_text": "hOt water or Other",
+      "position": {
+        "x": 156.93,
+        "y": 228.45,
+        "width": 24.96,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "liquid",
+      "normalized_text": "liquid",
+      "position": {
+        "x": 156.93,
+        "y": 232.26,
+        "width": 7.19,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "shallow: not deep",
+      "normalized_text": "shallow: not deep",
+      "position": {
+        "x": 153.75,
+        "y": 238.18,
+        "width": 25.38,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this part Of the unit,",
+      "normalized_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this part Of the unit,",
+      "position": {
+        "x": 27.07,
+        "y": 252.57,
+        "width": 156.29,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "90 tO Practice 8 on page 289 in Appendix 1.",
+      "normalized_text": "90 tO Practice 8 on page 289 in Appendix 1.",
+      "position": {
+        "x": 27.07,
+        "y": 256.8,
+        "width": 64.51,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "90 UNIT 4 • Supporting and Concluding Sentences",
+      "normalized_text": "90 UNIT 4 • Supporting and Concluding Sentences",
+      "position": {
+        "x": 6.98,
+        "y": 264.41,
+        "width": 79.31,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_108_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 115.5,
+      "coverage_ratio": 0.422
+    }
+  ]
+}

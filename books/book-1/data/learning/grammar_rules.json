@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_002",
+  "grammar_scope_and_sequence": [
+    {
+      "unit": 1,
+      "topic": "Understanding Sentence Basics",
+      "subtopics": [
+        "Subjects",
+        "Verbs",
+        "Objects",
+        "Fragments",
+        "Be",
+        "Prepositions at/on/in"
+      ]
+    },
+    {
+      "unit": 2,
+      "topic": "Understanding Paragraph Basics",
+      "subtopics": [
+        "Adjectives",
+        "Word Order",
+        "Subject/Object Pronouns",
+        "Possessive Adjectives"
+      ]
+    },
+    {
+      "unit": 3,
+      "topic": "Writing about the Present",
+      "subtopics": [
+        "Simple Present",
+        "There Is/Are",
+        "Compound Sentences",
+        "A/An"
+      ]
+    },
+    {
+      "unit": 4,
+      "topic": "Writing about the Past",
+      "subtopics": [
+        "Simple Past Regular & Irregular",
+        "Past of Be",
+        "Complex Sentences"
+      ]
+    },
+    {
+      "unit": 5,
+      "topic": "Describing Actions",
+      "subtopics": [
+        "Present Progressive",
+        "Adverbs of Manner",
+        "Connectors"
+      ]
+    },
+    {
+      "unit": 6,
+      "topic": "Writing about the Future",
+      "subtopics": [
+        "Be Going To",
+        "Will",
+        "Time Clauses",
+        "Articles"
+      ]
+    },
+    {
+      "unit": 7,
+      "topic": "Writing Complex Sentences with Adjective Clauses",
+      "subtopics": [
+        "Adjective Clauses (who",
+        "which",
+        "that)",
+        "Modals"
+      ]
+    },
+    {
+      "unit": 8,
+      "topic": "Pulling It All Together and Preparing for More",
+      "subtopics": [
+        "Integrated Grammar Review"
+      ]
+    }
+  ],
+  "presentation_rules": {
+    "rule_explanation_max_words": 90,
+    "always_pair_rule_with_table": true,
+    "bold_target_forms_in_examples": true
+  }
+}

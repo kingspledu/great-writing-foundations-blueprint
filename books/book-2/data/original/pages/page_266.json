@@ -1,0 +1,527 @@
+{
+  "page_id": "PAGE_266",
+  "page_number": 266,
+  "printed_page": 248,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_266.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.053
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Peer Editing Sheet",
+      "normalized_text": "Peer Editing Sheet",
+      "position": {
+        "x": 26.44,
+        "y": 14.17,
+        "width": 43.57,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2-14",
+      "normalized_text": "2-14",
+      "position": {
+        "x": 161.37,
+        "y": 21.79,
+        "width": 10.36,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer:",
+      "normalized_text": "Writer:",
+      "position": {
+        "x": 26.23,
+        "y": 24.11,
+        "width": 11.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Susan",
+      "normalized_text": "Susan",
+      "position": {
+        "x": 41.03,
+        "y": 22.21,
+        "width": 11.42,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Date:",
+      "normalized_text": "Date:",
+      "position": {
+        "x": 149.74,
+        "y": 23.69,
+        "width": 8.04,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Peer Editor: Jim",
+      "normalized_text": "Peer Editor: Jim",
+      "position": {
+        "x": 26.23,
+        "y": 30.88,
+        "width": 28.76,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the general topic ofthe paper? gumbO",
+      "normalized_text": "1. What is the general topic ofthe paper? gumbO",
+      "position": {
+        "x": 28.13,
+        "y": 41.67,
+        "width": 80.37,
+        "height": 5.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What is the purpose? (in 15 words or less)",
+      "normalized_text": "2. What is the purpose? (in 15 words or less)",
+      "position": {
+        "x": 27.92,
+        "y": 54.36,
+        "width": 82.27,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO define qumbo",
+      "normalized_text": "tO define qumbo",
+      "position": {
+        "x": 35.74,
+        "y": 61.13,
+        "width": 29.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. ls the paragraph indented? yes 그 no",
+      "normalized_text": "3. ls the paragraph indented? yes 그 no",
+      "position": {
+        "x": 28.13,
+        "y": 73.4,
+        "width": 69.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. HOW many sentences are there? 6",
+      "normalized_text": "4. HOW many sentences are there? 6",
+      "position": {
+        "x": 27.92,
+        "y": 82.71,
+        "width": 60.49,
+        "height": 5.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. ls the firstword ofevery sentence capltalized? yes no",
+      "normalized_text": "5. ls the firstword ofevery sentence capltalized? yes no",
+      "position": {
+        "x": 28.13,
+        "y": 95.19,
+        "width": 98.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you answered ,10, circle the problem(s) 예 the paper•",
+      "normalized_text": "you answered ,10, circle the problem(s) 예 the paper•",
+      "position": {
+        "x": 36.38,
+        "y": 99.84,
+        "width": 81.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Does every sentence end with correct punctuation? 그 yes no",
+      "normalized_text": "6. Does every sentence end with correct punctuation? 그 yes no",
+      "position": {
+        "x": 28.13,
+        "y": 110.84,
+        "width": 107.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lfyou answered no, circle the problem(s) 011 the paper•",
+      "normalized_text": "lfyou answered no, circle the problem(s) 011 the paper•",
+      "position": {
+        "x": 33.2,
+        "y": 115.5,
+        "width": 84.39,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Are there any other capitalization or punctuation errors? yes no",
+      "normalized_text": "7. Are there any other capitalization or punctuation errors? yes no",
+      "position": {
+        "x": 28.13,
+        "y": 126.28,
+        "width": 115.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lfyou answered yes, circle the problem(s) 예 the paper.",
+      "normalized_text": "lfyou answered yes, circle the problem(s) 예 the paper.",
+      "position": {
+        "x": 33.2,
+        "y": 130.94,
+        "width": 85.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Write the topic sentence here.",
+      "normalized_text": "8. Write the topic sentence here.",
+      "position": {
+        "x": 28.34,
+        "y": 141.94,
+        "width": 50.76,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You have tWO sentences: DO you know what gumbO is. IC is a seafood soup.",
+      "normalized_text": "You have tWO sentences: DO you know what gumbO is. IC is a seafood soup.",
+      "position": {
+        "x": 35.95,
+        "y": 148.28,
+        "width": 135.78,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. DO you think the topic sentence is good for this paragraph? Comments?",
+      "normalized_text": "9. DO you think the topic sentence is good for this paragraph? Comments?",
+      "position": {
+        "x": 28.13,
+        "y": 160.76,
+        "width": 116.74,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NO, you need one sentence that introduces your topic and purpose better.",
+      "normalized_text": "NO, you need one sentence that introduces your topic and purpose better.",
+      "position": {
+        "x": 35.95,
+        "y": 167.32,
+        "width": 136.84,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Does the paragraph talk aboutjust one t叩ic? yes 그 no",
+      "normalized_text": "10. Does the paragraph talk aboutjust one t叩ic? yes 그 no",
+      "position": {
+        "x": 26.65,
+        "y": 179.8,
+        "width": 99.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lfyou answered ,뼈 what is the extra t叩ic?",
+      "normalized_text": "lfyou answered ,뼈 what is the extra t叩ic?",
+      "position": {
+        "x": 33.2,
+        "y": 187.84,
+        "width": 66.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln what sentence is this extra topic introduced?",
+      "normalized_text": "ln what sentence is this extra topic introduced?",
+      "position": {
+        "x": 33.2,
+        "y": 195.45,
+        "width": 72.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "248 Brief Writer's Handbook with Activities",
+      "normalized_text": "248 Brief Writer's Handbook with Activities",
+      "position": {
+        "x": 8.46,
+        "y": 265.89,
+        "width": 67.89,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

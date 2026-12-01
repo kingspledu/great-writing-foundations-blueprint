@@ -1,0 +1,437 @@
+{
+  "page_id": "PAGE_097",
+  "page_number": 97,
+  "printed_page": 79,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_097.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.405
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UnreIated lnformation",
+      "normalized_text": "UnreIated lnformation",
+      "position": {
+        "x": 23.26,
+        "y": 14.81,
+        "width": 57.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sometimes writers give mformation that is not closely related tO the topic. When this happens,",
+      "normalized_text": "Sometimes writers give mformation that is not closely related tO the topic. When this happens,",
+      "position": {
+        "x": 34.47,
+        "y": 22.63,
+        "width": 145.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the paragraph does not read smoothly, the reader might get confused about the writer's message. lt",
+      "normalized_text": "the paragraph does not read smoothly, the reader might get confused about the writer's message. lt",
+      "position": {
+        "x": 23.26,
+        "y": 27.08,
+        "width": 159.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is necessary that each sentence in a paragraph be connected tO the controlling idea or ideas in the topic",
+      "normalized_text": "is necessary that each sentence in a paragraph be connected tO the controlling idea or ideas in the topic",
+      "position": {
+        "x": 23.26,
+        "y": 31.73,
+        "width": 159.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence 0f the paragraph•",
+      "normalized_text": "sentence 0f the paragraph•",
+      "position": {
+        "x": 23.05,
+        "y": 36.17,
+        "width": 41.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7",
+      "normalized_text": "ACTIVITY 7",
+      "position": {
+        "x": 25.38,
+        "y": 50.13,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentifying the Unrelated Sentence",
+      "normalized_text": "ldentifying the Unrelated Sentence",
+      "position": {
+        "x": 52.87,
+        "y": 49.71,
+        "width": 76.77,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraphs on pages 79-81. ln each paragraph, underline the one sentence that does 1沁t",
+      "normalized_text": "Read the paragraphs on pages 79-81. ln each paragraph, underline the one sentence that does 1沁t",
+      "position": {
+        "x": 23.05,
+        "y": 57.11,
+        "width": 151.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "belong because it is 1沁t connected closely with the supporting ideas in the topic sentence.",
+      "normalized_text": "belong because it is 1沁t connected closely with the supporting ideas in the topic sentence.",
+      "position": {
+        "x": 23.05,
+        "y": 61.77,
+        "width": 138.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 24",
+      "normalized_text": "ExampIe Paragraph 24",
+      "position": {
+        "x": 136.84,
+        "y": 71.5,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My Evaluation of Dining at Fresh Market",
+      "normalized_text": "My Evaluation of Dining at Fresh Market",
+      "position": {
+        "x": 40.82,
+        "y": 85.04,
+        "width": 81.42,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The menu at Fresh Market, one Of the newest restaurants in",
+      "normalized_text": "The menu at Fresh Market, one Of the newest restaurants in",
+      "position": {
+        "x": 39.34,
+        "y": 96.88,
+        "width": 91.58,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "downtown Springfield, consists 01ⅱy five main dishes that are simple",
+      "normalized_text": "downtown Springfield, consists 01ⅱy five main dishes that are simple",
+      "position": {
+        "x": 28.34,
+        "y": 103.86,
+        "width": 109.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "but very delicious. My number one dish there is pasta with fresh",
+      "normalized_text": "but very delicious. My number one dish there is pasta with fresh",
+      "position": {
+        "x": 28.34,
+        "y": 111.05,
+        "width": 99.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "vegetables. The pasta is cooked just right, and the vegetables include",
+      "normalized_text": "vegetables. The pasta is cooked just right, and the vegetables include",
+      "position": {
+        "x": 28.13,
+        "y": 118.03,
+        "width": 105.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "broccoli, onions, tomatoes, and corn. My second favorite main dish is",
+      "normalized_text": "broccoli, onions, tomatoes, and corn. My second favorite main dish is",
+      "position": {
+        "x": 28.13,
+        "y": 125.23,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the spicy chicken and brown rice soup. The chicken is a little hot for",
+      "normalized_text": "the spicy chicken and brown rice soup. The chicken is a little hot for",
+      "position": {
+        "x": 28.13,
+        "y": 132.21,
+        "width": 105.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "some people's tastes, but many people really like the fact that y이1 get",
+      "normalized_text": "some people's tastes, but many people really like the fact that y이1 get",
+      "position": {
+        "x": 28.13,
+        "y": 139.19,
+        "width": 105.75,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "brown rice instead ofthe usual bland white rice. lhe other main dishes",
+      "normalized_text": "brown rice instead ofthe usual bland white rice. lhe other main dishes",
+      "position": {
+        "x": 28.13,
+        "y": 146.38,
+        "width": 109.55,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are fried chicken with curry potatoes, Greek salad ``대t11 grilled shrimp,",
+      "normalized_text": "are fried chicken with curry potatoes, Greek salad ``대t11 grilled shrimp,",
+      "position": {
+        "x": 28.13,
+        "y": 153.36,
+        "width": 108.71,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_097_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 162.24,
+      "width_mm": 204.72,
+      "height_mm": 111.48,
+      "coverage_ratio": 0.397
+    }
+  ]
+}

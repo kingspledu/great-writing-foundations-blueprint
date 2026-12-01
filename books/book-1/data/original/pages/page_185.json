@@ -1,0 +1,277 @@
+{
+  "page_id": "PAGE_185",
+  "page_number": 185,
+  "printed_page": 169,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 6 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_185.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.426
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12",
+      "normalized_text": "ACTIVITY 12",
+      "position": {
+        "x": 25.17,
+        "y": 121.07,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Review: Sentence Writing",
+      "normalized_text": "Review: Sentence Writing",
+      "position": {
+        "x": 54.99,
+        "y": 120.86,
+        "width": 55.62,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write complete sentences using the words below. DO not change the order Of the words. Add the correct",
+      "normalized_text": "Write complete sentences using the words below. DO not change the order Of the words. Add the correct",
+      "position": {
+        "x": 23.05,
+        "y": 128.27,
+        "width": 160.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "article(s) (2, “,1, the) where necessary. Use the correct verb tense, punctuation, and capitalization.",
+      "normalized_text": "article(s) (2, “,1, the) where necessary. Use the correct verb tense, punctuation, and capitalization.",
+      "position": {
+        "x": 23.26,
+        "y": 132.93,
+        "width": 149.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. robert/ notgo / tO / beach / tomorrow",
+      "normalized_text": "1. robert/ notgo / tO / beach / tomorrow",
+      "position": {
+        "x": 23.48,
+        "y": 140.54,
+        "width": 64.08,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. laura's parents / visit / taj Majal / in india / next month",
+      "normalized_text": "2. laura's parents / visit / taj Majal / in india / next month",
+      "position": {
+        "x": 23.26,
+        "y": 158.32,
+        "width": 88.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. we / have / grammar test / next week",
+      "normalized_text": "3. we / have / grammar test / next week",
+      "position": {
+        "x": 23.26,
+        "y": 176.1,
+        "width": 61.33,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. weather / be / very / nice / for / picnic / this saturday",
+      "normalized_text": "4. weather / be / very / nice / for / picnic / this saturday",
+      "position": {
+        "x": 23.05,
+        "y": 193.67,
+        "width": 86.08,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. kate and brad / meet / friend / for dinner / tomorrow",
+      "normalized_text": "5. kate and brad / meet / friend / for dinner / tomorrow",
+      "position": {
+        "x": 23.05,
+        "y": 211.24,
+        "width": 86.5,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. / lend / you / some money / until / you / get your paycheck",
+      "normalized_text": "6. / lend / you / some money / until / you / get your paycheck",
+      "position": {
+        "x": 23.05,
+        "y": 228.81,
+        "width": 97.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. this / computer / not work / anymore",
+      "normalized_text": "7. this / computer / not work / anymore",
+      "position": {
+        "x": 23.05,
+        "y": 246.38,
+        "width": 62.18,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "169",
+      "normalized_text": "169",
+      "position": {
+        "x": 196.48,
+        "y": 263.52,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_185_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.75,
+      "y_mm": 0.0,
+      "width_mm": 207.05,
+      "height_mm": 113.45,
+      "coverage_ratio": 0.408
+    }
+  ]
+}

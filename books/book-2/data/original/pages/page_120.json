@@ -1,0 +1,717 @@
+{
+  "page_id": "PAGE_120",
+  "page_number": 120,
+  "printed_page": 102,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_120.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.231
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Cor『ecting Er『ors in a Paragraph",
+      "normalized_text": "Cor『ecting Er『ors in a Paragraph",
+      "position": {
+        "x": 54.99,
+        "y": 13.11,
+        "width": 70.43,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4",
+      "normalized_text": "ACTIVITY 4",
+      "position": {
+        "x": 27.71,
+        "y": 13.75,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The following paragraph contains ten errors in indentation, capitalization, and punctuation. Read the",
+      "normalized_text": "The following paragraph contains ten errors in indentation, capitalization, and punctuation. Read the",
+      "position": {
+        "x": 25.38,
+        "y": 20.73,
+        "width": 156.29,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph and correct the mistakes.",
+      "normalized_text": "paragraph and correct the mistakes.",
+      "position": {
+        "x": 25.38,
+        "y": 25.38,
+        "width": 55.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 37",
+      "normalized_text": "Example Paragraph 37",
+      "position": {
+        "x": 25.17,
+        "y": 37.65,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Teh tarik is a popular beverage that is served in restaurants and markets",
+      "normalized_text": "Teh tarik is a popular beverage that is served in restaurants and markets",
+      "position": {
+        "x": 30.67,
+        "y": 51.4,
+        "width": 109.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a beverage: any kind",
+      "normalized_text": "a beverage: any kind",
+      "position": {
+        "x": 153.33,
+        "y": 51.19,
+        "width": 29.82,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ofdrink",
+      "normalized_text": "ofdrink",
+      "position": {
+        "x": 156.5,
+        "y": 55.0,
+        "width": 10.57,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ⅱ1 southeast asian countries such as malaysia, and singapore. Servers often",
+      "normalized_text": "ⅱ1 southeast asian countries such as malaysia, and singapore. Servers often",
+      "position": {
+        "x": 30.67,
+        "y": 58.38,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "perform an entertaining show as they carefully prepare it. Teh tank is made",
+      "normalized_text": "perform an entertaining show as they carefully prepare it. Teh tank is made",
+      "position": {
+        "x": 30.45,
+        "y": 65.36,
+        "width": 114.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with tea and milk, and its name translates t0 \"pulled tea:” TO make teh",
+      "normalized_text": "with tea and milk, and its name translates t0 \"pulled tea:” TO make teh",
+      "position": {
+        "x": 30.45,
+        "y": 72.55,
+        "width": 105.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tarik add four tablespoons 0f powdered black tea tO boiling water Allow",
+      "normalized_text": "tarik add four tablespoons 0f powdered black tea tO boiling water Allow",
+      "position": {
+        "x": 30.67,
+        "y": 79.54,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the mixture, tO brew for five minutes. Then pour the tea intO a separate",
+      "normalized_text": "the mixture, tO brew for five minutes. Then pour the tea intO a separate",
+      "position": {
+        "x": 30.45,
+        "y": 86.73,
+        "width": 107.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to brew: cook 예라",
+      "normalized_text": "to brew: cook 예라",
+      "position": {
+        "x": 153.33,
+        "y": 87.15,
+        "width": 26.86,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a IOW fire for some",
+      "normalized_text": "a IOW fire for some",
+      "position": {
+        "x": 156.5,
+        "y": 90.96,
+        "width": 25.59,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cup and add four tablespoons condensed milk Stir the mixture briefly.",
+      "normalized_text": "cup and add four tablespoons condensed milk Stir the mixture briefly.",
+      "position": {
+        "x": 30.67,
+        "y": 93.71,
+        "width": 111.24,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "üme",
+      "normalized_text": "üme",
+      "position": {
+        "x": 156.5,
+        "y": 95.4,
+        "width": 5.92,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "With your hands spread far apart, pour the mixture intO an empty cup in",
+      "normalized_text": "With your hands spread far apart, pour the mixture intO an empty cup in",
+      "position": {
+        "x": 30.45,
+        "y": 100.69,
+        "width": 111.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO stir: 10 miX the",
+      "normalized_text": "tO stir: 10 miX the",
+      "position": {
+        "x": 153.33,
+        "y": 100.9,
+        "width": 24.32,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "contents Of a liquid",
+      "normalized_text": "contents Of a liquid",
+      "position": {
+        "x": 156.5,
+        "y": 104.71,
+        "width": 26.01,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your Other hand. Then pour the mixture back intO the original cup. DO this",
+      "normalized_text": "your Other hand. Then pour the mixture back intO the original cup. DO this",
+      "position": {
+        "x": 30.45,
+        "y": 107.67,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO pour: move a liquid",
+      "normalized_text": "tO pour: move a liquid",
+      "position": {
+        "x": 153.33,
+        "y": 110.84,
+        "width": 30.88,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "several times, taking care not t0 spill any As you d0 this, it appears that you",
+      "normalized_text": "several times, taking care not t0 spill any As you d0 this, it appears that you",
+      "position": {
+        "x": 30.67,
+        "y": 114.86,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "from one container",
+      "normalized_text": "from one container",
+      "position": {
+        "x": 156.5,
+        "y": 114.65,
+        "width": 26.01,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO another",
+      "normalized_text": "tO another",
+      "position": {
+        "x": 156.5,
+        "y": 118.67,
+        "width": 14.38,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are magically stretching or pulling the tea, and this explarns the name Of",
+      "normalized_text": "are magically stretching or pulling the tea, and this explarns the name Of",
+      "position": {
+        "x": 30.45,
+        "y": 121.84,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this delicious drink when the mixture is thick and has white foam 이1 top,",
+      "normalized_text": "this delicious drink when the mixture is thick and has white foam 이1 top,",
+      "position": {
+        "x": 30.45,
+        "y": 129.03,
+        "width": 112.51,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the foam: liquid with a",
+      "normalized_text": "the foam: liquid with a",
+      "position": {
+        "x": 153.33,
+        "y": 129.24,
+        "width": 31.94,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lOt Of tiny air bubbles",
+      "normalized_text": "lOt Of tiny air bubbles",
+      "position": {
+        "x": 156.72,
+        "y": 133.05,
+        "width": 28.55,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pour it int0 a clean, clear glass and serve it. Drinking this wonderful tea is",
+      "normalized_text": "pour it int0 a clean, clear glass and serve it. Drinking this wonderful tea is",
+      "position": {
+        "x": 30.45,
+        "y": 136.01,
+        "width": 111.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln lt",
+      "normalized_text": "ln lt",
+      "position": {
+        "x": 156.72,
+        "y": 137.28,
+        "width": 4.86,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "as enjoyable as watching someone prepare it.",
+      "normalized_text": "as enjoyable as watching someone prepare it.",
+      "position": {
+        "x": 30.45,
+        "y": 143.21,
+        "width": 67.68,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "102",
+      "normalized_text": "102",
+      "position": {
+        "x": 6.98,
+        "y": 263.99,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 5 • Paragraph RevieW",
+      "normalized_text": "UNIT 5 • Paragraph RevieW",
+      "position": {
+        "x": 16.71,
+        "y": 263.78,
+        "width": 41.03,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_120_01",
+      "type": "photo_or_illustration",
+      "x_mm": 62.39,
+      "y_mm": 150.82,
+      "width_mm": 86.5,
+      "height_mm": 107.46,
+      "coverage_ratio": 0.162
+    }
+  ]
+}

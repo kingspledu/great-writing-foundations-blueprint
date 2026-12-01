@@ -1,0 +1,186 @@
+{
+  "page_id": "PAGE_127",
+  "page_number": 127,
+  "printed_page": 109,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 5 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_127.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.501
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Guided Peer Editing",
+      "normalized_text": "Guided Peer Editing",
+      "position": {
+        "x": 55.41,
+        "y": 104.92,
+        "width": 43.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1 1",
+      "normalized_text": "ACTIVITY 1 1",
+      "position": {
+        "x": 25.59,
+        "y": 105.34,
+        "width": 24.32,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A classmate has asked you tO proofread her paragraph. She wrote questions in the margin about four",
+      "normalized_text": "A classmate has asked you tO proofread her paragraph. She wrote questions in the margin about four",
+      "position": {
+        "x": 23.69,
+        "y": 112.53,
+        "width": 155.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things that she is not sure about. Read her paragraph page 110, answer her questions, and correct",
+      "normalized_text": "things that she is not sure about. Read her paragraph page 110, answer her questions, and correct",
+      "position": {
+        "x": 23.69,
+        "y": 116.98,
+        "width": 155.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the mistakes on her draft. ln addition, there are four other mistakes that she could not find Find these",
+      "normalized_text": "the mistakes on her draft. ln addition, there are four other mistakes that she could not find Find these",
+      "position": {
+        "x": 23.69,
+        "y": 121.63,
+        "width": 157.77,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "mistakes, t00, and correct them 011 this first draft.",
+      "normalized_text": "mistakes, t00, and correct them 011 this first draft.",
+      "position": {
+        "x": 23.69,
+        "y": 126.28,
+        "width": 76.56,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "109",
+      "normalized_text": "109",
+      "position": {
+        "x": 197.11,
+        "y": 267.16,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_127_02",
+      "type": "photo_or_illustration",
+      "x_mm": 23.48,
+      "y_mm": 103.65,
+      "width_mm": 75.71,
+      "height_mm": 24.96,
+      "coverage_ratio": 0.033
+    },
+    {
+      "region_id": "IMG_127_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 139.61,
+      "width_mm": 204.72,
+      "height_mm": 134.11,
+      "coverage_ratio": 0.478
+    }
+  ]
+}

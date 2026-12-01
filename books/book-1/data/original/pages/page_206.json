@@ -1,0 +1,387 @@
+{
+  "page_id": "PAGE_206",
+  "page_number": 206,
+  "printed_page": 190,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_206.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.049
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 30.45,
+        "y": 11.64,
+        "width": 22.0,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Examining Adjective Clauses",
+      "normalized_text": "Examining Adjective Clauses",
+      "position": {
+        "x": 57.53,
+        "y": 11.22,
+        "width": 63.02,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Copy the three sentences that you underlined in Activity 4 이1 the lines below. Then write the simple",
+      "normalized_text": "Copy the three sentences that you underlined in Activity 4 이1 the lines below. Then write the simple",
+      "position": {
+        "x": 28.34,
+        "y": 18.63,
+        "width": 154.18,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentences that were combined tO make the complex sentence.",
+      "normalized_text": "Sentences that were combined tO make the complex sentence.",
+      "position": {
+        "x": 28.34,
+        "y": 23.28,
+        "width": 94.54,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 1:",
+      "normalized_text": "Sentence 1:",
+      "position": {
+        "x": 28.34,
+        "y": 33.23,
+        "width": 17.98,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b.",
+      "normalized_text": "b.",
+      "position": {
+        "x": 43.36,
+        "y": 62.86,
+        "width": 2.96,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 2:",
+      "normalized_text": "Sentence 2:",
+      "position": {
+        "x": 28.55,
+        "y": 72.81,
+        "width": 17.98,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b.",
+      "normalized_text": "b.",
+      "position": {
+        "x": 43.57,
+        "y": 102.45,
+        "width": 2.96,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 3:",
+      "normalized_text": "Sentence 3:",
+      "position": {
+        "x": 28.76,
+        "y": 122.34,
+        "width": 17.77,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b.",
+      "normalized_text": "b.",
+      "position": {
+        "x": 43.78,
+        "y": 171.87,
+        "width": 2.96,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6",
+      "normalized_text": "ACTIVITY 6",
+      "position": {
+        "x": 31.09,
+        "y": 186.48,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combining Sentences: Adjective CIauses in Paragraphs",
+      "normalized_text": "Combining Sentences: Adjective CIauses in Paragraphs",
+      "position": {
+        "x": 57.95,
+        "y": 186.05,
+        "width": 119.49,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Each paragraph 이1 page 191 and 192 is missing a sentence. Create the missing sentence from the tWO",
+      "normalized_text": "Each paragraph 이1 page 191 and 192 is missing a sentence. Create the missing sentence from the tWO",
+      "position": {
+        "x": 28.97,
+        "y": 193.67,
+        "width": 155.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentences written above the paragraph. Use 궤 the ideas but not necessarily all the words. Your new",
+      "normalized_text": "sentences written above the paragraph. Use 궤 the ideas but not necessarily all the words. Your new",
+      "position": {
+        "x": 28.97,
+        "y": 198.12,
+        "width": 152.49,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence should have an adjective clause and be a good supporung sentence. Write your new sentence",
+      "normalized_text": "sentence should have an adjective clause and be a good supporung sentence. Write your new sentence",
+      "position": {
+        "x": 28.97,
+        "y": 202.77,
+        "width": 156.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "이1 the lines in the paragraph",
+      "normalized_text": "이1 the lines in the paragraph",
+      "position": {
+        "x": 28.97,
+        "y": 207.43,
+        "width": 44.84,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "190",
+      "normalized_text": "190",
+      "position": {
+        "x": 11.21,
+        "y": 262.25,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 7 • Writing Complex Sentences with Adjective Clauses",
+      "normalized_text": "UNIT 7 • Writing Complex Sentences with Adjective Clauses",
+      "position": {
+        "x": 20.73,
+        "y": 262.25,
+        "width": 89.25,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

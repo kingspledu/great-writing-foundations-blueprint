@@ -1,0 +1,447 @@
+{
+  "page_id": "PAGE_073",
+  "page_number": 73,
+  "printed_page": 55,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_073.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.07
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 26.23,
+        "y": 15.44,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adding ControIIing ldeas tO Create Better TopiC Sentences",
+      "normalized_text": "Adding ControIIing ldeas tO Create Better TopiC Sentences",
+      "position": {
+        "x": 53.3,
+        "y": 15.23,
+        "width": 127.32,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AII of these topic sentences are t00 general. Rewrite each sentence and add a controlling idea. Compare",
+      "normalized_text": "AII of these topic sentences are t00 general. Rewrite each sentence and add a controlling idea. Compare",
+      "position": {
+        "x": 23.9,
+        "y": 22.42,
+        "width": 159.46,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your sentences with Other students' sentences.",
+      "normalized_text": "your sentences with Other students' sentences.",
+      "position": {
+        "x": 23.9,
+        "y": 27.29,
+        "width": 71.27,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example: Flowers are beautiful.",
+      "normalized_text": "Example: Flowers are beautiful.",
+      "position": {
+        "x": 23.9,
+        "y": 34.9,
+        "width": 49.28,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Flowers are the best gi什 tO receive when you are feeling down.",
+      "normalized_text": "Flowers are the best gi什 tO receive when you are feeling down.",
+      "position": {
+        "x": 33.42,
+        "y": 41.46,
+        "width": 114.21,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "OR",
+      "normalized_text": "OR",
+      "position": {
+        "x": 101.94,
+        "y": 50.98,
+        "width": 5.29,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Only four kinds of fiowers grow during the sh이弔 summers in Alaska.",
+      "normalized_text": "Only four kinds of fiowers grow during the sh이弔 summers in Alaska.",
+      "position": {
+        "x": 33.2,
+        "y": 55.84,
+        "width": 124.36,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. CatS are nice.",
+      "normalized_text": "1. CatS are nice.",
+      "position": {
+        "x": 23.9,
+        "y": 67.06,
+        "width": 25.38,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Paris is the capital 0f France.",
+      "normalized_text": "2. Paris is the capital 0f France.",
+      "position": {
+        "x": 23.48,
+        "y": 88.21,
+        "width": 49.07,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. 11k English alphabet has twenty-six letters.",
+      "normalized_text": "3. 11k English alphabet has twenty-six letters.",
+      "position": {
+        "x": 23.48,
+        "y": 109.36,
+        "width": 71.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Reading blogs is interesting.",
+      "normalized_text": "4. Reading blogs is interesting.",
+      "position": {
+        "x": 23.26,
+        "y": 130.51,
+        "width": 48.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Running is an enjoyable hobby.",
+      "normalized_text": "5. Running is an enjoyable hobby.",
+      "position": {
+        "x": 23.05,
+        "y": 151.88,
+        "width": 53.3,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6",
+      "normalized_text": "ACTIVITY 6",
+      "position": {
+        "x": 25.17,
+        "y": 176.63,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Studying a Topic Sentence in a Paragraph",
+      "normalized_text": "Studying a Topic Sentence in a Paragraph",
+      "position": {
+        "x": 52.45,
+        "y": 176.42,
+        "width": 90.52,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Answer these questions about how t叩ic sentence is related tO the information in the bOdy 0f the paragraph.",
+      "normalized_text": "Answer these questions about how t叩ic sentence is related tO the information in the bOdy 0f the paragraph.",
+      "position": {
+        "x": 22.84,
+        "y": 183.82,
+        "width": 160.95,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Copy the t叩ic sentence from Paragraph 14 (page 49) here.",
+      "normalized_text": "1. Copy the t叩ic sentence from Paragraph 14 (page 49) here.",
+      "position": {
+        "x": 23.26,
+        "y": 190.38,
+        "width": 95.38,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Underline the controlling idea(s) in that t叩ic sentence.",
+      "normalized_text": "2. Underline the controlling idea(s) in that t叩ic sentence.",
+      "position": {
+        "x": 22.84,
+        "y": 204.97,
+        "width": 90.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Give at least three examples 0f how the controlling idea(s) in the topic sentence are directly",
+      "normalized_text": "3. Give at least three examples 0f how the controlling idea(s) in the topic sentence are directly",
+      "position": {
+        "x": 22.84,
+        "y": 212.8,
+        "width": 145.72,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "connected t0 the information in the paragraph•",
+      "normalized_text": "connected t0 the information in the paragraph•",
+      "position": {
+        "x": 27.71,
+        "y": 217.24,
+        "width": 72.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "55",
+      "normalized_text": "55",
+      "position": {
+        "x": 198.17,
+        "y": 266.95,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

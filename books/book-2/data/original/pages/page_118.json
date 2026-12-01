@@ -1,0 +1,597 @@
+{
+  "page_id": "PAGE_118",
+  "page_number": 118,
+  "printed_page": 100,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_118.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.085
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer's Note",
+      "normalized_text": "Writer's Note",
+      "position": {
+        "x": 31.72,
+        "y": 15.44,
+        "width": 28.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Proofreading Your WO『k",
+      "normalized_text": "Proofreading Your WO『k",
+      "position": {
+        "x": 31.72,
+        "y": 23.27,
+        "width": 40.61,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Always proofread your work - check it for mistakes. Make sure that:",
+      "normalized_text": "Always proofread your work - check it for mistakes. Make sure that:",
+      "position": {
+        "x": 31.72,
+        "y": 28.98,
+        "width": 105.53,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7 you used correct punctuation and capitalization",
+      "normalized_text": "7 you used correct punctuation and capitalization",
+      "position": {
+        "x": 31.51,
+        "y": 36.38,
+        "width": 79.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7 you indented the first line ofthe paragraph",
+      "normalized_text": "7 you indented the first line ofthe paragraph",
+      "position": {
+        "x": 31.51,
+        "y": 44.21,
+        "width": 71.7,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7 every sentence has a subject and a verb",
+      "normalized_text": "7 every sentence has a subject and a verb",
+      "position": {
+        "x": 31.51,
+        "y": 52.04,
+        "width": 65.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is a good idea t0 have someone else proofread your writing for you, t00. Sometimes another",
+      "normalized_text": "lt is a good idea t0 have someone else proofread your writing for you, t00. Sometimes another",
+      "position": {
+        "x": 31.72,
+        "y": 59.86,
+        "width": 144.87,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reader can see mistakes that y이1 might miss•",
+      "normalized_text": "reader can see mistakes that y이1 might miss•",
+      "position": {
+        "x": 31.72,
+        "y": 64.52,
+        "width": 68.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2",
+      "normalized_text": "ACTIVITY 2",
+      "position": {
+        "x": 28.55,
+        "y": 82.5,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(0『recting E『『ors in a Paragraph",
+      "normalized_text": "(0『recting E『『ors in a Paragraph",
+      "position": {
+        "x": 55.62,
+        "y": 82.07,
+        "width": 70.64,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "'lhe following paragraph contains ten errors in indentation, capitalization and punctuation. Read the",
+      "normalized_text": "'lhe following paragraph contains ten errors in indentation, capitalization and punctuation. Read the",
+      "position": {
+        "x": 26.44,
+        "y": 89.69,
+        "width": 156.29,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph and correct the mistakes",
+      "normalized_text": "paragraph and correct the mistakes",
+      "position": {
+        "x": 26.44,
+        "y": 94.13,
+        "width": 54.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 36",
+      "normalized_text": "ExampIe Paragraph 36",
+      "position": {
+        "x": 26.23,
+        "y": 106.4,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There is a 10t t0 know about the sport ofhockey. Hockey is popular",
+      "normalized_text": "There is a 10t t0 know about the sport ofhockey. Hockey is popular",
+      "position": {
+        "x": 31.51,
+        "y": 120.15,
+        "width": 103.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "many countries, including Canada and the United states, the game is",
+      "normalized_text": "many countries, including Canada and the United states, the game is",
+      "position": {
+        "x": 31.51,
+        "y": 127.13,
+        "width": 106.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "played on lce, and the players wear skates t0 move around A hockey",
+      "normalized_text": "played on lce, and the players wear skates t0 move around A hockey",
+      "position": {
+        "x": 31.51,
+        "y": 134.11,
+        "width": 105.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "player can score a point ifhe hits a special disk called a Puck into the",
+      "normalized_text": "player can score a point ifhe hits a special disk called a Puck into the",
+      "position": {
+        "x": 31.51,
+        "y": 141.3,
+        "width": 106.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "goal. However, this is not as easy as it seems because each goal is guarded",
+      "normalized_text": "goal. However, this is not as easy as it seems because each goal is guarded",
+      "position": {
+        "x": 31.51,
+        "y": 148.28,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "by a special player called a Goalie The goali€s job is t0 keep the puck",
+      "normalized_text": "by a special player called a Goalie The goali€s job is t0 keep the puck",
+      "position": {
+        "x": 31.51,
+        "y": 155.47,
+        "width": 106.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "away from the goal The next tin•re y이1 see a hockey game on television,",
+      "normalized_text": "away from the goal The next tin•re y이1 see a hockey game on television,",
+      "position": {
+        "x": 31.51,
+        "y": 162.46,
+        "width": 109.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "perhaps you will be able tO f()110`•,r the action better because you have this",
+      "normalized_text": "perhaps you will be able tO f()110`•,r the action better because you have this",
+      "position": {
+        "x": 31.51,
+        "y": 169.65,
+        "width": 112.51,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "informatiOn.",
+      "normalized_text": "informatiOn.",
+      "position": {
+        "x": 31.51,
+        "y": 176.63,
+        "width": 19.67,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 3",
+      "normalized_text": "ACTIVITY 3",
+      "position": {
+        "x": 28.55,
+        "y": 191.86,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Copying an Edited Pa『agraph",
+      "normalized_text": "Copying an Edited Pa『agraph",
+      "position": {
+        "x": 55.62,
+        "y": 191.65,
+        "width": 63.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "After you have made the corrections in Activity 2, write the paragraph on the following lines. Think Of a",
+      "normalized_text": "After you have made the corrections in Activity 2, write the paragraph on the following lines. Think Of a",
+      "position": {
+        "x": 26.23,
+        "y": 199.05,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "title and write it on the line above the paragraph•",
+      "normalized_text": "title and write it on the line above the paragraph•",
+      "position": {
+        "x": 26.23,
+        "y": 203.49,
+        "width": 75.29,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "100",
+      "normalized_text": "100",
+      "position": {
+        "x": 8.46,
+        "y": 264.84,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 5 • Paragraph Review",
+      "normalized_text": "UNIT 5 • Paragraph Review",
+      "position": {
+        "x": 17.98,
+        "y": 264.62,
+        "width": 41.24,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_118_01",
+      "type": "photo_or_illustration",
+      "x_mm": 26.23,
+      "y_mm": 12.9,
+      "width_mm": 161.58,
+      "height_mm": 59.86,
+      "coverage_ratio": 0.168
+    }
+  ]
+}

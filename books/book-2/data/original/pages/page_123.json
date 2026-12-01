@@ -1,0 +1,347 @@
+{
+  "page_id": "PAGE_123",
+  "page_number": 123,
+  "printed_page": 105,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Unit 5 Building Better Sentences workshop.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_123.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.109
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this part Of the unit,",
+      "normalized_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this part Of the unit,",
+      "position": {
+        "x": 26.65,
+        "y": 121.42,
+        "width": 156.08,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "go tO Practice 9 on page 290 in Appendix 1.",
+      "normalized_text": "go tO Practice 9 on page 290 in Appendix 1.",
+      "position": {
+        "x": 26.65,
+        "y": 125.44,
+        "width": 64.51,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Analyzing Paragraphs",
+      "normalized_text": "Analyzing Paragraphs",
+      "position": {
+        "x": 24.96,
+        "y": 142.78,
+        "width": 79.52,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is important to be able to identify the topic, topic sentence, and writer's purpose a",
+      "normalized_text": "lt is important to be able to identify the topic, topic sentence, and writer's purpose a",
+      "position": {
+        "x": 35.74,
+        "y": 156.53,
+        "width": 133.24,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph. lt is alSO important tO make sure that all the supporting sentences relate tO the t叩ic",
+      "normalized_text": "paragraph. lt is alSO important tO make sure that all the supporting sentences relate tO the t叩ic",
+      "position": {
+        "x": 24.74,
+        "y": 161.19,
+        "width": 146.56,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence. Remember t0 refer t0 the controlling idea in the topic sentence t0 see that each supportmg",
+      "normalized_text": "sentence. Remember t0 refer t0 the controlling idea in the topic sentence t0 see that each supportmg",
+      "position": {
+        "x": 24.74,
+        "y": 165.63,
+        "width": 155.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence relates tO it.",
+      "normalized_text": "sentence relates tO it.",
+      "position": {
+        "x": 24.74,
+        "y": 170.28,
+        "width": 32.15,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AnaIyzing a Pa『agraph",
+      "normalized_text": "AnaIyzing a Pa『agraph",
+      "position": {
+        "x": 53.93,
+        "y": 184.88,
+        "width": 49.7,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8",
+      "normalized_text": "ACTIVITY 8",
+      "position": {
+        "x": 27.07,
+        "y": 185.3,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Analyze the content and purpose the paragraph ⅲ Activity 7. Read the paragraph again and answer",
+      "normalized_text": "Analyze the content and purpose the paragraph ⅲ Activity 7. Read the paragraph again and answer",
+      "position": {
+        "x": 24.74,
+        "y": 192.28,
+        "width": 157.56,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the following questions.",
+      "normalized_text": "the following questions.",
+      "position": {
+        "x": 24.74,
+        "y": 196.93,
+        "width": 37.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the topic?",
+      "normalized_text": "1. What is the topic?",
+      "position": {
+        "x": 24.96,
+        "y": 206.66,
+        "width": 32.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What is the topic sentence?",
+      "normalized_text": "2. What is the topic sentence?",
+      "position": {
+        "x": 24.74,
+        "y": 222.11,
+        "width": 46.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What is the write€s main purpose for writing this paragraph?",
+      "normalized_text": "3. What is the write€s main purpose for writing this paragraph?",
+      "position": {
+        "x": 24.74,
+        "y": 237.76,
+        "width": 99.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "4. DO you have any ideas for improving this paragraph?",
+      "normalized_text": "4. DO you have any ideas for improving this paragraph?",
+      "position": {
+        "x": 24.74,
+        "y": 253.2,
+        "width": 86.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "105",
+      "normalized_text": "105",
+      "position": {
+        "x": 198.38,
+        "y": 267.16,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

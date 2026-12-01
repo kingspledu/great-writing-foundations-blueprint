@@ -1,0 +1,217 @@
+{
+  "page_id": "PAGE_099",
+  "page_number": 99,
+  "printed_page": 83,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_099.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.513
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12",
+      "normalized_text": "ACTIVITY 12",
+      "position": {
+        "x": 24.32,
+        "y": 12.7,
+        "width": 24.32,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Changing Verbs from Affirmative tO Negative",
+      "normalized_text": "Changing Verbs from Affirmative tO Negative",
+      "position": {
+        "x": 53.93,
+        "y": 12.28,
+        "width": 100.67,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change the verb in each sentence from the affirmative tO the negative. AISO write the contraction fOrm.",
+      "normalized_text": "Change the verb in each sentence from the affirmative tO the negative. AISO write the contraction fOrm.",
+      "position": {
+        "x": 22.42,
+        "y": 19.68,
+        "width": 159.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. 1 have a car.",
+      "normalized_text": "1. 1 have a car.",
+      "position": {
+        "x": 24.74,
+        "y": 29.63,
+        "width": 22.21,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I dO not (don't) have a car.",
+      "normalized_text": "I dO not (don't) have a car.",
+      "position": {
+        "x": 33.84,
+        "y": 35.77,
+        "width": 46.95,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. capital ofJapan is Osaka.",
+      "normalized_text": "2. capital ofJapan is Osaka.",
+      "position": {
+        "x": 24.53,
+        "y": 47.41,
+        "width": 49.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Jeremy goes t0 the library every day.",
+      "normalized_text": "3. Jeremy goes t0 the library every day.",
+      "position": {
+        "x": 24.53,
+        "y": 65.19,
+        "width": 60.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. There iS a Thai restaurant on Green Street.",
+      "normalized_text": "4. There iS a Thai restaurant on Green Street.",
+      "position": {
+        "x": 24.53,
+        "y": 82.76,
+        "width": 69.37,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Angel Falls is in Brazil.",
+      "normalized_text": "5. Angel Falls is in Brazil.",
+      "position": {
+        "x": 24.53,
+        "y": 100.54,
+        "width": 39.76,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_099_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 129.75,
+      "width_mm": 207.26,
+      "height_mm": 144.99,
+      "coverage_ratio": 0.521
+    }
+  ]
+}

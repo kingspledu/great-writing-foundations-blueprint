@@ -1,0 +1,497 @@
+{
+  "page_id": "PAGE_065",
+  "page_number": 65,
+  "printed_page": 49,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_065.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.459
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 173.42,
+        "y": 19.26,
+        "width": 1.48,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 15",
+      "normalized_text": "ExampIe Paragraph 15",
+      "position": {
+        "x": 139.37,
+        "y": 133.56,
+        "width": 48.01,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Good Teachers",
+      "normalized_text": "Good Teachers",
+      "position": {
+        "x": 68.95,
+        "y": 147.32,
+        "width": 29.4,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "First a11, 뱉0d teachers",
+      "normalized_text": "First a11, 뱉0d teachers",
+      "position": {
+        "x": 104.48,
+        "y": 167.0,
+        "width": 38.7,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are patient. They never rush their students. Good teachers explain",
+      "normalized_text": "are patient. They never rush their students. Good teachers explain",
+      "position": {
+        "x": 29.19,
+        "y": 173.99,
+        "width": 102.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "patient: calm; not easily",
+      "normalized_text": "patient: calm; not easily",
+      "position": {
+        "x": 151.85,
+        "y": 176.74,
+        "width": 33.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things without getting bored. ln addition, they are organized. They",
+      "normalized_text": "things without getting bored. ln addition, they are organized. They",
+      "position": {
+        "x": 29.19,
+        "y": 180.97,
+        "width": 103.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "upset",
+      "normalized_text": "upset",
+      "position": {
+        "x": 155.02,
+        "y": 181.18,
+        "width": 7.19,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "plan what happens ⅱ1 every class. Good teachers are a150 encouragmg•",
+      "normalized_text": "plan what happens ⅱ1 every class. Good teachers are a150 encouragmg•",
+      "position": {
+        "x": 29.19,
+        "y": 187.96,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to rush: to cause",
+      "normalized_text": "to rush: to cause",
+      "position": {
+        "x": 151.64,
+        "y": 186.69,
+        "width": 23.69,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(someone or something)",
+      "normalized_text": "(someone or something)",
+      "position": {
+        "x": 155.02,
+        "y": 190.5,
+        "width": 32.78,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "They help students understand the subject. Finally, good teachers are fair.",
+      "normalized_text": "They help students understand the subject. Finally, good teachers are fair.",
+      "position": {
+        "x": 29.19,
+        "y": 195.15,
+        "width": 113.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO 90 verY quickly",
+      "normalized_text": "tO 90 verY quickly",
+      "position": {
+        "x": 155.02,
+        "y": 194.52,
+        "width": 23.69,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "They treat a11 students the same. These are some Ofthe most important",
+      "normalized_text": "They treat a11 students the same. These are some Ofthe most important",
+      "position": {
+        "x": 29.19,
+        "y": 202.14,
+        "width": 108.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bored: not interested",
+      "normalized_text": "bored: not interested",
+      "position": {
+        "x": 151.85,
+        "y": 200.45,
+        "width": 29.19,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "encouraging: helpful;",
+      "normalized_text": "encouraging: helpful;",
+      "position": {
+        "x": 151.85,
+        "y": 206.37,
+        "width": 30.45,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "qualities 0f good teachers.",
+      "normalized_text": "qualities 0f good teachers.",
+      "position": {
+        "x": 29.19,
+        "y": 209.12,
+        "width": 39.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comforting",
+      "normalized_text": "comforting",
+      "position": {
+        "x": 155.02,
+        "y": 210.39,
+        "width": 14.59,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. A11 good teachers are patient•",
+      "normalized_text": "a. A11 good teachers are patient•",
+      "position": {
+        "x": 38.49,
+        "y": 216.96,
+        "width": 49.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "fair: equal; impartial",
+      "normalized_text": "fair: equal; impartial",
+      "position": {
+        "x": 151.64,
+        "y": 216.74,
+        "width": 27.71,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. Good teachers have special qualities.",
+      "normalized_text": "b. Good teachers have special qualities.",
+      "position": {
+        "x": 38.49,
+        "y": 224.15,
+        "width": 60.7,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "C. I like my teachers.",
+      "normalized_text": "C. I like my teachers.",
+      "position": {
+        "x": 38.49,
+        "y": 231.14,
+        "width": 32.15,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "d. Some teachers are good, but other teachers are not 코) good.",
+      "normalized_text": "d. Some teachers are good, but other teachers are not 코) good.",
+      "position": {
+        "x": 38.49,
+        "y": 238.12,
+        "width": 95.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_065_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 0.0,
+      "width_mm": 206.84,
+      "height_mm": 123.61,
+      "coverage_ratio": 0.444
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "page_id": "PAGE_107",
+  "page_number": 107,
+  "printed_page": 91,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_107.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.029
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 18",
+      "normalized_text": "ACTIVITY 18",
+      "position": {
+        "x": 25.17,
+        "y": 12.7,
+        "width": 24.32,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using A and An in Sentences",
+      "normalized_text": "Using A and An in Sentences",
+      "position": {
+        "x": 54.78,
+        "y": 12.06,
+        "width": 62.6,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rewrite each sentence. Add “ or 心1 if necessary.",
+      "normalized_text": "Rewrite each sentence. Add “ or 心1 if necessary.",
+      "position": {
+        "x": 23.26,
+        "y": 19.68,
+        "width": 73.6,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. My father has stressful job.",
+      "normalized_text": "1. My father has stressful job.",
+      "position": {
+        "x": 25.38,
+        "y": 30.69,
+        "width": 45.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. You have visitor today.",
+      "normalized_text": "2. You have visitor today.",
+      "position": {
+        "x": 25.17,
+        "y": 49.32,
+        "width": 39.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. The teacher gives us homework every day.",
+      "normalized_text": "3. The teacher gives us homework every day.",
+      "position": {
+        "x": 25.38,
+        "y": 67.94,
+        "width": 68.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. There is large cake in the kitchen.",
+      "normalized_text": "4. There is large cake in the kitchen.",
+      "position": {
+        "x": 25.38,
+        "y": 86.78,
+        "width": 55.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. His mother is elegant woman•",
+      "normalized_text": "5. His mother is elegant woman•",
+      "position": {
+        "x": 25.59,
+        "y": 105.41,
+        "width": 50.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. I 禰1 SOrry. dO not have time tO talk tO you right now.",
+      "normalized_text": "6. I 禰1 SOrry. dO not have time tO talk tO you right now.",
+      "position": {
+        "x": 25.59,
+        "y": 123.82,
+        "width": 87.98,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. We take tests in this class every week.",
+      "normalized_text": "7. We take tests in this class every week.",
+      "position": {
+        "x": 25.8,
+        "y": 142.66,
+        "width": 61.97,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Their SiSter iS great COOk!",
+      "normalized_text": "8. Their SiSter iS great COOk!",
+      "position": {
+        "x": 26.01,
+        "y": 161.29,
+        "width": 42.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. You can buy good furniture in that store.",
+      "normalized_text": "9. You can buy good furniture in that store.",
+      "position": {
+        "x": 26.01,
+        "y": 179.91,
+        "width": 67.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. lhis soup needs salt.",
+      "normalized_text": "10. lhis soup needs salt.",
+      "position": {
+        "x": 24.74,
+        "y": 198.54,
+        "width": 37.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

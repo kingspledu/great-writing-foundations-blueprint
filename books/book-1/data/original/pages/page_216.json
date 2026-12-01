@@ -1,0 +1,437 @@
+{
+  "page_id": "PAGE_216",
+  "page_number": 216,
+  "printed_page": 200,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_216.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.481
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "j&결그:골",
+      "normalized_text": "j&결그:골",
+      "position": {
+        "x": 6.77,
+        "y": 76.2,
+        "width": 155.66,
+        "height": 38.95,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 15",
+      "normalized_text": "ACTIVITY 15",
+      "position": {
+        "x": 30.45,
+        "y": 136.31,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Review: ldentifying Sentence Types",
+      "normalized_text": "Review: ldentifying Sentence Types",
+      "position": {
+        "x": 60.28,
+        "y": 135.68,
+        "width": 77.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentify each sentence as a simple (되, compound (CD), or complex (예 sentence. Add any missing",
+      "normalized_text": "ldentify each sentence as a simple (되, compound (CD), or complex (예 sentence. Add any missing",
+      "position": {
+        "x": 28.55,
+        "y": 142.87,
+        "width": 154.6,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "commas aS",
+      "normalized_text": "commas aS",
+      "position": {
+        "x": 28.55,
+        "y": 149.01,
+        "width": 17.13,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CX horse is an animal that is part 0f the equidae family.",
+      "normalized_text": "CX horse is an animal that is part 0f the equidae family.",
+      "position": {
+        "x": 40.18,
+        "y": 154.3,
+        "width": 96.86,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Zebras donkeys and Okapis are all animals that 100k like the horse.",
+      "normalized_text": "Zebras donkeys and Okapis are all animals that 100k like the horse.",
+      "position": {
+        "x": 51.39,
+        "y": 164.89,
+        "width": 101.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Zebras 100k like small horses and they have black and white stripes.",
+      "normalized_text": "Zebras 100k like small horses and they have black and white stripes.",
+      "position": {
+        "x": 51.39,
+        "y": 174.41,
+        "width": 103.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "However, the zebra is a different species 0f animal.",
+      "normalized_text": "However, the zebra is a different species 0f animal.",
+      "position": {
+        "x": 51.39,
+        "y": 183.94,
+        "width": 77.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Donkeys 100k like small fuzzy horses that have 1()1뼌 ears and black white or gray hair•",
+      "normalized_text": "Donkeys 100k like small fuzzy horses that have 1()1뼌 ears and black white or gray hair•",
+      "position": {
+        "x": 51.6,
+        "y": 193.46,
+        "width": 131.12,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Donkeys are definitely part Ofthe equus family but they are also a different species from",
+      "normalized_text": "Donkeys are definitely part Ofthe equus family but they are also a different species from",
+      "position": {
+        "x": 51.6,
+        "y": 202.77,
+        "width": 134.93,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "horses.",
+      "normalized_text": "horses.",
+      "position": {
+        "x": 51.6,
+        "y": 208.07,
+        "width": 10.57,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An okapi's legs are striped black white like a zebra's but its bOdy is dark brown.",
+      "normalized_text": "An okapi's legs are striped black white like a zebra's but its bOdy is dark brown.",
+      "position": {
+        "x": 51.6,
+        "y": 217.17,
+        "width": 127.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Okapis are actually most closely related tO giraffes.",
+      "normalized_text": "Okapis are actually most closely related tO giraffes.",
+      "position": {
+        "x": 51.82,
+        "y": 226.69,
+        "width": 77.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Some people may think that horses and ponies are separate species 0f animals because Of",
+      "normalized_text": "Some people may think that horses and ponies are separate species 0f animals because Of",
+      "position": {
+        "x": 52.03,
+        "y": 236.01,
+        "width": 137.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "their very different appearances.",
+      "normalized_text": "their very different appearances.",
+      "position": {
+        "x": 51.82,
+        "y": 241.09,
+        "width": 49.49,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "However, ponies are juSt small horses.",
+      "normalized_text": "However, ponies are juSt small horses.",
+      "position": {
+        "x": 52.03,
+        "y": 250.4,
+        "width": 57.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "10.",
+      "normalized_text": "10.",
+      "position": {
+        "x": 29.61,
+        "y": 250.82,
+        "width": 4.44,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "200",
+      "normalized_text": "200",
+      "position": {
+        "x": 11.42,
+        "y": 263.73,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 7 • Writing Complex Sentences with Adjective Clauses",
+      "normalized_text": "UNIT 7 • Writing Complex Sentences with Adjective Clauses",
+      "position": {
+        "x": 21.15,
+        "y": 263.31,
+        "width": 89.04,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_216_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 0.0,
+      "width_mm": 207.26,
+      "height_mm": 128.06,
+      "coverage_ratio": 0.46
+    }
+  ]
+}

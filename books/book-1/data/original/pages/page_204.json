@@ -1,0 +1,387 @@
+{
+  "page_id": "PAGE_204",
+  "page_number": 204,
+  "printed_page": 188,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_204.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.062
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 3",
+      "normalized_text": "ACTIVITY 3",
+      "position": {
+        "x": 30.45,
+        "y": 11.43,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combining Sentences: Adjective Clauses in the MiddIe",
+      "normalized_text": "Combining Sentences: Adjective Clauses in the MiddIe",
+      "position": {
+        "x": 57.53,
+        "y": 11.22,
+        "width": 119.49,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of a Sentence",
+      "normalized_text": "Of a Sentence",
+      "position": {
+        "x": 57.53,
+        "y": 15.66,
+        "width": 29.82,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln each item, combine the two sentences into 이le by usmg an adjective clause. Change the second",
+      "normalized_text": "ln each item, combine the two sentences into 이le by usmg an adjective clause. Change the second",
+      "position": {
+        "x": 28.34,
+        "y": 23.28,
+        "width": 151.01,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence intO an adjective clause that begins with who or that. (You will need t0 delete words from the",
+      "normalized_text": "sentence intO an adjective clause that begins with who or that. (You will need t0 delete words from the",
+      "position": {
+        "x": 28.34,
+        "y": 27.94,
+        "width": 157.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "second sentence.) The adjective clause should describe the boldfaced noun.",
+      "normalized_text": "second sentence.) The adjective clause should describe the boldfaced noun.",
+      "position": {
+        "x": 28.34,
+        "y": 32.38,
+        "width": 116.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. The Guatemalan dish is called chilaquiles. 1 like this f00d the best.",
+      "normalized_text": "1. The Guatemalan dish is called chilaquiles. 1 like this f00d the best.",
+      "position": {
+        "x": 28.76,
+        "y": 42.33,
+        "width": 106.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Guatemalan dish that I like the best is called chilaquiles.",
+      "normalized_text": "The Guatemalan dish that I like the best is called chilaquiles.",
+      "position": {
+        "x": 37.43,
+        "y": 48.68,
+        "width": 111.24,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. The movie was Spiderman. We saw this movie 011 television last night.",
+      "normalized_text": "2. The movie was Spiderman. We saw this movie 011 television last night.",
+      "position": {
+        "x": 28.34,
+        "y": 60.11,
+        "width": 112.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. The day was Oct0ber 11. We arrived in Texas this day.",
+      "normalized_text": "3. The day was Oct0ber 11. We arrived in Texas this day.",
+      "position": {
+        "x": 28.34,
+        "y": 85.51,
+        "width": 92.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. \"lhe number was incorrect. Paul gave me this number.",
+      "normalized_text": "4. \"lhe number was incorrect. Paul gave me this number.",
+      "position": {
+        "x": 28.34,
+        "y": 110.91,
+        "width": 88.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. The story was extremely interesting. Samir told this story.",
+      "normalized_text": "5. The story was extremely interesting. Samir told this story.",
+      "position": {
+        "x": 28.55,
+        "y": 136.31,
+        "width": 93.27,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. lhe homework assignment was diffcult. The grammar teacher gave us the homework assignment.",
+      "normalized_text": "6. lhe homework assignment was diffcult. The grammar teacher gave us the homework assignment.",
+      "position": {
+        "x": 28.55,
+        "y": 161.71,
+        "width": 156.5,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. The man is my friend. The man is standing 011 the street corner.",
+      "normalized_text": "7. The man is my friend. The man is standing 011 the street corner.",
+      "position": {
+        "x": 28.55,
+        "y": 187.11,
+        "width": 102.15,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. The f00d got cold. We bought the f00d for dinner.",
+      "normalized_text": "8. The f00d got cold. We bought the f00d for dinner.",
+      "position": {
+        "x": 28.55,
+        "y": 212.51,
+        "width": 81.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. The police omcer was very polite. 1he police offlcer gave me a speedlng ticket.",
+      "normalized_text": "9. The police omcer was very polite. 1he police offlcer gave me a speedlng ticket.",
+      "position": {
+        "x": 28.34,
+        "y": 237.91,
+        "width": 124.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "188",
+      "normalized_text": "188",
+      "position": {
+        "x": 10.79,
+        "y": 262.25,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 7 • Writing Complex Sentences with Adjective Clauses",
+      "normalized_text": "UNIT 7 • Writing Complex Sentences with Adjective Clauses",
+      "position": {
+        "x": 20.3,
+        "y": 262.25,
+        "width": 89.04,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

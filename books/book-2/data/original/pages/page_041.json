@@ -1,0 +1,407 @@
+{
+  "page_id": "PAGE_041",
+  "page_number": 41,
+  "printed_page": 23,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_041.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.09
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Working with Paragraphs",
+      "normalized_text": "Working with Paragraphs",
+      "position": {
+        "x": 21.36,
+        "y": 15.23,
+        "width": 93.48,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln this section, you will begin tO learn about organizing and formatting a paragraph by copying",
+      "normalized_text": "ln this section, you will begin tO learn about organizing and formatting a paragraph by copying",
+      "position": {
+        "x": 32.36,
+        "y": 28.98,
+        "width": 146.99,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentences into paragraphs and then by writing a paragraph ofyour own. You will also 100k at good",
+      "normalized_text": "sentences into paragraphs and then by writing a paragraph ofyour own. You will also 100k at good",
+      "position": {
+        "x": 21.36,
+        "y": 33.42,
+        "width": 152.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "titles for paragraphs•",
+      "normalized_text": "titles for paragraphs•",
+      "position": {
+        "x": 21.36,
+        "y": 38.08,
+        "width": 31.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Reviewing CapitaIization and End Punctuation",
+      "normalized_text": "Reviewing CapitaIization and End Punctuation",
+      "position": {
+        "x": 53.3,
+        "y": 52.46,
+        "width": 101.52,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Review \"Basic Capitalization Rules” 飜1 page 254 and \"End Punctuati01i” on pages 257_258 ⅱ1 the Brief",
+      "normalized_text": "Review \"Basic Capitalization Rules” 飜1 page 254 and \"End Punctuati01i” on pages 257_258 ⅱ1 the Brief",
+      "position": {
+        "x": 21.36,
+        "y": 59.86,
+        "width": 158.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WriterS Handbook with Activities. Add correct capitalization and end punctuation t0 the sentences",
+      "normalized_text": "WriterS Handbook with Activities. Add correct capitalization and end punctuation t0 the sentences",
+      "position": {
+        "x": 21.57,
+        "y": 64.52,
+        "width": 151.43,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "below. lfyou need more practice, complete the activities on pages 255-258.",
+      "normalized_text": "below. lfyou need more practice, complete the activities on pages 255-258.",
+      "position": {
+        "x": 21.15,
+        "y": 68.96,
+        "width": 116.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. the geography 0f the country ofturkey is unique",
+      "normalized_text": "1. the geography 0f the country ofturkey is unique",
+      "position": {
+        "x": 21.36,
+        "y": 76.79,
+        "width": 79.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The geography ofthe country of Turkey is unique•",
+      "normalized_text": "The geography ofthe country of Turkey is unique•",
+      "position": {
+        "x": 30.03,
+        "y": 83.13,
+        "width": 89.88,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. most countries are in 이le continent, but turkey lies in bOth asia and europe",
+      "normalized_text": "2. most countries are in 이le continent, but turkey lies in bOth asia and europe",
+      "position": {
+        "x": 21.15,
+        "y": 94.55,
+        "width": 121.18,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. the asian part is much larger than the european part",
+      "normalized_text": "3. the asian part is much larger than the european part",
+      "position": {
+        "x": 21.15,
+        "y": 112.11,
+        "width": 85.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. the eight countries that share a border with turkey are armenia, azerbaijan, bulgaria, georgim greece,",
+      "normalized_text": "4. the eight countries that share a border with turkey are armenia, azerbaijan, bulgaria, georgim greece,",
+      "position": {
+        "x": 21.15,
+        "y": 129.67,
+        "width": 159.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "iran, iraq, and Syria",
+      "normalized_text": "iran, iraq, and Syria",
+      "position": {
+        "x": 26.01,
+        "y": 134.32,
+        "width": 30.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. turkey has coasts 예 the mediterranean sea and the black sea",
+      "normalized_text": "5. turkey has coasts 예 the mediterranean sea and the black sea",
+      "position": {
+        "x": 21.15,
+        "y": 151.88,
+        "width": 98.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. halfofturkey's land is higher than 1,000 meters",
+      "normalized_text": "6. halfofturkey's land is higher than 1,000 meters",
+      "position": {
+        "x": 21.15,
+        "y": 169.65,
+        "width": 78.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. in fact, two-thirds ofturkey's land is higher than 800 meters",
+      "normalized_text": "7. in fact, two-thirds ofturkey's land is higher than 800 meters",
+      "position": {
+        "x": 21.15,
+        "y": 187.42,
+        "width": 97.5,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. the unique geography ofturkey is one reason that millions oftourists visit this country every year",
+      "normalized_text": "8. the unique geography ofturkey is one reason that millions oftourists visit this country every year",
+      "position": {
+        "x": 21.15,
+        "y": 204.97,
+        "width": 155.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "23",
+      "normalized_text": "23",
+      "position": {
+        "x": 196.48,
+        "y": 264.62,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

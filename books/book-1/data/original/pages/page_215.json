@@ -1,0 +1,627 @@
+{
+  "page_id": "PAGE_215",
+  "page_number": 215,
+  "printed_page": 199,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_215.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.045
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "However, Daniel lives in Bogotå, Colombia, so he must catch a flight t0",
+      "normalized_text": "However, Daniel lives in Bogotå, Colombia, so he must catch a flight t0",
+      "position": {
+        "x": 28.97,
+        "y": 11.01,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Turkey before the meeting. Daniel is going tO go tO the airport today.",
+      "normalized_text": "Turkey before the meeting. Daniel is going tO go tO the airport today.",
+      "position": {
+        "x": 28.97,
+        "y": 17.78,
+        "width": 105.96,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2",
+      "normalized_text": "2",
+      "position": {
+        "x": 30.03,
+        "y": 26.03,
+        "width": 1.9,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because Daniel is going tO take an international flight, he must be at the",
+      "normalized_text": "Because Daniel is going tO take an international flight, he must be at the",
+      "position": {
+        "x": 28.97,
+        "y": 42.97,
+        "width": 110.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "airport at 3:00 P.M. he does not leave his house by noon, he is going tO",
+      "normalized_text": "airport at 3:00 P.M. he does not leave his house by noon, he is going tO",
+      "position": {
+        "x": 28.97,
+        "y": 50.16,
+        "width": 110.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "be late. lt is almost 11 :30 now. 3",
+      "normalized_text": "be late. lt is almost 11 :30 now. 3",
+      "position": {
+        "x": 28.76,
+        "y": 56.94,
+        "width": 49.91,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "'lhen he will leave on his 101병 trip.",
+      "normalized_text": "'lhen he will leave on his 101병 trip.",
+      "position": {
+        "x": 28.97,
+        "y": 82.97,
+        "width": 52.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Review: ldentifying Sentence VS. Fragment",
+      "normalized_text": "Review: ldentifying Sentence VS. Fragment",
+      "position": {
+        "x": 55.41,
+        "y": 104.99,
+        "width": 93.69,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14",
+      "normalized_text": "ACTIVITY 14",
+      "position": {
+        "x": 25.8,
+        "y": 105.2,
+        "width": 24.32,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentify each group ofwords as a fragment (F) or a complete sentence 6).",
+      "normalized_text": "ldentify each group ofwords as a fragment (F) or a complete sentence 6).",
+      "position": {
+        "x": 23.69,
+        "y": 112.39,
+        "width": 113.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "-트- Every year go t0 the beach in Hawaii.",
+      "normalized_text": "-트- Every year go t0 the beach in Hawaii.",
+      "position": {
+        "x": 30.24,
+        "y": 119.17,
+        "width": 72.96,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5 Kevin has an appointment with a chiropractor at 4:30 P.M.",
+      "normalized_text": "5 Kevin has an appointment with a chiropractor at 4:30 P.M.",
+      "position": {
+        "x": 36.38,
+        "y": 128.69,
+        "width": 98.56,
+        "height": 5.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 25.59,
+        "y": 130.17,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 25.59,
+        "y": 140.12,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We are going t0 have a big party t0 celebrate Marle next birthday",
+      "normalized_text": "We are going t0 have a big party t0 celebrate Marle next birthday",
+      "position": {
+        "x": 46.11,
+        "y": 140.12,
+        "width": 101.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 25.59,
+        "y": 149.86,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ten years t0 become a medical doctor in the United States.",
+      "normalized_text": "Ten years t0 become a medical doctor in the United States.",
+      "position": {
+        "x": 46.11,
+        "y": 149.86,
+        "width": 90.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5.",
+      "normalized_text": "5.",
+      "position": {
+        "x": 25.59,
+        "y": 159.81,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Next Tuesday am going tO see the new action movie.",
+      "normalized_text": "Next Tuesday am going tO see the new action movie.",
+      "position": {
+        "x": 46.11,
+        "y": 159.81,
+        "width": 80.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6.",
+      "normalized_text": "6.",
+      "position": {
+        "x": 25.59,
+        "y": 169.75,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I got a nice gift for my birthday last week.",
+      "normalized_text": "I got a nice gift for my birthday last week.",
+      "position": {
+        "x": 46.32,
+        "y": 169.54,
+        "width": 63.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7.",
+      "normalized_text": "7.",
+      "position": {
+        "x": 25.59,
+        "y": 179.7,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jenna is eating lunch and talking to her friends in the cafeteria right now.",
+      "normalized_text": "Jenna is eating lunch and talking to her friends in the cafeteria right now.",
+      "position": {
+        "x": 46.32,
+        "y": 179.49,
+        "width": 112.09,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "8.",
+      "normalized_text": "8.",
+      "position": {
+        "x": 25.59,
+        "y": 189.44,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because Meera works hard every day.",
+      "normalized_text": "Because Meera works hard every day.",
+      "position": {
+        "x": 46.11,
+        "y": 189.44,
+        "width": 57.1,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "9.",
+      "normalized_text": "9.",
+      "position": {
+        "x": 25.59,
+        "y": 199.39,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "That are Spanish-speaking countries in South America.",
+      "normalized_text": "That are Spanish-speaking countries in South America.",
+      "position": {
+        "x": 46.11,
+        "y": 199.18,
+        "width": 84.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10.",
+      "normalized_text": "10.",
+      "position": {
+        "x": 23.9,
+        "y": 209.34,
+        "width": 4.44,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brett left his wallet at his frien& house last night.",
+      "normalized_text": "Brett left his wallet at his frien& house last night.",
+      "position": {
+        "x": 46.11,
+        "y": 209.12,
+        "width": 75.71,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "199",
+      "normalized_text": "199",
+      "position": {
+        "x": 196.69,
+        "y": 263.31,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

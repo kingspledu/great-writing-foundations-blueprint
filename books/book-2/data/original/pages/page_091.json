@@ -1,0 +1,597 @@
+{
+  "page_id": "PAGE_091",
+  "page_number": 91,
+  "printed_page": 73,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_091.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.458
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2",
+      "normalized_text": "ACTIVITY 2",
+      "position": {
+        "x": 26.65,
+        "y": 15.86,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Reading Example Supporting Sentences",
+      "normalized_text": "Reading Example Supporting Sentences",
+      "position": {
+        "x": 53.93,
+        "y": 15.44,
+        "width": 87.35,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraphs 飜1 pages 73-75. Notice how the supporting sentences tell you more about the topic",
+      "normalized_text": "Read the paragraphs 飜1 pages 73-75. Notice how the supporting sentences tell you more about the topic",
+      "position": {
+        "x": 24.53,
+        "y": 22.85,
+        "width": 160.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence. Compare what you wrote in Activity 1 tO the information in each paragraph. HOW well did",
+      "normalized_text": "sentence. Compare what you wrote in Activity 1 tO the information in each paragraph. HOW well did",
+      "position": {
+        "x": 24.53,
+        "y": 27.5,
+        "width": 154.81,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "y이1 predict the content?",
+      "normalized_text": "y이1 predict the content?",
+      "position": {
+        "x": 24.32,
+        "y": 32.15,
+        "width": 37.65,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 21",
+      "normalized_text": "ExampIe Paragraph 21",
+      "position": {
+        "x": 133.24,
+        "y": 44.21,
+        "width": 47.37,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Great Tourist Destination",
+      "normalized_text": "A Great Tourist Destination",
+      "position": {
+        "x": 54.99,
+        "y": 55.63,
+        "width": 55.62,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "New York and Boston attract millions of tourists, but 1 think",
+      "normalized_text": "New York and Boston attract millions of tourists, but 1 think",
+      "position": {
+        "x": 40.61,
+        "y": 66.0,
+        "width": 93.48,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "one Of the best cities tO visit 이1 the east coast Of the United States is",
+      "normalized_text": "one Of the best cities tO visit 이1 the east coast Of the United States is",
+      "position": {
+        "x": 29.61,
+        "y": 72.98,
+        "width": 103.84,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Washington, D.C lt has some Of the most interesting landmarks and",
+      "normalized_text": "Washington, D.C lt has some Of the most interesting landmarks and",
+      "position": {
+        "x": 29.61,
+        "y": 79.96,
+        "width": 106.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a landmark: a historical",
+      "normalized_text": "a landmark: a historical",
+      "position": {
+        "x": 149.52,
+        "y": 80.38,
+        "width": 32.78,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "building. a well-known",
+      "normalized_text": "building. a well-known",
+      "position": {
+        "x": 152.91,
+        "y": 84.19,
+        "width": 30.67,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tourist spots in the country. There are many monuments tO visit, such",
+      "normalized_text": "tourist spots in the country. There are many monuments tO visit, such",
+      "position": {
+        "x": 29.61,
+        "y": 87.15,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "location",
+      "normalized_text": "location",
+      "position": {
+        "x": 152.91,
+        "y": 88.21,
+        "width": 10.36,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "as the Linc01n Memorial, the Jefferson Memorial, and the Washington",
+      "normalized_text": "as the Linc01n Memorial, the Jefferson Memorial, and the Washington",
+      "position": {
+        "x": 29.61,
+        "y": 94.13,
+        "width": 108.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a spot: a place, a locatlon",
+      "normalized_text": "a spot: a place, a locatlon",
+      "position": {
+        "x": 149.52,
+        "y": 94.13,
+        "width": 35.32,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Monument, which is the tallest building in Washington. For more",
+      "normalized_text": "Monument, which is the tallest building in Washington. For more",
+      "position": {
+        "x": 29.61,
+        "y": 101.11,
+        "width": 101.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "excitement, the area called Georgetown in northwest Washington is",
+      "normalized_text": "excitement, the area called Georgetown in northwest Washington is",
+      "position": {
+        "x": 29.61,
+        "y": 108.3,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "famous for its sh叩ping and restaurants. Finally, there is the White",
+      "normalized_text": "famous for its sh叩ping and restaurants. Finally, there is the White",
+      "position": {
+        "x": 29.61,
+        "y": 115.28,
+        "width": 102.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "House tour. 011 this tour, the guide leads visitors as they walk through",
+      "normalized_text": "House tour. 011 this tour, the guide leads visitors as they walk through",
+      "position": {
+        "x": 29.61,
+        "y": 122.48,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO lead: 10 show the way,",
+      "normalized_text": "tO lead: 10 show the way,",
+      "position": {
+        "x": 149.31,
+        "y": 122.69,
+        "width": 35.11,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "organlze",
+      "normalized_text": "organlze",
+      "position": {
+        "x": 152.7,
+        "y": 127.34,
+        "width": 11.63,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "many ofthe rooms in the White House and view the home ofthe",
+      "normalized_text": "many ofthe rooms in the White House and view the home ofthe",
+      "position": {
+        "x": 29.61,
+        "y": 129.46,
+        "width": 100.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10 view: 10 see, lOOk at",
+      "normalized_text": "10 view: 10 see, lOOk at",
+      "position": {
+        "x": 149.31,
+        "y": 132.63,
+        "width": 32.36,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "president Of the United States. Although Washington, D.C., does not",
+      "normalized_text": "president Of the United States. Although Washington, D.C., does not",
+      "position": {
+        "x": 29.61,
+        "y": 136.65,
+        "width": 105.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have the large number ofvisitors that New York or Boston does, I think",
+      "normalized_text": "have the large number ofvisitors that New York or Boston does, I think",
+      "position": {
+        "x": 29.61,
+        "y": 143.63,
+        "width": 110.4,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this city is one 0f the best destinations for tourists.",
+      "normalized_text": "this city is one 0f the best destinations for tourists.",
+      "position": {
+        "x": 29.61,
+        "y": 150.61,
+        "width": 77.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "73",
+      "normalized_text": "73",
+      "position": {
+        "x": 199.86,
+        "y": 266.53,
+        "width": 3.6,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_091_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 160.97,
+      "width_mm": 204.72,
+      "height_mm": 112.75,
+      "coverage_ratio": 0.402
+    }
+  ]
+}

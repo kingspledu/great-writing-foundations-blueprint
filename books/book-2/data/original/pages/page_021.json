@@ -1,0 +1,117 @@
+{
+  "page_id": "PAGE_021",
+  "page_number": 21,
+  "printed_page": 3,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 1 right opener with continuation photo and Freewrite.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_021.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.967
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "BJECTIVES TO learn the four main features Of a paragraph",
+      "normalized_text": "BJECTIVES TO learn the four main features Of a paragraph",
+      "position": {
+        "x": 5.29,
+        "y": 19.25,
+        "width": 107.01,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO use the correct form for verbs in a paragraph",
+      "normalized_text": "TO use the correct form for verbs in a paragraph",
+      "position": {
+        "x": 28.76,
+        "y": 24.33,
+        "width": 86.08,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Can you write about a",
+      "normalized_text": "Can you write about a",
+      "position": {
+        "x": 135.57,
+        "y": 257.86,
+        "width": 51.18,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "thrilling event or sport?",
+      "normalized_text": "thrilling event or sport?",
+      "position": {
+        "x": 135.57,
+        "y": 263.57,
+        "width": 54.78,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_021_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.967
+    }
+  ]
+}

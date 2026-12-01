@@ -1,0 +1,517 @@
+{
+  "page_id": "PAGE_190",
+  "page_number": 190,
+  "printed_page": 174,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Unit 6 Building Better Sentences workshop.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_190.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.514
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "본.",
+      "normalized_text": "본.",
+      "position": {
+        "x": 175.75,
+        "y": 67.73,
+        "width": 3.6,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "4!수구류들사;우~~~",
+      "normalized_text": "4!수구류들사;우~~~",
+      "position": {
+        "x": 61.12,
+        "y": 79.37,
+        "width": 113.99,
+        "height": 12.28,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 203.88,
+        "y": 117.69,
+        "width": 3.17,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 16",
+      "normalized_text": "ACTIVITY 16",
+      "position": {
+        "x": 29.82,
+        "y": 137.79,
+        "width": 24.74,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing: Grammar and Sentence Review",
+      "normalized_text": "Editing: Grammar and Sentence Review",
+      "position": {
+        "x": 59.64,
+        "y": 137.37,
+        "width": 86.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Correct the paragraph. There are 1 1 mistakes.",
+      "normalized_text": "Correct the paragraph. There are 1 1 mistakes.",
+      "position": {
+        "x": 27.92,
+        "y": 144.78,
+        "width": 70.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 capitalization mistakes",
+      "normalized_text": "2 capitalization mistakes",
+      "position": {
+        "x": 38.91,
+        "y": 152.61,
+        "width": 37.65,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4 missing commas",
+      "normalized_text": "4 missing commas",
+      "position": {
+        "x": 88.19,
+        "y": 152.82,
+        "width": 28.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 adjective mistake",
+      "normalized_text": "1 adjective mistake",
+      "position": {
+        "x": 39.34,
+        "y": 157.27,
+        "width": 28.76,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 misused COmma",
+      "normalized_text": "1 misused COmma",
+      "position": {
+        "x": 88.4,
+        "y": 157.27,
+        "width": 27.92,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 missing verbs",
+      "normalized_text": "2 missing verbs",
+      "position": {
+        "x": 38.91,
+        "y": 161.92,
+        "width": 23.9,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 misused article",
+      "normalized_text": "1 misused article",
+      "position": {
+        "x": 88.4,
+        "y": 161.71,
+        "width": 25.8,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 58",
+      "normalized_text": "ExampIe Paragraph 58",
+      "position": {
+        "x": 28.13,
+        "y": 176.1,
+        "width": 47.59,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My Winter Vacation",
+      "normalized_text": "My Winter Vacation",
+      "position": {
+        "x": 67.89,
+        "y": 188.59,
+        "width": 39.76,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My winter vacation is going tO be wonderful, because I am going tO",
+      "normalized_text": "My winter vacation is going tO be wonderful, because I am going tO",
+      "position": {
+        "x": 44.41,
+        "y": 199.6,
+        "width": 100.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "go t0 quebec. I am going 10 go there with my best friend. We going t0 spend",
+      "normalized_text": "go t0 quebec. I am going 10 go there with my best friend. We going t0 spend",
+      "position": {
+        "x": 33.2,
+        "y": 206.58,
+        "width": 113.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "one week in the city, and then we are going tO explore the countryside for a",
+      "normalized_text": "one week in the city, and then we are going tO explore the countryside for a",
+      "position": {
+        "x": 33.42,
+        "y": 213.57,
+        "width": 112.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "week. 1 have the aunt whO lives there, and she going tO show us the sights",
+      "normalized_text": "week. 1 have the aunt whO lives there, and she going tO show us the sights",
+      "position": {
+        "x": 33.42,
+        "y": 220.77,
+        "width": 113.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "beautiful. We d0 not speak french very well so we are a little bit nervous.",
+      "normalized_text": "beautiful. We d0 not speak french very well so we are a little bit nervous.",
+      "position": {
+        "x": 33.42,
+        "y": 227.54,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "After I arrive in Canada I am going t0 buy a 10t 0f souvenirs for my parents",
+      "normalized_text": "After I arrive in Canada I am going t0 buy a 10t 0f souvenirs for my parents",
+      "position": {
+        "x": 33.42,
+        "y": 234.74,
+        "width": 112.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "brother and friends. I cannot wait for my vacation tO begin!",
+      "normalized_text": "brother and friends. I cannot wait for my vacation tO begin!",
+      "position": {
+        "x": 33.42,
+        "y": 241.72,
+        "width": 88.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this unit, 90 t0",
+      "normalized_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this unit, 90 t0",
+      "position": {
+        "x": 30.03,
+        "y": 249.76,
+        "width": 147.41,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Practice 6 on page 256 in Appendix 1.",
+      "normalized_text": "Practice 6 on page 256 in Appendix 1.",
+      "position": {
+        "x": 30.03,
+        "y": 253.79,
+        "width": 55.41,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "174 UNIT 6 • Writing about the Future",
+      "normalized_text": "174 UNIT 6 • Writing about the Future",
+      "position": {
+        "x": 10.36,
+        "y": 262.46,
+        "width": 61.33,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_190_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.75,
+      "y_mm": 0.0,
+      "width_mm": 204.51,
+      "height_mm": 127.0,
+      "coverage_ratio": 0.451
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "page_id": "PAGE_280",
+  "page_number": 280,
+  "printed_page": 262,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_280.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.056
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Semicolons",
+      "normalized_text": "Semicolons",
+      "position": {
+        "x": 26.86,
+        "y": 12.69,
+        "width": 32.36,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The semicolon is used most Often tO combine two related sentences. Once you get used t0 using",
+      "normalized_text": "The semicolon is used most Often tO combine two related sentences. Once you get used t0 using",
+      "position": {
+        "x": 37.65,
+        "y": 19.67,
+        "width": 148.47,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the semicolon, you will find that it is a very easy and useful punctuation t001 t0 vary the sentences in",
+      "normalized_text": "the semicolon, you will find that it is a very easy and useful punctuation t001 t0 vary the sentences in",
+      "position": {
+        "x": 26.65,
+        "y": 24.33,
+        "width": 155.87,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your writing.",
+      "normalized_text": "your writing.",
+      "position": {
+        "x": 26.65,
+        "y": 29.19,
+        "width": 20.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use a semicolon when you want tO connect tWO simple SentenceS.",
+      "normalized_text": "Use a semicolon when you want tO connect tWO simple SentenceS.",
+      "position": {
+        "x": 42.3,
+        "y": 35.75,
+        "width": 101.3,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The function Of a semicolon is similar tO that Of a periOd. However, in order tO use a",
+      "normalized_text": "The function Of a semicolon is similar tO that Of a periOd. However, in order tO use a",
+      "position": {
+        "x": 42.09,
+        "y": 42.31,
+        "width": 130.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "semicolon, there must be a relationship between the sentences.",
+      "normalized_text": "semicolon, there must be a relationship between the sentences.",
+      "position": {
+        "x": 42.09,
+        "y": 46.96,
+        "width": 97.07,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Joey |0四5 tO play tennis. He has been playng since he was ten years Old.",
+      "normalized_text": "Joey |0四5 tO play tennis. He has been playng since he was ten years Old.",
+      "position": {
+        "x": 48.01,
+        "y": 53.73,
+        "width": 104.27,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Joey loves t0 play tennis; he has been playlng since he was ten years Old.",
+      "normalized_text": "Joey loves t0 play tennis; he has been playlng since he was ten years Old.",
+      "position": {
+        "x": 48.01,
+        "y": 60.5,
+        "width": 103.84,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "BOth sentence pairs are correct. The main difference is that the semicolon in the second example",
+      "normalized_text": "BOth sentence pairs are correct. The main difference is that the semicolon in the second example",
+      "position": {
+        "x": 37.65,
+        "y": 67.06,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "signals the relationship between the ideas in the two sentences. Notice also that he is not capitalized in",
+      "normalized_text": "signals the relationship between the ideas in the two sentences. Notice also that he is not capitalized in",
+      "position": {
+        "x": 26.65,
+        "y": 71.5,
+        "width": 158.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the second example•",
+      "normalized_text": "the second example•",
+      "position": {
+        "x": 26.65,
+        "y": 76.15,
+        "width": 31.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6",
+      "normalized_text": "ACTIVITY 6",
+      "position": {
+        "x": 29.61,
+        "y": 86.52,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The f0110`ⅵng sentences use periods for separation. Rewrite the sentences. Replace the periods with",
+      "normalized_text": "The f0110`ⅵng sentences use periods for separation. Rewrite the sentences. Replace the periods with",
+      "position": {
+        "x": 26.44,
+        "y": 93.07,
+        "width": 154.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "semicolons and make any Other necessary changes•",
+      "normalized_text": "semicolons and make any Other necessary changes•",
+      "position": {
+        "x": 26.44,
+        "y": 97.73,
+        "width": 79.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Gretchen and B0b have been friends srnce elementary school. They are alSO next-door neighbors.",
+      "normalized_text": "1. Gretchen and B0b have been friends srnce elementary school. They are alSO next-door neighbors.",
+      "position": {
+        "x": 26.65,
+        "y": 104.28,
+        "width": 155.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. The test was complicated. NO one passed it.",
+      "normalized_text": "2. The test was complicated. NO one passed it.",
+      "position": {
+        "x": 26.44,
+        "y": 119.51,
+        "width": 72.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Tomatoes are necessary for a garden salad. Peas are not.",
+      "normalized_text": "3. Tomatoes are necessary for a garden salad. Peas are not.",
+      "position": {
+        "x": 26.44,
+        "y": 134.74,
+        "width": 91.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Mexico lies to the south of the United States. Canada lies to the north.",
+      "normalized_text": "4. Mexico lies to the south of the United States. Canada lies to the north.",
+      "position": {
+        "x": 26.23,
+        "y": 149.97,
+        "width": 113.36,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "262 Brief Writer's Handbook with Activities",
+      "normalized_text": "262 Brief Writer's Handbook with Activities",
+      "position": {
+        "x": 7.83,
+        "y": 264.62,
+        "width": 68.1,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

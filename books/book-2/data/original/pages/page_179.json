@@ -1,0 +1,657 @@
+{
+  "page_id": "PAGE_179",
+  "page_number": 179,
+  "printed_page": 161,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_179.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.395
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 59",
+      "normalized_text": "ExampIe Paragraph 59",
+      "position": {
+        "x": 137.89,
+        "y": 17.35,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Danger from the Sky",
+      "normalized_text": "Danger from the Sky",
+      "position": {
+        "x": 63.87,
+        "y": 30.88,
+        "width": 41.45,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "slender: thin, narrow",
+      "normalized_text": "slender: thin, narrow",
+      "position": {
+        "x": 152.7,
+        "y": 35.75,
+        "width": 29.4,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(posltive adjective)",
+      "normalized_text": "(posltive adjective)",
+      "position": {
+        "x": 155.87,
+        "y": 39.77,
+        "width": 24.53,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "long, slender tornado began tO descend from the spinning",
+      "normalized_text": "long, slender tornado began tO descend from the spinning",
+      "position": {
+        "x": 47.37,
+        "y": 42.09,
+        "width": 93.48,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a tornado: a rotating",
+      "normalized_text": "a tornado: a rotating",
+      "position": {
+        "x": 152.7,
+        "y": 45.69,
+        "width": 29.4,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "clouds and started its horrible destruction. When the deadly storm",
+      "normalized_text": "clouds and started its horrible destruction. When the deadly storm",
+      "position": {
+        "x": 29.82,
+        "y": 49.07,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(이umn Of air that moves",
+      "normalized_text": "(이umn Of air that moves",
+      "position": {
+        "x": 155.87,
+        "y": 49.5,
+        "width": 33.84,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at very high speeds",
+      "normalized_text": "at very high speeds",
+      "position": {
+        "x": 155.87,
+        "y": 53.52,
+        "width": 25.8,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "finally touched the ground, many things were already flying in the air.",
+      "normalized_text": "finally touched the ground, many things were already flying in the air.",
+      "position": {
+        "x": 29.61,
+        "y": 56.06,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to descend: to move",
+      "normalized_text": "to descend: to move",
+      "position": {
+        "x": 152.49,
+        "y": 59.44,
+        "width": 29.19,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The tornado ripped the roof from an Old house and threw the contents",
+      "normalized_text": "The tornado ripped the roof from an Old house and threw the contents",
+      "position": {
+        "x": 29.61,
+        "y": 63.04,
+        "width": 111.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "downwards",
+      "normalized_text": "downwards",
+      "position": {
+        "x": 155.87,
+        "y": 63.25,
+        "width": 15.86,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "spinning: rnovlng in a",
+      "normalized_text": "spinning: rnovlng in a",
+      "position": {
+        "x": 152.7,
+        "y": 69.38,
+        "width": 30.24,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "of the home across the neighborhood. The tornado used its power t0",
+      "normalized_text": "of the home across the neighborhood. The tornado used its power t0",
+      "position": {
+        "x": 29.61,
+        "y": 70.23,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "circle",
+      "normalized_text": "circle",
+      "position": {
+        "x": 155.87,
+        "y": 73.19,
+        "width": 6.77,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "grab huge trees and tOSS cars around as if they were tOYS. Power lines",
+      "normalized_text": "grab huge trees and tOSS cars around as if they were tOYS. Power lines",
+      "position": {
+        "x": 29.61,
+        "y": 77.21,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to rip: 10 tear violently and",
+      "normalized_text": "to rip: 10 tear violently and",
+      "position": {
+        "x": 152.49,
+        "y": 79.11,
+        "width": 36.8,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and traffc lights were a150 victims Of its deadly power. A11 the while, the",
+      "normalized_text": "and traffc lights were a150 victims Of its deadly power. A11 the while, the",
+      "position": {
+        "x": 29.61,
+        "y": 84.19,
+        "width": 112.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "quickly",
+      "normalized_text": "quickly",
+      "position": {
+        "x": 155.87,
+        "y": 83.13,
+        "width": 9.31,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO roar: tO make a loud",
+      "normalized_text": "tO roar: tO make a loud",
+      "position": {
+        "x": 152.49,
+        "y": 89.05,
+        "width": 32.36,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tornado's extreme winds roared like a wild animal. lt was hard to believe",
+      "normalized_text": "tornado's extreme winds roared like a wild animal. lt was hard to believe",
+      "position": {
+        "x": 29.61,
+        "y": 91.38,
+        "width": 113.78,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and deep 50내ld",
+      "normalized_text": "and deep 50내ld",
+      "position": {
+        "x": 155.87,
+        "y": 92.86,
+        "width": 21.57,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that something that looked SO delicate could cause SO much destruction.",
+      "normalized_text": "that something that looked SO delicate could cause SO much destruction.",
+      "position": {
+        "x": 29.61,
+        "y": 98.36,
+        "width": 113.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "delicate: fragile",
+      "normalized_text": "delicate: fragile",
+      "position": {
+        "x": 152.49,
+        "y": 98.78,
+        "width": 22.0,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 24.11,
+        "y": 111.48,
+        "width": 24.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What does tlus paragraph describe?",
+      "normalized_text": "1. What does tlus paragraph describe?",
+      "position": {
+        "x": 24.32,
+        "y": 118.46,
+        "width": 60.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What verb tense does the writer use in this paragraph?",
+      "normalized_text": "2. What verb tense does the writer use in this paragraph?",
+      "position": {
+        "x": 24.11,
+        "y": 143.84,
+        "width": 89.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Choose five verbs and change them tO the simple present tense.",
+      "normalized_text": "Choose five verbs and change them tO the simple present tense.",
+      "position": {
+        "x": 29.19,
+        "y": 150.4,
+        "width": 97.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 124.36,
+        "y": 197.15,
+        "width": 2.54,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "161",
+      "normalized_text": "161",
+      "position": {
+        "x": 197.96,
+        "y": 267.16,
+        "width": 5.29,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_179_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 173.24,
+      "width_mm": 204.72,
+      "height_mm": 100.48,
+      "coverage_ratio": 0.358
+    }
+  ]
+}

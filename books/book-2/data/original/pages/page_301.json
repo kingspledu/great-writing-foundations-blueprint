@@ -1,0 +1,747 @@
+{
+  "page_id": "PAGE_301",
+  "page_number": 301,
+  "printed_page": 283,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_301.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.092
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Appendix 1",
+      "normalized_text": "Appendix 1",
+      "position": {
+        "x": 22.84,
+        "y": 26.86,
+        "width": 59.64,
+        "height": 10.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "BuiIding Better Sentences",
+      "normalized_text": "BuiIding Better Sentences",
+      "position": {
+        "x": 23.26,
+        "y": 46.75,
+        "width": 93.27,
+        "height": 7.19,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Being a good writer involves many skills, such as being able tO wrlte with correct grammar, use",
+      "normalized_text": "Being a good writer involves many skills, such as being able tO wrlte with correct grammar, use",
+      "position": {
+        "x": 33.84,
+        "y": 57.96,
+        "width": 146.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "variety ⅱ1 vocabulary selection, and state ideas concisely. A good writer also learns tO create 101핑er,",
+      "normalized_text": "variety ⅱ1 vocabulary selection, and state ideas concisely. A good writer also learns tO create 101핑er,",
+      "position": {
+        "x": 22.63,
+        "y": 62.61,
+        "width": 152.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "more detailed sentences from simple ideas. Study the short sentences below.",
+      "normalized_text": "more detailed sentences from simple ideas. Study the short sentences below.",
+      "position": {
+        "x": 22.63,
+        "y": 67.06,
+        "width": 118.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The time WaS yesterday.",
+      "normalized_text": "The time WaS yesterday.",
+      "position": {
+        "x": 33.63,
+        "y": 74.04,
+        "width": 33.84,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WaS afternoon.",
+      "normalized_text": "WaS afternoon.",
+      "position": {
+        "x": 36.59,
+        "y": 80.38,
+        "width": 21.57,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There WaS a 510nm.",
+      "normalized_text": "There WaS a 510nm.",
+      "position": {
+        "x": 33.42,
+        "y": 86.73,
+        "width": 27.28,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The storm WaS strong.",
+      "normalized_text": "The storm WaS strong.",
+      "position": {
+        "x": 33.42,
+        "y": 93.07,
+        "width": 31.94,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The mOvement Of the storm was quick.",
+      "normalized_text": "The mOvement Of the storm was quick.",
+      "position": {
+        "x": 33.42,
+        "y": 99.42,
+        "width": 56.26,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The storm moved toward the coast.",
+      "normalized_text": "The storm moved toward the coast.",
+      "position": {
+        "x": 33.42,
+        "y": 105.77,
+        "width": 51.18,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The coast was in North Carolina.",
+      "normalized_text": "The coast was in North Carolina.",
+      "position": {
+        "x": 33.42,
+        "y": 112.11,
+        "width": 46.53,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Notice that every sentence has an important piece Of information. A good writer would not write",
+      "normalized_text": "Notice that every sentence has an important piece Of information. A good writer would not write",
+      "position": {
+        "x": 33.42,
+        "y": 118.67,
+        "width": 150.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "all these sentences separately. lnsteads the most important information from each sentence can be used",
+      "normalized_text": "all these sentences separately. lnsteads the most important information from each sentence can be used",
+      "position": {
+        "x": 22.42,
+        "y": 123.11,
+        "width": 159.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO create ONE longer, coherent sentence.",
+      "normalized_text": "tO create ONE longer, coherent sentence.",
+      "position": {
+        "x": 22.42,
+        "y": 127.98,
+        "width": 63.24,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the sentences again; this time, the important information has been circled.",
+      "normalized_text": "Read the sentences again; this time, the important information has been circled.",
+      "position": {
+        "x": 33.63,
+        "y": 132.42,
+        "width": 123.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The time W esterda",
+      "normalized_text": "The time W esterda",
+      "position": {
+        "x": 33.42,
+        "y": 138.98,
+        "width": 31.94,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt Wa fternoon",
+      "normalized_text": "lt Wa fternoon",
+      "position": {
+        "x": 33.63,
+        "y": 145.53,
+        "width": 23.26,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There WaS a torm.",
+      "normalized_text": "There WaS a torm.",
+      "position": {
+        "x": 33.2,
+        "y": 151.88,
+        "width": 27.07,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The ovemen of the storm wa quick.",
+      "normalized_text": "The ovemen of the storm wa quick.",
+      "position": {
+        "x": 33.2,
+        "y": 158.44,
+        "width": 56.26,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The storm moved toward the@",
+      "normalized_text": "The storm moved toward the@",
+      "position": {
+        "x": 33.2,
+        "y": 163.94,
+        "width": 52.87,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The coast was in orth Carolina.",
+      "normalized_text": "The coast was in orth Carolina.",
+      "position": {
+        "x": 33.2,
+        "y": 171.34,
+        "width": 46.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here are some strategies for taking the circled information and creating a new sentence.",
+      "normalized_text": "Here are some strategies for taking the circled information and creating a new sentence.",
+      "position": {
+        "x": 22.21,
+        "y": 177.69,
+        "width": 135.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1.",
+      "normalized_text": "1.",
+      "position": {
+        "x": 22.42,
+        "y": 184.67,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Create time phrases tO introduce or end a sentence: yesterday 十 afternoon",
+      "normalized_text": "Create time phrases tO introduce or end a sentence: yesterday 十 afternoon",
+      "position": {
+        "x": 27.28,
+        "y": 184.45,
+        "width": 113.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Find the key noun: storm",
+      "normalized_text": "2. Find the key noun: storm",
+      "position": {
+        "x": 22.21,
+        "y": 191.01,
+        "width": 43.78,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Find key adjectives: strong",
+      "normalized_text": "3. Find key adjectives: strong",
+      "position": {
+        "x": 22.21,
+        "y": 197.36,
+        "width": 45.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 22.21,
+        "y": 204.13,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Create noun phrases: a strong 十 storm",
+      "normalized_text": "Create noun phrases: a strong 十 storm",
+      "position": {
+        "x": 27.28,
+        "y": 203.92,
+        "width": 58.58,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Change word forms: movement = move; quick = quickly",
+      "normalized_text": "5. Change word forms: movement = move; quick = quickly",
+      "position": {
+        "x": 22.21,
+        "y": 210.47,
+        "width": 90.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "moved + quickly",
+      "normalized_text": "moved + quickly",
+      "position": {
+        "x": 61.33,
+        "y": 217.03,
+        "width": 24.53,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Create prepositional phrases: toward the coast,",
+      "normalized_text": "6. Create prepositional phrases: toward the coast,",
+      "position": {
+        "x": 22.21,
+        "y": 223.38,
+        "width": 77.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "toward the coast (Of North Carolina)",
+      "normalized_text": "toward the coast (Of North Carolina)",
+      "position": {
+        "x": 47.8,
+        "y": 230.14,
+        "width": 54.99,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "toward the North Carolina coast",
+      "normalized_text": "toward the North Carolina coast",
+      "position": {
+        "x": 50.97,
+        "y": 241.99,
+        "width": 48.64,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "NOW read this improved, longer sentence:",
+      "normalized_text": "NOW read this improved, longer sentence:",
+      "position": {
+        "x": 22.0,
+        "y": 248.76,
+        "width": 64.29,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Yesterday afternoon, a strong storm moved quickly toward the North Carolina coast.",
+      "normalized_text": "Yesterday afternoon, a strong storm moved quickly toward the North Carolina coast.",
+      "position": {
+        "x": 33.2,
+        "y": 255.32,
+        "width": 120.97,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

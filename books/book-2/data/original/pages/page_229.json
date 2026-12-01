@@ -1,0 +1,307 @@
+{
+  "page_id": "PAGE_229",
+  "page_number": 229,
+  "printed_page": 211,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_229.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.069
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 24.96,
+        "y": 14.81,
+        "width": 22.42,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Copying a Paragraph",
+      "normalized_text": "Copying a Paragraph",
+      "position": {
+        "x": 52.24,
+        "y": 14.38,
+        "width": 45.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOW copy the sentences from Activity 4 in the best order for a narrative paragraph. Add a title Of your choice.",
+      "normalized_text": "NOW copy the sentences from Activity 4 in the best order for a narrative paragraph. Add a title Of your choice.",
+      "position": {
+        "x": 22.63,
+        "y": 22.0,
+        "width": 161.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 74",
+      "normalized_text": "ExampIe Paragraph 74",
+      "position": {
+        "x": 136.62,
+        "y": 34.06,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Title",
+      "normalized_text": "Title",
+      "position": {
+        "x": 22.84,
+        "y": 49.29,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Background",
+      "normalized_text": "Background",
+      "position": {
+        "x": 22.63,
+        "y": 59.65,
+        "width": 16.71,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/nformation",
+      "normalized_text": "/nformation",
+      "position": {
+        "x": 22.63,
+        "y": 63.67,
+        "width": 16.07,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(topic sentence)",
+      "normalized_text": "(topic sentence)",
+      "position": {
+        "x": 22.84,
+        "y": 67.48,
+        "width": 21.57,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Begwnning Of Story",
+      "normalized_text": "Begwnning Of Story",
+      "position": {
+        "x": 22.63,
+        "y": 85.67,
+        "width": 25.17,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Middle of StOty",
+      "normalized_text": "Middle of StOty",
+      "position": {
+        "x": 22.63,
+        "y": 131.78,
+        "width": 20.94,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "End of story",
+      "normalized_text": "End of story",
+      "position": {
+        "x": 22.63,
+        "y": 205.4,
+        "width": 16.5,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "For further practice with the sentences and paragraphs in this part of the unit, go tO Practice 19 on",
+      "normalized_text": "For further practice with the sentences and paragraphs in this part of the unit, go tO Practice 19 on",
+      "position": {
+        "x": 24.53,
+        "y": 251.51,
+        "width": 146.99,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "pageS 297_298 in Appendix 1.",
+      "normalized_text": "pageS 297_298 in Appendix 1.",
+      "position": {
+        "x": 24.53,
+        "y": 255.53,
+        "width": 43.99,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "211",
+      "normalized_text": "211",
+      "position": {
+        "x": 196.9,
+        "y": 265.47,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,487 @@
+{
+  "page_id": "PAGE_027",
+  "page_number": 27,
+  "printed_page": 9,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_027.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.061
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "L00k at E„xample Paragraph 2 예 page 7 and answer the questions.",
+      "normalized_text": "L00k at E„xample Paragraph 2 예 page 7 and answer the questions.",
+      "position": {
+        "x": 22.42,
+        "y": 14.81,
+        "width": 102.15,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. How many sentences are there in \"An Easy Sandwich? ”",
+      "normalized_text": "1. How many sentences are there in \"An Easy Sandwich? ”",
+      "position": {
+        "x": 22.63,
+        "y": 22.42,
+        "width": 90.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Circle the 15 main verbs in the sentences.",
+      "normalized_text": "2. Circle the 15 main verbs in the sentences.",
+      "position": {
+        "x": 22.42,
+        "y": 30.25,
+        "width": 68.95,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. How many sentences begin with an imperative?",
+      "normalized_text": "3. How many sentences begin with an imperative?",
+      "position": {
+        "x": 22.42,
+        "y": 38.08,
+        "width": 78.46,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. HOW many sentences begin with a sequence word?",
+      "normalized_text": "4. HOW many sentences begin with a sequence word?",
+      "position": {
+        "x": 22.21,
+        "y": 45.69,
+        "width": 83.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4",
+      "normalized_text": "ACTIVITY 4",
+      "position": {
+        "x": 24.53,
+        "y": 60.71,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing Practice",
+      "normalized_text": "Writing Practice",
+      "position": {
+        "x": 51.6,
+        "y": 60.29,
+        "width": 34.9,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Think of a process that you k110w how tO do. Write four tO seven sentences that explain how t0 complete",
+      "normalized_text": "Think of a process that you k110w how tO do. Write four tO seven sentences that explain how t0 complete",
+      "position": {
+        "x": 22.42,
+        "y": 67.48,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that process. For example, you can write about f00d or an everyday routine (e.g., how t0 bake bread or",
+      "normalized_text": "that process. For example, you can write about f00d or an everyday routine (e.g., how t0 bake bread or",
+      "position": {
+        "x": 22.42,
+        "y": 72.13,
+        "width": 157.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "how t0 send a text message). Use imperative sentences and sequence words.",
+      "normalized_text": "how t0 send a text message). Use imperative sentences and sequence words.",
+      "position": {
+        "x": 22.21,
+        "y": 76.79,
+        "width": 116.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 22.42,
+        "y": 104.71,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 22.42,
+        "y": 124.38,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 22.21,
+        "y": 144.26,
+        "width": 2.96,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5.",
+      "normalized_text": "5.",
+      "position": {
+        "x": 22.21,
+        "y": 163.94,
+        "width": 2.96,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6.",
+      "normalized_text": "6.",
+      "position": {
+        "x": 22.21,
+        "y": 183.82,
+        "width": 2.96,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7.",
+      "normalized_text": "7.",
+      "position": {
+        "x": 22.21,
+        "y": 203.49,
+        "width": 2.96,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 24.53,
+        "y": 228.03,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Studying an ExampIe Paragraph",
+      "normalized_text": "Studying an ExampIe Paragraph",
+      "position": {
+        "x": 51.6,
+        "y": 227.39,
+        "width": 70.43,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Can y飜1 remember a time when you had a Strong feeling about something? Perhaps you were happy",
+      "normalized_text": "Can y飜1 remember a time when you had a Strong feeling about something? Perhaps you were happy",
+      "position": {
+        "x": 22.42,
+        "y": 234.8,
+        "width": 154.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "or sad or angry. 111 the narrative paragraph on the next page, the writer tells about a day when he was",
+      "normalized_text": "or sad or angry. 111 the narrative paragraph on the next page, the writer tells about a day when he was",
+      "position": {
+        "x": 22.21,
+        "y": 239.45,
+        "width": 155.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "afraid. 11ⅱs 훼1()ti이1 was so strong that he remembers many details about the event even though it tOOk",
+      "normalized_text": "afraid. 11ⅱs 훼1()ti이1 was so strong that he remembers many details about the event even though it tOOk",
+      "position": {
+        "x": 22.42,
+        "y": 244.11,
+        "width": 159.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "place many years ago. Read the paragraph and answer the question that follows.",
+      "normalized_text": "place many years ago. Read the paragraph and answer the question that follows.",
+      "position": {
+        "x": 22.21,
+        "y": 248.76,
+        "width": 123.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "9",
+      "normalized_text": "9",
+      "position": {
+        "x": 199.86,
+        "y": 266.32,
+        "width": 1.9,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

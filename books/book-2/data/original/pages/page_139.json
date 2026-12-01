@@ -1,0 +1,467 @@
+{
+  "page_id": "PAGE_139",
+  "page_number": 139,
+  "printed_page": 121,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 6 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_139.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.057
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 22.21,
+        "y": 13.33,
+        "width": 24.53,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the topic sentence 0f\"Gossip?”",
+      "normalized_text": "1. What is the topic sentence 0f\"Gossip?”",
+      "position": {
+        "x": 22.42,
+        "y": 20.1,
+        "width": 65.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What is the writers opiⅲ011 about gossip? Does the writer think it is wrong? How dO you k110w?",
+      "normalized_text": "2. What is the writers opiⅲ011 about gossip? Does the writer think it is wrong? How dO you k110w?",
+      "position": {
+        "x": 22.21,
+        "y": 53.31,
+        "width": 153.54,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Do a11 the supporting sentences relate to thetopic? ayes 그 no",
+      "normalized_text": "3. Do a11 the supporting sentences relate to thetopic? ayes 그 no",
+      "position": {
+        "x": 22.21,
+        "y": 78.69,
+        "width": 115.47,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Like the writer 0f \"Gumb0” this writer also quotes a dictionary definition. Read the following",
+      "normalized_text": "4. Like the writer 0f \"Gumb0” this writer also quotes a dictionary definition. Read the following",
+      "position": {
+        "x": 22.0,
+        "y": 88.42,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentences. Which ones are easy t0 read and understand? Which 01肥s are diffcult? Rank them from",
+      "normalized_text": "sentences. Which ones are easy t0 read and understand? Which 01肥s are diffcult? Rank them from",
+      "position": {
+        "x": 27.07,
+        "y": 93.07,
+        "width": 153.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 t0 4, with 1 being the easiest t0 read and 4 being the most diffcult.",
+      "normalized_text": "1 t0 4, with 1 being the easiest t0 read and 4 being the most diffcult.",
+      "position": {
+        "x": 27.28,
+        "y": 97.73,
+        "width": 105.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Paragraph 1: The dictionary defines gumbO as \"thick soup made in south *”",
+      "normalized_text": "Paragraph 1: The dictionary defines gumbO as \"thick soup made in south *”",
+      "position": {
+        "x": 44.2,
+        "y": 107.46,
+        "width": 132.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Paragraph 1: The definition 0f gumbo is a \"thick soup made in south Louisiana•",
+      "normalized_text": "Paragraph 1: The definition 0f gumbo is a \"thick soup made in south Louisiana•",
+      "position": {
+        "x": 44.2,
+        "y": 117.4,
+        "width": 122.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Paragraph 2: According t0 7he Collins Cobuild Dictionary 0fAmerican English, gossip is",
+      "normalized_text": "Paragraph 2: According t0 7he Collins Cobuild Dictionary 0fAmerican English, gossip is",
+      "position": {
+        "x": 44.2,
+        "y": 127.34,
+        "width": 134.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"an informal conversation, Often about Other pe叩le's private affairs:”",
+      "normalized_text": "\"an informal conversation, Often about Other pe叩le's private affairs:”",
+      "position": {
+        "x": 64.72,
+        "y": 131.78,
+        "width": 105.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Paragraph 2: llle C011ins C0build Dictionary 0fAmerican English definition 0f gossip is \"an",
+      "normalized_text": "Paragraph 2: llle C011ins C0build Dictionary 0fAmerican English definition 0f gossip is \"an",
+      "position": {
+        "x": 44.2,
+        "y": 141.73,
+        "width": 139.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "informal conversation, often about other people's private affairsl”",
+      "normalized_text": "informal conversation, often about other people's private affairsl”",
+      "position": {
+        "x": 64.72,
+        "y": 146.38,
+        "width": 99.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Gossip is diffcult to define in your own words. Here are some Other words that you may find diffcult.",
+      "normalized_text": "5. Gossip is diffcult to define in your own words. Here are some Other words that you may find diffcult.",
+      "position": {
+        "x": 22.21,
+        "y": 156.11,
+        "width": 161.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Choose one, 100k it up in a dictionary, and write a definition sentence similar tO the topic sentence in",
+      "normalized_text": "Choose one, 100k it up in a dictionary, and write a definition sentence similar tO the topic sentence in",
+      "position": {
+        "x": 27.07,
+        "y": 160.97,
+        "width": 156.5,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"Gossip:” Then read your sentence t0 your classmates.",
+      "normalized_text": "\"Gossip:” Then read your sentence t0 your classmates.",
+      "position": {
+        "x": 27.07,
+        "y": 165.42,
+        "width": 82.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pride",
+      "normalized_text": "pride",
+      "position": {
+        "x": 32.36,
+        "y": 175.36,
+        "width": 8.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "honesty",
+      "normalized_text": "honesty",
+      "position": {
+        "x": 57.53,
+        "y": 175.36,
+        "width": 12.27,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "friendship",
+      "normalized_text": "friendship",
+      "position": {
+        "x": 86.5,
+        "y": 175.36,
+        "width": 15.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "luck",
+      "normalized_text": "luck",
+      "position": {
+        "x": 119.07,
+        "y": 175.36,
+        "width": 6.77,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "patience",
+      "normalized_text": "patience",
+      "position": {
+        "x": 164.75,
+        "y": 175.57,
+        "width": 13.11,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "121",
+      "normalized_text": "121",
+      "position": {
+        "x": 196.26,
+        "y": 265.05,
+        "width": 5.29,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

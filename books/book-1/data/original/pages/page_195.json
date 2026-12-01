@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_195",
+  "page_number": 195,
+  "printed_page": 179,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 6 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_195.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.288
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Timed Writing",
+      "normalized_text": "Timed Writing",
+      "position": {
+        "x": 22.21,
+        "y": 16.09,
+        "width": 32.78,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "HOW quickly can you write in English? There are many times when you must write quickly, such",
+      "normalized_text": "HOW quickly can you write in English? There are many times when you must write quickly, such",
+      "position": {
+        "x": 33.2,
+        "y": 22.86,
+        "width": 148.26,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "as 이1 a test. lt is important tO feel comfortable during those times. Timed-writing practice “11 make",
+      "normalized_text": "as 이1 a test. lt is important tO feel comfortable during those times. Timed-writing practice “11 make",
+      "position": {
+        "x": 22.42,
+        "y": 27.52,
+        "width": 154.39,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you feel better about writing quickly in English.",
+      "normalized_text": "you feel better about writing quickly in English.",
+      "position": {
+        "x": 22.42,
+        "y": 31.96,
+        "width": 72.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ". Take ()11t a P1ece ofpaper.",
+      "normalized_text": ". Take ()11t a P1ece ofpaper.",
+      "position": {
+        "x": 34.9,
+        "y": 39.79,
+        "width": 41.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Read the writing prompt below.",
+      "normalized_text": "2. Read the writing prompt below.",
+      "position": {
+        "x": 32.99,
+        "y": 46.57,
+        "width": 52.66,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Brainstorm ideas for fiVe minutes.",
+      "normalized_text": "3. Brainstorm ideas for fiVe minutes.",
+      "position": {
+        "x": 32.99,
+        "y": 53.34,
+        "width": 56.05,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Write eight tO ten sentences.",
+      "normalized_text": "4. Write eight tO ten sentences.",
+      "position": {
+        "x": 32.78,
+        "y": 59.9,
+        "width": 47.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. You have 20 minutes tO write.",
+      "normalized_text": "5. You have 20 minutes tO write.",
+      "position": {
+        "x": 32.99,
+        "y": 66.67,
+        "width": 49.49,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Describe something that you plan to do next year. Be sure to include who is",
+      "normalized_text": "Describe something that you plan to do next year. Be sure to include who is",
+      "position": {
+        "x": 32.78,
+        "y": 83.82,
+        "width": 138.95,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "going to be with 尹이6 where it is going t0 happeti, and why you are going t0",
+      "normalized_text": "going to be with 尹이6 where it is going t0 happeti, and why you are going t0",
+      "position": {
+        "x": 32.57,
+        "y": 89.32,
+        "width": 138.53,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "do this.",
+      "normalized_text": "do this.",
+      "position": {
+        "x": 32.78,
+        "y": 94.4,
+        "width": 13.54,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "179",
+      "normalized_text": "179",
+      "position": {
+        "x": 195.21,
+        "y": 263.1,
+        "width": 5.92,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_195_01",
+      "type": "photo_or_illustration",
+      "x_mm": 17.98,
+      "y_mm": 10.37,
+      "width_mm": 169.19,
+      "height_mm": 94.61,
+      "coverage_ratio": 0.278
+    }
+  ]
+}

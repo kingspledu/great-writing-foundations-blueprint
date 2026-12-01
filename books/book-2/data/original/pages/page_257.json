@@ -1,0 +1,1207 @@
+{
+  "page_id": "PAGE_257",
+  "page_number": 257,
+  "printed_page": 239,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 11 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_257.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.039
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051",
+    "BLOCK_052",
+    "BLOCK_053",
+    "BLOCK_054",
+    "BLOCK_055",
+    "BLOCK_056",
+    "BLOCK_057",
+    "BLOCK_058",
+    "BLOCK_059"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. the mayor",
+      "normalized_text": "7. the mayor",
+      "position": {
+        "x": 24.96,
+        "y": 13.96,
+        "width": 20.94,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "one person",
+      "normalized_text": "one person",
+      "position": {
+        "x": 94.96,
+        "y": 14.6,
+        "width": 17.13,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "most people",
+      "normalized_text": "most people",
+      "position": {
+        "x": 144.03,
+        "y": 13.54,
+        "width": 19.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "8.",
+      "normalized_text": "8.",
+      "position": {
+        "x": 24.96,
+        "y": 23.69,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "obViOt1S*",
+      "normalized_text": "obViOt1S*",
+      "position": {
+        "x": 29.82,
+        "y": 23.27,
+        "width": 13.75,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "easy tO recognize",
+      "normalized_text": "easy tO recognize",
+      "position": {
+        "x": 94.96,
+        "y": 23.48,
+        "width": 26.44,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hard tO recognize",
+      "normalized_text": "hard tO recognize",
+      "position": {
+        "x": 144.03,
+        "y": 23.06,
+        "width": 27.07,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "9.",
+      "normalized_text": "9.",
+      "position": {
+        "x": 24.96,
+        "y": 33.21,
+        "width": 2.96,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a routlne",
+      "normalized_text": "a routlne",
+      "position": {
+        "x": 29.82,
+        "y": 33.42,
+        "width": 14.17,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "unusual",
+      "normalized_text": "unusual",
+      "position": {
+        "x": 144.03,
+        "y": 32.58,
+        "width": 12.48,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. disregard",
+      "normalized_text": "10. disregard",
+      "position": {
+        "x": 23.26,
+        "y": 42.31,
+        "width": 21.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ignore",
+      "normalized_text": "ignore",
+      "position": {
+        "x": 94.96,
+        "y": 42.52,
+        "width": 9.94,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "multiple",
+      "normalized_text": "multiple",
+      "position": {
+        "x": 144.03,
+        "y": 42.09,
+        "width": 12.9,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "11. enhance*",
+      "normalized_text": "11. enhance*",
+      "position": {
+        "x": 23.26,
+        "y": 51.82,
+        "width": 21.15,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "approach",
+      "normalized_text": "approach",
+      "position": {
+        "x": 94.96,
+        "y": 51.82,
+        "width": 14.38,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmprove",
+      "normalized_text": "lmprove",
+      "position": {
+        "x": 144.03,
+        "y": 52.67,
+        "width": 12.9,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "12. enable*",
+      "normalized_text": "12. enable*",
+      "position": {
+        "x": 23.26,
+        "y": 61.56,
+        "width": 18.19,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "allow",
+      "normalized_text": "allow",
+      "position": {
+        "x": 94.96,
+        "y": 61.34,
+        "width": 8.25,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "OCCLIr",
+      "normalized_text": "OCCLIr",
+      "position": {
+        "x": 144.03,
+        "y": 62.19,
+        "width": 8.88,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "13• potential*",
+      "normalized_text": "13• potential*",
+      "position": {
+        "x": 23.26,
+        "y": 71.07,
+        "width": 22.0,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "possible",
+      "normalized_text": "possible",
+      "position": {
+        "x": 94.75,
+        "y": 70.86,
+        "width": 12.69,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "powerful",
+      "normalized_text": "powerful",
+      "position": {
+        "x": 144.03,
+        "y": 70.65,
+        "width": 13.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "14.",
+      "normalized_text": "14.",
+      "position": {
+        "x": 23.26,
+        "y": 80.8,
+        "width": 4.65,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "countless",
+      "normalized_text": "countless",
+      "position": {
+        "x": 29.82,
+        "y": 80.59,
+        "width": 14.38,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "afew",
+      "normalized_text": "afew",
+      "position": {
+        "x": 94.96,
+        "y": 80.38,
+        "width": 8.04,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "alot",
+      "normalized_text": "alot",
+      "position": {
+        "x": 144.24,
+        "y": 80.17,
+        "width": 6.56,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "15. an infection",
+      "normalized_text": "15. an infection",
+      "position": {
+        "x": 23.26,
+        "y": 90.11,
+        "width": 25.38,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a health benefit",
+      "normalized_text": "a health benefit",
+      "position": {
+        "x": 94.96,
+        "y": 89.9,
+        "width": 23.69,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a health problem",
+      "normalized_text": "a health problem",
+      "position": {
+        "x": 144.24,
+        "y": 89.69,
+        "width": 26.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "*Words that are part 0f the Academic Word List. See pages 275_276 for a complete list.",
+      "normalized_text": "*Words that are part 0f the Academic Word List. See pages 275_276 for a complete list.",
+      "position": {
+        "x": 23.05,
+        "y": 102.8,
+        "width": 131.12,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1 1",
+      "normalized_text": "ACTIVITY 1 1",
+      "position": {
+        "x": 25.17,
+        "y": 116.76,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using CoIIocations",
+      "normalized_text": "Using CoIIocations",
+      "position": {
+        "x": 55.2,
+        "y": 116.13,
+        "width": 40.61,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fill in each blank with the word 이1 the left that most naturally completes the phrase 이1 the right. If",
+      "normalized_text": "Fill in each blank with the word 이1 the left that most naturally completes the phrase 이1 the right. If",
+      "position": {
+        "x": 23.26,
+        "y": 123.53,
+        "width": 153.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "necessary, use a dictionary t0 check the meaning 0f words y이1 dO 1甛t know.",
+      "normalized_text": "necessary, use a dictionary t0 check the meaning 0f words y이1 dO 1甛t know.",
+      "position": {
+        "x": 23.05,
+        "y": 128.19,
+        "width": 117.8,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. of/on",
+      "normalized_text": "1. of/on",
+      "position": {
+        "x": 25.38,
+        "y": 139.4,
+        "width": 14.8,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the scope",
+      "normalized_text": "the scope",
+      "position": {
+        "x": 82.69,
+        "y": 139.4,
+        "width": 14.8,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a report",
+      "normalized_text": "a report",
+      "position": {
+        "x": 146.99,
+        "y": 139.61,
+        "width": 12.06,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. make / take",
+      "normalized_text": "2. make / take",
+      "position": {
+        "x": 25.17,
+        "y": 148.28,
+        "width": 22.84,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "somethmg for granted",
+      "normalized_text": "somethmg for granted",
+      "position": {
+        "x": 135.57,
+        "y": 147.86,
+        "width": 34.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. come / know",
+      "normalized_text": "3. come / know",
+      "position": {
+        "x": 25.17,
+        "y": 157.17,
+        "width": 25.17,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "up with a good example",
+      "normalized_text": "up with a good example",
+      "position": {
+        "x": 135.57,
+        "y": 156.74,
+        "width": 36.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_041",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. / jOb",
+      "normalized_text": "4. / jOb",
+      "position": {
+        "x": 25.17,
+        "y": 166.05,
+        "width": 17.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_042",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a full-time",
+      "normalized_text": "a full-time",
+      "position": {
+        "x": 82.9,
+        "y": 165.84,
+        "width": 16.28,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_043",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. 표/",
+      "normalized_text": "5. 표/",
+      "position": {
+        "x": 25.17,
+        "y": 174.72,
+        "width": 9.94,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_044",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the role",
+      "normalized_text": "the role",
+      "position": {
+        "x": 82.9,
+        "y": 174.72,
+        "width": 11.84,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_045",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "education",
+      "normalized_text": "education",
+      "position": {
+        "x": 144.24,
+        "y": 174.51,
+        "width": 15.23,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_046",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6• friendly / specific",
+      "normalized_text": "6• friendly / specific",
+      "position": {
+        "x": 25.17,
+        "y": 183.4,
+        "width": 31.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_047",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "example",
+      "normalized_text": "example",
+      "position": {
+        "x": 134.09,
+        "y": 183.4,
+        "width": 12.9,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_048",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7• give/ show",
+      "normalized_text": "7• give/ show",
+      "position": {
+        "x": 25.17,
+        "y": 192.49,
+        "width": 22.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_049",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a person some",
+      "normalized_text": "a person some",
+      "position": {
+        "x": 135.57,
+        "y": 193.13,
+        "width": 22.21,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_050",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "8.",
+      "normalized_text": "8.",
+      "position": {
+        "x": 25.17,
+        "y": 201.59,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_051",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_052",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in / on",
+      "normalized_text": "in / on",
+      "position": {
+        "x": 30.03,
+        "y": 201.38,
+        "width": 10.36,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_052",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_053",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an emphasis",
+      "normalized_text": "an emphasis",
+      "position": {
+        "x": 82.9,
+        "y": 201.17,
+        "width": 19.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_053",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_054",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sports",
+      "normalized_text": "sports",
+      "position": {
+        "x": 151.43,
+        "y": 201.38,
+        "width": 9.52,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_054",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_055",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. 예/to",
+      "normalized_text": "9. 예/to",
+      "position": {
+        "x": 25.17,
+        "y": 210.26,
+        "width": 15.23,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_055",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_056",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X has impact",
+      "normalized_text": "X has impact",
+      "position": {
+        "x": 82.9,
+        "y": 210.05,
+        "width": 24.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_056",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_057",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10• danger / tragedy",
+      "normalized_text": "10• danger / tragedy",
+      "position": {
+        "x": 23.48,
+        "y": 218.72,
+        "width": 32.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_057",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_058",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO put their lives in great",
+      "normalized_text": "tO put their lives in great",
+      "position": {
+        "x": 82.9,
+        "y": 218.72,
+        "width": 38.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_058",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_059",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "239",
+      "normalized_text": "239",
+      "position": {
+        "x": 197.74,
+        "y": 265.26,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

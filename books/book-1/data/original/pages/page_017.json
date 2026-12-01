@@ -1,0 +1,807 @@
+{
+  "page_id": "PAGE_017",
+  "page_number": 17,
+  "printed_page": "xvii",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "preface_overview",
+  "pedagogical_purpose": "Front matter overview and series introduction.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_017.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.029
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 173: ㉢ STEPHEN ST. JC개N/",
+      "normalized_text": "Page 173: ㉢ STEPHEN ST. JC개N/",
+      "position": {
+        "x": 23.26,
+        "y": 11.85,
+        "width": 48.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 194: @iStockph0to.com/\"",
+      "normalized_text": "Page 194: @iStockph0to.com/\"",
+      "position": {
+        "x": 78.25,
+        "y": 12.06,
+        "width": 42.3,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 210: @ Ezra Shaw/Getty",
+      "normalized_text": "Page 210: @ Ezra Shaw/Getty",
+      "position": {
+        "x": 133.45,
+        "y": 12.28,
+        "width": 41.24,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "National Geographic Creative",
+      "normalized_text": "National Geographic Creative",
+      "position": {
+        "x": 25.38,
+        "y": 16.51,
+        "width": 41.88,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Nadya Lukic",
+      "normalized_text": "Nadya Lukic",
+      "position": {
+        "x": 80.16,
+        "y": 16.51,
+        "width": 17.77,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmages Sport/Getty lmages",
+      "normalized_text": "lmages Sport/Getty lmages",
+      "position": {
+        "x": 135.57,
+        "y": 16.93,
+        "width": 38.49,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 174: ㉢ RICHARD NOWITZ/",
+      "normalized_text": "Page 174: ㉢ RICHARD NOWITZ/",
+      "position": {
+        "x": 23.26,
+        "y": 21.17,
+        "width": 48.64,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 196: @ SKIP BROWN/",
+      "normalized_text": "Page 196: @ SKIP BROWN/",
+      "position": {
+        "x": 78.25,
+        "y": 21.17,
+        "width": 39.34,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 213: @ Rich Carey/",
+      "normalized_text": "Page 213: @ Rich Carey/",
+      "position": {
+        "x": 133.45,
+        "y": 21.38,
+        "width": 34.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "National Geographic Creative",
+      "normalized_text": "National Geographic Creative",
+      "position": {
+        "x": 25.38,
+        "y": 25.61,
+        "width": 41.88,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "National Geographic Creative",
+      "normalized_text": "National Geographic Creative",
+      "position": {
+        "x": 80.37,
+        "y": 25.82,
+        "width": 42.09,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Shutterstock.com",
+      "normalized_text": "Shutterstock.com",
+      "position": {
+        "x": 135.57,
+        "y": 25.82,
+        "width": 24.74,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 198: @ DAVID YODER/",
+      "normalized_text": "Page 198: @ DAVID YODER/",
+      "position": {
+        "x": 78.25,
+        "y": 30.48,
+        "width": 41.66,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 214: @Tracey Stocker/",
+      "normalized_text": "Page 214: @Tracey Stocker/",
+      "position": {
+        "x": 133.45,
+        "y": 30.69,
+        "width": 39.55,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "National Geographic Creative",
+      "normalized_text": "National Geographic Creative",
+      "position": {
+        "x": 80.16,
+        "y": 34.92,
+        "width": 42.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Transtock lnc/ Alamy",
+      "normalized_text": "Transtock lnc/ Alamy",
+      "position": {
+        "x": 135.35,
+        "y": 35.14,
+        "width": 30.45,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unit 7",
+      "normalized_text": "Unit 7",
+      "position": {
+        "x": 23.05,
+        "y": 39.58,
+        "width": 9.31,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 200: @ A Held/Blickwinkel/",
+      "normalized_text": "Page 200: @ A Held/Blickwinkel/",
+      "position": {
+        "x": 78.25,
+        "y": 39.58,
+        "width": 46.32,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 217: @ Viacheslav Lopatin/",
+      "normalized_text": "Page 217: @ Viacheslav Lopatin/",
+      "position": {
+        "x": 133.45,
+        "y": 39.79,
+        "width": 45.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Pages 180-181: @ MICHAEL",
+      "normalized_text": "Pages 180-181: @ MICHAEL",
+      "position": {
+        "x": 23.26,
+        "y": 44.03,
+        "width": 41.03,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Age Fotostock",
+      "normalized_text": "Age Fotostock",
+      "position": {
+        "x": 80.16,
+        "y": 44.24,
+        "width": 20.3,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Shutterstock.com",
+      "normalized_text": "Shutterstock.com",
+      "position": {
+        "x": 135.57,
+        "y": 44.24,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "POLIZA/National Geographic",
+      "normalized_text": "POLIZA/National Geographic",
+      "position": {
+        "x": 25.38,
+        "y": 48.68,
+        "width": 42.72,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 222: @iStockph0t0.com/",
+      "normalized_text": "Page 222: @iStockph0t0.com/",
+      "position": {
+        "x": 133.45,
+        "y": 49.11,
+        "width": 42.3,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Creative",
+      "normalized_text": "Creative",
+      "position": {
+        "x": 25.38,
+        "y": 53.34,
+        "width": 11.63,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "adventtr",
+      "normalized_text": "adventtr",
+      "position": {
+        "x": 135.57,
+        "y": 53.55,
+        "width": 11.84,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 182: Top: @ iStockphoto.com/",
+      "normalized_text": "Page 182: Top: @ iStockphoto.com/",
+      "position": {
+        "x": 23.26,
+        "y": 57.78,
+        "width": 49.07,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unit 8",
+      "normalized_text": "Unit 8",
+      "position": {
+        "x": 78.25,
+        "y": 58.0,
+        "width": 9.09,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "isitsharp",
+      "normalized_text": "isitsharp",
+      "position": {
+        "x": 25.38,
+        "y": 62.44,
+        "width": 11.84,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Pages 206-207: @ MIKE THEISS/",
+      "normalized_text": "Pages 206-207: @ MIKE THEISS/",
+      "position": {
+        "x": 78.25,
+        "y": 62.65,
+        "width": 47.59,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 189: @ AP Photo/Sitthixay",
+      "normalized_text": "Page 189: @ AP Photo/Sitthixay",
+      "position": {
+        "x": 23.26,
+        "y": 67.1,
+        "width": 44.41,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "National Geographic Creative",
+      "normalized_text": "National Geographic Creative",
+      "position": {
+        "x": 80.16,
+        "y": 67.1,
+        "width": 42.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ditthavong",
+      "normalized_text": "Ditthavong",
+      "position": {
+        "x": 25.38,
+        "y": 71.54,
+        "width": 15.86,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 208: TOp: @NASA/courtesy 0f",
+      "normalized_text": "Page 208: TOp: @NASA/courtesy 0f",
+      "position": {
+        "x": 78.25,
+        "y": 71.97,
+        "width": 50.55,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Page 191: @ Eric Audras/ONOKY/",
+      "normalized_text": "Page 191: @ Eric Audras/ONOKY/",
+      "position": {
+        "x": 23.26,
+        "y": 76.2,
+        "width": 48.64,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nasannages.org",
+      "normalized_text": "nasannages.org",
+      "position": {
+        "x": 80.37,
+        "y": 77.26,
+        "width": 21.57,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Getty lmages",
+      "normalized_text": "Getty lmages",
+      "position": {
+        "x": 25.38,
+        "y": 80.86,
+        "width": 18.4,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "PhOto Credits",
+      "normalized_text": "PhOto Credits",
+      "position": {
+        "x": 172.58,
+        "y": 263.95,
+        "width": 20.09,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "XVII",
+      "normalized_text": "XVII",
+      "position": {
+        "x": 196.69,
+        "y": 264.79,
+        "width": 5.71,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

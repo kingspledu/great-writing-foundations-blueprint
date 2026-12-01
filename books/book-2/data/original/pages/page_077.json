@@ -1,0 +1,277 @@
+{
+  "page_id": "PAGE_077",
+  "page_number": 77,
+  "printed_page": 59,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_077.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.488
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 18",
+      "normalized_text": "ExampIe Paragraph 18",
+      "position": {
+        "x": 132.18,
+        "y": 151.03,
+        "width": 47.59,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PopuIar Popco心1",
+      "normalized_text": "PopuIar Popco心1",
+      "position": {
+        "x": 66.41,
+        "y": 165.21,
+        "width": 33.84,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is one ofthe easiest fOOds t0 eat. You can eat it with your fingers, and",
+      "normalized_text": "lt is one ofthe easiest fOOds t0 eat. You can eat it with your fingers, and",
+      "position": {
+        "x": 28.76,
+        "y": 206.66,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "it does not have tO be served piping hOt like some fOOds dO. ln addition,",
+      "normalized_text": "it does not have tO be served piping hOt like some fOOds dO. ln addition,",
+      "position": {
+        "x": 28.76,
+        "y": 213.65,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with 01ⅱy 20 calories per cup and almost no fat, it is both a fillmg and",
+      "normalized_text": "with 01ⅱy 20 calories per cup and almost no fat, it is both a fillmg and",
+      "position": {
+        "x": 28.55,
+        "y": 220.84,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a heart-friendly snack. Furthermore, it can be an important source Of",
+      "normalized_text": "a heart-friendly snack. Furthermore, it can be an important source Of",
+      "position": {
+        "x": 28.76,
+        "y": 227.82,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a 50u貳e: a place 하",
+      "normalized_text": "a 50u貳e: a place 하",
+      "position": {
+        "x": 151.64,
+        "y": 228.45,
+        "width": 27.28,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "orlgin",
+      "normalized_text": "orlgin",
+      "position": {
+        "x": 154.81,
+        "y": 232.26,
+        "width": 7.61,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "natural fiber, a substance that is important in limiting certain types Of",
+      "normalized_text": "natural fiber, a substance that is important in limiting certain types Of",
+      "position": {
+        "x": 28.76,
+        "y": 234.8,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cancer. Based 예 this information, can anyone be surprised that sales 0f",
+      "normalized_text": "cancer. Based 예 this information, can anyone be surprised that sales 0f",
+      "position": {
+        "x": 28.76,
+        "y": 241.99,
+        "width": 110.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "popcorn are soarmg in many countries?",
+      "normalized_text": "popcorn are soarmg in many countries?",
+      "position": {
+        "x": 28.76,
+        "y": 249.18,
+        "width": 62.18,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "tO 50酊: rise quickly",
+      "normalized_text": "tO 50酊: rise quickly",
+      "position": {
+        "x": 151.43,
+        "y": 249.39,
+        "width": 27.07,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_077_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.75,
+      "y_mm": 2.33,
+      "width_mm": 204.51,
+      "height_mm": 130.94,
+      "coverage_ratio": 0.466
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "page_id": "PAGE_061",
+  "page_number": 61,
+  "printed_page": 45,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_061.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.08
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOW write your sentences in paragraph form. Be sure t0 indent the first line. Give your paragraph a title.",
+      "normalized_text": "NOW write your sentences in paragraph form. Be sure t0 indent the first line. Give your paragraph a title.",
+      "position": {
+        "x": 23.05,
+        "y": 11.64,
+        "width": 154.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 10",
+      "normalized_text": "Example Paragraph 10",
+      "position": {
+        "x": 136.2,
+        "y": 23.92,
+        "width": 48.01,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Parts Of a Paragraph: The Topic Sentence",
+      "normalized_text": "Parts Of a Paragraph: The Topic Sentence",
+      "position": {
+        "x": 23.9,
+        "y": 165.1,
+        "width": 146.99,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Every good paragraph has a topic sentence. The topic sentence is ()11e sentence that tells the main",
+      "normalized_text": "Every good paragraph has a topic sentence. The topic sentence is ()11e sentence that tells the main",
+      "position": {
+        "x": 34.26,
+        "y": 179.91,
+        "width": 149.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "idea Of the whole paragraph•",
+      "normalized_text": "idea Of the whole paragraph•",
+      "position": {
+        "x": 23.48,
+        "y": 184.57,
+        "width": 43.57,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The tOPiC sentence:",
+      "normalized_text": "The tOPiC sentence:",
+      "position": {
+        "x": 34.26,
+        "y": 192.4,
+        "width": 29.4,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• is usually the first sentence ⅱ1 the paragraph",
+      "normalized_text": "• is usually the first sentence ⅱ1 the paragraph",
+      "position": {
+        "x": 34.47,
+        "y": 200.02,
+        "width": 70.85,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• should not be 100 specific or t00 general",
+      "normalized_text": "• should not be 100 specific or t00 general",
+      "position": {
+        "x": 34.47,
+        "y": 206.8,
+        "width": 65.14,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• must describe the information in all the sentences ofthe paragraph",
+      "normalized_text": "• must describe the information in all the sentences ofthe paragraph",
+      "position": {
+        "x": 34.47,
+        "y": 213.36,
+        "width": 106.38,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a paragraph does not have a topic sentence, the reader may be confused because the ideas will",
+      "normalized_text": "a paragraph does not have a topic sentence, the reader may be confused because the ideas will",
+      "position": {
+        "x": 37.86,
+        "y": 220.13,
+        "width": 144.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not be organized clearly. Make sure every paragraph has a topic sentence!",
+      "normalized_text": "not be organized clearly. Make sure every paragraph has a topic sentence!",
+      "position": {
+        "x": 23.69,
+        "y": 224.79,
+        "width": 112.09,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "45",
+      "normalized_text": "45",
+      "position": {
+        "x": 198.8,
+        "y": 263.73,
+        "width": 3.81,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

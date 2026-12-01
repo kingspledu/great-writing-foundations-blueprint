@@ -1,0 +1,317 @@
+{
+  "page_id": "PAGE_161",
+  "page_number": 161,
+  "printed_page": 145,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_161.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.431
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. at the moment / eat dinner / Luis / at a restaurant",
+      "normalized_text": "7. at the moment / eat dinner / Luis / at a restaurant",
+      "position": {
+        "x": 24.32,
+        "y": 136.1,
+        "width": 80.58,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Sara / a pie / now,\" put/ in the 0`℃n",
+      "normalized_text": "8. Sara / a pie / now,\" put/ in the 0`℃n",
+      "position": {
+        "x": 24.32,
+        "y": 153.88,
+        "width": 59.64,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. 1 / at the moment / busy be / work",
+      "normalized_text": "9. 1 / at the moment / busy be / work",
+      "position": {
+        "x": 24.32,
+        "y": 171.66,
+        "width": 64.08,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. the squirrels / now / nuts / bury / under our oak tree",
+      "normalized_text": "10. the squirrels / now / nuts / bury / under our oak tree",
+      "position": {
+        "x": 22.63,
+        "y": 189.02,
+        "width": 87.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 13",
+      "normalized_text": "ACTIVITY 13",
+      "position": {
+        "x": 24.32,
+        "y": 211.66,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing What You See: Describing Actions",
+      "normalized_text": "Writing What You See: Describing Actions",
+      "position": {
+        "x": 53.93,
+        "y": 211.45,
+        "width": 91.15,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write a paragraph based on observation. Choose a place to observe people—for example, a park a mall,",
+      "normalized_text": "Write a paragraph based on observation. Choose a place to observe people—for example, a park a mall,",
+      "position": {
+        "x": 22.42,
+        "y": 218.86,
+        "width": 159.68,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Or a cafeteria. You 111ay alSO use a ShOW 011 television Or an illustration in a magazine. Choose a situation",
+      "normalized_text": "Or a cafeteria. You 111ay alSO use a ShOW 011 television Or an illustration in a magazine. Choose a situation",
+      "position": {
+        "x": 22.42,
+        "y": 223.31,
+        "width": 159.46,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "or place that has several people whO are doing different actions. Follow these instructions:",
+      "normalized_text": "or place that has several people whO are doing different actions. Follow these instructions:",
+      "position": {
+        "x": 22.42,
+        "y": 227.96,
+        "width": 137.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• L00k at the people. What are they doing?",
+      "normalized_text": "• L00k at the people. What are they doing?",
+      "position": {
+        "x": 33.42,
+        "y": 235.79,
+        "width": 66.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Write about 融1 object. What is happening with it?",
+      "normalized_text": "• Write about 融1 object. What is happening with it?",
+      "position": {
+        "x": 33.2,
+        "y": 242.57,
+        "width": 79.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Use the connectors and and 50 ifpossible.",
+      "normalized_text": "Use the connectors and and 50 ifpossible.",
+      "position": {
+        "x": 36.8,
+        "y": 249.13,
+        "width": 63.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "one or tWO adverbs Of manner.",
+      "normalized_text": "one or tWO adverbs Of manner.",
+      "position": {
+        "x": 43.57,
+        "y": 255.9,
+        "width": 46.32,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "145",
+      "normalized_text": "145",
+      "position": {
+        "x": 195.63,
+        "y": 263.1,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_161_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 0.0,
+      "width_mm": 206.84,
+      "height_mm": 128.06,
+      "coverage_ratio": 0.46
+    }
+  ]
+}

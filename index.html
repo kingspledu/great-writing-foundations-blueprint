@@ -15,9 +15,14 @@
     <!-- Left Navigation Sidebar (All 13 Sections from Spec 8-1) -->
     <aside class="sidebar">
       <div class="brand-box">
-        <div class="brand-eyebrow">AI EDITION SYSTEM</div>
+        <div class="brand-eyebrow">AI SERIES EDITION SYSTEM</div>
         <div class="brand-title">TEXTBOOK BLUEPRINT</div>
-        <div class="brand-sub">Great Writing Foundations · 5th Ed.</div>
+        <div class="brand-sub" id="activeBookSub">Great Writing Series · 3 Books (864 pp.)</div>
+      </div>
+
+      <div class="book-switcher" id="bookSwitcher">
+        <div class="book-switcher-label">SELECT TEXTBOOK</div>
+        <div class="book-pill-list" id="bookPillList"></div>
       </div>
 
       <nav class="nav-list" id="navList">
@@ -39,9 +44,9 @@
       <div class="sidebar-footer">
         <div class="status-dot-row">
           <span class="dot-green"></span>
-          <span>256 / 256 Pages Indexed</span>
+          <span id="sidebarPageStatus">864 / 864 Series Pages</span>
         </div>
-        <div class="sidebar-meta">Schema v1.0.0 · 0 Errors</div>
+        <div class="sidebar-meta">Schema v2.0.0 · 3 Books · 0 Errors</div>
       </div>
     </aside>
 

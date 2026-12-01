@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_240",
+  "page_number": 240,
+  "printed_page": 222,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 11 left opener with hero photograph and objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_240.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.827
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 9.31,
+        "y": 11.63,
+        "width": 9.73,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "paragraphs in an Essay:",
+      "normalized_text": "paragraphs in an Essay:",
+      "position": {
+        "x": 40.18,
+        "y": 11.85,
+        "width": 100.46,
+        "height": 10.58,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Putting lt AII Together",
+      "normalized_text": "Putting lt AII Together",
+      "position": {
+        "x": 40.39,
+        "y": 20.1,
+        "width": 95.17,
+        "height": 11.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "2훢多乙",
+      "normalized_text": "2훢多乙",
+      "position": {
+        "x": 180.4,
+        "y": 178.32,
+        "width": 15.23,
+        "height": 7.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "十4",
+      "normalized_text": "十4",
+      "position": {
+        "x": 5.08,
+        "y": 184.24,
+        "width": 68.52,
+        "height": 39.56,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Two hen talking on",
+      "normalized_text": "Two hen talking on",
+      "position": {
+        "x": 25.8,
+        "y": 253.84,
+        "width": 48.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "a cellphone in Xilingol Grasslend '@nner",
+      "normalized_text": "a cellphone in Xilingol Grasslend '@nner",
+      "position": {
+        "x": 26.01,
+        "y": 256.59,
+        "width": 59.85,
+        "height": 5.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "M이19이ia. China",
+      "normalized_text": "M이19이ia. China",
+      "position": {
+        "x": 26.23,
+        "y": 262.51,
+        "width": 25.17,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_240_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.827
+    }
+  ]
+}

@@ -1,15 +1,32 @@
 /**
  * engine/json-loader.js
- * Central data loader, cache, user-upload manager, and full-text search engine.
+ * Multi-book data loader, cache, user-upload manager, and full-text search engine.
  */
 window.BlueprintLoader = (function () {
   const cache = new Map();
   const customUploads = new Map();
+  let activeBasePath = "";
   let versionHistory = [
-    { version: "1.0.0", timestamp: new Date().toISOString(), note: "Initial full 256-page extraction & schema build" }
+    { version: "2.0.0", timestamp: new Date().toISOString(), note: "Multi-book Great Writing Series (Foundations + Book 1 + Book 2, 864 pp.)" }
   ];
 
-  async function fetchJson(path) {
+  function resolvePath(relPath) {
+    if (!relPath) return relPath;
+    if (relPath.startsWith("http://") || relPath.startsWith("https://") || relPath.startsWith("books/") || relPath.startsWith("ai-reference/")) {
+      return relPath;
+    }
+    return activeBasePath + relPath;
+  }
+
+  function setBasePath(bp) {
+    activeBasePath = bp || "";
+  }
+
+  function getBasePath() {
+    return activeBasePath;
+  }
+
+  async function fetchJsonRaw(path) {
     if (customUploads.has(path)) return customUploads.get(path);
     if (cache.has(path)) return cache.get(path);
     const res = await fetch(path);
@@ -17,6 +34,10 @@ window.BlueprintLoader = (function () {
     const data = await res.json();
     cache.set(path, data);
     return data;
+  }
+
+  async function fetchJson(relPath) {
+    return fetchJsonRaw(resolvePath(relPath));
   }
 
   async function fetchText(path) {
@@ -28,7 +49,12 @@ window.BlueprintLoader = (function () {
     return text;
   }
 
-  async function loadCoreBundle() {
+  async function loadCatalog() {
+    return fetchJsonRaw("books/catalog.json");
+  }
+
+  async function loadCoreBundle(basePath = "") {
+    setBasePath(basePath);
     const [
       metadata,
       textIndex,
@@ -87,7 +113,7 @@ window.BlueprintLoader = (function () {
 
   function registerUploadedJson(name, parsedObj) {
     customUploads.set(name, parsedObj);
-    const vNum = `1.0.${versionHistory.length}`;
+    const vNum = `2.0.${versionHistory.length}`;
     versionHistory.unshift({
       version: vNum,
       timestamp: new Date().toISOString(),
@@ -127,8 +153,12 @@ window.BlueprintLoader = (function () {
   }
 
   return {
+    resolvePath,
+    setBasePath,
+    getBasePath,
     fetchJson,
     fetchText,
+    loadCatalog,
     loadCoreBundle,
     loadPage,
     loadUnit,

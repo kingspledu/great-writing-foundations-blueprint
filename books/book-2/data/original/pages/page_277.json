@@ -1,0 +1,807 @@
+{
+  "page_id": "PAGE_277",
+  "page_number": 277,
+  "printed_page": 259,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_277.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.091
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. A comma is used t0 separate an appositive from the rest Of the sentence. An appositive is a word or",
+      "normalized_text": "4. A comma is used t0 separate an appositive from the rest Of the sentence. An appositive is a word or",
+      "position": {
+        "x": 22.21,
+        "y": 14.38,
+        "width": 158.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "group ofwords that renames a noun before it. An appositive provides additional information about",
+      "normalized_text": "group ofwords that renames a noun before it. An appositive provides additional information about",
+      "position": {
+        "x": 27.28,
+        "y": 18.83,
+        "width": 153.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nOLIn.",
+      "normalized_text": "nOLIn.",
+      "position": {
+        "x": 32.99,
+        "y": 24.54,
+        "width": 9.09,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "subject (noun)",
+      "normalized_text": "subject (noun)",
+      "position": {
+        "x": 42.72,
+        "y": 30.88,
+        "width": 17.13,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "날이b",
+      "normalized_text": "날이b",
+      "position": {
+        "x": 125.84,
+        "y": 31.09,
+        "width": 5.08,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "appos•tlve",
+      "normalized_text": "appos•tlve",
+      "position": {
+        "x": 85.87,
+        "y": 31.31,
+        "width": 12.06,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Washington, the first president Of the United States, a clever military leader.",
+      "normalized_text": "Washington, the first president Of the United States, a clever military leader.",
+      "position": {
+        "x": 41.45,
+        "y": 37.23,
+        "width": 126.47,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln this sentence, the phrase thefirst president ofthe United States is an appositive. This phrase",
+      "normalized_text": "ln this sentence, the phrase thefirst president ofthe United States is an appositive. This phrase",
+      "position": {
+        "x": 32.99,
+        "y": 45.06,
+        "width": 144.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "renames or explains the noun Washington.",
+      "normalized_text": "renames or explains the noun Washington.",
+      "position": {
+        "x": 32.99,
+        "y": 49.71,
+        "width": 65.77,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. A comma is sometimes used with adjective clauses. An adjective clause usually begins W1th a relative",
+      "normalized_text": "5. A comma is sometimes used with adjective clauses. An adjective clause usually begins W1th a relative",
+      "position": {
+        "x": 22.21,
+        "y": 58.38,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pronoun (who, that. which, whom, whose, whoever, or whomever). We use a comma when the",
+      "normalized_text": "pronoun (who, that. which, whom, whose, whoever, or whomever). We use a comma when the",
+      "position": {
+        "x": 27.07,
+        "y": 63.04,
+        "width": 143.6,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information in the clause is unnecessary or extra. (This is also called a nonrestrictive clause.)",
+      "normalized_text": "information in the clause is unnecessary or extra. (This is also called a nonrestrictive clause.)",
+      "position": {
+        "x": 27.07,
+        "y": 67.48,
+        "width": 143.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The book that is 0,1 the teachers desk is the main book for this class.",
+      "normalized_text": "The book that is 0,1 the teachers desk is the main book for this class.",
+      "position": {
+        "x": 41.24,
+        "y": 74.46,
+        "width": 98.56,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "대ere, when you say \"the b00k,” the reader does not know which bOOk you are talkmg about, 50",
+      "normalized_text": "대ere, when you say \"the b00k,” the reader does not know which bOOk you are talkmg about, 50",
+      "position": {
+        "x": 32.99,
+        "y": 81.02,
+        "width": 148.26,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the information in the adjective clause is necessary. ln this case, d0 not set 0ff the adjective clause",
+      "normalized_text": "the information in the adjective clause is necessary. ln this case, d0 not set 0ff the adjective clause",
+      "position": {
+        "x": 32.78,
+        "y": 85.46,
+        "width": 150.79,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "With a comma.)",
+      "normalized_text": "With a comma.)",
+      "position": {
+        "x": 32.78,
+        "y": 90.11,
+        "width": 24.32,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The HiStory Of Korea, which is on the teacherS desk, is the main bOOk for this class.",
+      "normalized_text": "The HiStory Of Korea, which is on the teacherS desk, is the main bOOk for this class.",
+      "position": {
+        "x": 41.45,
+        "y": 97.09,
+        "width": 119.07,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(The name Of the bOOk is given, SO the information in the adjective clause is not necessary t0 help",
+      "normalized_text": "(The name Of the bOOk is given, SO the information in the adjective clause is not necessary t0 help",
+      "position": {
+        "x": 32.99,
+        "y": 103.65,
+        "width": 150.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the reader identify the bOOk 111 this case, you must use commas t0 show that the information in",
+      "normalized_text": "the reader identify the bOOk 111 this case, you must use commas t0 show that the information in",
+      "position": {
+        "x": 32.78,
+        "y": 108.3,
+        "width": 148.47,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the adjective clause iS extra, or nonrestrictive.)",
+      "normalized_text": "the adjective clause iS extra, or nonrestrictive.)",
+      "position": {
+        "x": 32.78,
+        "y": 112.75,
+        "width": 71.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 3",
+      "normalized_text": "ACTIVITY 3",
+      "position": {
+        "x": 24.96,
+        "y": 123.11,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Add commas as needed in these sentences. Some sentences may be correct, others may need more",
+      "normalized_text": "Add commas as needed in these sentences. Some sentences may be correct, others may need more",
+      "position": {
+        "x": 22.0,
+        "y": 129.67,
+        "width": 158.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "one COmma.",
+      "normalized_text": "one COmma.",
+      "position": {
+        "x": 29.82,
+        "y": 135.17,
+        "width": 19.25,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. For the past fifteen years Mary Parker has been bOth the director and producer Of all the plays at",
+      "normalized_text": "1. For the past fifteen years Mary Parker has been bOth the director and producer Of all the plays at",
+      "position": {
+        "x": 24.11,
+        "y": 140.88,
+        "width": 153.54,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this theater.",
+      "normalized_text": "this theater.",
+      "position": {
+        "x": 28.34,
+        "y": 145.53,
+        "width": 18.4,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2• Despite a11 the problems we had on our vacation we managed t0 have a good time.",
+      "normalized_text": "2• Despite a11 the problems we had on our vacation we managed t0 have a good time.",
+      "position": {
+        "x": 23.9,
+        "y": 152.3,
+        "width": 132.18,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. I believe the best countries t0 visit in Africa are Senegal Tunisia and Ghana.",
+      "normalized_text": "3. I believe the best countries t0 visit in Africa are Senegal Tunisia and Ghana.",
+      "position": {
+        "x": 23.69,
+        "y": 158.86,
+        "width": 121.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. She believes the best countries t0 visit in Africa are Senegal and Tunisia.",
+      "normalized_text": "4. She believes the best countries t0 visit in Africa are Senegal and Tunisia.",
+      "position": {
+        "x": 23.69,
+        "y": 165.63,
+        "width": 116.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. The third Step in this process is t0 grate the carrots and the potatoes•",
+      "normalized_text": "5. The third Step in this process is t0 grate the carrots and the potatoes•",
+      "position": {
+        "x": 23.69,
+        "y": 172.4,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Third grate the carrots and the potatoes•",
+      "normalized_text": "6. Third grate the carrots and the potatoes•",
+      "position": {
+        "x": 23.69,
+        "y": 178.95,
+        "width": 67.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Blue green and red are Strong colors. For this reason they are not appropriate for a living room wall.",
+      "normalized_text": "7. Blue green and red are Strong colors. For this reason they are not appropriate for a living room wall.",
+      "position": {
+        "x": 23.69,
+        "y": 185.72,
+        "width": 159.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Without anyone tO teach foreign language classes next year the school will be unable tO 0血r French",
+      "normalized_text": "8. Without anyone tO teach foreign language classes next year the school will be unable tO 0血r French",
+      "position": {
+        "x": 23.69,
+        "y": 192.49,
+        "width": 159.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Spanish or German.",
+      "normalized_text": "Spanish or German.",
+      "position": {
+        "x": 28.34,
+        "y": 197.15,
+        "width": 31.09,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. The NEQ 7000 the very latest computer from Electron Technologies is not selling very well.",
+      "normalized_text": "9. The NEQ 7000 the very latest computer from Electron Technologies is not selling very well.",
+      "position": {
+        "x": 23.69,
+        "y": 203.7,
+        "width": 146.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Because 0f injuries neither Carl nor Jamil two 0f the best players on the football team will be able tO",
+      "normalized_text": "10. Because 0f injuries neither Carl nor Jamil two 0f the best players on the football team will be able tO",
+      "position": {
+        "x": 22.0,
+        "y": 210.47,
+        "width": 160.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "play in tomorroWs game•",
+      "normalized_text": "play in tomorroWs game•",
+      "position": {
+        "x": 28.34,
+        "y": 215.13,
+        "width": 39.13,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "11. job interview is for a position at Mills Trust Company which is the largest company in this area•",
+      "normalized_text": "11. job interview is for a position at Mills Trust Company which is the largest company in this area•",
+      "position": {
+        "x": 22.0,
+        "y": 221.68,
+        "width": 161.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Punctuation Activities",
+      "normalized_text": "Punctuation Activities",
+      "position": {
+        "x": 159.46,
+        "y": 266.1,
+        "width": 32.57,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "259",
+      "normalized_text": "259",
+      "position": {
+        "x": 196.05,
+        "y": 266.32,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

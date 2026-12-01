@@ -1,0 +1,377 @@
+{
+  "page_id": "PAGE_230",
+  "page_number": 230,
+  "printed_page": 214,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_230.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.423
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "instructor helped us put 011 our equipment. Then We dove intO",
+      "normalized_text": "instructor helped us put 011 our equipment. Then We dove intO",
+      "position": {
+        "x": 33.84,
+        "y": 11.43,
+        "width": 96.44,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(6. a / the / 0) clear blue water. Everything was SO beautiful! There",
+      "normalized_text": "(6. a / the / 0) clear blue water. Everything was SO beautiful! There",
+      "position": {
+        "x": 34.05,
+        "y": 18.63,
+        "width": 102.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "were colorful fish and many different kinds 0f coral. 1 swam everywhere.",
+      "normalized_text": "were colorful fish and many different kinds 0f coral. 1 swam everywhere.",
+      "position": {
+        "x": 34.05,
+        "y": 25.61,
+        "width": 111.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Suddenly, 1 saw (7. a / an / the) huge gray shark swim towards me.",
+      "normalized_text": "Suddenly, 1 saw (7. a / an / the) huge gray shark swim towards me.",
+      "position": {
+        "x": 34.05,
+        "y": 32.6,
+        "width": 101.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 looked around for my father, but was far away from him and",
+      "normalized_text": "1 looked around for my father, but was far away from him and",
+      "position": {
+        "x": 34.05,
+        "y": 39.79,
+        "width": 97.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(8. a / an / the) group oftourists. What could I do? (9. A / An / The)",
+      "normalized_text": "(8. a / an / the) group oftourists. What could I do? (9. A / An / The)",
+      "position": {
+        "x": 34.26,
+        "y": 46.78,
+        "width": 104.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "shark got closer and closer. 1 was so scared that 1 could not move. Just",
+      "normalized_text": "shark got closer and closer. 1 was so scared that 1 could not move. Just",
+      "position": {
+        "x": 34.26,
+        "y": 53.97,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "when I thought that it might bite me, (10. a / an / the) shark turned",
+      "normalized_text": "when I thought that it might bite me, (10. a / an / the) shark turned",
+      "position": {
+        "x": 34.26,
+        "y": 60.96,
+        "width": 103.84,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and swam (11. a / the / 0) other way. Unbelievable! I quickly found my",
+      "normalized_text": "and swam (11. a / the / 0) other way. Unbelievable! I quickly found my",
+      "position": {
+        "x": 34.47,
+        "y": 67.94,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "father. NOW 1 never swim (개 by myself when 1 go scuba diving.",
+      "normalized_text": "father. NOW 1 never swim (개 by myself when 1 go scuba diving.",
+      "position": {
+        "x": 34.47,
+        "y": 75.14,
+        "width": 96.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 9",
+      "normalized_text": "ACTIVITY 9",
+      "position": {
+        "x": 31.51,
+        "y": 90.17,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing for Articles",
+      "normalized_text": "Editing for Articles",
+      "position": {
+        "x": 58.58,
+        "y": 89.53,
+        "width": 41.45,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Reread your paragraph in Activity 5.",
+      "normalized_text": "1. Reread your paragraph in Activity 5.",
+      "position": {
+        "x": 29.61,
+        "y": 97.37,
+        "width": 60.7,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Choose three sentences from your paragraph that contain articles. Write them below.",
+      "normalized_text": "2. Choose three sentences from your paragraph that contain articles. Write them below.",
+      "position": {
+        "x": 29.4,
+        "y": 102.66,
+        "width": 135.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Ask a partner t0 check your sentences. Did you use the articles correctly?",
+      "normalized_text": "3. Ask a partner t0 check your sentences. Did you use the articles correctly?",
+      "position": {
+        "x": 29.4,
+        "y": 108.37,
+        "width": 117.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "214",
+      "normalized_text": "214",
+      "position": {
+        "x": 12.48,
+        "y": 263.52,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Pulling lt AII Together and Preparing for More",
+      "normalized_text": "UNIT 8 • Pulling lt AII Together and Preparing for More",
+      "position": {
+        "x": 22.21,
+        "y": 263.1,
+        "width": 82.69,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_230_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 172.72,
+      "width_mm": 207.26,
+      "height_mm": 102.02,
+      "coverage_ratio": 0.367
+    }
+  ]
+}

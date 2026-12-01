@@ -1,0 +1,367 @@
+{
+  "page_id": "PAGE_227",
+  "page_number": 227,
+  "printed_page": 211,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_227.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.052
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "when it is dark For example, sports fans (6• watch / watched) games",
+      "normalized_text": "when it is dark For example, sports fans (6• watch / watched) games",
+      "position": {
+        "x": 27.28,
+        "y": 10.58,
+        "width": 105.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at night 예 lighted fields, and music lovers (7. listen 7 are listening) tO",
+      "normalized_text": "at night 예 lighted fields, and music lovers (7. listen 7 are listening) tO",
+      "position": {
+        "x": 27.28,
+        "y": 17.57,
+        "width": 106.8,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "concerts in lighted stadiums. Without this incredible invention, people",
+      "normalized_text": "concerts in lighted stadiums. Without this incredible invention, people",
+      "position": {
+        "x": 27.28,
+        "y": 24.76,
+        "width": 109.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "today would not have as many choices for work or play.",
+      "normalized_text": "today would not have as many choices for work or play.",
+      "position": {
+        "x": 27.28,
+        "y": 31.75,
+        "width": 85.02,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 22.0,
+        "y": 43.81,
+        "width": 24.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the topic sentence ofthe paragraph?",
+      "normalized_text": "1. What is the topic sentence ofthe paragraph?",
+      "position": {
+        "x": 22.42,
+        "y": 50.8,
+        "width": 72.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. HOW many sentences does the paragraph have?",
+      "normalized_text": "2. HOW many sentences does the paragraph have?",
+      "position": {
+        "x": 22.0,
+        "y": 68.58,
+        "width": 77.19,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What reasons does the writer give tO support the main idea?",
+      "normalized_text": "3. What reasons does the writer give tO support the main idea?",
+      "position": {
+        "x": 22.0,
+        "y": 78.32,
+        "width": 97.29,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What two verb tenses does the writer use? Why?",
+      "normalized_text": "4. What two verb tenses does the writer use? Why?",
+      "position": {
+        "x": 22.0,
+        "y": 103.72,
+        "width": 79.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. What ideas/words do the topic sentence and concluding sentence share?",
+      "normalized_text": "5. What ideas/words do the topic sentence and concluding sentence share?",
+      "position": {
+        "x": 22.0,
+        "y": 121.5,
+        "width": 115.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5 •",
+      "normalized_text": "ACTIVITY 5 •",
+      "position": {
+        "x": 24.11,
+        "y": 141.81,
+        "width": 29.19,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What dO you think is an important invention in history? Write a short paragraph about it.",
+      "normalized_text": "What dO you think is an important invention in history? Write a short paragraph about it.",
+      "position": {
+        "x": 22.0,
+        "y": 149.01,
+        "width": 138.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Use the paragraph in Activity 4 as a model.",
+      "normalized_text": "• Use the paragraph in Activity 4 as a model.",
+      "position": {
+        "x": 33.2,
+        "y": 156.84,
+        "width": 69.16,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lnclude a topic sentence.",
+      "normalized_text": "lnclude a topic sentence.",
+      "position": {
+        "x": 36.59,
+        "y": 162.56,
+        "width": 37.43,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lnclude three examples t0 support your opinion.",
+      "normalized_text": "lnclude three examples t0 support your opinion.",
+      "position": {
+        "x": 36.59,
+        "y": 168.06,
+        "width": 74.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Give your paragraph a title.",
+      "normalized_text": "• Give your paragraph a title.",
+      "position": {
+        "x": 33.2,
+        "y": 173.78,
+        "width": 45.05,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "211",
+      "normalized_text": "211",
+      "position": {
+        "x": 195.21,
+        "y": 263.1,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,266 @@
+{
+  "page_id": "PAGE_231",
+  "page_number": 231,
+  "printed_page": 213,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_231.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.515
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "come up. Ali stepped up tO the window and gave all his documents",
+      "normalized_text": "come up. Ali stepped up tO the window and gave all his documents",
+      "position": {
+        "x": 28.13,
+        "y": 147.44,
+        "width": 108.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 the young embassy employee. He glanced at \"Grandma” and",
+      "normalized_text": "t0 the young embassy employee. He glanced at \"Grandma” and",
+      "position": {
+        "x": 28.13,
+        "y": 154.42,
+        "width": 101.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "thought his chance was gone. Then he heard her message tO another",
+      "normalized_text": "thought his chance was gone. Then he heard her message tO another",
+      "position": {
+        "x": 28.13,
+        "y": 161.61,
+        "width": 110.19,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "man, \"You will not get a visa in a thousand years! Next ⅱ1 line,",
+      "normalized_text": "man, \"You will not get a visa in a thousand years! Next ⅱ1 line,",
+      "position": {
+        "x": 28.13,
+        "y": 168.59,
+        "width": 100.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "please:” Ali was shocked. He turned t0 the embassy worker in front",
+      "normalized_text": "please:” Ali was shocked. He turned t0 the embassy worker in front",
+      "position": {
+        "x": 28.13,
+        "y": 175.57,
+        "width": 108.28,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of him. 11m worker said, \"Here YOu are, sir. Your student Visa iS valid",
+      "normalized_text": "Of him. 11m worker said, \"Here YOu are, sir. Your student Visa iS valid",
+      "position": {
+        "x": 28.13,
+        "y": 182.76,
+        "width": 111.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for one year:” Ali could not believe it. The impossible had happened.",
+      "normalized_text": "for one year:” Ali could not believe it. The impossible had happened.",
+      "position": {
+        "x": 28.13,
+        "y": 189.74,
+        "width": 109.98,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Happily, he tOOk his passport and left the building.",
+      "normalized_text": "Happily, he tOOk his passport and left the building.",
+      "position": {
+        "x": 28.13,
+        "y": 196.72,
+        "width": 81.64,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What tense is used for most 0f the verbs in this paragraph?",
+      "normalized_text": "1. What tense is used for most 0f the verbs in this paragraph?",
+      "position": {
+        "x": 22.84,
+        "y": 211.53,
+        "width": 95.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. A few Of the verbs are not in this tense. Can you explain this ?",
+      "normalized_text": "2. A few Of the verbs are not in this tense. Can you explain this ?",
+      "position": {
+        "x": 22.63,
+        "y": 221.26,
+        "width": 100.46,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "213",
+      "normalized_text": "213",
+      "position": {
+        "x": 196.9,
+        "y": 266.32,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_231_02",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 101.52,
+      "height_mm": 137.92,
+      "coverage_ratio": 0.244
+    },
+    {
+      "region_id": "IMG_231_01",
+      "type": "photo_or_illustration",
+      "x_mm": 95.81,
+      "y_mm": 2.54,
+      "width_mm": 113.99,
+      "height_mm": 135.8,
+      "coverage_ratio": 0.27
+    }
+  ]
+}

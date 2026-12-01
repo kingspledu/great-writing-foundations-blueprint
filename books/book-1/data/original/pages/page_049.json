@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_049",
+  "page_number": 49,
+  "printed_page": 33,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 2 right opener with continuation photo and Freewrite.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_049.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.889
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "OBJECTIVES To learn about adjectives",
+      "normalized_text": "OBJECTIVES To learn about adjectives",
+      "position": {
+        "x": 4.02,
+        "y": 6.98,
+        "width": 70.64,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO understand the partS Of a paragraph",
+      "normalized_text": "TO understand the partS Of a paragraph",
+      "position": {
+        "x": 30.45,
+        "y": 11.85,
+        "width": 70.43,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO study subject and Object pr이10내가s",
+      "normalized_text": "TO study subject and Object pr이10내가s",
+      "position": {
+        "x": 30.45,
+        "y": 16.93,
+        "width": 67.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO learn about possessive adjectives",
+      "normalized_text": "TO learn about possessive adjectives",
+      "position": {
+        "x": 30.45,
+        "y": 22.01,
+        "width": 63.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "``는§1및",
+      "normalized_text": "``는§1및",
+      "position": {
+        "x": 125.2,
+        "y": 121.71,
+        "width": 79.52,
+        "height": 26.03,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Can you describe an",
+      "normalized_text": "Can you describe an",
+      "position": {
+        "x": 137.68,
+        "y": 251.88,
+        "width": 46.32,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "activity or sport that",
+      "normalized_text": "activity or sport that",
+      "position": {
+        "x": 137.26,
+        "y": 257.6,
+        "width": 48.22,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "you enjoy?",
+      "normalized_text": "you enjoy?",
+      "position": {
+        "x": 137.05,
+        "y": 263.1,
+        "width": 25.59,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_049_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 274.74,
+      "coverage_ratio": 0.889
+    }
+  ]
+}

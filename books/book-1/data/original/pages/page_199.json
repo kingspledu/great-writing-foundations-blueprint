@@ -1,0 +1,607 @@
+{
+  "page_id": "PAGE_199",
+  "page_number": 199,
+  "printed_page": 183,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_199.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.087
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 59B",
+      "normalized_text": "Example Paragraph 59B",
+      "position": {
+        "x": 133.24,
+        "y": 12.91,
+        "width": 50.97,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tennis Terms",
+      "normalized_text": "Tennis Terms",
+      "position": {
+        "x": 68.31,
+        "y": 26.67,
+        "width": 26.65,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tennis has many special terms. Tennis players understand these",
+      "normalized_text": "Tennis has many special terms. Tennis players understand these",
+      "position": {
+        "x": 39.55,
+        "y": 37.89,
+        "width": 98.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "terms. Some people d0 not play tennis. Most 0f these people dO not",
+      "normalized_text": "terms. Some people d0 not play tennis. Most 0f these people dO not",
+      "position": {
+        "x": 28.76,
+        "y": 44.87,
+        "width": 104.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have any idea about the meaning 0f these terms. Love has a special",
+      "normalized_text": "have any idea about the meaning 0f these terms. Love has a special",
+      "position": {
+        "x": 28.76,
+        "y": 51.86,
+        "width": 102.36,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "meaning in tennis. For example, in tennis, lOVe means \"nothing” or",
+      "normalized_text": "meaning in tennis. For example, in tennis, lOVe means \"nothing” or",
+      "position": {
+        "x": 28.76,
+        "y": 59.27,
+        "width": 103.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"zero.\" Another word is deuce. When tennis players use this word, it",
+      "normalized_text": "\"zero.\" Another word is deuce. When tennis players use this word, it",
+      "position": {
+        "x": 28.97,
+        "y": 66.04,
+        "width": 104.27,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "means each player has three points. ln other words, deuce means the",
+      "normalized_text": "means each player has three points. ln other words, deuce means the",
+      "position": {
+        "x": 28.76,
+        "y": 73.24,
+        "width": 105.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "score is tied at three points for each player. Another term is volley.",
+      "normalized_text": "score is tied at three points for each player. Another term is volley.",
+      "position": {
+        "x": 28.97,
+        "y": 80.22,
+        "width": 101.3,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A volley is a shot. The player hits this shot before the ball touches",
+      "normalized_text": "A volley is a shot. The player hits this shot before the ball touches",
+      "position": {
+        "x": 28.76,
+        "y": 87.21,
+        "width": 99.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the ground. Usually a player runs tO the net t0 try t0 end the point.",
+      "normalized_text": "the ground. Usually a player runs tO the net t0 try t0 end the point.",
+      "position": {
+        "x": 28.76,
+        "y": 94.19,
+        "width": 102.79,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The player hits the ball before it touches the ground. Love, deuce, and",
+      "normalized_text": "The player hits the ball before it touches the ground. Love, deuce, and",
+      "position": {
+        "x": 28.76,
+        "y": 101.39,
+        "width": 106.17,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "volley are special words. All tennis players certainly know these words.",
+      "normalized_text": "volley are special words. All tennis players certainly know these words.",
+      "position": {
+        "x": 28.97,
+        "y": 108.37,
+        "width": 108.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Number ofwords: 136 Numberof sentences: 16",
+      "normalized_text": "Number ofwords: 136 Numberof sentences: 16",
+      "position": {
+        "x": 28.76,
+        "y": 117.69,
+        "width": 82.69,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 59(",
+      "normalized_text": "ExampIe Paragraph 59(",
+      "position": {
+        "x": 132.82,
+        "y": 135.04,
+        "width": 50.76,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tennis Terms",
+      "normalized_text": "Tennis Terms",
+      "position": {
+        "x": 68.31,
+        "y": 148.59,
+        "width": 26.44,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tennis has many special terms that tennis players know. Most",
+      "normalized_text": "Tennis has many special terms that tennis players know. Most",
+      "position": {
+        "x": 39.55,
+        "y": 159.81,
+        "width": 94.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "people who d0 not play tennis d0 not understand the meaning 0f these",
+      "normalized_text": "people who d0 not play tennis d0 not understand the meaning 0f these",
+      "position": {
+        "x": 28.76,
+        "y": 166.79,
+        "width": 108.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "terms. For example, 이le special word is love. ln tennis, love means",
+      "normalized_text": "terms. For example, 이le special word is love. ln tennis, love means",
+      "position": {
+        "x": 28.76,
+        "y": 173.99,
+        "width": 101.52,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"nothing” or “72m.\" Another word that tennis players use is deuce.",
+      "normalized_text": "\"nothing” or “72m.\" Another word that tennis players use is deuce.",
+      "position": {
+        "x": 28.76,
+        "y": 180.76,
+        "width": 101.3,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Deuce is a special term that means each player has three points. ln other",
+      "normalized_text": "Deuce is a special term that means each player has three points. ln other",
+      "position": {
+        "x": 28.76,
+        "y": 188.17,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "words, deuce means the score is tied at three points for each player.",
+      "normalized_text": "words, deuce means the score is tied at three points for each player.",
+      "position": {
+        "x": 28.76,
+        "y": 194.94,
+        "width": 102.36,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Another term that is used by tennis players is volley. A volley is a shot",
+      "normalized_text": "Another term that is used by tennis players is volley. A volley is a shot",
+      "position": {
+        "x": 28.76,
+        "y": 202.14,
+        "width": 106.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that the player hits before the ball touches the ground. Usually a player",
+      "normalized_text": "that the player hits before the ball touches the ground. Usually a player",
+      "position": {
+        "x": 28.76,
+        "y": 209.12,
+        "width": 108.5,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "runs tO the net t0 try t0 end the point. 'lhe player hits the ball before",
+      "normalized_text": "runs tO the net t0 try t0 end the point. 'lhe player hits the ball before",
+      "position": {
+        "x": 28.76,
+        "y": 216.32,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "it touches the ground. Love, deuce, and volley are special words that all",
+      "normalized_text": "it touches the ground. Love, deuce, and volley are special words that all",
+      "position": {
+        "x": 28.76,
+        "y": 223.31,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tennis players certainly know.",
+      "normalized_text": "tennis players certainly know.",
+      "position": {
+        "x": 28.76,
+        "y": 230.29,
+        "width": 45.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Number of words: 134 Numberofsentences: 12",
+      "normalized_text": "Number of words: 134 Numberofsentences: 12",
+      "position": {
+        "x": 28.76,
+        "y": 239.39,
+        "width": 82.27,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "183",
+      "normalized_text": "183",
+      "position": {
+        "x": 196.69,
+        "y": 263.1,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

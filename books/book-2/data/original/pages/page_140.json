@@ -1,0 +1,497 @@
+{
+  "page_id": "PAGE_140",
+  "page_number": 140,
+  "printed_page": 122,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 6 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_140.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.562
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Definition Paragraph 3",
+      "normalized_text": "Definition Paragraph 3",
+      "position": {
+        "x": 27.07,
+        "y": 11.63,
+        "width": 52.45,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This paragraph talks about a popular snack f00d. Discuss the Preview Questions with your classmates.",
+      "normalized_text": "This paragraph talks about a popular snack f00d. Discuss the Preview Questions with your classmates.",
+      "position": {
+        "x": 26.65,
+        "y": 18.19,
+        "width": 158.41,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Then read the paragraph and answer the questions that follow.",
+      "normalized_text": "Then read the paragraph and answer the questions that follow.",
+      "position": {
+        "x": 26.65,
+        "y": 22.85,
+        "width": 96.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Write a definition in your 0`Ⅵ1 words for snack. Compare your definition with your classmates'",
+      "normalized_text": "1. Write a definition in your 0`Ⅵ1 words for snack. Compare your definition with your classmates'",
+      "position": {
+        "x": 26.86,
+        "y": 30.67,
+        "width": 151.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "definitions.",
+      "normalized_text": "definitions.",
+      "position": {
+        "x": 31.51,
+        "y": 35.11,
+        "width": 17.55,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Name three examples ofpopular snacks. Why d0 you think these three snacks are SO popular?",
+      "normalized_text": "2. Name three examples ofpopular snacks. Why d0 you think these three snacks are SO popular?",
+      "position": {
+        "x": 26.65,
+        "y": 42.94,
+        "width": 150.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 46",
+      "normalized_text": "ExampIe Paragraph 46",
+      "position": {
+        "x": 26.44,
+        "y": 58.17,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Pretzels",
+      "normalized_text": "Pretzels",
+      "position": {
+        "x": 78.68,
+        "y": 72.77,
+        "width": 15.86,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a pretzel: a snack made of flour",
+      "normalized_text": "a pretzel: a snack made of flour",
+      "position": {
+        "x": 155.02,
+        "y": 78.48,
+        "width": 44.41,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pretzel, which is a salted and glazed snack that is shaped like a",
+      "normalized_text": "pretzel, which is a salted and glazed snack that is shaped like a",
+      "position": {
+        "x": 49.28,
+        "y": 84.19,
+        "width": 94.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "glazed: having a thin, smooth, shiny",
+      "normalized_text": "glazed: having a thin, smooth, shiny",
+      "position": {
+        "x": 155.02,
+        "y": 84.4,
+        "width": 50.12,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "coatlng",
+      "normalized_text": "coatlng",
+      "position": {
+        "x": 158.2,
+        "y": 88.84,
+        "width": 9.94,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "knot, has an interesting history. The first pretzels were made in ltaly in A.D.",
+      "normalized_text": "knot, has an interesting history. The first pretzels were made in ltaly in A.D.",
+      "position": {
+        "x": 31.51,
+        "y": 91.17,
+        "width": 113.36,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a knot: a part Of a string that is tied",
+      "normalized_text": "a knot: a part Of a string that is tied",
+      "position": {
+        "x": 155.02,
+        "y": 94.34,
+        "width": 48.85,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "610. These twisted pieces ofbread were originally calledpretiola, which",
+      "normalized_text": "610. These twisted pieces ofbread were originally calledpretiola, which",
+      "position": {
+        "x": 31.72,
+        "y": 98.15,
+        "width": 108.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in |0095",
+      "normalized_text": "in |0095",
+      "position": {
+        "x": 158.2,
+        "y": 98.36,
+        "width": 10.57,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "twisted: turned in several direcüons",
+      "normalized_text": "twisted: turned in several direcüons",
+      "position": {
+        "x": 154.81,
+        "y": 104.28,
+        "width": 49.49,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "means \"little reward” in Lat1n. They were given as treats t0 10ca1 children.",
+      "normalized_text": "means \"little reward” in Lat1n. They were given as treats t0 10ca1 children.",
+      "position": {
+        "x": 31.72,
+        "y": 105.34,
+        "width": 111.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a reward: something g1Ven for a",
+      "normalized_text": "a reward: something g1Ven for a",
+      "position": {
+        "x": 155.02,
+        "y": 110.42,
+        "width": 44.41,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The pretzel rapidly became popular throughout Europe. TOday the pretzel is",
+      "normalized_text": "The pretzel rapidly became popular throughout Europe. TOday the pretzel is",
+      "position": {
+        "x": 31.51,
+        "y": 112.32,
+        "width": 114.84,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "special sen•,ice 예 accomplishment",
+      "normalized_text": "special sen•,ice 예 accomplishment",
+      "position": {
+        "x": 158.2,
+        "y": 114.23,
+        "width": 45.47,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an especially popular snack in Germany, Austria, and the United States.",
+      "normalized_text": "an especially popular snack in Germany, Austria, and the United States.",
+      "position": {
+        "x": 31.51,
+        "y": 119.51,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a treat: something special",
+      "normalized_text": "a treat: something special",
+      "position": {
+        "x": 154.81,
+        "y": 120.15,
+        "width": 35.74,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_140_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.562
+    }
+  ]
+}

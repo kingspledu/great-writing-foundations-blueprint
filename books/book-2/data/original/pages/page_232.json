@@ -1,0 +1,466 @@
+{
+  "page_id": "PAGE_232",
+  "page_number": 232,
+  "printed_page": 214,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_232.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.289
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using Correct Ve『b Tenses",
+      "normalized_text": "Using Correct Ve『b Tenses",
+      "position": {
+        "x": 55.62,
+        "y": 12.9,
+        "width": 56.26,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7",
+      "normalized_text": "ACTIVITY 7",
+      "position": {
+        "x": 28.13,
+        "y": 13.54,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the following narrative paragraph. Circle all the verbs. Then make corrections SO that all the verbs",
+      "normalized_text": "Read the following narrative paragraph. Circle all the verbs. Then make corrections SO that all the verbs",
+      "position": {
+        "x": 26.01,
+        "y": 20.52,
+        "width": 159.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are in a tense that expresses past time—either the simple past tense Or the past progressive tense.",
+      "normalized_text": "are in a tense that expresses past time—either the simple past tense Or the past progressive tense.",
+      "position": {
+        "x": 25.8,
+        "y": 25.17,
+        "width": 149.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 76",
+      "normalized_text": "ExampIe Paragraph 76",
+      "position": {
+        "x": 25.8,
+        "y": 41.67,
+        "width": 48.22,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My First Job",
+      "normalized_text": "My First Job",
+      "position": {
+        "x": 74.02,
+        "y": 55.42,
+        "width": 24.11,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The happiest day 0f my life is when 1 get my first job last year.",
+      "normalized_text": "The happiest day 0f my life is when 1 get my first job last year.",
+      "position": {
+        "x": 42.09,
+        "y": 66.84,
+        "width": 94.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "After college, I try and try for six months tO get a jOb with an advertising",
+      "normalized_text": "After college, I try and try for six months tO get a jOb with an advertising",
+      "position": {
+        "x": 31.09,
+        "y": 73.82,
+        "width": 112.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "firm, but my luck is bad. Finally, 이le day while 1 am eating a sandwich in",
+      "normalized_text": "firm, but my luck is bad. Finally, 이le day while 1 am eating a sandwich in",
+      "position": {
+        "x": 31.09,
+        "y": 80.8,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a downtown coffee shop, my luck will begin t0 change• A young woman",
+      "normalized_text": "a downtown coffee shop, my luck will begin t0 change• A young woman",
+      "position": {
+        "x": 31.09,
+        "y": 88.0,
+        "width": 111.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ⅷ0 is sitting next tO me asks ifshe could read my newspaper. I say OK,",
+      "normalized_text": "ⅷ0 is sitting next tO me asks ifshe could read my newspaper. I say OK,",
+      "position": {
+        "x": 30.88,
+        "y": 94.98,
+        "width": 111.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "we start talking. She begms t0 tell me that she is an executive ⅱ1 a",
+      "normalized_text": "we start talking. She begms t0 tell me that she is an executive ⅱ1 a",
+      "position": {
+        "x": 37.65,
+        "y": 102.17,
+        "width": 101.09,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "huge advertising company and is looking for an assistant. I will tell her",
+      "normalized_text": "huge advertising company and is looking for an assistant. I will tell her",
+      "position": {
+        "x": 31.09,
+        "y": 109.15,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that 1 am very interested in mass communications study it for four",
+      "normalized_text": "that 1 am very interested in mass communications study it for four",
+      "position": {
+        "x": 31.09,
+        "y": 116.13,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "years at the university. She gives me her business card, and within one",
+      "normalized_text": "years at the university. She gives me her business card, and within one",
+      "position": {
+        "x": 30.88,
+        "y": 123.32,
+        "width": 108.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "week, 1 am her administrative assistant. lt is the best lunch my life!",
+      "normalized_text": "week, 1 am her administrative assistant. lt is the best lunch my life!",
+      "position": {
+        "x": 30.88,
+        "y": 130.3,
+        "width": 107.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 151.01,
+        "y": 171.13,
+        "width": 2.11,
+        "height": 5.29,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7",
+      "normalized_text": "7",
+      "position": {
+        "x": 128.59,
+        "y": 209.84,
+        "width": 5.08,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "214",
+      "normalized_text": "214",
+      "position": {
+        "x": 7.61,
+        "y": 264.41,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 10",
+      "normalized_text": "UNIT 10",
+      "position": {
+        "x": 17.34,
+        "y": 264.41,
+        "width": 12.48,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "• Narrative Paragraphs",
+      "normalized_text": "• Narrative Paragraphs",
+      "position": {
+        "x": 31.09,
+        "y": 264.2,
+        "width": 34.05,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_232_02",
+      "type": "photo_or_illustration",
+      "x_mm": 118.65,
+      "y_mm": 138.76,
+      "width_mm": 61.33,
+      "height_mm": 95.4,
+      "coverage_ratio": 0.102
+    },
+    {
+      "region_id": "IMG_232_01",
+      "type": "photo_or_illustration",
+      "x_mm": 78.25,
+      "y_mm": 219.36,
+      "width_mm": 124.78,
+      "height_mm": 54.36,
+      "coverage_ratio": 0.118
+    }
+  ]
+}

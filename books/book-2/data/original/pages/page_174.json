@@ -1,0 +1,477 @@
+{
+  "page_id": "PAGE_174",
+  "page_number": 174,
+  "printed_page": 156,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_174.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.504
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "What ls a Descriptive Paragraph?",
+      "normalized_text": "What ls a Descriptive Paragraph?",
+      "position": {
+        "x": 26.86,
+        "y": 15.86,
+        "width": 120.34,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A descriptive paragraph describes how something or someone 100k (표 feels. lt gives an",
+      "normalized_text": "A descriptive paragraph describes how something or someone 100k (표 feels. lt gives an",
+      "position": {
+        "x": 37.86,
+        "y": 28.98,
+        "width": 136.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "impression 0f something. lf, for example, you only wanted t0 write specific information about a certain",
+      "normalized_text": "impression 0f something. lf, for example, you only wanted t0 write specific information about a certain",
+      "position": {
+        "x": 26.65,
+        "y": 33.63,
+        "width": 159.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "river, you could write a paragraph filled with facts about the river. However, ifyou wanted t0 tell",
+      "normalized_text": "river, you could write a paragraph filled with facts about the river. However, ifyou wanted t0 tell",
+      "position": {
+        "x": 26.86,
+        "y": 38.29,
+        "width": 148.26,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "about the feelings you had when you sailed 011 a boat 011 the same river, you would write a descnptive",
+      "normalized_text": "about the feelings you had when you sailed 011 a boat 011 the same river, you would write a descnptive",
+      "position": {
+        "x": 26.86,
+        "y": 42.94,
+        "width": 156.5,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph•",
+      "normalized_text": "paragraph•",
+      "position": {
+        "x": 26.65,
+        "y": 47.59,
+        "width": 16.92,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A descriptive paragraph:",
+      "normalized_text": "A descriptive paragraph:",
+      "position": {
+        "x": 37.86,
+        "y": 55.21,
+        "width": 37.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• describes",
+      "normalized_text": "• describes",
+      "position": {
+        "x": 37.86,
+        "y": 63.04,
+        "width": 17.77,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "gives lmpressions, not definitions",
+      "normalized_text": "gives lmpressions, not definitions",
+      "position": {
+        "x": 41.24,
+        "y": 69.59,
+        "width": 51.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"shows” the reader",
+      "normalized_text": "\"shows” the reader",
+      "position": {
+        "x": 41.24,
+        "y": 76.36,
+        "width": 28.76,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• creates a sensory* image in the reader's mind",
+      "normalized_text": "• creates a sensory* image in the reader's mind",
+      "position": {
+        "x": 37.86,
+        "y": 83.13,
+        "width": 72.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "•related t0 the five senses: hearing• taste, touch, sight, and smell",
+      "normalized_text": "•related t0 the five senses: hearing• taste, touch, sight, and smell",
+      "position": {
+        "x": 37.86,
+        "y": 89.48,
+        "width": 71.06,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Studying a Descriptive Paragraph",
+      "normalized_text": "Studying a Descriptive Paragraph",
+      "position": {
+        "x": 56.05,
+        "y": 102.17,
+        "width": 73.6,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 28.97,
+        "y": 102.59,
+        "width": 21.78,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Discuss the Preview Questions with your classmates. lhen read the example paragraph and answer the",
+      "normalized_text": "Discuss the Preview Questions with your classmates. lhen read the example paragraph and answer the",
+      "position": {
+        "x": 26.65,
+        "y": 109.57,
+        "width": 158.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "questions that follow.",
+      "normalized_text": "questions that follow.",
+      "position": {
+        "x": 26.65,
+        "y": 114.23,
+        "width": 32.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions",
+      "normalized_text": "Preview Questions",
+      "position": {
+        "x": 26.65,
+        "y": 123.96,
+        "width": 34.26,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What are the top five adjectives that come tO mind when you try tO describe a very busy place?",
+      "normalized_text": "1. What are the top five adjectives that come tO mind when you try tO describe a very busy place?",
+      "position": {
+        "x": 26.86,
+        "y": 130.73,
+        "width": 150.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. How are the busiest street and river you have ever seen in person similar?",
+      "normalized_text": "2. How are the busiest street and river you have ever seen in person similar?",
+      "position": {
+        "x": 26.65,
+        "y": 138.55,
+        "width": 118.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1710",
+      "normalized_text": "1710",
+      "position": {
+        "x": 161.37,
+        "y": 230.14,
+        "width": 10.15,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNITVG¯bVscriptiüe Parog",
+      "normalized_text": "UNITVG¯bVscriptiüe Parog",
+      "position": {
+        "x": 18.4,
+        "y": 264.41,
+        "width": 39.76,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "156",
+      "normalized_text": "156",
+      "position": {
+        "x": 8.67,
+        "y": 265.26,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_174_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 151.24,
+      "width_mm": 209.8,
+      "height_mm": 122.48,
+      "coverage_ratio": 0.447
+    }
+  ]
+}

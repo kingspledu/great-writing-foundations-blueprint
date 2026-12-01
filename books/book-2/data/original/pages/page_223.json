@@ -1,0 +1,427 @@
+{
+  "page_id": "PAGE_223",
+  "page_number": 223,
+  "printed_page": 205,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_223.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.042
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the topic sentence?",
+      "normalized_text": "1. What is the topic sentence?",
+      "position": {
+        "x": 23.69,
+        "y": 15.02,
+        "width": 46.95,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Why was the writer embarrassed?",
+      "normalized_text": "2. Why was the writer embarrassed?",
+      "position": {
+        "x": 23.26,
+        "y": 32.58,
+        "width": 57.31,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What is the beginning Ofthe story? (Circle one.)",
+      "normalized_text": "3. What is the beginning Ofthe story? (Circle one.)",
+      "position": {
+        "x": 23.26,
+        "y": 57.75,
+        "width": 78.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. She was embarrassed.",
+      "normalized_text": "a. She was embarrassed.",
+      "position": {
+        "x": 28.13,
+        "y": 65.57,
+        "width": 38.49,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. She chose tO dO a song.",
+      "normalized_text": "b. She chose tO dO a song.",
+      "position": {
+        "x": 112.51,
+        "y": 65.57,
+        "width": 40.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What is the middle ofthe story? (Circle one.)",
+      "normalized_text": "4. What is the middle ofthe story? (Circle one.)",
+      "position": {
+        "x": 23.05,
+        "y": 75.52,
+        "width": 74.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. She could not remember the words.",
+      "normalized_text": "a. She could not remember the words.",
+      "position": {
+        "x": 28.13,
+        "y": 83.34,
+        "width": 60.06,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. She wanted t0 change the words.",
+      "normalized_text": "b. She wanted t0 change the words.",
+      "position": {
+        "x": 112.51,
+        "y": 83.34,
+        "width": 55.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. What is the end ofthe story? (Circle 0,鵬.)",
+      "normalized_text": "5. What is the end ofthe story? (Circle 0,鵬.)",
+      "position": {
+        "x": 23.05,
+        "y": 93.28,
+        "width": 68.95,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. She left the room quickly.",
+      "normalized_text": "a. She left the room quickly.",
+      "position": {
+        "x": 28.13,
+        "y": 100.9,
+        "width": 44.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. She helped some ofthe audience.",
+      "normalized_text": "b. She helped some ofthe audience.",
+      "position": {
+        "x": 112.51,
+        "y": 100.9,
+        "width": 56.26,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. What is the writer's purpose for writing this story?",
+      "normalized_text": "6. What is the writer's purpose for writing this story?",
+      "position": {
+        "x": 23.05,
+        "y": 110.84,
+        "width": 83.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Narrative Paragraph 3",
+      "normalized_text": "Narrative Paragraph 3",
+      "position": {
+        "x": 23.26,
+        "y": 140.67,
+        "width": 50.97,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "11m example narrative on the next page tells about a time in a bofs life when he was unhappy",
+      "normalized_text": "11m example narrative on the next page tells about a time in a bofs life when he was unhappy",
+      "position": {
+        "x": 34.26,
+        "y": 147.22,
+        "width": 144.87,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "He learned an important lesson from his unhappiness.",
+      "normalized_text": "He learned an important lesson from his unhappiness.",
+      "position": {
+        "x": 23.05,
+        "y": 151.88,
+        "width": 84.39,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions",
+      "normalized_text": "Preview Questions",
+      "position": {
+        "x": 23.05,
+        "y": 161.61,
+        "width": 34.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Think ofyour best friend. HOW 101평 have you been best friends?",
+      "normalized_text": "1. Think ofyour best friend. HOW 101평 have you been best friends?",
+      "position": {
+        "x": 23.26,
+        "y": 168.38,
+        "width": 104.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What are the most important qualities in a friend?",
+      "normalized_text": "2. What are the most important qualities in a friend?",
+      "position": {
+        "x": 23.05,
+        "y": 176.2,
+        "width": 82.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Have you ever moved away and had t0 make new friends? Describe the situation. Was it easy? If not,",
+      "normalized_text": "3. Have you ever moved away and had t0 make new friends? Describe the situation. Was it easy? If not,",
+      "position": {
+        "x": 23.05,
+        "y": 184.03,
+        "width": 160.31,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hOW did y이1 overcome this situation?",
+      "normalized_text": "hOW did y이1 overcome this situation?",
+      "position": {
+        "x": 27.92,
+        "y": 188.68,
+        "width": 57.95,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

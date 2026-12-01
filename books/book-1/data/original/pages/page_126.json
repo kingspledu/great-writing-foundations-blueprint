@@ -1,0 +1,617 @@
+{
+  "page_id": "PAGE_126",
+  "page_number": 126,
+  "printed_page": 110,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_126.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.473
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7",
+      "normalized_text": "ACTIVITY 7",
+      "position": {
+        "x": 29.82,
+        "y": 12.28,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Practicing Negative Forms Of Be in the SimpIe Past",
+      "normalized_text": "Practicing Negative Forms Of Be in the SimpIe Past",
+      "position": {
+        "x": 57.1,
+        "y": 11.64,
+        "width": 111.46,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write the correct form be ⅱ1 each blank. Be sure to use the negative [0Ⅷ1 where indicated.",
+      "normalized_text": "Write the correct form be ⅱ1 each blank. Be sure to use the negative [0Ⅷ1 where indicated.",
+      "position": {
+        "x": 27.71,
+        "y": 19.05,
+        "width": 142.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 47",
+      "normalized_text": "Example Paragraph 47",
+      "position": {
+        "x": 27.92,
+        "y": 35.77,
+        "width": 47.8,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Moving to the United States",
+      "normalized_text": "Moving to the United States",
+      "position": {
+        "x": 60.28,
+        "y": 49.53,
+        "width": 55.2,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My name is Panadda, and 1 1",
+      "normalized_text": "My name is Panadda, and 1 1",
+      "position": {
+        "x": 44.2,
+        "y": 61.17,
+        "width": 45.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "born in Thailand. 1 ( 2 negative)",
+      "normalized_text": "born in Thailand. 1 ( 2 negative)",
+      "position": {
+        "x": 33.2,
+        "y": 68.16,
+        "width": 50.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the first",
+      "normalized_text": "the first",
+      "position": {
+        "x": 121.4,
+        "y": 67.94,
+        "width": 11.84,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "child. My sister Suntri 3",
+      "normalized_text": "child. My sister Suntri 3",
+      "position": {
+        "x": 33.42,
+        "y": 75.35,
+        "width": 37.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "born three years",
+      "normalized_text": "born three years",
+      "position": {
+        "x": 109.98,
+        "y": 75.14,
+        "width": 25.17,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "beforel 4",
+      "normalized_text": "beforel 4",
+      "position": {
+        "x": 33.42,
+        "y": 82.55,
+        "width": 15.86,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "born. My parents ( 5 negative)",
+      "normalized_text": "born. My parents ( 5 negative)",
+      "position": {
+        "x": 87.77,
+        "y": 82.13,
+        "width": 48.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "rich, but they 6",
+      "normalized_text": "rich, but they 6",
+      "position": {
+        "x": 69.37,
+        "y": 89.53,
+        "width": 24.11,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "always",
+      "normalized_text": "always",
+      "position": {
+        "x": 132.18,
+        "y": 89.32,
+        "width": 10.15,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hard workers. ln 2이2, we moved",
+      "normalized_text": "hard workers. ln 2이2, we moved",
+      "position": {
+        "x": 94.33,
+        "y": 96.31,
+        "width": 51.6,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "happy. They 7",
+      "normalized_text": "happy. They 7",
+      "position": {
+        "x": 33.63,
+        "y": 96.73,
+        "width": 22.21,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 the United States. Everyone in my family 8",
+      "normalized_text": "t0 the United States. Everyone in my family 8",
+      "position": {
+        "x": 33.63,
+        "y": 103.5,
+        "width": 70.85,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "very excited. We 9",
+      "normalized_text": "very excited. We 9",
+      "position": {
+        "x": 33.63,
+        "y": 110.91,
+        "width": 29.4,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "also scared. My mother",
+      "normalized_text": "also scared. My mother",
+      "position": {
+        "x": 101.52,
+        "y": 110.49,
+        "width": 35.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10 (negative)",
+      "normalized_text": "10 (negative)",
+      "position": {
+        "x": 34.26,
+        "y": 117.9,
+        "width": 19.88,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "able tO speak English at all. When",
+      "normalized_text": "able tO speak English at all. When",
+      "position": {
+        "x": 91.58,
+        "y": 117.69,
+        "width": 52.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "we arrived, she began English classes. My sister and I started school.",
+      "normalized_text": "we arrived, she began English classes. My sister and I started school.",
+      "position": {
+        "x": 33.84,
+        "y": 124.67,
+        "width": 104.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comfortable in the classroom",
+      "normalized_text": "comfortable in the classroom",
+      "position": {
+        "x": 98.56,
+        "y": 131.87,
+        "width": 45.05,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We 11 (negative)",
+      "normalized_text": "We 11 (negative)",
+      "position": {
+        "x": 33.84,
+        "y": 132.08,
+        "width": 27.28,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "because we did not know the language• After a few years, however, we",
+      "normalized_text": "because we did not know the language• After a few years, however, we",
+      "position": {
+        "x": 33.84,
+        "y": 138.85,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "learned the language and the culture ofthe United States.",
+      "normalized_text": "learned the language and the culture ofthe United States.",
+      "position": {
+        "x": 34.05,
+        "y": 145.84,
+        "width": 87.98,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "110",
+      "normalized_text": "110",
+      "position": {
+        "x": 11.84,
+        "y": 263.31,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 4 • ab9u",
+      "normalized_text": "UNIT 4 • ab9u",
+      "position": {
+        "x": 21.36,
+        "y": 263.1,
+        "width": 33.84,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Past",
+      "normalized_text": "Past",
+      "position": {
+        "x": 63.66,
+        "y": 263.31,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_126_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 153.24,
+      "width_mm": 207.26,
+      "height_mm": 121.5,
+      "coverage_ratio": 0.437
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+{
+  "page_id": "PAGE_275",
+  "page_number": 275,
+  "printed_page": 257,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_275.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.084
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6",
+      "normalized_text": "ACTIVITY 6",
+      "position": {
+        "x": 26.23,
+        "y": 16.71,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the following paragraph. Circle the capitalization errors and make corrections above the errors.",
+      "normalized_text": "Read the following paragraph. Circle the capitalization errors and make corrections above the errors.",
+      "position": {
+        "x": 23.05,
+        "y": 23.06,
+        "width": 156.29,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 83",
+      "normalized_text": "ExampIe Paragraph 83",
+      "position": {
+        "x": 136.84,
+        "y": 36.59,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "my beginnings in foreign languages",
+      "normalized_text": "my beginnings in foreign languages",
+      "position": {
+        "x": 47.8,
+        "y": 50.34,
+        "width": 70.85,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I have always 10`로d foreign languages. When I was in tenth grade,",
+      "normalized_text": "I have always 10`로d foreign languages. When I was in tenth grade,",
+      "position": {
+        "x": 39.34,
+        "y": 62.61,
+        "width": 101.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t00k my first foreign language class. lt was french I. My teacher was",
+      "normalized_text": "t00k my first foreign language class. lt was french I. My teacher was",
+      "position": {
+        "x": 30.45,
+        "y": 69.59,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "named mrs. montluzin. She was a wonderful teacher who inspired me to",
+      "normalized_text": "named mrs. montluzin. She was a wonderful teacher who inspired me to",
+      "position": {
+        "x": 28.34,
+        "y": 76.57,
+        "width": 112.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "develop my interest in foreign languages. Before 1 finished high school,",
+      "normalized_text": "develop my interest in foreign languages. Before 1 finished high school,",
+      "position": {
+        "x": 28.34,
+        "y": 83.77,
+        "width": 109.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I t00k a second year offrench and one year spanish. I wish my high",
+      "normalized_text": "I t00k a second year offrench and one year spanish. I wish my high",
+      "position": {
+        "x": 28.34,
+        "y": 90.75,
+        "width": 108.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "school had offered latin or greek, but the small size ofthe school body",
+      "normalized_text": "school had offered latin or greek, but the small size ofthe school body",
+      "position": {
+        "x": 28.13,
+        "y": 97.73,
+        "width": 108.71,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "prevented this. Over the years since I graduated from high school, 1 have",
+      "normalized_text": "prevented this. Over the years since I graduated from high school, 1 have",
+      "position": {
+        "x": 28.13,
+        "y": 104.92,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lived and worked abroad. studied arabic when I lived in saudi arabia,",
+      "normalized_text": "lived and worked abroad. studied arabic when I lived in saudi arabia,",
+      "position": {
+        "x": 28.13,
+        "y": 111.9,
+        "width": 108.71,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "japanese in japan, and malay in malaysia. TWO years ago, I t00k a german",
+      "normalized_text": "japanese in japan, and malay in malaysia. TWO years ago, I t00k a german",
+      "position": {
+        "x": 27.92,
+        "y": 119.09,
+        "width": 113.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "class in the united states. Because of recent travels to uzbekistan and",
+      "normalized_text": "class in the united states. Because of recent travels to uzbekistan and",
+      "position": {
+        "x": 28.13,
+        "y": 126.07,
+        "width": 105.96,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "kyrgyzstan, which are tWO republics from the former soviet union, I have",
+      "normalized_text": "kyrgyzstan, which are tWO republics from the former soviet union, I have",
+      "position": {
+        "x": 28.13,
+        "y": 133.05,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a Strong desire tO study russian. I hope that my love oflearning forelgn",
+      "normalized_text": "a Strong desire tO study russian. I hope that my love oflearning forelgn",
+      "position": {
+        "x": 28.13,
+        "y": 140.24,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "languages Will continue.",
+      "normalized_text": "languages Will continue.",
+      "position": {
+        "x": 28.13,
+        "y": 147.22,
+        "width": 37.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Punctuation Activities",
+      "normalized_text": "Punctuation Activities",
+      "position": {
+        "x": 23.05,
+        "y": 164.99,
+        "width": 76.98,
+        "height": 5.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "End Punctuation",
+      "normalized_text": "End Punctuation",
+      "position": {
+        "x": 23.05,
+        "y": 174.09,
+        "width": 47.16,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The three most common punctuation marks found at the end Of English sentences are the",
+      "normalized_text": "The three most common punctuation marks found at the end Of English sentences are the",
+      "position": {
+        "x": 33.63,
+        "y": 181.28,
+        "width": 138.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "period, the question mark, and the exclamation point. lt is important t0 know how t0 use all three Of",
+      "normalized_text": "period, the question mark, and the exclamation point. lt is important t0 know how t0 use all three Of",
+      "position": {
+        "x": 22.63,
+        "y": 185.93,
+        "width": 158.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "them correctly. Of these three, however, the period is far the most commonly used punctuation mark.",
+      "normalized_text": "them correctly. Of these three, however, the period is far the most commonly used punctuation mark.",
+      "position": {
+        "x": 22.63,
+        "y": 190.59,
+        "width": 161.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. period (0 A periOd is used at the end Ofa declarative sentence.",
+      "normalized_text": "1. period (0 A periOd is used at the end Ofa declarative sentence.",
+      "position": {
+        "x": 22.84,
+        "y": 199.26,
+        "width": 101.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ThiS sentenCe iS a declarative sentence.",
+      "normalized_text": "ThiS sentenCe iS a declarative sentence.",
+      "position": {
+        "x": 33.63,
+        "y": 206.24,
+        "width": 55.62,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ThiS sentence iS not a question.",
+      "normalized_text": "ThiS sentence iS not a question.",
+      "position": {
+        "x": 33.63,
+        "y": 213.01,
+        "width": 44.84,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AII three Of these sentences end with a period•",
+      "normalized_text": "AII three Of these sentences end with a period•",
+      "position": {
+        "x": 33.63,
+        "y": 219.57,
+        "width": 66.83,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. question mark (?) A question mark is used at the end Ofa question.",
+      "normalized_text": "2. question mark (?) A question mark is used at the end Ofa question.",
+      "position": {
+        "x": 22.63,
+        "y": 230.36,
+        "width": 109.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ls this idea difficult?",
+      "normalized_text": "ls this idea difficult?",
+      "position": {
+        "x": 33.84,
+        "y": 237.34,
+        "width": 28.13,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "|5 it hard to remember the name of this mark?",
+      "normalized_text": "|5 it hard to remember the name of this mark?",
+      "position": {
+        "x": 33.84,
+        "y": 244.11,
+        "width": 66.2,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "HOW many questions are in this group?",
+      "normalized_text": "HOW many questions are in this group?",
+      "position": {
+        "x": 33.84,
+        "y": 250.87,
+        "width": 56.05,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Punctuation Activities",
+      "normalized_text": "Punctuation Activities",
+      "position": {
+        "x": 160.31,
+        "y": 266.74,
+        "width": 32.78,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "257",
+      "normalized_text": "257",
+      "position": {
+        "x": 196.9,
+        "y": 266.74,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

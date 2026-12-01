@@ -1,0 +1,257 @@
+{
+  "page_id": "PAGE_129",
+  "page_number": 129,
+  "printed_page": 113,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_129.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.326
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 10",
+      "normalized_text": "ACTIVITY 10",
+      "position": {
+        "x": 24.74,
+        "y": 12.06,
+        "width": 24.32,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1he sentences below are false. With a partner, rewrite each sentence using the negative [0口n (교 the",
+      "normalized_text": "1he sentences below are false. With a partner, rewrite each sentence using the negative [0口n (교 the",
+      "position": {
+        "x": 22.84,
+        "y": 19.05,
+        "width": 152.06,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "verb tO make the sentence true. Then write a correct afflrmative sentence. Follow the example.",
+      "normalized_text": "verb tO make the sentence true. Then write a correct afflrmative sentence. Follow the example.",
+      "position": {
+        "x": 22.84,
+        "y": 23.71,
+        "width": 145.08,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOTE: Some verbs are regular, and some are irregular.",
+      "normalized_text": "NOTE: Some verbs are regular, and some are irregular.",
+      "position": {
+        "x": 22.84,
+        "y": 28.36,
+        "width": 84.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "There is a longer list of common irregular verbs on page 235 in the Brief Writer# Handbook.",
+      "normalized_text": "There is a longer list of common irregular verbs on page 235 in the Brief Writer# Handbook.",
+      "position": {
+        "x": 24.53,
+        "y": 39.58,
+        "width": 136.41,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. John F. Kennedywas a leader in Mexico.",
+      "normalized_text": "1. John F. Kennedywas a leader in Mexico.",
+      "position": {
+        "x": 23.05,
+        "y": 51.65,
+        "width": 66.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "JOhn F. Kennedy was not a leader in Mexico. He was a leader in the United States.",
+      "normalized_text": "JOhn F. Kennedy was not a leader in Mexico. He was a leader in the United States.",
+      "position": {
+        "x": 32.15,
+        "y": 59.27,
+        "width": 149.31,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Confucius lived in Colombia.",
+      "normalized_text": "2. Confucius lived in Colombia.",
+      "position": {
+        "x": 23.05,
+        "y": 69.43,
+        "width": 49.91,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Zinedine Zidane played professional basketball.",
+      "normalized_text": "3. Zinedine Zidane played professional basketball.",
+      "position": {
+        "x": 23.05,
+        "y": 87.21,
+        "width": 78.04,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Lady Gaga sang her songs in Arabic.",
+      "normalized_text": "4. Lady Gaga sang her songs in Arabic.",
+      "position": {
+        "x": 22.84,
+        "y": 104.77,
+        "width": 60.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "113",
+      "normalized_text": "113",
+      "position": {
+        "x": 196.05,
+        "y": 263.52,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_129_01",
+      "type": "photo_or_illustration",
+      "x_mm": 28.76,
+      "y_mm": 127.85,
+      "width_mm": 158.2,
+      "height_mm": 129.33,
+      "coverage_ratio": 0.355
+    }
+  ]
+}

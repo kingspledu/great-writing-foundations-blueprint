@@ -1,0 +1,562 @@
+{
+  "page_id": "PAGE_012",
+  "page_number": 12,
+  "printed_page": "xii",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "preface_overview",
+  "pedagogical_purpose": "Front matter overview and series introduction.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_012.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.376
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "I a Great writing 2:",
+      "normalized_text": "I a Great writing 2:",
+      "position": {
+        "x": 23.26,
+        "y": 14.6,
+        "width": 126.9,
+        "height": 9.31,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Great Paragraphs",
+      "normalized_text": "Great Paragraphs",
+      "position": {
+        "x": 102.57,
+        "y": 24.75,
+        "width": 51.39,
+        "height": 6.35,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Framed by engaging National Geographic content, the new edition Of the Great",
+      "normalized_text": "Framed by engaging National Geographic content, the new edition Of the Great",
+      "position": {
+        "x": 24.96,
+        "y": 46.11,
+        "width": 145.51,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing series helps students write better sentences, paragraphs, and essays. The new",
+      "normalized_text": "Writing series helps students write better sentences, paragraphs, and essays. The new",
+      "position": {
+        "x": 24.96,
+        "y": 50.98,
+        "width": 153.54,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Foundations level meets the needs Of low-level learners through practice in basic",
+      "normalized_text": "Foundations level meets the needs Of low-level learners through practice in basic",
+      "position": {
+        "x": 24.74,
+        "y": 55.42,
+        "width": 146.14,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "grammar, vocabulary, and spelling, while all levels feature clear explanations, student",
+      "normalized_text": "grammar, vocabulary, and spelling, while all levels feature clear explanations, student",
+      "position": {
+        "x": 24.74,
+        "y": 60.07,
+        "width": 154.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "writing models, and meaningful practice opportunities. The new edition Of the Great",
+      "normalized_text": "writing models, and meaningful practice opportunities. The new edition Of the Great",
+      "position": {
+        "x": 24.53,
+        "y": 64.52,
+        "width": 154.6,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing series develops academic writing skills for learners at all levels.",
+      "normalized_text": "Writing series develops academic writing skills for learners at all levels.",
+      "position": {
+        "x": 24.96,
+        "y": 69.17,
+        "width": 127.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 paragraphs",
+      "normalized_text": "1 paragraphs",
+      "position": {
+        "x": 27.92,
+        "y": 86.73,
+        "width": 19.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmpactful National",
+      "normalized_text": "lmpactful National",
+      "position": {
+        "x": 142.76,
+        "y": 91.8,
+        "width": 35.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Geographic images",
+      "normalized_text": "Geographic images",
+      "position": {
+        "x": 142.55,
+        "y": 96.46,
+        "width": 36.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "provide engaging",
+      "normalized_text": "provide engaging",
+      "position": {
+        "x": 142.76,
+        "y": 101.11,
+        "width": 31.72,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tOPlCS tO encourage",
+      "normalized_text": "tOPlCS tO encourage",
+      "position": {
+        "x": 142.33,
+        "y": 105.98,
+        "width": 35.74,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "student writing.",
+      "normalized_text": "student writing.",
+      "position": {
+        "x": 142.55,
+        "y": 110.21,
+        "width": 28.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "- Re•ding Examp1• -",
+      "normalized_text": "- Re•ding Examp1• -",
+      "position": {
+        "x": 106.59,
+        "y": 139.4,
+        "width": 50.34,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "E恥”*",
+      "normalized_text": "E恥”*",
+      "position": {
+        "x": 153.33,
+        "y": 152.51,
+        "width": 8.04,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Destination",
+      "normalized_text": "A Destination",
+      "position": {
+        "x": 119.7,
+        "y": 157.38,
+        "width": 24.11,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Over 100 Sample Writing",
+      "normalized_text": "Over 100 Sample Writing",
+      "position": {
+        "x": 40.18,
+        "y": 176.2,
+        "width": 49.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ModeIs focus on specific writing",
+      "normalized_text": "ModeIs focus on specific writing",
+      "position": {
+        "x": 30.67,
+        "y": 180.86,
+        "width": 59.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "skills and rhetorical modes.",
+      "normalized_text": "skills and rhetorical modes.",
+      "position": {
+        "x": 41.24,
+        "y": 185.3,
+        "width": 48.64,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VocabuIa『y WO『ds are glossed tO",
+      "normalized_text": "VocabuIa『y WO『ds are glossed tO",
+      "position": {
+        "x": 27.49,
+        "y": 192.07,
+        "width": 62.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "encourage independent mastery",
+      "normalized_text": "encourage independent mastery",
+      "position": {
+        "x": 31.3,
+        "y": 196.72,
+        "width": 58.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "~ N« ” - tiünk",
+      "normalized_text": "~ N« ” - tiünk",
+      "position": {
+        "x": 130.91,
+        "y": 195.24,
+        "width": 25.59,
+        "height": 1.48,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of new",
+      "normalized_text": "Of new",
+      "position": {
+        "x": 65.14,
+        "y": 201.38,
+        "width": 12.69,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_012_06",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 34.27,
+      "coverage_ratio": 0.125
+    },
+    {
+      "region_id": "IMG_012_05",
+      "type": "photo_or_illustration",
+      "x_mm": 24.74,
+      "y_mm": 46.54,
+      "width_mm": 107.44,
+      "height_mm": 26.44,
+      "coverage_ratio": 0.049
+    },
+    {
+      "region_id": "IMG_012_04",
+      "type": "photo_or_illustration",
+      "x_mm": 131.55,
+      "y_mm": 46.75,
+      "width_mm": 47.37,
+      "height_mm": 25.6,
+      "coverage_ratio": 0.021
+    },
+    {
+      "region_id": "IMG_012_03",
+      "type": "photo_or_illustration",
+      "x_mm": 24.32,
+      "y_mm": 82.29,
+      "width_mm": 154.6,
+      "height_mm": 73.4,
+      "coverage_ratio": 0.198
+    },
+    {
+      "region_id": "IMG_012_02",
+      "type": "photo_or_illustration",
+      "x_mm": 27.71,
+      "y_mm": 176.2,
+      "width_mm": 80.79,
+      "height_mm": 28.13,
+      "coverage_ratio": 0.04
+    },
+    {
+      "region_id": "IMG_012_01",
+      "type": "photo_or_illustration",
+      "x_mm": 98.77,
+      "y_mm": 202.43,
+      "width_mm": 88.4,
+      "height_mm": 51.19,
+      "coverage_ratio": 0.079
+    }
+  ]
+}

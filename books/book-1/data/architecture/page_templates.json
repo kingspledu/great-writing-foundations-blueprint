@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_002",
+  "templates": [
+    {
+      "layout_id": "TPL_GRAMMAR_ACTIVITY",
+      "name": "Grammar Activity",
+      "count": 165
+    },
+    {
+      "layout_id": "TPL_GRAMMAR_INTRO",
+      "name": "Grammar Intro",
+      "count": 36
+    },
+    {
+      "layout_id": "TPL_HANDBOOK_REFERENCE",
+      "name": "Handbook Reference",
+      "count": 22
+    },
+    {
+      "layout_id": "TPL_WRITING_PRODUCTION",
+      "name": "Writing Production",
+      "count": 20
+    },
+    {
+      "layout_id": "TPL_FRONT_MATTER",
+      "name": "Front Matter",
+      "count": 16
+    },
+    {
+      "layout_id": "TPL_UNIT_OPENER_LEFT",
+      "name": "Unit Opener Left",
+      "count": 8
+    },
+    {
+      "layout_id": "TPL_UNIT_OPENER_RIGHT",
+      "name": "Unit Opener Right",
+      "count": 8
+    },
+    {
+      "layout_id": "TPL_SENTENCES_WORKSHOP",
+      "name": "Sentences Workshop",
+      "count": 5
+    },
+    {
+      "layout_id": "TPL_INDEX",
+      "name": "Index",
+      "count": 3
+    },
+    {
+      "layout_id": "TPL_VOCAB_GRID",
+      "name": "Vocab Grid",
+      "count": 2
+    },
+    {
+      "layout_id": "TPL_COVER_TITLE",
+      "name": "Cover Title",
+      "count": 1
+    }
+  ]
+}

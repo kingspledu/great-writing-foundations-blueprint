@@ -1,0 +1,327 @@
+{
+  "page_id": "PAGE_119",
+  "page_number": 119,
+  "printed_page": 103,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_119.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.044
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. 111 class, an engineering professor asks them to solve a 1년개d problem.",
+      "normalized_text": "2. 111 class, an engineering professor asks them to solve a 1년개d problem.",
+      "position": {
+        "x": 25.17,
+        "y": 11.01,
+        "width": 112.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. The women are not engineers, but they are creative.",
+      "normalized_text": "3. The women are not engineers, but they are creative.",
+      "position": {
+        "x": 25.17,
+        "y": 28.57,
+        "width": 83.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Julia Jessica decide to create a playful energy source for the world.",
+      "normalized_text": "4. Julia Jessica decide to create a playful energy source for the world.",
+      "position": {
+        "x": 25.17,
+        "y": 46.14,
+        "width": 112.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. They study different countries with few power sources.",
+      "normalized_text": "5. They study different countries with few power sources.",
+      "position": {
+        "x": 25.38,
+        "y": 63.92,
+        "width": 88.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. ln these countries, both adults and children play soccer dailY",
+      "normalized_text": "6. ln these countries, both adults and children play soccer dailY",
+      "position": {
+        "x": 25.17,
+        "y": 81.7,
+        "width": 98.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Julia and Jessica finally discover their idea!",
+      "normalized_text": "7. Julia and Jessica finally discover their idea!",
+      "position": {
+        "x": 25.38,
+        "y": 99.27,
+        "width": 69.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. The women create a SOCCer ball with a battery inside.",
+      "normalized_text": "8. The women create a SOCCer ball with a battery inside.",
+      "position": {
+        "x": 25.38,
+        "y": 117.05,
+        "width": 85.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. Jessica, Julia, and their friends work 011 many versions 0f the soccer ball.",
+      "normalized_text": "9. Jessica, Julia, and their friends work 011 many versions 0f the soccer ball.",
+      "position": {
+        "x": 25.38,
+        "y": 134.62,
+        "width": 115.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Finally, they develop a working ball!",
+      "normalized_text": "10. Finally, they develop a working ball!",
+      "position": {
+        "x": 23.69,
+        "y": 152.4,
+        "width": 61.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "11. 'They decide t0 call the ball the SOCCKET.",
+      "normalized_text": "11. 'They decide t0 call the ball the SOCCKET.",
+      "position": {
+        "x": 23.69,
+        "y": 169.97,
+        "width": 71.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "12. 1Ⅵ1리1 someone kicks the SOCCKET, it captures the energy from the ball's motion.",
+      "normalized_text": "12. 1Ⅵ1리1 someone kicks the SOCCKET, it captures the energy from the ball's motion.",
+      "position": {
+        "x": 23.69,
+        "y": 187.75,
+        "width": 133.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "13. Then the battery stores the energy and powers LED lights and cell phones.",
+      "normalized_text": "13. Then the battery stores the energy and powers LED lights and cell phones.",
+      "position": {
+        "x": 23.69,
+        "y": 205.31,
+        "width": 120.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "14. Julia and Jessica introduce their product in EI Salvador, Mexico, and South Africa.",
+      "normalized_text": "14. Julia and Jessica introduce their product in EI Salvador, Mexico, and South Africa.",
+      "position": {
+        "x": 23.69,
+        "y": 222.88,
+        "width": 132.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "15. People use the SOCCKET and love it.",
+      "normalized_text": "15. People use the SOCCKET and love it.",
+      "position": {
+        "x": 23.69,
+        "y": 240.66,
+        "width": 64.08,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "103",
+      "normalized_text": "103",
+      "position": {
+        "x": 196.69,
+        "y": 263.31,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

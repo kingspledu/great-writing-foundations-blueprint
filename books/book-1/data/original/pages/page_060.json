@@ -1,0 +1,367 @@
+{
+  "page_id": "PAGE_060",
+  "page_number": 60,
+  "printed_page": 44,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_060.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.063
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6",
+      "normalized_text": "ACTIVITY 6",
+      "position": {
+        "x": 30.45,
+        "y": 13.12,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Copying a Paragraph",
+      "normalized_text": "Copying a Paragraph",
+      "position": {
+        "x": 57.53,
+        "y": 12.7,
+        "width": 45.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "On the lines below, copy the six sentences about ice cream from Activity 13 飜1 page 16 (Unit 1). Be sure",
+      "normalized_text": "On the lines below, copy the six sentences about ice cream from Activity 13 飜1 page 16 (Unit 1). Be sure",
+      "position": {
+        "x": 28.34,
+        "y": 20.11,
+        "width": 160.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO indent the first line. Use correct punctuation at the end Of each sentence. Give this paragraph a title.",
+      "normalized_text": "tO indent the first line. Use correct punctuation at the end Of each sentence. Give this paragraph a title.",
+      "position": {
+        "x": 28.55,
+        "y": 24.76,
+        "width": 157.98,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1•Ⅵ1라1 y()11 finish, read your new paragraph•",
+      "normalized_text": "1•Ⅵ1라1 y()11 finish, read your new paragraph•",
+      "position": {
+        "x": 28.34,
+        "y": 29.42,
+        "width": 67.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 9",
+      "normalized_text": "ExampIe Paragraph 9",
+      "position": {
+        "x": 28.55,
+        "y": 40.22,
+        "width": 45.26,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7",
+      "normalized_text": "ACTIVITY 7",
+      "position": {
+        "x": 31.3,
+        "y": 164.25,
+        "width": 22.0,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing an 0『iginal Paragraph",
+      "normalized_text": "Writing an 0『iginal Paragraph",
+      "position": {
+        "x": 58.16,
+        "y": 163.62,
+        "width": 65.77,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Answer the questions. Use complete sentences.",
+      "normalized_text": "Answer the questions. Use complete sentences.",
+      "position": {
+        "x": 29.19,
+        "y": 171.24,
+        "width": 71.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Who is your favorite singer?",
+      "normalized_text": "1. Who is your favorite singer?",
+      "position": {
+        "x": 29.4,
+        "y": 179.07,
+        "width": 48.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My favorite singer is",
+      "normalized_text": "My favorite singer is",
+      "position": {
+        "x": 82.69,
+        "y": 177.37,
+        "width": 37.65,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What country does he or she come from?",
+      "normalized_text": "2. What country does he or she come from?",
+      "position": {
+        "x": 29.19,
+        "y": 186.69,
+        "width": 68.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What kind 0f music does he 1” she sing?",
+      "normalized_text": "3. What kind 0f music does he 1” she sing?",
+      "position": {
+        "x": 29.19,
+        "y": 194.52,
+        "width": 67.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What is your favorite song by this singer?",
+      "normalized_text": "4. What is your favorite song by this singer?",
+      "position": {
+        "x": 29.19,
+        "y": 210.18,
+        "width": 68.52,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Why d0 you like this singer?",
+      "normalized_text": "5. Why d0 you like this singer?",
+      "position": {
+        "x": 29.4,
+        "y": 225.63,
+        "width": 48.64,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "44",
+      "normalized_text": "44",
+      "position": {
+        "x": 11.42,
+        "y": 263.95,
+        "width": 4.02,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 2 • Understanding Paragraph Basics",
+      "normalized_text": "UNIT 2 • Understanding Paragraph Basics",
+      "position": {
+        "x": 19.46,
+        "y": 263.95,
+        "width": 62.18,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

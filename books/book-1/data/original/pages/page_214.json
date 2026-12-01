@@ -1,0 +1,257 @@
+{
+  "page_id": "PAGE_214",
+  "page_number": 214,
+  "printed_page": 198,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_214.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.552
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 13",
+      "normalized_text": "ACTIVITY 13",
+      "position": {
+        "x": 30.24,
+        "y": 13.12,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Reviewing Place Phrases and Time Words",
+      "normalized_text": "Reviewing Place Phrases and Time Words",
+      "position": {
+        "x": 60.06,
+        "y": 12.06,
+        "width": 90.31,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1he paragraph is missing three sentences. The parts of the missing sentences are listed below.",
+      "normalized_text": "1he paragraph is missing three sentences. The parts of the missing sentences are listed below.",
+      "position": {
+        "x": 28.34,
+        "y": 19.68,
+        "width": 143.6,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words tO make correct sentences. Use the correct verb tense. %en write the complete",
+      "normalized_text": "Unscramble the words tO make correct sentences. Use the correct verb tense. %en write the complete",
+      "position": {
+        "x": 28.34,
+        "y": 24.13,
+        "width": 157.35,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentences 011 the lines. Use correct capitalization and punctuation.",
+      "normalized_text": "sentences 011 the lines. Use correct capitalization and punctuation.",
+      "position": {
+        "x": 28.55,
+        "y": 29.0,
+        "width": 102.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. attend / in lstanbul, Turkey / Daniel / an important company meeting / in two days",
+      "normalized_text": "1. attend / in lstanbul, Turkey / Daniel / an important company meeting / in two days",
+      "position": {
+        "x": 28.76,
+        "y": 36.62,
+        "width": 133.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. hisflight / at 5:00 P.M. / leave / from Gate 32",
+      "normalized_text": "2. hisflight / at 5:00 P.M. / leave / from Gate 32",
+      "position": {
+        "x": 28.76,
+        "y": 44.66,
+        "width": 72.54,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. his suitcase / Daniel / put in ten minutes / in the car",
+      "normalized_text": "3. his suitcase / Daniel / put in ten minutes / in the car",
+      "position": {
+        "x": 28.76,
+        "y": 52.49,
+        "width": 87.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 66",
+      "normalized_text": "Example Paragraph 66",
+      "position": {
+        "x": 28.76,
+        "y": 71.54,
+        "width": 47.8,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Long FIight",
+      "normalized_text": "A Long FIight",
+      "position": {
+        "x": 73.39,
+        "y": 85.3,
+        "width": 27.71,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "198 UNIT 7 • Writing (에1히ex gentences with Adjective Clauses",
+      "normalized_text": "198 UNIT 7 • Writing (에1히ex gentences with Adjective Clauses",
+      "position": {
+        "x": 12.9,
+        "y": 263.1,
+        "width": 98.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_214_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 128.48,
+      "width_mm": 207.26,
+      "height_mm": 146.26,
+      "coverage_ratio": 0.526
+    }
+  ]
+}

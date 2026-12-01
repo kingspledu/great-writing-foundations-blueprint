@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_002",
+  "target_level": {
+    "cefr": "A2 (High-Beginner)",
+    "audience": "Academic English writing learners",
+    "pedagogical_model": "Model Analysis -> Grammar for Writing -> Building Better Vocabulary -> Building Better Sentences -> Original Student Writing"
+  },
+  "unit_pedagogical_cycle": [
+    {
+      "stage": 1,
+      "section_id": "SEC_OPENER",
+      "name": "Unit Opener & Freewrite",
+      "pages_per_unit": 2,
+      "purpose": "Visual schema activation, unit goals, and diagnostic freewrite."
+    },
+    {
+      "stage": 2,
+      "section_id": "SEC_WRITING_MODEL",
+      "name": "Writing Focus & Model Analysis",
+      "pages_per_unit": "6-12",
+      "purpose": "Analyze authentic model paragraphs, topic/supporting/concluding sentences, and rhetorical patterns."
+    },
+    {
+      "stage": 3,
+      "section_id": "SEC_GRAMMAR",
+      "name": "Grammar for Writing",
+      "pages_per_unit": "6-10",
+      "purpose": "Targeted sentence/clause grammar rules with editing practice."
+    },
+    {
+      "stage": 4,
+      "section_id": "SEC_VOCAB",
+      "name": "Building Better Vocabulary",
+      "pages_per_unit": "3-4",
+      "purpose": "Word Associations, Collocations, and Parts of Speech academic vocabulary drills."
+    },
+    {
+      "stage": 5,
+      "section_id": "SEC_WRITING",
+      "name": "Original Student Writing & Timed Writing",
+      "pages_per_unit": "4-6",
+      "purpose": "Scaffolded original writing, Peer Editing, Photo Topic, and Timed Writing."
+    }
+  ]
+}

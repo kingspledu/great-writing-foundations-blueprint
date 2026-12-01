@@ -1,0 +1,527 @@
+{
+  "page_id": "PAGE_032",
+  "page_number": 32,
+  "printed_page": 14,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_032.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.058
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 24.74,
+        "y": 12.06,
+        "width": 24.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the main idea ofthe paragraph?",
+      "normalized_text": "1. What is the main idea ofthe paragraph?",
+      "position": {
+        "x": 24.96,
+        "y": 18.83,
+        "width": 66.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. How many sentences are there in the paragraph?",
+      "normalized_text": "2. How many sentences are there in the paragraph?",
+      "position": {
+        "x": 24.74,
+        "y": 44.21,
+        "width": 80.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. How many sentences dO NOT relate tO the main idea?",
+      "normalized_text": "3. How many sentences dO NOT relate tO the main idea?",
+      "position": {
+        "x": 24.74,
+        "y": 54.15,
+        "width": 88.4,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Draw a line through",
+      "normalized_text": "Draw a line through",
+      "position": {
+        "x": 148.89,
+        "y": 53.94,
+        "width": 31.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "any unrelated sentences•",
+      "normalized_text": "any unrelated sentences•",
+      "position": {
+        "x": 29.82,
+        "y": 58.59,
+        "width": 37.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Draw a line under the topic sentence. (Remember that the topic sentence is the sentence that helps",
+      "normalized_text": "4. Draw a line under the topic sentence. (Remember that the topic sentence is the sentence that helps",
+      "position": {
+        "x": 24.74,
+        "y": 68.54,
+        "width": 156.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the reader understand the main idea.)",
+      "normalized_text": "the reader understand the main idea.)",
+      "position": {
+        "x": 29.61,
+        "y": 73.19,
+        "width": 58.58,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. ls this paragraph indented? yes 그 no",
+      "normalized_text": "5. ls this paragraph indented? yes 그 no",
+      "position": {
+        "x": 24.74,
+        "y": 82.92,
+        "width": 70.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Draw two lines under the concluding sentence. How is the information in the concluding sentence",
+      "normalized_text": "6. Draw two lines under the concluding sentence. How is the information in the concluding sentence",
+      "position": {
+        "x": 24.74,
+        "y": 92.86,
+        "width": 156.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "related to the information in the topic sentence?",
+      "normalized_text": "related to the information in the topic sentence?",
+      "position": {
+        "x": 29.61,
+        "y": 97.52,
+        "width": 74.23,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8",
+      "normalized_text": "ACTIVITY 8",
+      "position": {
+        "x": 26.86,
+        "y": 127.76,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Analyzing the Features Of the Example Pa『agraphs",
+      "normalized_text": "Analyzing the Features Of the Example Pa『agraphs",
+      "position": {
+        "x": 53.93,
+        "y": 127.34,
+        "width": 111.24,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "LOOk at these three example paragraphs again: ℃hile and Brazil” page 4, \"An Easy Sandwich”",
+      "normalized_text": "LOOk at these three example paragraphs again: ℃hile and Brazil” page 4, \"An Easy Sandwich”",
+      "position": {
+        "x": 24.74,
+        "y": 134.74,
+        "width": 148.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "page 7, and \"My First Flight” on page 9. Fill ⅱ1 the information about the features 0f each paragraph•",
+      "normalized_text": "page 7, and \"My First Flight” on page 9. Fill ⅱ1 the information about the features 0f each paragraph•",
+      "position": {
+        "x": 24.53,
+        "y": 139.4,
+        "width": 154.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Write the topic sentence 0f each paragraph•",
+      "normalized_text": "1. Write the topic sentence 0f each paragraph•",
+      "position": {
+        "x": 24.96,
+        "y": 147.22,
+        "width": 71.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"Chile and Brazil”",
+      "normalized_text": "\"Chile and Brazil”",
+      "position": {
+        "x": 29.61,
+        "y": 156.96,
+        "width": 27.92,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"An Easy Sandwich”",
+      "normalized_text": "\"An Easy Sandwich”",
+      "position": {
+        "x": 29.61,
+        "y": 174.72,
+        "width": 31.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"My First Flight”",
+      "normalized_text": "\"My First Flight”",
+      "position": {
+        "x": 29.61,
+        "y": 192.49,
+        "width": 26.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What is the main idea 0f paragraph?",
+      "normalized_text": "2. What is the main idea 0f paragraph?",
+      "position": {
+        "x": 24.74,
+        "y": 210.05,
+        "width": 69.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"Chile and Brazil”",
+      "normalized_text": "\"Chile and Brazil”",
+      "position": {
+        "x": 29.61,
+        "y": 219.99,
+        "width": 27.92,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"An Easy Sandwich”",
+      "normalized_text": "\"An Easy Sandwich”",
+      "position": {
+        "x": 29.61,
+        "y": 229.72,
+        "width": 31.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"My First F1ight”",
+      "normalized_text": "\"My First F1ight”",
+      "position": {
+        "x": 29.61,
+        "y": 239.66,
+        "width": 26.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "14",
+      "normalized_text": "14",
+      "position": {
+        "x": 6.77,
+        "y": 263.78,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 1 • Paragraphs",
+      "normalized_text": "UNIT 1 • Paragraphs",
+      "position": {
+        "x": 14.38,
+        "y": 263.57,
+        "width": 30.88,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

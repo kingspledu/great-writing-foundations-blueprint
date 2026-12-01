@@ -1,0 +1,266 @@
+{
+  "page_id": "PAGE_040",
+  "page_number": 40,
+  "printed_page": 22,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Unit 1 Building Better Sentences workshop.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_040.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.536
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 24.53,
+        "y": 144.9,
+        "width": 24.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Whatis the t叩ic ofthe paragraph?",
+      "normalized_text": "1. Whatis the t叩ic ofthe paragraph?",
+      "position": {
+        "x": 24.74,
+        "y": 151.88,
+        "width": 59.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Does the paragraph have a topic sentence? If so, write it here. lfnot, create 이le here.",
+      "normalized_text": "Does the paragraph have a topic sentence? If so, write it here. lfnot, create 이le here.",
+      "position": {
+        "x": 29.4,
+        "y": 161.61,
+        "width": 129.64,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Are all the sentences related t0 the topic? If not, write the unrelated sentences here.",
+      "normalized_text": "2. Are all the sentences related t0 the topic? If not, write the unrelated sentences here.",
+      "position": {
+        "x": 24.32,
+        "y": 186.99,
+        "width": 132.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. ls the first line indented? 그 yes no",
+      "normalized_text": "3. ls the first line indented? 그 yes no",
+      "position": {
+        "x": 24.32,
+        "y": 212.38,
+        "width": 65.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Underline the concluding sentence.",
+      "normalized_text": "4. Underline the concluding sentence.",
+      "position": {
+        "x": 24.11,
+        "y": 222.32,
+        "width": 59.85,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. What words are repeated in bOth the topic sentence and the concluding sentence ofthis paragraph?",
+      "normalized_text": "5. What words are repeated in bOth the topic sentence and the concluding sentence ofthis paragraph?",
+      "position": {
+        "x": 24.32,
+        "y": 232.26,
+        "width": 158.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Building Better Sentences. For further practice with the sentences and paragraphs in this part Of the unit,",
+      "normalized_text": "Building Better Sentences. For further practice with the sentences and paragraphs in this part Of the unit,",
+      "position": {
+        "x": 26.01,
+        "y": 249.39,
+        "width": 156.29,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "go tO Practice 2 on page 285 in Appendix 1.",
+      "normalized_text": "go tO Practice 2 on page 285 in Appendix 1.",
+      "position": {
+        "x": 26.01,
+        "y": 253.41,
+        "width": 64.51,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "22",
+      "normalized_text": "22",
+      "position": {
+        "x": 6.13,
+        "y": 263.36,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 1 • ParagraphS",
+      "normalized_text": "UNIT 1 • ParagraphS",
+      "position": {
+        "x": 13.75,
+        "y": 263.14,
+        "width": 31.09,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_040_02",
+      "type": "photo_or_illustration",
+      "x_mm": 156.72,
+      "y_mm": 2.33,
+      "width_mm": 53.08,
+      "height_mm": 71.29,
+      "coverage_ratio": 0.066
+    },
+    {
+      "region_id": "IMG_040_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 8.46,
+      "width_mm": 209.8,
+      "height_mm": 132.21,
+      "coverage_ratio": 0.483
+    }
+  ]
+}

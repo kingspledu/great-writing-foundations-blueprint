@@ -1,0 +1,447 @@
+{
+  "page_id": "PAGE_274",
+  "page_number": 274,
+  "printed_page": 258,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_274.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.166
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Appendix 2",
+      "normalized_text": "Appendix 2",
+      "position": {
+        "x": 28.13,
+        "y": 25.82,
+        "width": 60.91,
+        "height": 11.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Extra Writing Activities",
+      "normalized_text": "Extra Writing Activities",
+      "position": {
+        "x": 28.76,
+        "y": 45.72,
+        "width": 84.17,
+        "height": 6.98,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ACTIVITY 1",
+      "normalized_text": "WRITING ACTIVITY 1",
+      "position": {
+        "x": 30.45,
+        "y": 61.81,
+        "width": 41.03,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing a Paragraph (Unit 2)",
+      "normalized_text": "Writing a Paragraph (Unit 2)",
+      "position": {
+        "x": 76.56,
+        "y": 61.81,
+        "width": 61.76,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraph, and follow the Steps below tO create 4 new paragraph. Write the new paragraph on",
+      "normalized_text": "Read the paragraph, and follow the Steps below tO create 4 new paragraph. Write the new paragraph on",
+      "position": {
+        "x": 28.55,
+        "y": 69.21,
+        "width": 158.83,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the lines provlded.",
+      "normalized_text": "the lines provlded.",
+      "position": {
+        "x": 28.55,
+        "y": 74.51,
+        "width": 28.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 75",
+      "normalized_text": "Example Paragraph 75",
+      "position": {
+        "x": 28.55,
+        "y": 85.09,
+        "width": 47.8,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "California",
+      "normalized_text": "California",
+      "position": {
+        "x": 76.77,
+        "y": 99.27,
+        "width": 20.51,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lCalifornia is a large State. 21t is located in the western part ofthe",
+      "normalized_text": "lCalifornia is a large State. 21t is located in the western part ofthe",
+      "position": {
+        "x": 45.26,
+        "y": 110.49,
+        "width": 96.44,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "United States. 3The population Of California is approximately 38 million.",
+      "normalized_text": "United States. 3The population Of California is approximately 38 million.",
+      "position": {
+        "x": 34.26,
+        "y": 117.69,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4The biggest cities ⅱ1 California are Los Angeles and San Francisco.",
+      "normalized_text": "4The biggest cities ⅱ1 California are Los Angeles and San Francisco.",
+      "position": {
+        "x": 34.26,
+        "y": 124.88,
+        "width": 100.46,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5Millions 0f tourists visit this State every year. 6They come for the beaches,",
+      "normalized_text": "5Millions 0f tourists visit this State every year. 6They come for the beaches,",
+      "position": {
+        "x": 34.26,
+        "y": 131.66,
+        "width": 111.03,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the mountains, and the great weather that this large state is famous for.",
+      "normalized_text": "the mountains, and the great weather that this large state is famous for.",
+      "position": {
+        "x": 34.47,
+        "y": 138.85,
+        "width": 105.75,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. ln Sentences 1, 3, and 4, change California tO Florida. DO the same for the title.",
+      "normalized_text": "1. ln Sentences 1, 3, and 4, change California tO Florida. DO the same for the title.",
+      "position": {
+        "x": 29.82,
+        "y": 146.26,
+        "width": 125.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ln Sentence 2, change western tO southeastern.",
+      "normalized_text": "2. ln Sentence 2, change western tO southeastern.",
+      "position": {
+        "x": 29.61,
+        "y": 153.24,
+        "width": 75.29,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. ln Sentence 3, change the population number from 38 million to 79 million.",
+      "normalized_text": "3. ln Sentence 3, change the population number from 38 million to 79 million.",
+      "position": {
+        "x": 29.82,
+        "y": 159.81,
+        "width": 120.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. ln Sentence 4, change the names ofthe cities from Los Angeles and San Francisco t0 Miami, Tampa,",
+      "normalized_text": "4. ln Sentence 4, change the names ofthe cities from Los Angeles and San Francisco t0 Miami, Tampa,",
+      "position": {
+        "x": 29.82,
+        "y": 166.58,
+        "width": 156.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and Orlando.",
+      "normalized_text": "and Orlando.",
+      "position": {
+        "x": 34.26,
+        "y": 171.45,
+        "width": 19.88,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. ln Sentence 6, change mountains tO theme parks.",
+      "normalized_text": "5. ln Sentence 6, change mountains tO theme parks.",
+      "position": {
+        "x": 29.82,
+        "y": 177.8,
+        "width": 78.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. ln Sentence 6, change great weather t0 relaxing life.",
+      "normalized_text": "6. ln Sentence 6, change great weather t0 relaxing life.",
+      "position": {
+        "x": 29.82,
+        "y": 184.57,
+        "width": 82.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "258 Appendix 2",
+      "normalized_text": "258 Appendix 2",
+      "position": {
+        "x": 12.06,
+        "y": 263.95,
+        "width": 26.44,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

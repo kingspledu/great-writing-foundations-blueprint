@@ -1,0 +1,417 @@
+{
+  "page_id": "PAGE_059",
+  "page_number": 59,
+  "printed_page": 43,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_059.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.048
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 25.59,
+        "y": 12.7,
+        "width": 21.78,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Working with Titles",
+      "normalized_text": "Working with Titles",
+      "position": {
+        "x": 52.45,
+        "y": 12.49,
+        "width": 42.72,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Each ofthese titles breaks at least 01W ofthe rules listed 이1 page 42. Rewrite each one correctly. Be prepared",
+      "normalized_text": "Each ofthese titles breaks at least 01W ofthe rules listed 이1 page 42. Rewrite each one correctly. Be prepared",
+      "position": {
+        "x": 23.48,
+        "y": 19.9,
+        "width": 160.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO share your answers with your classmates and explain which rule (or rules) the incorrect title breaks.",
+      "normalized_text": "tO share your answers with your classmates and explain which rule (or rules) the incorrect title breaks.",
+      "position": {
+        "x": 23.48,
+        "y": 24.55,
+        "width": 152.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. RAP MUSIC AROUND 111E WORLD",
+      "normalized_text": "1. RAP MUSIC AROUND 111E WORLD",
+      "position": {
+        "x": 23.69,
+        "y": 36.62,
+        "width": 65.14,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. A Handbook For lnternational Students ln Canada",
+      "normalized_text": "2. A Handbook For lnternational Students ln Canada",
+      "position": {
+        "x": 23.69,
+        "y": 53.34,
+        "width": 83.33,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Great Jobs for Teenagers.",
+      "normalized_text": "3. Great Jobs for Teenagers.",
+      "position": {
+        "x": 23.69,
+        "y": 69.85,
+        "width": 43.14,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. My Paragraph",
+      "normalized_text": "4. My Paragraph",
+      "position": {
+        "x": 23.69,
+        "y": 86.57,
+        "width": 26.65,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. How to Upload Your Family Vacation P110t0S to the lnternet",
+      "normalized_text": "5. How to Upload Your Family Vacation P110t0S to the lnternet",
+      "position": {
+        "x": 23.69,
+        "y": 103.08,
+        "width": 97.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Buying A New Car ls Easy",
+      "normalized_text": "6. Buying A New Car ls Easy",
+      "position": {
+        "x": 23.69,
+        "y": 119.8,
+        "width": 45.68,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. The ten Best Movies of AII Time",
+      "normalized_text": "7. The ten Best Movies of AII Time",
+      "position": {
+        "x": 23.9,
+        "y": 136.31,
+        "width": 54.35,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. T0day Was the Best day OfMy Life",
+      "normalized_text": "8. T0day Was the Best day OfMy Life",
+      "position": {
+        "x": 23.9,
+        "y": 153.03,
+        "width": 57.74,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer's Note",
+      "normalized_text": "Writer's Note",
+      "position": {
+        "x": 29.19,
+        "y": 178.01,
+        "width": 28.13,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lndenting the First Line of Every Paragraph",
+      "normalized_text": "lndenting the First Line of Every Paragraph",
+      "position": {
+        "x": 29.19,
+        "y": 185.84,
+        "width": 70.64,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "L00k at the first line 0f Example Paragraph 7 이1 page 39. HOW is the formatting different",
+      "normalized_text": "L00k at the first line 0f Example Paragraph 7 이1 page 39. HOW is the formatting different",
+      "position": {
+        "x": 40.18,
+        "y": 191.34,
+        "width": 135.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "from the other lines in the paragraph?",
+      "normalized_text": "from the other lines in the paragraph?",
+      "position": {
+        "x": 29.19,
+        "y": 196.0,
+        "width": 58.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "LOOk the first line Of Example Paragraph 8 이1 page 40. Do you see how the first line is",
+      "normalized_text": "LOOk the first line Of Example Paragraph 8 이1 page 40. Do you see how the first line is",
+      "position": {
+        "x": 40.18,
+        "y": 203.83,
+        "width": 135.14,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "also moved in? This is called indenting. lt is important t0 indent the first line of every paragraph",
+      "normalized_text": "also moved in? This is called indenting. lt is important t0 indent the first line of every paragraph",
+      "position": {
+        "x": 29.19,
+        "y": 208.28,
+        "width": 149.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "because it tells the reader that a new paragraph is beginning•",
+      "normalized_text": "because it tells the reader that a new paragraph is beginning•",
+      "position": {
+        "x": 29.19,
+        "y": 212.93,
+        "width": 92.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_059_01",
+      "type": "photo_or_illustration",
+      "x_mm": 23.69,
+      "y_mm": 175.26,
+      "width_mm": 160.73,
+      "height_mm": 46.35,
+      "coverage_ratio": 0.129
+    }
+  ]
+}

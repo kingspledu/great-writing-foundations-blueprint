@@ -1,0 +1,707 @@
+{
+  "page_id": "PAGE_232",
+  "page_number": 232,
+  "printed_page": 216,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_232.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.085
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1 1",
+      "normalized_text": "ACTIVITY 1 1",
+      "position": {
+        "x": 30.67,
+        "y": 11.43,
+        "width": 24.32,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing for Connectors",
+      "normalized_text": "Editing for Connectors",
+      "position": {
+        "x": 60.49,
+        "y": 11.01,
+        "width": 49.7,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "l. Reread your paragraph in Activity 5. Did you use any connectors?",
+      "normalized_text": "l. Reread your paragraph in Activity 5. Did you use any connectors?",
+      "position": {
+        "x": 28.97,
+        "y": 18.41,
+        "width": 106.38,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. lfso, copy those sentences below.",
+      "normalized_text": "2. lfso, copy those sentences below.",
+      "position": {
+        "x": 28.76,
+        "y": 24.13,
+        "width": 55.83,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. If not, combine tWO ofyour sentences using a connector (and, but, 코,). Write your new sentence below.",
+      "normalized_text": "3. If not, combine tWO ofyour sentences using a connector (and, but, 코,). Write your new sentence below.",
+      "position": {
+        "x": 28.76,
+        "y": 29.63,
+        "width": 159.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Ask a partner t0 check your sentences. Did you use the connectors correctly?",
+      "normalized_text": "4. Ask a partner t0 check your sentences. Did you use the connectors correctly?",
+      "position": {
+        "x": 28.76,
+        "y": 35.56,
+        "width": 123.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12",
+      "normalized_text": "ACTIVITY 12",
+      "position": {
+        "x": 31.09,
+        "y": 98.85,
+        "width": 24.53,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Practicing Adjective Clauses with Who and That",
+      "normalized_text": "Practicing Adjective Clauses with Who and That",
+      "position": {
+        "x": 60.91,
+        "y": 98.21,
+        "width": 104.69,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline the correct word. Circle the two unrelated sentences.",
+      "normalized_text": "Underline the correct word. Circle the two unrelated sentences.",
+      "position": {
+        "x": 29.19,
+        "y": 105.83,
+        "width": 97.5,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 72",
+      "normalized_text": "ExampIe Paragraph 72",
+      "position": {
+        "x": 28.76,
+        "y": 117.9,
+        "width": 47.8,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "How the Months of the Year Got Their Names",
+      "normalized_text": "How the Months of the Year Got Their Names",
+      "position": {
+        "x": 42.3,
+        "y": 132.93,
+        "width": 90.1,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The names of all twelve months come from Roman culture and",
+      "normalized_text": "The names of all twelve months come from Roman culture and",
+      "position": {
+        "x": 45.47,
+        "y": 144.57,
+        "width": 97.07,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "myths. First, there are several months (1. that / whO) are named after",
+      "normalized_text": "myths. First, there are several months (1. that / whO) are named after",
+      "position": {
+        "x": 34.68,
+        "y": 151.55,
+        "width": 105.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Roman gods and goddesses. Rom馝1 god ofbeginmngs (2. that /",
+      "normalized_text": "Roman gods and goddesses. Rom馝1 god ofbeginmngs (2. that /",
+      "position": {
+        "x": 34.68,
+        "y": 158.54,
+        "width": 104.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wh0) gave us the month 0f January is Janus. month (3. that / who)",
+      "normalized_text": "wh0) gave us the month 0f January is Janus. month (3. that / who)",
+      "position": {
+        "x": 34.68,
+        "y": 165.73,
+        "width": 108.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "got its name from the Roman god 0f war is March. May and June honor",
+      "normalized_text": "got its name from the Roman god 0f war is March. May and June honor",
+      "position": {
+        "x": 34.68,
+        "y": 172.72,
+        "width": 110.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO honor: 10",
+      "normalized_text": "tO honor: 10",
+      "position": {
+        "x": 153.97,
+        "y": 173.14,
+        "width": 17.55,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ShOW respect",
+      "normalized_text": "ShOW respect",
+      "position": {
+        "x": 157.35,
+        "y": 177.16,
+        "width": 17.55,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the Roman goddesses Maia and 11\"10. Some months get their names",
+      "normalized_text": "the Roman goddesses Maia and 11\"10. Some months get their names",
+      "position": {
+        "x": 34.68,
+        "y": 179.91,
+        "width": 104.48,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and admiratIOn",
+      "normalized_text": "and admiratIOn",
+      "position": {
+        "x": 157.35,
+        "y": 180.97,
+        "width": 20.3,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "fOr someone or",
+      "normalized_text": "fOr someone or",
+      "position": {
+        "x": 157.35,
+        "y": 184.78,
+        "width": 20.73,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "from festivals. Both February and April come from special celebrations",
+      "normalized_text": "from festivals. Both February and April come from special celebrations",
+      "position": {
+        "x": 34.68,
+        "y": 186.9,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something",
+      "normalized_text": "something",
+      "position": {
+        "x": 157.35,
+        "y": 188.8,
+        "width": 13.96,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(4. that / wh0) appeared on the old Roman calendar. February usually",
+      "normalized_text": "(4. that / wh0) appeared on the old Roman calendar. February usually",
+      "position": {
+        "x": 34.9,
+        "y": 193.88,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO appear: tO start tO",
+      "normalized_text": "tO appear: tO start tO",
+      "position": {
+        "x": 153.97,
+        "y": 194.94,
+        "width": 29.61,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "01ⅱy has 28 days. Two months (5. that / whO) come in the summer got",
+      "normalized_text": "01ⅱy has 28 days. Two months (5. that / whO) come in the summer got",
+      "position": {
+        "x": 34.9,
+        "y": 201.08,
+        "width": 107.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "their names from Roman emperors. July is the month (6. that / who)",
+      "normalized_text": "their names from Roman emperors. July is the month (6. that / who)",
+      "position": {
+        "x": 34.9,
+        "y": 208.07,
+        "width": 105.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "honors Julius Caesar, and August is named for Emperor Augustus.",
+      "normalized_text": "honors Julius Caesar, and August is named for Emperor Augustus.",
+      "position": {
+        "x": 34.9,
+        "y": 215.05,
+        "width": 101.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "These months are usually hOt. Finally, September, October, November,",
+      "normalized_text": "These months are usually hOt. Finally, September, October, November,",
+      "position": {
+        "x": 34.9,
+        "y": 222.25,
+        "width": 107.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and December are named after the seventh, eighth, ninth, and tenth",
+      "normalized_text": "and December are named after the seventh, eighth, ninth, and tenth",
+      "position": {
+        "x": 34.9,
+        "y": 229.23,
+        "width": 104.27,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "months ofthe Roman calendar. The month names (7. that / who) are so",
+      "normalized_text": "months ofthe Roman calendar. The month names (7. that / who) are so",
+      "position": {
+        "x": 34.9,
+        "y": 236.22,
+        "width": 109.98,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "commonly used today certainly have a very rich history.",
+      "normalized_text": "commonly used today certainly have a very rich history.",
+      "position": {
+        "x": 34.9,
+        "y": 243.2,
+        "width": 86.08,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "216",
+      "normalized_text": "216",
+      "position": {
+        "x": 11.84,
+        "y": 262.25,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Pulling lt AII Together and Preparing for More",
+      "normalized_text": "UNIT 8 • Pulling lt AII Together and Preparing for More",
+      "position": {
+        "x": 21.36,
+        "y": 262.04,
+        "width": 82.9,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

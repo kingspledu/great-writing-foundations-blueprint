@@ -1,0 +1,387 @@
+{
+  "page_id": "PAGE_167",
+  "page_number": 167,
+  "printed_page": 149,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Unit 7 Building Better Sentences workshop.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_167.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.094
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "e. Keep the jar in a co이 place indoors, but be sure that it receives some direct sunlight for a",
+      "normalized_text": "e. Keep the jar in a co이 place indoors, but be sure that it receives some direct sunlight for a",
+      "position": {
+        "x": 40.82,
+        "y": 14.81,
+        "width": 141.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "few hours each day.",
+      "normalized_text": "few hours each day.",
+      "position": {
+        "x": 45.68,
+        "y": 19.46,
+        "width": 29.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "f. When you are sure that the water in the jar is at ro예1 temperature add the fish.",
+      "normalized_text": "f. When you are sure that the water in the jar is at ro예1 temperature add the fish.",
+      "position": {
+        "x": 40.82,
+        "y": 29.19,
+        "width": 126.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "뚜 Here is a simple science experiment that proves that plants produce oxygen•",
+      "normalized_text": "뚜 Here is a simple science experiment that proves that plants produce oxygen•",
+      "position": {
+        "x": 40.82,
+        "y": 39.13,
+        "width": 121.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "h. For this experiment, you will need a clean quart jar with tight lid, some tape, a goldfish,",
+      "normalized_text": "h. For this experiment, you will need a clean quart jar with tight lid, some tape, a goldfish,",
+      "position": {
+        "x": 40.82,
+        "y": 49.07,
+        "width": 142.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "some water, and a few green plants.",
+      "normalized_text": "some water, and a few green plants.",
+      "position": {
+        "x": 45.89,
+        "y": 53.52,
+        "width": 54.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "i. Put the lid on as tightly as you",
+      "normalized_text": "i. Put the lid on as tightly as you",
+      "position": {
+        "x": 40.82,
+        "y": 63.46,
+        "width": 50.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "j. After that wrap the lid with several layers oftape so that you are sure that no air can pass",
+      "normalized_text": "j. After that wrap the lid with several layers oftape so that you are sure that no air can pass",
+      "position": {
+        "x": 40.61,
+        "y": 73.4,
+        "width": 140.64,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "through it.",
+      "normalized_text": "through it.",
+      "position": {
+        "x": 44.84,
+        "y": 78.05,
+        "width": 16.5,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6",
+      "normalized_text": "ACTIVITY 6",
+      "position": {
+        "x": 26.01,
+        "y": 93.07,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing a Pa『agraph with Sequence Exp『essions",
+      "normalized_text": "Writing a Pa『agraph with Sequence Exp『essions",
+      "position": {
+        "x": 53.08,
+        "y": 92.65,
+        "width": 104.9,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentences in Activity 5 explain the Steps Of a simple science experiment. After you have added",
+      "normalized_text": "sentences in Activity 5 explain the Steps Of a simple science experiment. After you have added",
+      "position": {
+        "x": 30.45,
+        "y": 100.05,
+        "width": 144.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "commas and arranged the sentences ⅱ1 the correct order, write the completed process paragraph 이1 the",
+      "normalized_text": "commas and arranged the sentences ⅱ1 the correct order, write the completed process paragraph 이1 the",
+      "position": {
+        "x": 23.69,
+        "y": 104.71,
+        "width": 159.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lines below. Create a title for the paragraph•",
+      "normalized_text": "lines below. Create a title for the paragraph•",
+      "position": {
+        "x": 23.69,
+        "y": 109.36,
+        "width": 67.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 56",
+      "normalized_text": "ExampIe Paragraph 56",
+      "position": {
+        "x": 137.05,
+        "y": 121.63,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this part of the unit,",
+      "normalized_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this part of the unit,",
+      "position": {
+        "x": 25.59,
+        "y": 250.03,
+        "width": 155.87,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "90 tO Practice 14 on pages 293-294 in Appendix 1.",
+      "normalized_text": "90 tO Practice 14 on pages 293-294 in Appendix 1.",
+      "position": {
+        "x": 25.59,
+        "y": 254.05,
+        "width": 74.23,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "149",
+      "normalized_text": "149",
+      "position": {
+        "x": 197.32,
+        "y": 266.53,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

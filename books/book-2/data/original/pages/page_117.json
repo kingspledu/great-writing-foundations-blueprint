@@ -1,0 +1,417 @@
+{
+  "page_id": "PAGE_117",
+  "page_number": 117,
+  "printed_page": 99,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_117.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.541
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "•및퉄스수츠구•넓 1",
+      "normalized_text": "•및퉄스수츠구•넓 1",
+      "position": {
+        "x": 96.65,
+        "y": 109.78,
+        "width": 39.13,
+        "height": 8.04,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and prepared it t0 ride. When the horse was finally ready, I walked it",
+      "normalized_text": "and prepared it t0 ride. When the horse was finally ready, I walked it",
+      "position": {
+        "x": 27.71,
+        "y": 164.78,
+        "width": 105.75,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "outside. lt was time for me t0 get 011. I t00k a deep breath and stOOd tO",
+      "normalized_text": "outside. lt was time for me t0 get 011. I t00k a deep breath and stOOd tO",
+      "position": {
+        "x": 27.71,
+        "y": 171.97,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the left ofthe horse. Then I placed my left fOOt intO the stirrup and swung",
+      "normalized_text": "the left ofthe horse. Then I placed my left fOOt intO the stirrup and swung",
+      "position": {
+        "x": 27.71,
+        "y": 178.95,
+        "width": 113.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "over, putting my right f00t intO the Other stirrup. made sure tO keep my",
+      "normalized_text": "over, putting my right f00t intO the Other stirrup. made sure tO keep my",
+      "position": {
+        "x": 27.49,
+        "y": 185.93,
+        "width": 112.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "heels down and my 10” up. I sat up straight and held the reins loosely.",
+      "normalized_text": "heels down and my 10” up. I sat up straight and held the reins loosely.",
+      "position": {
+        "x": 27.49,
+        "y": 192.92,
+        "width": 109.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the reins: the stnngs",
+      "normalized_text": "the reins: the stnngs",
+      "position": {
+        "x": 150.58,
+        "y": 193.55,
+        "width": 28.76,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that a rider uses 10",
+      "normalized_text": "that a rider uses 10",
+      "position": {
+        "x": 153.75,
+        "y": 197.57,
+        "width": 25.38,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "On my signal, the horse began walking around the farm The ride was",
+      "normalized_text": "On my signal, the horse began walking around the farm The ride was",
+      "position": {
+        "x": 27.49,
+        "y": 200.11,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "control a h06한5",
+      "normalized_text": "control a h06한5",
+      "position": {
+        "x": 153.75,
+        "y": 201.38,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "movements",
+      "normalized_text": "movements",
+      "position": {
+        "x": 153.75,
+        "y": 205.61,
+        "width": 15.65,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not very smooth. 1 had ridden horses before, but today was my first day",
+      "normalized_text": "not very smooth. 1 had ridden horses before, but today was my first day",
+      "position": {
+        "x": 27.49,
+        "y": 207.09,
+        "width": 110.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "without my instructor, so it was hard 1”t t0 feel nervous. At the end, 1",
+      "normalized_text": "without my instructor, so it was hard 1”t t0 feel nervous. At the end, 1",
+      "position": {
+        "x": 27.49,
+        "y": 214.28,
+        "width": 107.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "shouted \"Whoa!” t0 Stop the horse, and then 1 got Off. This horseback",
+      "normalized_text": "shouted \"Whoa!” t0 Stop the horse, and then 1 got Off. This horseback",
+      "position": {
+        "x": 27.49,
+        "y": 221.26,
+        "width": 107.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "riding experience was fun, and 1 managed t0 avoid any problems. I had",
+      "normalized_text": "riding experience was fun, and 1 managed t0 avoid any problems. I had",
+      "position": {
+        "x": 27.49,
+        "y": 228.24,
+        "width": 110.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO manage tO 十 VERB:",
+      "normalized_text": "tO manage tO 十 VERB:",
+      "position": {
+        "x": 150.37,
+        "y": 228.24,
+        "width": 32.36,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "succeed in dOing",
+      "normalized_text": "succeed in dOing",
+      "position": {
+        "x": 153.54,
+        "y": 232.05,
+        "width": 22.63,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "proved for the first time that 1 could ride a horse all by myself.",
+      "normalized_text": "proved for the first time that 1 could ride a horse all by myself.",
+      "position": {
+        "x": 27.28,
+        "y": 235.22,
+        "width": 95.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something",
+      "normalized_text": "something",
+      "position": {
+        "x": 153.54,
+        "y": 235.86,
+        "width": 14.17,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_117_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 0.0,
+      "width_mm": 204.72,
+      "height_mm": 129.03,
+      "coverage_ratio": 0.46
+    }
+  ]
+}

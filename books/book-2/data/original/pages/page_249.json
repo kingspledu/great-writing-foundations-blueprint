@@ -1,0 +1,237 @@
+{
+  "page_id": "PAGE_249",
+  "page_number": 249,
+  "printed_page": 231,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 11 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_249.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.433
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Thesis Statement: The person I most respect and admire is my Aunt Josephine.",
+      "normalized_text": "4. Thesis Statement: The person I most respect and admire is my Aunt Josephine.",
+      "position": {
+        "x": 22.0,
+        "y": 39.56,
+        "width": 126.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4",
+      "normalized_text": "ACTIVITY 4",
+      "position": {
+        "x": 25.17,
+        "y": 104.28,
+        "width": 22.63,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Comparing OutIines",
+      "normalized_text": "Comparing OutIines",
+      "position": {
+        "x": 53.93,
+        "y": 103.86,
+        "width": 43.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOW work in groups t0 compare your outlines from Activity 3. Discuss hOW you would develop the",
+      "normalized_text": "NOW work in groups t0 compare your outlines from Activity 3. Discuss hOW you would develop the",
+      "position": {
+        "x": 22.0,
+        "y": 111.26,
+        "width": 153.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ideas in the essays in items 3 and 4 based 011 your outline.",
+      "normalized_text": "ideas in the essays in items 3 and 4 based 011 your outline.",
+      "position": {
+        "x": 22.0,
+        "y": 115.92,
+        "width": 89.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 25.17,
+        "y": 130.73,
+        "width": 22.42,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Working with a Sample Essay",
+      "normalized_text": "Working with a Sample Essay",
+      "position": {
+        "x": 53.93,
+        "y": 130.3,
+        "width": 64.93,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read and study the essay on pages 232-233.",
+      "normalized_text": "Read and study the essay on pages 232-233.",
+      "position": {
+        "x": 22.0,
+        "y": 137.92,
+        "width": 68.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "•寸箋”뇨翕",
+      "normalized_text": "•寸箋”뇨翕",
+      "position": {
+        "x": 111.88,
+        "y": 235.64,
+        "width": 16.92,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": ",그31",
+      "normalized_text": ",그31",
+      "position": {
+        "x": 194.36,
+        "y": 266.32,
+        "width": 7.19,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_249_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 157.38,
+      "width_mm": 209.8,
+      "height_mm": 116.34,
+      "coverage_ratio": 0.425
+    }
+  ]
+}

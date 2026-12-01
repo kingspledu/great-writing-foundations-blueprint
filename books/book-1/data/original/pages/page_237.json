@@ -1,0 +1,337 @@
+{
+  "page_id": "PAGE_237",
+  "page_number": 237,
+  "printed_page": 221,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_237.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.055
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. How is opⅱli이1 different from MeganS and Scott's?",
+      "normalized_text": "3. How is opⅱli이1 different from MeganS and Scott's?",
+      "position": {
+        "x": 23.05,
+        "y": 10.79,
+        "width": 98.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer's Note",
+      "normalized_text": "Writer's Note",
+      "position": {
+        "x": 28.34,
+        "y": 41.7,
+        "width": 28.13,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "USing Should tO Soften Your Tone",
+      "normalized_text": "USing Should tO Soften Your Tone",
+      "position": {
+        "x": 28.55,
+        "y": 49.53,
+        "width": 55.41,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You can use the word should to soften your tone when you gwe your opinion.",
+      "normalized_text": "You can use the word should to soften your tone when you gwe your opinion.",
+      "position": {
+        "x": 28.34,
+        "y": 55.03,
+        "width": 119.49,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Strong: People must not talk 예 their cell phones in their cars.",
+      "normalized_text": "Strong: People must not talk 예 their cell phones in their cars.",
+      "position": {
+        "x": 34.05,
+        "y": 62.86,
+        "width": 93.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Strong: People have tO Stop talking on their cell phones in their cars.",
+      "normalized_text": "Strong: People have tO Stop talking on their cell phones in their cars.",
+      "position": {
+        "x": 34.05,
+        "y": 70.7,
+        "width": 103.42,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Softer: People 5h0미d not talk 대가 their cell phones in their cars.",
+      "normalized_text": "Softer: People 5h0미d not talk 대가 their cell phones in their cars.",
+      "position": {
+        "x": 34.05,
+        "y": 78.53,
+        "width": 96.23,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Original Writing",
+      "normalized_text": "Original Writing",
+      "position": {
+        "x": 54.78,
+        "y": 92.71,
+        "width": 34.9,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write a paragraph that tells ifyou support or oppose the idea ofbanning smoking in public places",
+      "normalized_text": "Write a paragraph that tells ifyou support or oppose the idea ofbanning smoking in public places",
+      "position": {
+        "x": 23.26,
+        "y": 100.33,
+        "width": 150.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• lndent your paragraph.",
+      "normalized_text": "• lndent your paragraph.",
+      "position": {
+        "x": 29.82,
+        "y": 108.16,
+        "width": 38.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Make sure that your first sentence (the topic sentence) states yOur opinion.",
+      "normalized_text": "• Make sure that your first sentence (the topic sentence) states yOur opinion.",
+      "position": {
+        "x": 29.82,
+        "y": 114.93,
+        "width": 117.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• lnclude good supporting sentences.",
+      "normalized_text": "• lnclude good supporting sentences.",
+      "position": {
+        "x": 29.82,
+        "y": 121.71,
+        "width": 57.74,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Give your paragraph a title.",
+      "normalized_text": "• Give your paragraph a title.",
+      "position": {
+        "x": 29.82,
+        "y": 128.27,
+        "width": 45.26,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If you need ideas for words and phrases, see the Useful Vocabulary for Better Writing on pages 247-249.",
+      "normalized_text": "If you need ideas for words and phrases, see the Useful Vocabulary for Better Writing on pages 247-249.",
+      "position": {
+        "x": 25.38,
+        "y": 138.43,
+        "width": 153.97,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "221",
+      "normalized_text": "221",
+      "position": {
+        "x": 196.69,
+        "y": 262.68,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_237_01",
+      "type": "photo_or_illustration",
+      "x_mm": 23.05,
+      "y_mm": 39.16,
+      "width_mm": 161.37,
+      "height_mm": 47.41,
+      "coverage_ratio": 0.133
+    }
+  ]
+}

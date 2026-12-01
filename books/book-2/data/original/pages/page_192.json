@@ -1,0 +1,777 @@
+{
+  "page_id": "PAGE_192",
+  "page_number": 192,
+  "printed_page": 174,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_192.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.433
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Paragraph with Prepositions Of Location 2",
+      "normalized_text": "Paragraph with Prepositions Of Location 2",
+      "position": {
+        "x": 25.59,
+        "y": 13.11,
+        "width": 97.5,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "'lhis paragraph describes a famous monument in New York Harbor. Notice how often the writer",
+      "normalized_text": "'lhis paragraph describes a famous monument in New York Harbor. Notice how often the writer",
+      "position": {
+        "x": 36.59,
+        "y": 19.67,
+        "width": 148.47,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "appeals t0 the readerk sense of sight by describing different parts ofthe monument.",
+      "normalized_text": "appeals t0 the readerk sense of sight by describing different parts ofthe monument.",
+      "position": {
+        "x": 25.38,
+        "y": 24.33,
+        "width": 129.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions",
+      "normalized_text": "Preview Questions",
+      "position": {
+        "x": 25.38,
+        "y": 34.06,
+        "width": 34.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. If you have visited the Statue 0fLiberty, what was the experience like? What, ifanything, was",
+      "normalized_text": "1. If you have visited the Statue 0fLiberty, what was the experience like? What, ifanything, was",
+      "position": {
+        "x": 25.59,
+        "y": 40.83,
+        "width": 147.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "different from what you expected?",
+      "normalized_text": "different from what you expected?",
+      "position": {
+        "x": 30.24,
+        "y": 45.48,
+        "width": 52.87,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. HOW high d0 y飜1 think the Statue 0f L1berty is? What does the Statue 0f Liberty symbolize?",
+      "normalized_text": "2. HOW high d0 y飜1 think the Statue 0f L1berty is? What does the Statue 0f Liberty symbolize?",
+      "position": {
+        "x": 25.38,
+        "y": 53.09,
+        "width": 145.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. When you think ofthe Statue 0f Liberty, what adjectives come tO mind?",
+      "normalized_text": "3. When you think ofthe Statue 0f Liberty, what adjectives come tO mind?",
+      "position": {
+        "x": 25.38,
+        "y": 60.92,
+        "width": 115.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 64",
+      "normalized_text": "Example Paragraph 64",
+      "position": {
+        "x": 25.17,
+        "y": 74.04,
+        "width": 48.22,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Statue of Liberty",
+      "normalized_text": "The Statue of Liberty",
+      "position": {
+        "x": 64.72,
+        "y": 88.42,
+        "width": 41.66,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Statue 0f Liberty, an internationally-known symbol Of",
+      "normalized_text": "The Statue 0f Liberty, an internationally-known symbol Of",
+      "position": {
+        "x": 41.66,
+        "y": 99.84,
+        "width": 90.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a symbol: figure. a",
+      "normalized_text": "a symbol: figure. a",
+      "position": {
+        "x": 153.75,
+        "y": 100.27,
+        "width": 28.76,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "representatlon",
+      "normalized_text": "representatlon",
+      "position": {
+        "x": 157.14,
+        "y": 104.5,
+        "width": 19.03,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "freedom that was completed ⅱ1 1886, is certainly an impressive structure.",
+      "normalized_text": "freedom that was completed ⅱ1 1886, is certainly an impressive structure.",
+      "position": {
+        "x": 30.45,
+        "y": 106.82,
+        "width": 112.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "flowing: mowng easily",
+      "normalized_text": "flowing: mowng easily",
+      "position": {
+        "x": 153.54,
+        "y": 110.21,
+        "width": 31.72,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "statue is 0f a woman who is wearing long, flowing robes. 011 her",
+      "normalized_text": "statue is 0f a woman who is wearing long, flowing robes. 011 her",
+      "position": {
+        "x": 37.43,
+        "y": 114.01,
+        "width": 99.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a crown. a decoration",
+      "normalized_text": "a crown. a decoration",
+      "position": {
+        "x": 153.75,
+        "y": 116.13,
+        "width": 30.45,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for the head 10 show",
+      "normalized_text": "for the head 10 show",
+      "position": {
+        "x": 156.93,
+        "y": 119.94,
+        "width": 28.55,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "head, she has a crown 0f seven spikes that represent the seven oceans",
+      "normalized_text": "head, she has a crown 0f seven spikes that represent the seven oceans",
+      "position": {
+        "x": 30.45,
+        "y": 121.0,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "high position, often",
+      "normalized_text": "high position, often",
+      "position": {
+        "x": 156.93,
+        "y": 123.96,
+        "width": 26.44,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and the seven continents. The statue weighs 450,000 pounds and is 152",
+      "normalized_text": "and the seven continents. The statue weighs 450,000 pounds and is 152",
+      "position": {
+        "x": 30.45,
+        "y": 128.19,
+        "width": 109.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "worn by kings and",
+      "normalized_text": "worn by kings and",
+      "position": {
+        "x": 156.72,
+        "y": 127.76,
+        "width": 24.96,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "queens",
+      "normalized_text": "queens",
+      "position": {
+        "x": 156.93,
+        "y": 132.42,
+        "width": 9.52,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "feet high. statue appears much larger, however, because it stands on a",
+      "normalized_text": "feet high. statue appears much larger, however, because it stands on a",
+      "position": {
+        "x": 30.45,
+        "y": 135.17,
+        "width": 113.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a spike: a point",
+      "normalized_text": "a spike: a point",
+      "position": {
+        "x": 153.75,
+        "y": 137.71,
+        "width": 21.57,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pedestal that is about 150 feet high. ln her raised right hand, the woman",
+      "normalized_text": "pedestal that is about 150 feet high. ln her raised right hand, the woman",
+      "position": {
+        "x": 30.45,
+        "y": 142.15,
+        "width": 112.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a pedestal: a base",
+      "normalized_text": "a pedestal: a base",
+      "position": {
+        "x": 153.75,
+        "y": 143.63,
+        "width": 25.38,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "holds a torch. 111 her left hand, she carries a tablet with the date \"July 4,",
+      "normalized_text": "holds a torch. 111 her left hand, she carries a tablet with the date \"July 4,",
+      "position": {
+        "x": 30.45,
+        "y": 149.34,
+        "width": 109.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a torch: an instrument",
+      "normalized_text": "a torch: an instrument",
+      "position": {
+        "x": 153.54,
+        "y": 149.76,
+        "width": 31.09,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for Carryng fire as",
+      "normalized_text": "for Carryng fire as",
+      "position": {
+        "x": 156.72,
+        "y": 153.57,
+        "width": 24.32,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1776” written the cover. At her feet lie broken chains, which symbolize",
+      "normalized_text": "1776” written the cover. At her feet lie broken chains, which symbolize",
+      "position": {
+        "x": 30.67,
+        "y": 156.32,
+        "width": 113.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "light",
+      "normalized_text": "light",
+      "position": {
+        "x": 156.93,
+        "y": 157.38,
+        "width": 5.92,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an escape t0 freedom. The Statue Of Liberty is an amazing monument.",
+      "normalized_text": "an escape t0 freedom. The Statue Of Liberty is an amazing monument.",
+      "position": {
+        "x": 30.45,
+        "y": 163.3,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7",
+      "normalized_text": "7",
+      "position": {
+        "x": 60.06,
+        "y": 199.47,
+        "width": 2.75,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 17.98,
+        "y": 250.66,
+        "width": 1.9,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "가74",
+      "normalized_text": "가74",
+      "position": {
+        "x": 4.86,
+        "y": 264.62,
+        "width": 7.83,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Descriptive Par",
+      "normalized_text": "UNIT 8 • Descriptive Par",
+      "position": {
+        "x": 16.71,
+        "y": 264.84,
+        "width": 36.38,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_192_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 170.28,
+      "width_mm": 209.8,
+      "height_mm": 103.44,
+      "coverage_ratio": 0.378
+    }
+  ]
+}

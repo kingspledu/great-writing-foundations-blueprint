@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_289",
+  "page_number": 289,
+  "printed_page": 271,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_289.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.116
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12",
+      "normalized_text": "ACTIVITY 12",
+      "position": {
+        "x": 25.38,
+        "y": 15.65,
+        "width": 24.74,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This paragraph contains ten errors. They are in prepositions (three), word order (one), articles (two),",
+      "normalized_text": "This paragraph contains ten errors. They are in prepositions (three), word order (one), articles (two),",
+      "position": {
+        "x": 23.48,
+        "y": 22.0,
+        "width": 156.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and verb tense (four). Mark these errors and write the corrections above the errors.",
+      "normalized_text": "and verb tense (four). Mark these errors and write the corrections above the errors.",
+      "position": {
+        "x": 23.48,
+        "y": 26.65,
+        "width": 128.59,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 98",
+      "normalized_text": "ExampIe Paragraph 98",
+      "position": {
+        "x": 137.26,
+        "y": 38.08,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Start of My Love of Aquariums",
+      "normalized_text": "The Start of My Love of Aquariums",
+      "position": {
+        "x": 48.43,
+        "y": 51.82,
+        "width": 70.22,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My love 0f aquariums began a long time ago. Although I got my",
+      "normalized_text": "My love 0f aquariums began a long time ago. Although I got my",
+      "position": {
+        "x": 39.55,
+        "y": 63.25,
+        "width": 98.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "first fish when I am just seven years Old, I can still remember the store,",
+      "normalized_text": "first fish when I am just seven years Old, I can still remember the store,",
+      "position": {
+        "x": 28.76,
+        "y": 69.59,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the fish, and salesclerk whO waited 이1 me that day. Because 1 made good",
+      "normalized_text": "the fish, and salesclerk whO waited 이1 me that day. Because 1 made good",
+      "position": {
+        "x": 28.76,
+        "y": 75.94,
+        "width": 111.03,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "grades my report card, my uncle has rewarded me with a dollar. A few",
+      "normalized_text": "grades my report card, my uncle has rewarded me with a dollar. A few",
+      "position": {
+        "x": 28.55,
+        "y": 82.29,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "days later, I was finally able tO go tO the 10“1 dime store for spend my",
+      "normalized_text": "days later, I was finally able tO go tO the 10“1 dime store for spend my",
+      "position": {
+        "x": 28.55,
+        "y": 88.63,
+        "width": 106.8,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "money. lt was 1965, and dollar could buy a lOt. 1 looked a 10t 0f different",
+      "normalized_text": "money. lt was 1965, and dollar could buy a lOt. 1 looked a 10t 0f different",
+      "position": {
+        "x": 28.55,
+        "y": 94.98,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things, but I finally chose tO buy a fish. We had an old fishbowl at home,",
+      "normalized_text": "things, but I finally chose tO buy a fish. We had an old fishbowl at home,",
+      "position": {
+        "x": 28.34,
+        "y": 101.32,
+        "width": 110.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SO it seems logical with me tO get a fish. I must have spent 15 minutes",
+      "normalized_text": "SO it seems logical with me tO get a fish. I must have spent 15 minutes",
+      "position": {
+        "x": 28.55,
+        "y": 107.67,
+        "width": 106.38,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pacing back and forth in front of a11 the aquariums before I finally choose",
+      "normalized_text": "pacing back and forth in front of a11 the aquariums before I finally choose",
+      "position": {
+        "x": 28.34,
+        "y": 114.23,
+        "width": 112.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "my fish. lt was a green swordtail, or rather, she was a green swordtail. A",
+      "normalized_text": "my fish. lt was a green swordtail, or rather, she was a green swordtail. A",
+      "position": {
+        "x": 28.34,
+        "y": 120.57,
+        "width": 109.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "few weeks later, she gave birth to 20 or 30 baby swordtails. Years later, can",
+      "normalized_text": "few weeks later, she gave birth to 20 or 30 baby swordtails. Years later, can",
+      "position": {
+        "x": 28.34,
+        "y": 126.71,
+        "width": 115.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "still remember the fish beautiful that got me so interested in aquariums",
+      "normalized_text": "still remember the fish beautiful that got me so interested in aquariums",
+      "position": {
+        "x": 28.34,
+        "y": 133.05,
+        "width": 109.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 13",
+      "normalized_text": "ACTIVITY 13",
+      "position": {
+        "x": 24.96,
+        "y": 145.32,
+        "width": 24.53,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Th1S paragraph contains eight errors. They are in prepositions (예하, articles (three), word forms (two),",
+      "normalized_text": "Th1S paragraph contains eight errors. They are in prepositions (예하, articles (three), word forms (two),",
+      "position": {
+        "x": 23.05,
+        "y": 151.88,
+        "width": 159.89,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "verb tense (one), and subject-verb agreement (one). Mark these errors and write the corrections above",
+      "normalized_text": "verb tense (one), and subject-verb agreement (one). Mark these errors and write the corrections above",
+      "position": {
+        "x": 22.84,
+        "y": 156.32,
+        "width": 158.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 99",
+      "normalized_text": "ExampIe Paragraph 99",
+      "position": {
+        "x": 136.84,
+        "y": 172.4,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An Effect of CeIIphones on Drivers",
+      "normalized_text": "An Effect of CeIIphones on Drivers",
+      "position": {
+        "x": 48.01,
+        "y": 186.15,
+        "width": 69.79,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Cellular phones, can be threat t0 safetY A recent study for Donald",
+      "normalized_text": "Cellular phones, can be threat t0 safetY A recent study for Donald",
+      "position": {
+        "x": 39.13,
+        "y": 197.78,
+        "width": 100.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Redelmeier and Robert Tibshirani 0f the University ofToronto showed that",
+      "normalized_text": "Redelmeier and Robert Tibshirani 0f the University ofToronto showed that",
+      "position": {
+        "x": 28.13,
+        "y": 204.13,
+        "width": 115.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cellular phones pose a risk t0 drivers. ln fact, people whO talk 예 the phone",
+      "normalized_text": "cellular phones pose a risk t0 drivers. ln fact, people whO talk 예 the phone",
+      "position": {
+        "x": 28.13,
+        "y": 210.47,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "while driving are four time more likely t0 have an automobile accident",
+      "normalized_text": "while driving are four time more likely t0 have an automobile accident",
+      "position": {
+        "x": 27.92,
+        "y": 216.82,
+        "width": 107.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "than those whO dO not use the phone while drive. The Toronto researchers",
+      "normalized_text": "than those whO dO not use the phone while drive. The Toronto researchers",
+      "position": {
+        "x": 28.13,
+        "y": 223.16,
+        "width": 113.36,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "studied 699 drivers who had been in an automobile accident while they",
+      "normalized_text": "studied 699 drivers who had been in an automobile accident while they",
+      "position": {
+        "x": 28.13,
+        "y": 229.51,
+        "width": 108.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "were using their cellular phones. The researchers concluded that the main",
+      "normalized_text": "were using their cellular phones. The researchers concluded that the main",
+      "position": {
+        "x": 27.92,
+        "y": 235.86,
+        "width": 112.3,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reason for the accidents is not that pe叩le used 01W hand for the telephone",
+      "normalized_text": "reason for the accidents is not that pe叩le used 01W hand for the telephone",
+      "position": {
+        "x": 28.13,
+        "y": 242.2,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "and 01규y one for driving. Rather, cause 0f the accidents was usually that the",
+      "normalized_text": "and 01규y one for driving. Rather, cause 0f the accidents was usually that the",
+      "position": {
+        "x": 28.13,
+        "y": 248.55,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "drivers became distracted, angry, or upset the phone call. The drivers",
+      "normalized_text": "drivers became distracted, angry, or upset the phone call. The drivers",
+      "position": {
+        "x": 27.92,
+        "y": 254.89,
+        "width": 109.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "then 10탃 concentration and was more prone tO a car accident.",
+      "normalized_text": "then 10탃 concentration and was more prone tO a car accident.",
+      "position": {
+        "x": 27.92,
+        "y": 261.24,
+        "width": 93.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Additional Grammar Activities",
+      "normalized_text": "Additional Grammar Activities",
+      "position": {
+        "x": 147.62,
+        "y": 265.68,
+        "width": 45.47,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "271",
+      "normalized_text": "271",
+      "position": {
+        "x": 196.9,
+        "y": 265.89,
+        "width": 5.29,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

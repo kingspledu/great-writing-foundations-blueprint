@@ -1,0 +1,84 @@
+{
+  "page_id": "PAGE_171",
+  "page_number": 171,
+  "printed_page": 155,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 6 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_171.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.275
+  },
+  "reading_order": [
+    "BLOCK_001"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "155",
+      "normalized_text": "155",
+      "position": {
+        "x": 197.53,
+        "y": 262.68,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_171_04",
+      "type": "photo_or_illustration",
+      "x_mm": 23.69,
+      "y_mm": 11.22,
+      "width_mm": 75.93,
+      "height_mm": 50.8,
+      "coverage_ratio": 0.067
+    },
+    {
+      "region_id": "IMG_171_03",
+      "type": "photo_or_illustration",
+      "x_mm": 23.69,
+      "y_mm": 69.21,
+      "width_mm": 76.14,
+      "height_mm": 51.01,
+      "coverage_ratio": 0.067
+    },
+    {
+      "region_id": "IMG_171_02",
+      "type": "photo_or_illustration",
+      "x_mm": 24.11,
+      "y_mm": 127.85,
+      "width_mm": 76.14,
+      "height_mm": 51.22,
+      "coverage_ratio": 0.068
+    },
+    {
+      "region_id": "IMG_171_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.32,
+      "y_mm": 186.69,
+      "width_mm": 76.14,
+      "height_mm": 50.59,
+      "coverage_ratio": 0.067
+    }
+  ]
+}

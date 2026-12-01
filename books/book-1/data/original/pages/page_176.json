@@ -1,0 +1,477 @@
+{
+  "page_id": "PAGE_176",
+  "page_number": 176,
+  "printed_page": 160,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 6 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_176.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.08
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 30.45,
+        "y": 11.64,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Practicing with Paragraphs",
+      "normalized_text": "Practicing with Paragraphs",
+      "position": {
+        "x": 57.74,
+        "y": 11.22,
+        "width": 58.79,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Review the sentences you wrote about MichaeB schedule ⅱ1 Activity 2. Put them in correct time order,",
+      "normalized_text": "Review the sentences you wrote about MichaeB schedule ⅱ1 Activity 2. Put them in correct time order,",
+      "position": {
+        "x": 28.34,
+        "y": 18.84,
+        "width": 158.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "starting with Sunday. Write the sentences in paragraph form below. Use some time words t0 help",
+      "normalized_text": "starting with Sunday. Write the sentences in paragraph form below. Use some time words t0 help",
+      "position": {
+        "x": 28.34,
+        "y": 23.28,
+        "width": 149.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "orgamze sentences.",
+      "normalized_text": "orgamze sentences.",
+      "position": {
+        "x": 28.34,
+        "y": 28.57,
+        "width": 37.65,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 55",
+      "normalized_text": "ExampIe Paragraph 55",
+      "position": {
+        "x": 28.55,
+        "y": 43.81,
+        "width": 47.59,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MichaeI's Busy ScheduIe",
+      "normalized_text": "MichaeI's Busy ScheduIe",
+      "position": {
+        "x": 85.02,
+        "y": 58.21,
+        "width": 48.01,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Michael is going tO be very busy man next week. First, he is going tO meet his",
+      "normalized_text": "Michael is going tO be very busy man next week. First, he is going tO meet his",
+      "position": {
+        "x": 37.65,
+        "y": 69.21,
+        "width": 142.97,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "mom and dad for lunch on Sunday.",
+      "normalized_text": "mom and dad for lunch on Sunday.",
+      "position": {
+        "x": 28.76,
+        "y": 77.05,
+        "width": 61.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Finally, he is going t0 play 50%” with his friends Saturday. Michael is the busiest",
+      "normalized_text": "Finally, he is going t0 play 50%” with his friends Saturday. Michael is the busiest",
+      "position": {
+        "x": 29.19,
+        "y": 176.95,
+        "width": 155.24,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "man I know!",
+      "normalized_text": "man I know!",
+      "position": {
+        "x": 29.19,
+        "y": 184.57,
+        "width": 20.73,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer's Note",
+      "normalized_text": "Writer's Note",
+      "position": {
+        "x": 34.47,
+        "y": 201.72,
+        "width": 28.13,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Will vS. Be GOing TO",
+      "normalized_text": "Will vS. Be GOing TO",
+      "position": {
+        "x": 34.68,
+        "y": 209.55,
+        "width": 32.57,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Will and be going tO are bOth wayS tO fOⅧ1 sentences abOut the future. There are certain situatiOnS",
+      "normalized_text": "Will and be going tO are bOth wayS tO fOⅧ1 sentences abOut the future. There are certain situatiOnS",
+      "position": {
+        "x": 34.68,
+        "y": 215.05,
+        "width": 149.52,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "when a writer may use 한11y will only be going to because the situation has a specific meamng.",
+      "normalized_text": "when a writer may use 한11y will only be going to because the situation has a specific meamng.",
+      "position": {
+        "x": 34.26,
+        "y": 219.71,
+        "width": 147.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "However, will and be going t0 can often be used t0 talk about the future with little or 1\") difference",
+      "normalized_text": "However, will and be going t0 can often be used t0 talk about the future with little or 1\") difference",
+      "position": {
+        "x": 34.47,
+        "y": 224.15,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln",
+      "normalized_text": "ln",
+      "position": {
+        "x": 34.47,
+        "y": 229.87,
+        "width": 3.17,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "l,,Vhen writing an or a report, remember that will iS 1110m formal and more common in",
+      "normalized_text": "l,,Vhen writing an or a report, remember that will iS 1110m formal and more common in",
+      "position": {
+        "x": 34.47,
+        "y": 236.64,
+        "width": 141.7,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "academic writing than be going tO. AS you write, be careful 10 consider whether the situation",
+      "normalized_text": "academic writing than be going tO. AS you write, be careful 10 consider whether the situation",
+      "position": {
+        "x": 34.47,
+        "y": 241.09,
+        "width": 141.49,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "requires using will, be going to, or either.",
+      "normalized_text": "requires using will, be going to, or either.",
+      "position": {
+        "x": 34.47,
+        "y": 245.74,
+        "width": 61.54,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "160",
+      "normalized_text": "160",
+      "position": {
+        "x": 11.42,
+        "y": 262.46,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 6 • Writing about the Future",
+      "normalized_text": "UNIT 6 • Writing about the Future",
+      "position": {
+        "x": 21.15,
+        "y": 262.46,
+        "width": 51.6,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_176_01",
+      "type": "photo_or_illustration",
+      "x_mm": 28.97,
+      "y_mm": 199.18,
+      "width_mm": 161.16,
+      "height_mm": 55.03,
+      "coverage_ratio": 0.154
+    }
+  ]
+}

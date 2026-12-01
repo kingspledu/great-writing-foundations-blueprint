@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_003",
+  "phonics_curriculum_14_units": [
+    {
+      "unit": 1,
+      "sound": "Paragraphs",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 2,
+      "sound": "Developing Ideas for Writing a Paragraph",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 3,
+      "sound": "Topic Sentences",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 4,
+      "sound": "Supporting and Concluding Sentences",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 5,
+      "sound": "Paragraph Review",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 6,
+      "sound": "Definition Paragraphs",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 7,
+      "sound": "Process Paragraphs",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 8,
+      "sound": "Descriptive Paragraphs",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 9,
+      "sound": "Opinion Paragraphs",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 10,
+      "sound": "Narrative Paragraphs",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 11,
+      "sound": "Paragraphs in an Essay: Putting It All Together",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    }
+  ],
+  "generation_rules": {
+    "academic_word_focus": true,
+    "recycle_in_writing": true,
+    "cefr_band": "A2–B1 (Low-Intermediate)"
+  }
+}

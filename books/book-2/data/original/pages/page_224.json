@@ -1,0 +1,477 @@
+{
+  "page_id": "PAGE_224",
+  "page_number": 224,
+  "printed_page": 206,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_224.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.474
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 73",
+      "normalized_text": "Example Paragraph 73",
+      "position": {
+        "x": 26.01,
+        "y": 14.81,
+        "width": 48.43,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Lesson in Friendship",
+      "normalized_text": "A Lesson in Friendship",
+      "position": {
+        "x": 63.45,
+        "y": 28.35,
+        "width": 45.89,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 learned the hard way how t0 make friends in a new school. At my",
+      "normalized_text": "1 learned the hard way how t0 make friends in a new school. At my",
+      "position": {
+        "x": 42.72,
+        "y": 39.77,
+        "width": 103.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Old school in Toronto, was 011 the football and track teams, SO 1 was very",
+      "normalized_text": "Old school in Toronto, was 011 the football and track teams, SO 1 was very",
+      "position": {
+        "x": 31.51,
+        "y": 46.75,
+        "width": 114.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "popular and had lOts Of friends. Everything changed when 1 was",
+      "normalized_text": "popular and had lOts Of friends. Everything changed when 1 was",
+      "position": {
+        "x": 31.51,
+        "y": 53.73,
+        "width": 99.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "16 years old because 뼈 parents decided t0 move tO Florida. G0ing tO a",
+      "normalized_text": "16 years old because 뼈 parents decided t0 move tO Florida. G0ing tO a",
+      "position": {
+        "x": 31.72,
+        "y": 60.92,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "new school was not easy for me. 'lhe first few days in my new school were",
+      "normalized_text": "new school was not easy for me. 'lhe first few days in my new school were",
+      "position": {
+        "x": 31.51,
+        "y": 67.9,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "extremely diffcult. The class schedule was different, and the teachers were",
+      "normalized_text": "extremely diffcult. The class schedule was different, and the teachers were",
+      "position": {
+        "x": 31.51,
+        "y": 75.09,
+        "width": 114.42,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "more informal than in my 01d school. A11 the students dressed casually",
+      "normalized_text": "more informal than in my 01d school. A11 the students dressed casually",
+      "position": {
+        "x": 31.3,
+        "y": 82.07,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "casually: informally",
+      "normalized_text": "casually: informally",
+      "position": {
+        "x": 154.81,
+        "y": 82.5,
+        "width": 27.07,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in shorts and T-shirts instead of a school uniform. Some kids tried to be",
+      "normalized_text": "in shorts and T-shirts instead of a school uniform. Some kids tried to be",
+      "position": {
+        "x": 31.51,
+        "y": 89.05,
+        "width": 111.67,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nice tO me, but 1 did not want t0 talk t0 them. TO me, they looked and",
+      "normalized_text": "nice tO me, but 1 did not want t0 talk t0 them. TO me, they looked and",
+      "position": {
+        "x": 31.51,
+        "y": 96.25,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "acted funny! After a few weeks, I realized that no 01W even tried tO talk",
+      "normalized_text": "acted funny! After a few weeks, I realized that no 01W even tried tO talk",
+      "position": {
+        "x": 31.51,
+        "y": 103.23,
+        "width": 110.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "funny: Strange",
+      "normalized_text": "funny: Strange",
+      "position": {
+        "x": 154.81,
+        "y": 103.65,
+        "width": 20.51,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO me anymore. I began tO feel 1이lely.. TWO months passed before I got",
+      "normalized_text": "tO me anymore. I began tO feel 1이lely.. TWO months passed before I got",
+      "position": {
+        "x": 31.3,
+        "y": 110.42,
+        "width": 108.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the courage t0 talk t0 a few classmates. Finally, I realized that they were",
+      "normalized_text": "the courage t0 talk t0 a few classmates. Finally, I realized that they were",
+      "position": {
+        "x": 31.3,
+        "y": 117.4,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a relationship: a",
+      "normalized_text": "a relationship: a",
+      "position": {
+        "x": 154.81,
+        "y": 122.69,
+        "width": 23.69,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "normal people, just like me. I began tO develop some relationships and",
+      "normalized_text": "normal people, just like me. I began tO develop some relationships and",
+      "position": {
+        "x": 31.3,
+        "y": 124.38,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "friendship",
+      "normalized_text": "friendship",
+      "position": {
+        "x": 157.98,
+        "y": 126.71,
+        "width": 13.32,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "eventually some good friendships. I learned a valuable lesson about",
+      "normalized_text": "eventually some good friendships. I learned a valuable lesson about",
+      "position": {
+        "x": 31.3,
+        "y": 131.57,
+        "width": 105.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "valuable: important",
+      "normalized_text": "valuable: important",
+      "position": {
+        "x": 154.6,
+        "y": 132.21,
+        "width": 28.13,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "making friends that year.",
+      "normalized_text": "making friends that year.",
+      "position": {
+        "x": 31.3,
+        "y": 138.55,
+        "width": 38.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_224_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 150.4,
+      "width_mm": 209.8,
+      "height_mm": 123.32,
+      "coverage_ratio": 0.451
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "page_id": "PAGE_160",
+  "page_number": 160,
+  "printed_page": 142,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_160.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.574
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Process Paragraph 2",
+      "normalized_text": "Process Paragraph 2",
+      "position": {
+        "x": 25.8,
+        "y": 12.9,
+        "width": 46.11,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions",
+      "normalized_text": "Preview Questions",
+      "position": {
+        "x": 25.38,
+        "y": 21.36,
+        "width": 34.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is your favorite strategy for increasing your English vocabulary?",
+      "normalized_text": "1. What is your favorite strategy for increasing your English vocabulary?",
+      "position": {
+        "x": 25.59,
+        "y": 28.13,
+        "width": 112.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. DO you keep a vocabulary notebook or written record ofnew English vocabulary? Why do you d0",
+      "normalized_text": "2. DO you keep a vocabulary notebook or written record ofnew English vocabulary? Why do you d0",
+      "position": {
+        "x": 25.38,
+        "y": 35.96,
+        "width": 156.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this? (OR Why don't you dO this?)",
+      "normalized_text": "this? (OR Why don't you dO this?)",
+      "position": {
+        "x": 30.24,
+        "y": 40.61,
+        "width": 52.87,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 53",
+      "normalized_text": "Example Paragraph 53",
+      "position": {
+        "x": 25.38,
+        "y": 52.67,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Keeping a VocabuIary Notebook",
+      "normalized_text": "Keeping a VocabuIary Notebook",
+      "position": {
+        "x": 51.6,
+        "y": 66.42,
+        "width": 64.51,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Keeping a vocabulary notebook for learning new English words",
+      "normalized_text": "Keeping a vocabulary notebook for learning new English words",
+      "position": {
+        "x": 41.66,
+        "y": 79.96,
+        "width": 98.56,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is not complicated ifyou f0110`v a few easy steps. First, you must buy",
+      "normalized_text": "is not complicated ifyou f0110`v a few easy steps. First, you must buy",
+      "position": {
+        "x": 30.67,
+        "y": 86.94,
+        "width": 105.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a notebook with at least 100 lined pages. You should select the color",
+      "normalized_text": "a notebook with at least 100 lined pages. You should select the color",
+      "position": {
+        "x": 30.67,
+        "y": 93.92,
+        "width": 105.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and size notebook that you prefer. Second, you have t0 write down any",
+      "normalized_text": "and size notebook that you prefer. Second, you have t0 write down any",
+      "position": {
+        "x": 30.67,
+        "y": 100.9,
+        "width": 109.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "important words that you 611d when reading or listening. 1h15 Step",
+      "normalized_text": "important words that you 611d when reading or listening. 1h15 Step",
+      "position": {
+        "x": 30.67,
+        "y": 108.09,
+        "width": 103.0,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "requires you tO decide whether a word is important enough for you t0",
+      "normalized_text": "requires you tO decide whether a word is important enough for you t0",
+      "position": {
+        "x": 30.67,
+        "y": 115.28,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 194.15,
+        "y": 126.07,
+        "width": 9.31,
+        "height": 45.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "142 UNIT 7 • Process ParagraphS",
+      "normalized_text": "142 UNIT 7 • Process ParagraphS",
+      "position": {
+        "x": 7.19,
+        "y": 264.62,
+        "width": 52.03,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_160_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.574
+    }
+  ]
+}

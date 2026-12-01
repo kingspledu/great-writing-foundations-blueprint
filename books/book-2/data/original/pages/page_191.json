@@ -1,0 +1,357 @@
+{
+  "page_id": "PAGE_191",
+  "page_number": 191,
+  "printed_page": 173,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_191.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.389
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 23.26,
+        "y": 15.02,
+        "width": 24.53,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Why did the writer write this paragraph?",
+      "normalized_text": "1. Why did the writer write this paragraph?",
+      "position": {
+        "x": 23.69,
+        "y": 21.79,
+        "width": 67.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. t0 define a living room",
+      "normalized_text": "a. t0 define a living room",
+      "position": {
+        "x": 43.99,
+        "y": 28.35,
+        "width": 38.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. t0 describe a living room",
+      "normalized_text": "b. t0 describe a living room",
+      "position": {
+        "x": 43.99,
+        "y": 35.11,
+        "width": 42.3,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "C. tO explain the process Of creating a good living room",
+      "normalized_text": "C. tO explain the process Of creating a good living room",
+      "position": {
+        "x": 43.99,
+        "y": 41.67,
+        "width": 85.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What is the sequence Of describing the ro예1?",
+      "normalized_text": "2. What is the sequence Of describing the ro예1?",
+      "position": {
+        "x": 23.26,
+        "y": 51.61,
+        "width": 75.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. from right t0 left t0 middle",
+      "normalized_text": "a. from right t0 left t0 middle",
+      "position": {
+        "x": 43.99,
+        "y": 58.38,
+        "width": 45.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. from left tO right tO middle",
+      "normalized_text": "b. from left tO right tO middle",
+      "position": {
+        "x": 43.99,
+        "y": 65.15,
+        "width": 45.68,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "from right tO middle t0 left",
+      "normalized_text": "from right tO middle t0 left",
+      "position": {
+        "x": 47.59,
+        "y": 71.71,
+        "width": 41.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "d. from left t0 middle t0 right",
+      "normalized_text": "d. from left t0 middle t0 right",
+      "position": {
+        "x": 43.99,
+        "y": 78.48,
+        "width": 45.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Underline the prepositional phrases. HOW many are there? Count carefully!",
+      "normalized_text": "3. Underline the prepositional phrases. HOW many are there? Count carefully!",
+      "position": {
+        "x": 23.26,
+        "y": 88.21,
+        "width": 121.18,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. ln the topic sentence, the writer says that the 和()111 is tidy. Can you find words or phrases that paint",
+      "normalized_text": "4. ln the topic sentence, the writer says that the 和()111 is tidy. Can you find words or phrases that paint",
+      "position": {
+        "x": 23.26,
+        "y": 98.15,
+        "width": 158.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this image for the reader?",
+      "normalized_text": "this image for the reader?",
+      "position": {
+        "x": 28.13,
+        "y": 102.8,
+        "width": 39.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. C쳔1 y飜1 think of some description t0 add t0 01W part ofthe room? Use your imagination tO write a",
+      "normalized_text": "5. C쳔1 y飜1 think of some description t0 add t0 01W part ofthe room? Use your imagination tO write a",
+      "position": {
+        "x": 23.26,
+        "y": 136.01,
+        "width": 157.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence for that area 0f the room. Use prepositions Of location.",
+      "normalized_text": "sentence for that area 0f the room. Use prepositions Of location.",
+      "position": {
+        "x": 28.34,
+        "y": 140.67,
+        "width": 98.13,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 188.23,
+        "y": 219.15,
+        "width": 2.11,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_191_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 172.19,
+      "width_mm": 204.72,
+      "height_mm": 101.53,
+      "coverage_ratio": 0.362
+    }
+  ]
+}

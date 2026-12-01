@@ -1,0 +1,787 @@
+{
+  "page_id": "PAGE_100",
+  "page_number": 100,
+  "printed_page": 82,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_100.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.092
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8",
+      "normalized_text": "ACTIVITY 8",
+      "position": {
+        "x": 28.34,
+        "y": 13.33,
+        "width": 22.42,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentifying Suppo『ting Sentences",
+      "normalized_text": "ldentifying Suppo『ting Sentences",
+      "position": {
+        "x": 55.83,
+        "y": 12.69,
+        "width": 73.6,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read each paragraph pages 82-84.",
+      "normalized_text": "Read each paragraph pages 82-84.",
+      "position": {
+        "x": 25.8,
+        "y": 20.31,
+        "width": 58.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. For each ofthe underlined, numbered sentences, write 로()Od supporting sentence or unrelated sentence",
+      "normalized_text": "1. For each ofthe underlined, numbered sentences, write 로()Od supporting sentence or unrelated sentence",
+      "position": {
+        "x": 26.01,
+        "y": 27.92,
+        "width": 160.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "on the corresponding lines below the paragraph. (One sentence in each paragraph is unrelated t0 the",
+      "normalized_text": "on the corresponding lines below the paragraph. (One sentence in each paragraph is unrelated t0 the",
+      "position": {
+        "x": 30.67,
+        "y": 32.58,
+        "width": 155.87,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "topic.)",
+      "normalized_text": "topic.)",
+      "position": {
+        "x": 30.67,
+        "y": 37.23,
+        "width": 9.94,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Write a re쑈()11 for each choice.",
+      "normalized_text": "2. Write a re쑈()11 for each choice.",
+      "position": {
+        "x": 25.8,
+        "y": 44.84,
+        "width": 52.45,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Remember: All the supporting sentences must 노 related tO the topic sentence. The first paragraph has",
+      "normalized_text": "Remember: All the supporting sentences must 노 related tO the topic sentence. The first paragraph has",
+      "position": {
+        "x": 25.8,
+        "y": 52.67,
+        "width": 157.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "been done for you.",
+      "normalized_text": "been done for you.",
+      "position": {
+        "x": 25.59,
+        "y": 57.32,
+        "width": 29.19,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 27",
+      "normalized_text": "ExampIe Paragraph 27",
+      "position": {
+        "x": 25.8,
+        "y": 71.29,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Strict Parents",
+      "normalized_text": "Strict Parents",
+      "position": {
+        "x": 72.33,
+        "y": 85.04,
+        "width": 26.86,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fortunately, my parents were very strict with me when 1 was",
+      "normalized_text": "Fortunately, my parents were very strict with me when 1 was",
+      "position": {
+        "x": 42.09,
+        "y": 96.46,
+        "width": 93.06,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a child. 1 think that they were protective because I was an 이궚y child.",
+      "normalized_text": "a child. 1 think that they were protective because I was an 이궚y child.",
+      "position": {
+        "x": 30.88,
+        "y": 103.65,
+        "width": 105.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "However, at that time, it felt like I was in prison. I had tO come straight",
+      "normalized_text": "However, at that time, it felt like I was in prison. I had tO come straight",
+      "position": {
+        "x": 30.88,
+        "y": 110.63,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "home after school and immediately dO myhomework. 1 After finished",
+      "normalized_text": "home after school and immediately dO myhomework. 1 After finished",
+      "position": {
+        "x": 30.88,
+        "y": 117.4,
+        "width": 113.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "mv homework, I was allowed tO watch only one hour oftelevision. While",
+      "normalized_text": "mv homework, I was allowed tO watch only one hour oftelevision. While",
+      "position": {
+        "x": 30.88,
+        "y": 124.8,
+        "width": 113.15,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "my friends were playing video games or watching cartoons, I was usually",
+      "normalized_text": "my friends were playing video games or watching cartoons, I was usually",
+      "position": {
+        "x": 30.88,
+        "y": 131.78,
+        "width": 112.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dOing chores around the house tOhelp my mother. 2 This included",
+      "normalized_text": "dOing chores around the house tOhelp my mother. 2 This included",
+      "position": {
+        "x": 30.88,
+        "y": 138.55,
+        "width": 105.53,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dOing some Of the laundry and ironing, m()`Ⅵ1뿌 the lawn, and helping",
+      "normalized_text": "dOing some Of the laundry and ironing, m()`Ⅵ1뿌 the lawn, and helping",
+      "position": {
+        "x": 30.88,
+        "y": 145.96,
+        "width": 108.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 prepare dinner. 3 My father was an architect, and my mother was a",
+      "normalized_text": "t0 prepare dinner. 3 My father was an architect, and my mother was a",
+      "position": {
+        "x": 30.88,
+        "y": 152.72,
+        "width": 109.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "housewife Looking back, am not sorry that my parents were strict with",
+      "normalized_text": "housewife Looking back, am not sorry that my parents were strict with",
+      "position": {
+        "x": 30.88,
+        "y": 160.13,
+        "width": 112.73,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "me because I think it was the best way t0 bring up a child.",
+      "normalized_text": "me because I think it was the best way t0 bring up a child.",
+      "position": {
+        "x": 30.88,
+        "y": 167.11,
+        "width": 89.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "good supporting sentence",
+      "normalized_text": "good supporting sentence",
+      "position": {
+        "x": 35.53,
+        "y": 182.97,
+        "width": 44.84,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is an example why the writer felt he 아 she was in",
+      "normalized_text": "lt is an example why the writer felt he 아 she was in",
+      "position": {
+        "x": 90.1,
+        "y": 182.97,
+        "width": 90.52,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1.",
+      "normalized_text": "1.",
+      "position": {
+        "x": 25.59,
+        "y": 185.51,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "priSon.",
+      "normalized_text": "priSon.",
+      "position": {
+        "x": 90.1,
+        "y": 193.34,
+        "width": 11.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 25.59,
+        "y": 205.18,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "good supporting sentence",
+      "normalized_text": "good supporting sentence",
+      "position": {
+        "x": 35.32,
+        "y": 203.07,
+        "width": 44.84,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is a list ofthe chores the writer had tO dO",
+      "normalized_text": "lt is a list ofthe chores the writer had tO dO",
+      "position": {
+        "x": 90.1,
+        "y": 203.28,
+        "width": 74.87,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "around the house.",
+      "normalized_text": "around the house.",
+      "position": {
+        "x": 89.67,
+        "y": 212.8,
+        "width": 30.45,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "unrelated sentence",
+      "normalized_text": "unrelated sentence",
+      "position": {
+        "x": 35.53,
+        "y": 223.38,
+        "width": 33.2,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The writer's parents' occupations are",
+      "normalized_text": "The writer's parents' occupations are",
+      "position": {
+        "x": 89.67,
+        "y": 222.74,
+        "width": 63.87,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 25.59,
+        "y": 225.07,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not related to how the writer was treated. There is no",
+      "normalized_text": "not related to how the writer was treated. There is no",
+      "position": {
+        "x": 89.88,
+        "y": 232.68,
+        "width": 91.79,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "relationship between being an architect and being a",
+      "normalized_text": "relationship between being an architect and being a",
+      "position": {
+        "x": 89.88,
+        "y": 242.41,
+        "width": 86.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "strict parent.",
+      "normalized_text": "strict parent.",
+      "position": {
+        "x": 89.67,
+        "y": 252.57,
+        "width": 23.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "82",
+      "normalized_text": "82",
+      "position": {
+        "x": 7.4,
+        "y": 263.78,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 4 • Supporting and Concluding Sentences",
+      "normalized_text": "UNIT 4 • Supporting and Concluding Sentences",
+      "position": {
+        "x": 15.23,
+        "y": 263.57,
+        "width": 71.27,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

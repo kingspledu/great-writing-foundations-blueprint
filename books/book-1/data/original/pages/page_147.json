@@ -1,0 +1,417 @@
+{
+  "page_id": "PAGE_147",
+  "page_number": 147,
+  "printed_page": 131,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_147.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.528
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 23.69,
+        "y": 137.16,
+        "width": 1.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the amazing ruins and taking lots ofpictures. Guides are talking tO travel",
+      "normalized_text": "the amazing ruins and taking lots ofpictures. Guides are talking tO travel",
+      "position": {
+        "x": 28.13,
+        "y": 159.81,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the ruins: the remains",
+      "normalized_text": "the ruins: the remains",
+      "position": {
+        "x": 150.79,
+        "y": 160.44,
+        "width": 30.67,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of something that 唇",
+      "normalized_text": "Of something that 唇",
+      "position": {
+        "x": 153.97,
+        "y": 164.25,
+        "width": 27.07,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "groups about the history this ancient site. Smaller groups 0f people",
+      "normalized_text": "groups about the history this ancient site. Smaller groups 0f people",
+      "position": {
+        "x": 28.34,
+        "y": 166.79,
+        "width": 106.59,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Old and/or damaged",
+      "normalized_text": "Old and/or damaged",
+      "position": {
+        "x": 153.97,
+        "y": 168.27,
+        "width": 27.28,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are exploring the ruins themselves. They are touching the stones and",
+      "normalized_text": "are exploring the ruins themselves. They are touching the stones and",
+      "position": {
+        "x": 28.34,
+        "y": 173.99,
+        "width": 109.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "talking about the beauty 궤 around them One man is even touchmg",
+      "normalized_text": "talking about the beauty 궤 around them One man is even touchmg",
+      "position": {
+        "x": 28.34,
+        "y": 180.97,
+        "width": 105.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the Sacred Rock in the northern square. Many visitors are standing",
+      "normalized_text": "the Sacred Rock in the northern square. Many visitors are standing",
+      "position": {
+        "x": 28.13,
+        "y": 187.96,
+        "width": 103.0,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "line and waiting tO take a picture ofthemselves with the ruins in the",
+      "normalized_text": "line and waiting tO take a picture ofthemselves with the ruins in the",
+      "position": {
+        "x": 28.13,
+        "y": 194.94,
+        "width": 104.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "background. Some people are walking up and down the Steep, narrow",
+      "normalized_text": "background. Some people are walking up and down the Steep, narrow",
+      "position": {
+        "x": 28.13,
+        "y": 202.14,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "steep: going up/down",
+      "normalized_text": "steep: going up/down",
+      "position": {
+        "x": 150.79,
+        "y": 202.77,
+        "width": 30.45,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at a high angle",
+      "normalized_text": "at a high angle",
+      "position": {
+        "x": 153.97,
+        "y": 206.8,
+        "width": 20.09,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Steps and staircases very carefully. They are taking their time because the",
+      "normalized_text": "Steps and staircases very carefully. They are taking their time because the",
+      "position": {
+        "x": 28.34,
+        "y": 209.12,
+        "width": 111.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "stones are wet. They dO not want t0 fall down the slippery Steps. Some",
+      "normalized_text": "stones are wet. They dO not want t0 fall down the slippery Steps. Some",
+      "position": {
+        "x": 28.34,
+        "y": 216.11,
+        "width": 107.44,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "adventurous tourists are walking up a mountain trail behind Machu",
+      "normalized_text": "adventurous tourists are walking up a mountain trail behind Machu",
+      "position": {
+        "x": 28.34,
+        "y": 223.31,
+        "width": 104.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Picchu so that they can see more 0f this amazing site. lt is hard t0 believe",
+      "normalized_text": "Picchu so that they can see more 0f this amazing site. lt is hard t0 believe",
+      "position": {
+        "x": 28.34,
+        "y": 230.29,
+        "width": 111.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that such an Old and distant place “11 be so lively!",
+      "normalized_text": "that such an Old and distant place “11 be so lively!",
+      "position": {
+        "x": 28.34,
+        "y": 237.28,
+        "width": 76.35,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "131",
+      "normalized_text": "131",
+      "position": {
+        "x": 196.48,
+        "y": 263.1,
+        "width": 5.29,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_147_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 0.0,
+      "width_mm": 206.84,
+      "height_mm": 144.99,
+      "coverage_ratio": 0.52
+    }
+  ]
+}

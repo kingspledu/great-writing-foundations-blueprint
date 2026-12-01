@@ -1,0 +1,597 @@
+{
+  "page_id": "PAGE_029",
+  "page_number": 29,
+  "printed_page": 11,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Unit 1 Grammar for Writing rules and structured tables.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_029.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.101
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 22.42,
+        "y": 12.48,
+        "width": 24.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Almost everyone has traveled by plane. Can you remember your first flight? Write three quesUons tO",
+      "normalized_text": "Almost everyone has traveled by plane. Can you remember your first flight? Write three quesUons tO",
+      "position": {
+        "x": 22.42,
+        "y": 19.25,
+        "width": 155.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ask a classmate about his or her first flight. \"lhen work in small groups and take turns asking each other",
+      "normalized_text": "ask a classmate about his or her first flight. \"lhen work in small groups and take turns asking each other",
+      "position": {
+        "x": 22.42,
+        "y": 23.9,
+        "width": 159.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your questlons•",
+      "normalized_text": "your questlons•",
+      "position": {
+        "x": 22.42,
+        "y": 28.98,
+        "width": 23.69,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What dO you remember about your 衍SC ffght?",
+      "normalized_text": "1. What dO you remember about your 衍SC ffght?",
+      "position": {
+        "x": 22.84,
+        "y": 35.54,
+        "width": 94.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 22.42,
+        "y": 51.82,
+        "width": 2.96,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 22.42,
+        "y": 67.48,
+        "width": 2.96,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Grammar for Writing",
+      "normalized_text": "Grammar for Writing",
+      "position": {
+        "x": 22.63,
+        "y": 93.5,
+        "width": 76.14,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using the Simple Past Tense in Narrative Paragraphs",
+      "normalized_text": "Using the Simple Past Tense in Narrative Paragraphs",
+      "position": {
+        "x": 22.63,
+        "y": 107.46,
+        "width": 120.55,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing a Story about something that has happened is called narrative writing. Most verbs in",
+      "normalized_text": "Writing a Story about something that has happened is called narrative writing. Most verbs in",
+      "position": {
+        "x": 33.42,
+        "y": 115.28,
+        "width": 143.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "narrative wrlting are in the simple past.",
+      "normalized_text": "narrative wrlting are in the simple past.",
+      "position": {
+        "x": 22.21,
+        "y": 119.73,
+        "width": 60.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Explanation",
+      "normalized_text": "Explanation",
+      "position": {
+        "x": 24.74,
+        "y": 129.88,
+        "width": 19.46,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Examples",
+      "normalized_text": "Examples",
+      "position": {
+        "x": 104.9,
+        "y": 129.88,
+        "width": 15.23,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lJse the Slmple past 10 tell a story or event that",
+      "normalized_text": "lJse the Slmple past 10 tell a story or event that",
+      "position": {
+        "x": 24.74,
+        "y": 135.17,
+        "width": 66.62,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I boarded my first flight.",
+      "normalized_text": "I boarded my first flight.",
+      "position": {
+        "x": 104.69,
+        "y": 135.38,
+        "width": 35.32,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "happened in the past.",
+      "normalized_text": "happened in the past.",
+      "position": {
+        "x": 24.74,
+        "y": 139.82,
+        "width": 31.09,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Form the 야호 adding -d or -ed 10 the base form",
+      "normalized_text": "Form the 야호 adding -d or -ed 10 the base form",
+      "position": {
+        "x": 24.74,
+        "y": 145.11,
+        "width": 73.39,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "He lived in Chile.",
+      "normalized_text": "He lived in Chile.",
+      "position": {
+        "x": 104.69,
+        "y": 145.11,
+        "width": 24.96,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "of the verb.",
+      "normalized_text": "of the verb.",
+      "position": {
+        "x": 24.74,
+        "y": 149.55,
+        "width": 16.07,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Many verbs have irregular past forms. Be sure tO",
+      "normalized_text": "Many verbs have irregular past forms. Be sure tO",
+      "position": {
+        "x": 24.74,
+        "y": 155.05,
+        "width": 71.27,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "90 수 went",
+      "normalized_text": "90 수 went",
+      "position": {
+        "x": 104.69,
+        "y": 155.69,
+        "width": 22.84,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "check a dictonary tO find the correct form.",
+      "normalized_text": "check a dictonary tO find the correct form.",
+      "position": {
+        "x": 24.74,
+        "y": 159.49,
+        "width": 60.91,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "begin 兮 began",
+      "normalized_text": "begin 兮 began",
+      "position": {
+        "x": 104.69,
+        "y": 160.76,
+        "width": 24.32,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "eat 수 ate",
+      "normalized_text": "eat 수 ate",
+      "position": {
+        "x": 104.69,
+        "y": 166.26,
+        "width": 19.88,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have 수 had",
+      "normalized_text": "have 수 had",
+      "position": {
+        "x": 104.69,
+        "y": 171.34,
+        "width": 20.73,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Underline the verbsin My FirstFlightl” HOW manyverbs are there?",
+      "normalized_text": "1. Underline the verbsin My FirstFlightl” HOW manyverbs are there?",
+      "position": {
+        "x": 22.42,
+        "y": 183.19,
+        "width": 115.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. HOW many ofthe verbs are in the simple present tense?",
+      "normalized_text": "2. HOW many ofthe verbs are in the simple present tense?",
+      "position": {
+        "x": 22.21,
+        "y": 192.92,
+        "width": 90.1,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. HOW many ofthe verbs are in the simple past tense?",
+      "normalized_text": "3. HOW many ofthe verbs are in the simple past tense?",
+      "position": {
+        "x": 22.21,
+        "y": 202.86,
+        "width": 85.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_029_01",
+      "type": "photo_or_illustration",
+      "x_mm": 22.21,
+      "y_mm": 128.19,
+      "width_mm": 161.16,
+      "height_mm": 47.38,
+      "coverage_ratio": 0.133
+    }
+  ]
+}

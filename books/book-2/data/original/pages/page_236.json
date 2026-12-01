@@ -1,0 +1,477 @@
+{
+  "page_id": "PAGE_236",
+  "page_number": 236,
+  "printed_page": 218,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_236.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.449
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 80",
+      "normalized_text": "ExampIe Paragraph 80",
+      "position": {
+        "x": 26.01,
+        "y": 15.44,
+        "width": 48.22,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Trick That Failed",
+      "normalized_text": "The Trick That Failed",
+      "position": {
+        "x": 65.14,
+        "y": 28.98,
+        "width": 42.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Twin brothers Freddie and Felix Often played tricks at school, but one day",
+      "normalized_text": "Twin brothers Freddie and Felix Often played tricks at school, but one day",
+      "position": {
+        "x": 31.3,
+        "y": 40.61,
+        "width": 113.36,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they went t00 far. On that day they decided tO try t0 cheat 예1 a French",
+      "normalized_text": "they went t00 far. On that day they decided tO try t0 cheat 예1 a French",
+      "position": {
+        "x": 31.3,
+        "y": 47.59,
+        "width": 108.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "exam. Freddie was very good at learning languages and was always",
+      "normalized_text": "exam. Freddie was very good at learning languages and was always",
+      "position": {
+        "x": 31.3,
+        "y": 54.57,
+        "width": 102.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the best student in bOth Spamsh and French. Felix, h0M℃ver, excelled",
+      "normalized_text": "the best student in bOth Spamsh and French. Felix, h0M℃ver, excelled",
+      "position": {
+        "x": 31.3,
+        "y": 61.77,
+        "width": 105.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in mathematics. He was not interested in languages at 궤. When Felix",
+      "normalized_text": "in mathematics. He was not interested in languages at 궤. When Felix",
+      "position": {
+        "x": 31.51,
+        "y": 68.75,
+        "width": 106.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "discovered that he had to take a standardized exam in French, he asked",
+      "normalized_text": "discovered that he had to take a standardized exam in French, he asked",
+      "position": {
+        "x": 31.3,
+        "y": 75.73,
+        "width": 109.34,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "his brother for help. The day ofFelix's test, they met in the b0)죠' restroom",
+      "normalized_text": "his brother for help. The day ofFelix's test, they met in the b0)죠' restroom",
+      "position": {
+        "x": 31.3,
+        "y": 82.92,
+        "width": 112.94,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "during lunch and switched clothes. Freddie went t0 his brothe€s French",
+      "normalized_text": "during lunch and switched clothes. Freddie went t0 his brothe€s French",
+      "position": {
+        "x": 31.3,
+        "y": 89.9,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "class t00k the test for him. Meanwhile, Felix followed Freddie's",
+      "normalized_text": "class t00k the test for him. Meanwhile, Felix followed Freddie's",
+      "position": {
+        "x": 31.3,
+        "y": 96.88,
+        "width": 102.79,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "schedule. After scho이, the twins laughed about their trick and headed",
+      "normalized_text": "schedule. After scho이, the twins laughed about their trick and headed",
+      "position": {
+        "x": 31.3,
+        "y": 104.07,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "home. As they entered the house, their mother called them intO the",
+      "normalized_text": "home. As they entered the house, their mother called them intO the",
+      "position": {
+        "x": 31.3,
+        "y": 111.05,
+        "width": 103.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "kitchen. She was furious! She had received a phone call from the scho이",
+      "normalized_text": "kitchen. She was furious! She had received a phone call from the scho이",
+      "position": {
+        "x": 31.3,
+        "y": 118.03,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "principal. The French teacher had found out about the trick! \"How did he",
+      "normalized_text": "principal. The French teacher had found out about the trick! \"How did he",
+      "position": {
+        "x": 31.3,
+        "y": 125.23,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "know?” cried Felix. «Easily;” replied his mother. \"Everyone at the school",
+      "normalized_text": "know?” cried Felix. «Easily;” replied his mother. \"Everyone at the school",
+      "position": {
+        "x": 31.3,
+        "y": 132.21,
+        "width": 109.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "knows that one obvious difference between you and your brother is that",
+      "normalized_text": "knows that one obvious difference between you and your brother is that",
+      "position": {
+        "x": 31.3,
+        "y": 139.4,
+        "width": 110.4,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you are right-handed and Freddie is left-handed. While the French teacher",
+      "normalized_text": "you are right-handed and Freddie is left-handed. While the French teacher",
+      "position": {
+        "x": 31.09,
+        "y": 146.38,
+        "width": 115.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "was grading the testS, he noticed that the check marks 011 the test were",
+      "normalized_text": "was grading the testS, he noticed that the check marks 011 the test were",
+      "position": {
+        "x": 31.09,
+        "y": 153.57,
+        "width": 108.07,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "10•",
+      "normalized_text": "10•",
+      "position": {
+        "x": 26.44,
+        "y": 264.62,
+        "width": 6.34,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "8",
+      "normalized_text": "8",
+      "position": {
+        "x": 11.63,
+        "y": 265.26,
+        "width": 1.69,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UN",
+      "normalized_text": "UN",
+      "position": {
+        "x": 17.34,
+        "y": 265.26,
+        "width": 4.65,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_236_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 162.03,
+      "width_mm": 209.8,
+      "height_mm": 111.69,
+      "coverage_ratio": 0.408
+    }
+  ]
+}

@@ -1,0 +1,1047 @@
+{
+  "page_id": "PAGE_022",
+  "page_number": 22,
+  "printed_page": 4,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_022.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.13
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "What ls a Paragraph?",
+      "normalized_text": "What ls a Paragraph?",
+      "position": {
+        "x": 26.01,
+        "y": 14.81,
+        "width": 77.83,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A paragraph is a group Of sentences about one topic or one idea. Learning t0 write a paragraph",
+      "normalized_text": "A paragraph is a group Of sentences about one topic or one idea. Learning t0 write a paragraph",
+      "position": {
+        "x": 37.22,
+        "y": 28.35,
+        "width": 146.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is an important academic skill. 011 the next few pages, you will find three example paragraphs—a",
+      "normalized_text": "is an important academic skill. 011 the next few pages, you will find three example paragraphs—a",
+      "position": {
+        "x": 26.01,
+        "y": 33.0,
+        "width": 149.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comparison paragraph, a process paragraph, and a narrative paragraph. Each example shows what a",
+      "normalized_text": "comparison paragraph, a process paragraph, and a narrative paragraph. Each example shows what a",
+      "position": {
+        "x": 26.01,
+        "y": 37.65,
+        "width": 154.18,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "800d paragraph 100k like.",
+      "normalized_text": "800d paragraph 100k like.",
+      "position": {
+        "x": 26.01,
+        "y": 42.31,
+        "width": 41.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 28.13,
+        "y": 57.11,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Studying an ExampIe Paragraph",
+      "normalized_text": "Studying an ExampIe Paragraph",
+      "position": {
+        "x": 55.41,
+        "y": 56.69,
+        "width": 70.43,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "111is paragraph is about two countries that are near each other but have many differences. Discuss the",
+      "normalized_text": "111is paragraph is about two countries that are near each other but have many differences. Discuss the",
+      "position": {
+        "x": 26.01,
+        "y": 64.09,
+        "width": 156.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions with your classmates. read the paragraph and answer the questions that follow.",
+      "normalized_text": "Preview Questions with your classmates. read the paragraph and answer the questions that follow.",
+      "position": {
+        "x": 26.01,
+        "y": 68.54,
+        "width": 159.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview uestions",
+      "normalized_text": "Preview uestions",
+      "position": {
+        "x": 26.01,
+        "y": 78.48,
+        "width": 34.26,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What are some things you could compare about tWO cities or countries?",
+      "normalized_text": "1. What are some things you could compare about tWO cities or countries?",
+      "position": {
+        "x": 26.23,
+        "y": 85.25,
+        "width": 115.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What things d0 you know about Brazil and Chile?",
+      "normalized_text": "2. What things d0 you know about Brazil and Chile?",
+      "position": {
+        "x": 25.8,
+        "y": 93.07,
+        "width": 82.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 1",
+      "normalized_text": "Example Paragraph 1",
+      "position": {
+        "x": 25.59,
+        "y": 106.19,
+        "width": 45.05,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Chile and Brazil",
+      "normalized_text": "Chile and Brazil",
+      "position": {
+        "x": 69.79,
+        "y": 120.36,
+        "width": 32.36,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Chile 기1d Brazil are two important countries in South America.",
+      "normalized_text": "Chile 기1d Brazil are two important countries in South America.",
+      "position": {
+        "x": 42.3,
+        "y": 131.78,
+        "width": 98.34,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Although they are near each other, they are very different in geography,",
+      "normalized_text": "Although they are near each other, they are very different in geography,",
+      "position": {
+        "x": 31.3,
+        "y": 138.76,
+        "width": 111.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "although: contrast",
+      "normalized_text": "although: contrast",
+      "position": {
+        "x": 154.18,
+        "y": 139.19,
+        "width": 26.23,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "between twO ideas;",
+      "normalized_text": "between twO ideas;",
+      "position": {
+        "x": 157.56,
+        "y": 142.99,
+        "width": 26.23,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "population, and language. easiest difference tO see is in geography•",
+      "normalized_text": "population, and language. easiest difference tO see is in geography•",
+      "position": {
+        "x": 31.3,
+        "y": 145.96,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "but",
+      "normalized_text": "but",
+      "position": {
+        "x": 157.56,
+        "y": 146.8,
+        "width": 4.44,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brazil is much larger than Chile. ln fact, Brazil is the largest nation in",
+      "normalized_text": "Brazil is much larger than Chile. ln fact, Brazil is the largest nation in",
+      "position": {
+        "x": 31.3,
+        "y": 152.94,
+        "width": 107.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the geography: the",
+      "normalized_text": "the geography: the",
+      "position": {
+        "x": 154.18,
+        "y": 152.94,
+        "width": 28.13,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "land 하 a place",
+      "normalized_text": "land 하 a place",
+      "position": {
+        "x": 157.56,
+        "y": 156.74,
+        "width": 19.67,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "South America and takes up almost half Of the entire South American",
+      "normalized_text": "South America and takes up almost half Of the entire South American",
+      "position": {
+        "x": 31.3,
+        "y": 159.92,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO take up: OCCuPY",
+      "normalized_text": "tO take up: OCCuPY",
+      "position": {
+        "x": 154.18,
+        "y": 162.88,
+        "width": 26.65,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "continent. Brazil is SO large that it shares a border with every South",
+      "normalized_text": "continent. Brazil is SO large that it shares a border with every South",
+      "position": {
+        "x": 31.3,
+        "y": 167.11,
+        "width": 104.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "space",
+      "normalized_text": "space",
+      "position": {
+        "x": 157.35,
+        "y": 167.32,
+        "width": 7.61,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "entire: whole, 해",
+      "normalized_text": "entire: whole, 해",
+      "position": {
+        "x": 154.18,
+        "y": 172.61,
+        "width": 23.48,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "American country except Chile and Ecuador. ln contrast, Chile is a very",
+      "normalized_text": "American country except Chile and Ecuador. ln contrast, Chile is a very",
+      "position": {
+        "x": 31.09,
+        "y": 174.09,
+        "width": 111.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a border: a line",
+      "normalized_text": "a border: a line",
+      "position": {
+        "x": 154.18,
+        "y": 178.74,
+        "width": 21.57,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "narrow country along the Pacific Coast 0f South America. The widest",
+      "normalized_text": "narrow country along the Pacific Coast 0f South America. The widest",
+      "position": {
+        "x": 31.3,
+        "y": 181.28,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "between tWO",
+      "normalized_text": "between tWO",
+      "position": {
+        "x": 157.56,
+        "y": 182.55,
+        "width": 17.77,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "countrles",
+      "normalized_text": "countrles",
+      "position": {
+        "x": 157.35,
+        "y": 186.78,
+        "width": 12.48,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "point in this 101병 country is 01궎y 160 miles (258 kilometers). These",
+      "normalized_text": "point in this 101병 country is 01궎y 160 miles (258 kilometers). These",
+      "position": {
+        "x": 31.3,
+        "y": 188.26,
+        "width": 103.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "narrow: the opposite",
+      "normalized_text": "narrow: the opposite",
+      "position": {
+        "x": 154.39,
+        "y": 192.49,
+        "width": 29.4,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "two countries also differ in population. Brazil is home tO almost 200",
+      "normalized_text": "two countries also differ in population. Brazil is home tO almost 200",
+      "position": {
+        "x": 31.09,
+        "y": 195.24,
+        "width": 105.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "of wide",
+      "normalized_text": "of wide",
+      "position": {
+        "x": 157.35,
+        "y": 196.3,
+        "width": 10.36,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "mi1h011 people, but only about 17 million people live in Chile. Finally,",
+      "normalized_text": "mi1h011 people, but only about 17 million people live in Chile. Finally,",
+      "position": {
+        "x": 31.3,
+        "y": 202.43,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to differ (in): be",
+      "normalized_text": "to differ (in): be",
+      "position": {
+        "x": 154.18,
+        "y": 202.22,
+        "width": 23.26,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "different",
+      "normalized_text": "different",
+      "position": {
+        "x": 157.35,
+        "y": 206.24,
+        "width": 11.63,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "these tWO countries differ in national languages. L1ke most countries in",
+      "normalized_text": "these tWO countries differ in national languages. L1ke most countries in",
+      "position": {
+        "x": 31.3,
+        "y": 209.41,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_041",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "South America, the majority Of people in Ch11e speak Spanish. ln Brazil,",
+      "normalized_text": "South America, the majority Of people in Ch11e speak Spanish. ln Brazil,",
+      "position": {
+        "x": 31.3,
+        "y": 216.61,
+        "width": 112.09,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_042",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the majority: more",
+      "normalized_text": "the majority: more",
+      "position": {
+        "x": 154.18,
+        "y": 216.82,
+        "width": 27.07,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_043",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "than half",
+      "normalized_text": "than half",
+      "position": {
+        "x": 157.35,
+        "y": 220.63,
+        "width": 12.27,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_044",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "however, the most commonly spoken language is Portuguese because the",
+      "normalized_text": "however, the most commonly spoken language is Portuguese because the",
+      "position": {
+        "x": 31.09,
+        "y": 223.59,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_045",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Portuguese settled in Brazil in 1500. These three differences make these",
+      "normalized_text": "Portuguese settled in Brazil in 1500. These three differences make these",
+      "position": {
+        "x": 31.3,
+        "y": 230.57,
+        "width": 110.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_046",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO settle: tO come tO",
+      "normalized_text": "tO settle: tO come tO",
+      "position": {
+        "x": 154.18,
+        "y": 230.99,
+        "width": 28.97,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_047",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "live in a new area",
+      "normalized_text": "live in a new area",
+      "position": {
+        "x": 157.56,
+        "y": 234.8,
+        "width": 23.26,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_048",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "countries extremely interesting",
+      "normalized_text": "countries extremely interesting",
+      "position": {
+        "x": 31.3,
+        "y": 237.76,
+        "width": 48.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_049",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 7.61,
+        "y": 264.41,
+        "width": 2.11,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 1 • Paragraphs",
+      "normalized_text": "UNIT 1 • Paragraphs",
+      "position": {
+        "x": 13.54,
+        "y": 264.2,
+        "width": 30.88,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

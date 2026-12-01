@@ -1,0 +1,137 @@
+{
+  "page_id": "PAGE_087",
+  "page_number": 87,
+  "printed_page": 71,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 3 right opener with continuation photo and Freewrite.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_087.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.964
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "OBJECTIVES To learn the simple present tense",
+      "normalized_text": "OBJECTIVES To learn the simple present tense",
+      "position": {
+        "x": 4.44,
+        "y": 9.31,
+        "width": 85.44,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO study simple and compound sentences",
+      "normalized_text": "TO study simple and compound sentences",
+      "position": {
+        "x": 30.88,
+        "y": 14.18,
+        "width": 75.08,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO practice the articles a and an",
+      "normalized_text": "TO practice the articles a and an",
+      "position": {
+        "x": 30.67,
+        "y": 19.05,
+        "width": 56.89,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Can you write about things",
+      "normalized_text": "Can you write about things",
+      "position": {
+        "x": 137.89,
+        "y": 254.21,
+        "width": 63.66,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "you dO every day?",
+      "normalized_text": "you dO every day?",
+      "position": {
+        "x": 137.26,
+        "y": 259.71,
+        "width": 43.36,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_087_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 274.74,
+      "coverage_ratio": 0.964
+    }
+  ]
+}

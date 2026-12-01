@@ -1,0 +1,447 @@
+{
+  "page_id": "PAGE_194",
+  "page_number": 194,
+  "printed_page": 176,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Unit 8 Building Better Sentences workshop.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_194.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.439
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1 3",
+      "normalized_text": "ACTIVITY 1 3",
+      "position": {
+        "x": 29.82,
+        "y": 13.96,
+        "width": 24.53,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentifying Objects Of Prepositions",
+      "normalized_text": "ldentifying Objects Of Prepositions",
+      "position": {
+        "x": 59.64,
+        "y": 13.54,
+        "width": 76.56,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraph. Circle the 20 prepositions. Underline the object Of each preposition (the noun after",
+      "normalized_text": "Read the paragraph. Circle the 20 prepositions. Underline the object Of each preposition (the noun after",
+      "position": {
+        "x": 27.92,
+        "y": 21.15,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "each preposition). Then correct the tWO comma errors.",
+      "normalized_text": "each preposition). Then correct the tWO comma errors.",
+      "position": {
+        "x": 27.92,
+        "y": 25.6,
+        "width": 84.6,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 65",
+      "normalized_text": "ExampIe Paragraph 65",
+      "position": {
+        "x": 27.71,
+        "y": 38.92,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Gandhi",
+      "normalized_text": "Gandhi",
+      "position": {
+        "x": 80.37,
+        "y": 52.67,
+        "width": 15.02,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Although I have read about hundreds 0f famous people, one",
+      "normalized_text": "Although I have read about hundreds 0f famous people, one",
+      "position": {
+        "x": 43.99,
+        "y": 63.67,
+        "width": 93.06,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the most interesting people in this group is Mahatma Gandhi oflndia.",
+      "normalized_text": "the most interesting people in this group is Mahatma Gandhi oflndia.",
+      "position": {
+        "x": 32.99,
+        "y": 70.86,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Gandhi was 1 great man whO helped lndia 1ⅷ independence from Great",
+      "normalized_text": "Gandhi was 1 great man whO helped lndia 1ⅷ independence from Great",
+      "position": {
+        "x": 32.99,
+        "y": 78.05,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Britain. He is most known for his peaceful methods during this important",
+      "normalized_text": "Britain. He is most known for his peaceful methods during this important",
+      "position": {
+        "x": 32.99,
+        "y": 85.04,
+        "width": 114.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "struggles and his actions began Other movements for equal rights a11 over",
+      "normalized_text": "struggles and his actions began Other movements for equal rights a11 over",
+      "position": {
+        "x": 32.78,
+        "y": 92.02,
+        "width": 112.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the world. Gandhi was born, in 1869. This great hero's real name was",
+      "normalized_text": "the world. Gandhi was born, in 1869. This great hero's real name was",
+      "position": {
+        "x": 32.78,
+        "y": 99.0,
+        "width": 106.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Mohandas Karamchand Gandhi, but many people know him simply as",
+      "normalized_text": "Mohandas Karamchand Gandhi, but many people know him simply as",
+      "position": {
+        "x": 32.78,
+        "y": 106.19,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Mahatma Gandhi. The title \"Mahatmå” means \"Great Soul” and was gwen",
+      "normalized_text": "Mahatma Gandhi. The title \"Mahatmå” means \"Great Soul” and was gwen",
+      "position": {
+        "x": 32.78,
+        "y": 113.17,
+        "width": 114.42,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO him, in 1914 because he did $0 many good things for SO many pe叩le.",
+      "normalized_text": "tO him, in 1914 because he did $0 many good things for SO many pe叩le.",
+      "position": {
+        "x": 32.78,
+        "y": 120.36,
+        "width": 111.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unfortunately, GandhB life ended in 1948 when he was killed 바 a",
+      "normalized_text": "Unfortunately, GandhB life ended in 1948 when he was killed 바 a",
+      "position": {
+        "x": 32.78,
+        "y": 127.34,
+        "width": 103.0,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "shooter. When read about this great person, 1 realize how little I actually",
+      "normalized_text": "shooter. When read about this great person, 1 realize how little I actually",
+      "position": {
+        "x": 32.78,
+        "y": 134.32,
+        "width": 113.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "know about his life, and am very eager for more information about him.",
+      "normalized_text": "know about his life, and am very eager for more information about him.",
+      "position": {
+        "x": 32.57,
+        "y": 141.51,
+        "width": 113.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 Building Better Sentences: For further practiCe with the sentences and paragraphs in this part of the unlt.",
+      "normalized_text": "1 Building Better Sentences: For further practiCe with the sentences and paragraphs in this part of the unlt.",
+      "position": {
+        "x": 27.49,
+        "y": 150.82,
+        "width": 157.98,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "90 tO Practice 16 on page 295 in Appendix 1.",
+      "normalized_text": "90 tO Practice 16 on page 295 in Appendix 1.",
+      "position": {
+        "x": 28.97,
+        "y": 154.84,
+        "width": 66.62,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "176 UNIT 8 • Descriptive",
+      "normalized_text": "176 UNIT 8 • Descriptive",
+      "position": {
+        "x": 9.09,
+        "y": 264.62,
+        "width": 40.18,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,817 @@
+{
+  "page_id": "PAGE_173",
+  "page_number": 173,
+  "printed_page": 157,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Unit 6 Grammar for Writing rules and structured tables.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_173.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.095
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "Grammar for Writing",
+      "normalized_text": "Grammar for Writing",
+      "position": {
+        "x": 23.48,
+        "y": 13.12,
+        "width": 75.5,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Simple Future Tense: W〃′",
+      "normalized_text": "The Simple Future Tense: W〃′",
+      "position": {
+        "x": 23.05,
+        "y": 27.09,
+        "width": 74.87,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Another way t0 express the simple future tense is t0 use will. You can use will for:",
+      "normalized_text": "Another way t0 express the simple future tense is t0 use will. You can use will for:",
+      "position": {
+        "x": 34.05,
+        "y": 34.71,
+        "width": 125.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• future plans/decisions that are made at the moment 0f speaking (no planning)",
+      "normalized_text": "• future plans/decisions that are made at the moment 0f speaking (no planning)",
+      "position": {
+        "x": 34.05,
+        "y": 42.54,
+        "width": 123.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Strong predictions (strong guesses about the future)",
+      "normalized_text": "• Strong predictions (strong guesses about the future)",
+      "position": {
+        "x": 34.26,
+        "y": 49.32,
+        "width": 82.69,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• promises and offers tO help",
+      "normalized_text": "• promises and offers tO help",
+      "position": {
+        "x": 34.26,
+        "y": 55.88,
+        "width": 44.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Subject",
+      "normalized_text": "Subject",
+      "position": {
+        "x": 24.96,
+        "y": 64.35,
+        "width": 11.84,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Verb (Base Form)",
+      "normalized_text": "Verb (Base Form)",
+      "position": {
+        "x": 73.81,
+        "y": 64.35,
+        "width": 27.71,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "eat",
+      "normalized_text": "eat",
+      "position": {
+        "x": 73.81,
+        "y": 70.27,
+        "width": 4.86,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "YO니",
+      "normalized_text": "YO니",
+      "position": {
+        "x": 24.74,
+        "y": 75.99,
+        "width": 5.08,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "he/she/it",
+      "normalized_text": "he/she/it",
+      "position": {
+        "x": 24.96,
+        "y": 80.43,
+        "width": 15.44,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "will",
+      "normalized_text": "will",
+      "position": {
+        "x": 57.95,
+        "y": 83.18,
+        "width": 5.71,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "buy",
+      "normalized_text": "buy",
+      "position": {
+        "x": 74.02,
+        "y": 82.55,
+        "width": 5.5,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you (plural)",
+      "normalized_text": "you (plural)",
+      "position": {
+        "x": 24.74,
+        "y": 91.23,
+        "width": 15.86,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "listen",
+      "normalized_text": "listen",
+      "position": {
+        "x": 74.02,
+        "y": 95.46,
+        "width": 8.25,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they",
+      "normalized_text": "they",
+      "position": {
+        "x": 24.96,
+        "y": 96.52,
+        "width": 5.92,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X | 쁴!!프p르p邑 the dO아 for 四u』",
+      "normalized_text": "X | 쁴!!프p르p邑 the dO아 for 四u』",
+      "position": {
+        "x": 24.74,
+        "y": 102.02,
+        "width": 44.62,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7 1 ,9ⅵⅡ open the door for you",
+      "normalized_text": "7 1 ,9ⅵⅡ open the door for you",
+      "position": {
+        "x": 24.96,
+        "y": 107.31,
+        "width": 42.51,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X They will are watch a new movie tonight.",
+      "normalized_text": "X They will are watch a new movie tonight.",
+      "position": {
+        "x": 24.74,
+        "y": 113.88,
+        "width": 62.18,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ They will watch a new movie tonight.",
+      "normalized_text": "/ They will watch a new movie tonight.",
+      "position": {
+        "x": 24.96,
+        "y": 119.38,
+        "width": 56.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X We will be love each other forever.",
+      "normalized_text": "X We will be love each other forever.",
+      "position": {
+        "x": 24.74,
+        "y": 125.94,
+        "width": 52.66,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7 We will love each other forever",
+      "normalized_text": "7 We will love each other forever",
+      "position": {
+        "x": 24.96,
+        "y": 131.23,
+        "width": 48.43,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using Adverbs Of Frequency with 9Ⅵ〃",
+      "normalized_text": "Using Adverbs Of Frequency with 9Ⅵ〃",
+      "position": {
+        "x": 23.69,
+        "y": 142.24,
+        "width": 87.35,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adverbs 0f frequency describe how often an action happens. Some examples are a/ways,",
+      "normalized_text": "Adverbs 0f frequency describe how often an action happens. Some examples are a/ways,",
+      "position": {
+        "x": 34.26,
+        "y": 149.01,
+        "width": 136.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sometimes, often, rarely, and never. 1Ⅵ1리1 you use frequency adverbs with will, put the frequency adverb",
+      "normalized_text": "sometimes, often, rarely, and never. 1Ⅵ1리1 you use frequency adverbs with will, put the frequency adverb",
+      "position": {
+        "x": 23.48,
+        "y": 153.46,
+        "width": 159.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "between will and the mam verb.",
+      "normalized_text": "between will and the mam verb.",
+      "position": {
+        "x": 23.26,
+        "y": 158.11,
+        "width": 49.07,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X My parents WIII help me.",
+      "normalized_text": "X My parents WIII help me.",
+      "position": {
+        "x": 34.26,
+        "y": 165.94,
+        "width": 49.91,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ My parents will always help me.",
+      "normalized_text": "/ My parents will always help me.",
+      "position": {
+        "x": 34.47,
+        "y": 172.72,
+        "width": 49.28,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X The teacher 번!및-9!些신툿.들단뼟및!및쏘 homework",
+      "normalized_text": "X The teacher 번!및-9!些신툿.들단뼟및!및쏘 homework",
+      "position": {
+        "x": 34.26,
+        "y": 181.61,
+        "width": 70.0,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ The teacher will sometimes give LIS homework.",
+      "normalized_text": "/ The teacher will sometimes give LIS homework.",
+      "position": {
+        "x": 34.47,
+        "y": 188.38,
+        "width": 70.43,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 3",
+      "normalized_text": "ACTIVITY 3",
+      "position": {
+        "x": 25.8,
+        "y": 199.6,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing about the Future Using Will",
+      "normalized_text": "Writing about the Future Using Will",
+      "position": {
+        "x": 52.66,
+        "y": 199.18,
+        "width": 78.04,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Make five predictions about what your life will be like in ten years. Use will ⅲ the sentences. Use a",
+      "normalized_text": "Make five predictions about what your life will be like in ten years. Use will ⅲ the sentences. Use a",
+      "position": {
+        "x": 23.69,
+        "y": 206.58,
+        "width": 150.37,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "frequency adverb in two sentences.",
+      "normalized_text": "frequency adverb in two sentences.",
+      "position": {
+        "x": 23.69,
+        "y": 211.24,
+        "width": 53.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2.",
+      "normalized_text": "2.",
+      "position": {
+        "x": 23.69,
+        "y": 227.12,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 23.69,
+        "y": 234.74,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 23.69,
+        "y": 242.57,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "5.",
+      "normalized_text": "5.",
+      "position": {
+        "x": 23.69,
+        "y": 250.4,
+        "width": 2.75,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "157",
+      "normalized_text": "157",
+      "position": {
+        "x": 196.69,
+        "y": 262.89,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_173_01",
+      "type": "photo_or_illustration",
+      "x_mm": 23.05,
+      "y_mm": 62.86,
+      "width_mm": 86.92,
+      "height_mm": 72.6,
+      "coverage_ratio": 0.109
+    }
+  ]
+}

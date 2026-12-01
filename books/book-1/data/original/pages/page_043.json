@@ -1,0 +1,237 @@
+{
+  "page_id": "PAGE_043",
+  "page_number": 43,
+  "printed_page": 27,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_043.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.425
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "§:느心",
+      "normalized_text": "§:느心",
+      "position": {
+        "x": 2.96,
+        "y": 9.95,
+        "width": 204.94,
+        "height": 103.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 5",
+      "normalized_text": "ExampIe Paragraph 5",
+      "position": {
+        "x": 140.01,
+        "y": 124.88,
+        "width": 45.26,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Beauty of Tuscany",
+      "normalized_text": "The Beauty of Tuscany",
+      "position": {
+        "x": 62.39,
+        "y": 139.06,
+        "width": 44.41,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is",
+      "normalized_text": "is",
+      "position": {
+        "x": 53.3,
+        "y": 148.16,
+        "width": 2.96,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tuscany a beautiful region in ltaly. ls famous for cities such as",
+      "normalized_text": "Tuscany a beautiful region in ltaly. ls famous for cities such as",
+      "position": {
+        "x": 41.03,
+        "y": 150.7,
+        "width": 94.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "florence, Siena, and Pisa. amazmg apennine Hills in Tuscany. Tuscany",
+      "normalized_text": "florence, Siena, and Pisa. amazmg apennine Hills in Tuscany. Tuscany",
+      "position": {
+        "x": 30.24,
+        "y": 157.69,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "also famous for the production ofbeautiful ceramics. For example,",
+      "normalized_text": "also famous for the production ofbeautiful ceramics. For example,",
+      "position": {
+        "x": 30.45,
+        "y": 164.89,
+        "width": 102.15,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bowls, vases, and 0i1 jars very popular W1th tourists. Tuscany has SO many",
+      "normalized_text": "bowls, vases, and 0i1 jars very popular W1th tourists. Tuscany has SO many",
+      "position": {
+        "x": 30.24,
+        "y": 171.87,
+        "width": 112.73,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "interesting places tO see. Pisa and Siena two beautiful cities that many",
+      "normalized_text": "interesting places tO see. Pisa and Siena two beautiful cities that many",
+      "position": {
+        "x": 30.45,
+        "y": 178.86,
+        "width": 106.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "people love tO visit. ls a wonderful place tO visit",
+      "normalized_text": "people love tO visit. ls a wonderful place tO visit",
+      "position": {
+        "x": 30.45,
+        "y": 186.05,
+        "width": 72.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_043_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 0.0,
+      "width_mm": 206.84,
+      "height_mm": 113.88,
+      "coverage_ratio": 0.409
+    }
+  ]
+}

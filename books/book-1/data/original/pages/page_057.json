@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_057",
+  "page_number": 57,
+  "printed_page": 41,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_057.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.506
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 22.63,
+        "y": 158.96,
+        "width": 24.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. How many sentences are in this paragraph?",
+      "normalized_text": "1. How many sentences are in this paragraph?",
+      "position": {
+        "x": 23.05,
+        "y": 165.94,
+        "width": 71.27,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What is the mam t叩ic ofthis paragraph? (Circle.)",
+      "normalized_text": "2. What is the mam t叩ic ofthis paragraph? (Circle.)",
+      "position": {
+        "x": 22.63,
+        "y": 175.68,
+        "width": 82.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. information about a city",
+      "normalized_text": "1. information about a city",
+      "position": {
+        "x": 28.13,
+        "y": 183.51,
+        "width": 41.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information about a person",
+      "normalized_text": "information about a person",
+      "position": {
+        "x": 31.94,
+        "y": 191.56,
+        "width": 42.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "C• information about a building",
+      "normalized_text": "C• information about a building",
+      "position": {
+        "x": 28.13,
+        "y": 199.81,
+        "width": 48.22,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What is the first sentence ofthis paragraph? (This is the topic sentence.) Write it here.",
+      "normalized_text": "3. What is the first sentence ofthis paragraph? (This is the topic sentence.) Write it here.",
+      "position": {
+        "x": 22.84,
+        "y": 209.55,
+        "width": 135.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "41",
+      "normalized_text": "41",
+      "position": {
+        "x": 197.32,
+        "y": 263.52,
+        "width": 3.81,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_057_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 0.0,
+      "width_mm": 204.72,
+      "height_mm": 143.72,
+      "coverage_ratio": 0.51
+    }
+  ]
+}

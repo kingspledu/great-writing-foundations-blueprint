@@ -1,0 +1,427 @@
+{
+  "page_id": "PAGE_211",
+  "page_number": 211,
+  "printed_page": 195,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_211.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.081
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 9 •",
+      "normalized_text": "ACTIVITY 9 •",
+      "position": {
+        "x": 24.74,
+        "y": 11.64,
+        "width": 29.61,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline the modal that best completes each sentence. Sometimes bOth answers are correct.",
+      "normalized_text": "Underline the modal that best completes each sentence. Sometimes bOth answers are correct.",
+      "position": {
+        "x": 22.63,
+        "y": 18.84,
+        "width": 143.39,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Be prepared tO explain your answers.",
+      "normalized_text": "Be prepared tO explain your answers.",
+      "position": {
+        "x": 22.63,
+        "y": 23.49,
+        "width": 56.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 64",
+      "normalized_text": "ExampIe Paragraph 64",
+      "position": {
+        "x": 135.57,
+        "y": 34.92,
+        "width": 48.22,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmprove Your EngIish More QuickIy",
+      "normalized_text": "lmprove Your EngIish More QuickIy",
+      "position": {
+        "x": 44.41,
+        "y": 48.26,
+        "width": 72.12,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here is some 응00d advice on how t0 improve your English more",
+      "normalized_text": "Here is some 응00d advice on how t0 improve your English more",
+      "position": {
+        "x": 38.28,
+        "y": 59.48,
+        "width": 99.19,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "quickly. First, you (1• must / can) always speak English. This requirement",
+      "normalized_text": "quickly. First, you (1• must / can) always speak English. This requirement",
+      "position": {
+        "x": 27.49,
+        "y": 66.46,
+        "width": 111.03,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(2. can / must) help improve your fluency. Second, you (3. should /",
+      "normalized_text": "(2. can / must) help improve your fluency. Second, you (3. should /",
+      "position": {
+        "x": 27.71,
+        "y": 73.45,
+        "width": 102.57,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "might) alSO make friends with native speakers. Then you (4. can / must)",
+      "normalized_text": "might) alSO make friends with native speakers. Then you (4. can / must)",
+      "position": {
+        "x": 27.49,
+        "y": 80.43,
+        "width": 110.19,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "talk t0 your new friends in English all the time. They (5. can / must)",
+      "normalized_text": "talk t0 your new friends in English all the time. They (5. can / must)",
+      "position": {
+        "x": 27.28,
+        "y": 87.63,
+        "width": 104.48,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "also correct your mistakes because they know the language well. Third,",
+      "normalized_text": "also correct your mistakes because they know the language well. Third,",
+      "position": {
+        "x": 27.49,
+        "y": 94.61,
+        "width": 108.71,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you (6. should / might) read a 10t in English. This will improve your",
+      "normalized_text": "you (6. should / might) read a 10t in English. This will improve your",
+      "position": {
+        "x": 27.28,
+        "y": 101.6,
+        "width": 104.27,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "vocabulary. Finally, y飜1 (7. might / should) keep a daily journal. 끠is",
+      "normalized_text": "vocabulary. Finally, y飜1 (7. might / should) keep a daily journal. 끠is",
+      "position": {
+        "x": 27.28,
+        "y": 108.8,
+        "width": 105.75,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(8. must / can) help your writing improve quickly. These suggestions",
+      "normalized_text": "(8. must / can) help your writing improve quickly. These suggestions",
+      "position": {
+        "x": 27.49,
+        "y": 115.78,
+        "width": 104.9,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(9. should / must) help your English get better more rapidly.",
+      "normalized_text": "(9. should / must) help your English get better more rapidly.",
+      "position": {
+        "x": 27.49,
+        "y": 122.98,
+        "width": 92.0,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 10 •",
+      "normalized_text": "ACTIVITY 10 •",
+      "position": {
+        "x": 23.9,
+        "y": 133.14,
+        "width": 31.72,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmagine that a friend is coming t0 visit your country for two weeks. Your friend wants tO know what to",
+      "normalized_text": "lmagine that a friend is coming t0 visit your country for two weeks. Your friend wants tO know what to",
+      "position": {
+        "x": 22.0,
+        "y": 140.33,
+        "width": 158.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pack for his/her trip. Write a short letter giving advice 飜1 what tO bring. Be sure t0 explain why these",
+      "normalized_text": "pack for his/her trip. Write a short letter giving advice 飜1 what tO bring. Be sure t0 explain why these",
+      "position": {
+        "x": 22.0,
+        "y": 144.78,
+        "width": 155.24,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things are necessary. Use should, must, might, or can.",
+      "normalized_text": "things are necessary. Use should, must, might, or can.",
+      "position": {
+        "x": 22.0,
+        "y": 149.22,
+        "width": 80.58,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "195",
+      "normalized_text": "195",
+      "position": {
+        "x": 194.57,
+        "y": 263.95,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

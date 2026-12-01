@@ -1,0 +1,357 @@
+{
+  "page_id": "PAGE_229",
+  "page_number": 229,
+  "printed_page": 213,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_229.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.488
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8",
+      "normalized_text": "ACTIVITY 8",
+      "position": {
+        "x": 24.74,
+        "y": 60.54,
+        "width": 22.0,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using Articles",
+      "normalized_text": "Using Articles",
+      "position": {
+        "x": 51.6,
+        "y": 60.32,
+        "width": 30.03,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline the correct article. (NOTE: 0 means \"no article:”)",
+      "normalized_text": "Underline the correct article. (NOTE: 0 means \"no article:”)",
+      "position": {
+        "x": 22.63,
+        "y": 67.73,
+        "width": 92.42,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 70",
+      "normalized_text": "ExampIe Paragraph 70",
+      "position": {
+        "x": 135.99,
+        "y": 80.43,
+        "width": 48.01,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underwater Adventure",
+      "normalized_text": "Underwater Adventure",
+      "position": {
+        "x": 57.74,
+        "y": 94.19,
+        "width": 45.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 will never forget my first encounter with (1. a / an / 0) shark.",
+      "normalized_text": "1 will never forget my first encounter with (1. a / an / 0) shark.",
+      "position": {
+        "x": 38.7,
+        "y": 105.62,
+        "width": 96.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an encounter: a tlme",
+      "normalized_text": "an encounter: a tlme",
+      "position": {
+        "x": 147.2,
+        "y": 106.68,
+        "width": 30.03,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "when you meet",
+      "normalized_text": "when you meet",
+      "position": {
+        "x": 150.37,
+        "y": 110.28,
+        "width": 21.15,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 was nineteen, and I was visiting Australia with my family. My father",
+      "normalized_text": "1 was nineteen, and I was visiting Australia with my family. My father",
+      "position": {
+        "x": 27.92,
+        "y": 112.61,
+        "width": 106.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "someone or something",
+      "normalized_text": "someone or something",
+      "position": {
+        "x": 150.37,
+        "y": 114.09,
+        "width": 31.3,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and 1 went scuba diving 이1 (2. a / the / 0) Great Barrier Reef. We went",
+      "normalized_text": "and 1 went scuba diving 이1 (2. a / the / 0) Great Barrier Reef. We went",
+      "position": {
+        "x": 27.92,
+        "y": 119.59,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO dive•. 10 jump intO",
+      "normalized_text": "tO dive•. 10 jump intO",
+      "position": {
+        "x": 147.2,
+        "y": 123.82,
+        "width": 28.76,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "이lt to (3. a / the / 0) reef with many other tourists 예 / the)",
+      "normalized_text": "이lt to (3. a / the / 0) reef with many other tourists 예 / the)",
+      "position": {
+        "x": 27.92,
+        "y": 126.79,
+        "width": 106.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something",
+      "normalized_text": "something",
+      "position": {
+        "x": 150.37,
+        "y": 127.85,
+        "width": 14.17,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "special boat. When we got t0 (5. a / the / 0) reef, the scuba diving",
+      "normalized_text": "special boat. When we got t0 (5. a / the / 0) reef, the scuba diving",
+      "position": {
+        "x": 27.92,
+        "y": 133.77,
+        "width": 101.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "21희",
+      "normalized_text": "21희",
+      "position": {
+        "x": 195.63,
+        "y": 262.89,
+        "width": 6.77,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_229_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 147.11,
+      "width_mm": 209.8,
+      "height_mm": 127.63,
+      "coverage_ratio": 0.465
+    }
+  ]
+}

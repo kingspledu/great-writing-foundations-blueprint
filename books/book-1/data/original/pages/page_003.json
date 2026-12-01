@@ -1,0 +1,707 @@
+{
+  "page_id": "PAGE_003",
+  "page_number": 3,
+  "printed_page": "iii",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "table_of_contents",
+  "pedagogical_purpose": "Table of Contents.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_003.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.134
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "Contents",
+      "normalized_text": "Contents",
+      "position": {
+        "x": 21.36,
+        "y": 24.55,
+        "width": 47.16,
+        "height": 8.68,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "SCOPE AND SEQUENCE v",
+      "normalized_text": "SCOPE AND SEQUENCE v",
+      "position": {
+        "x": 21.36,
+        "y": 44.66,
+        "width": 55.2,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "OVERVIEW viii",
+      "normalized_text": "OVERVIEW viii",
+      "position": {
+        "x": 21.36,
+        "y": 52.7,
+        "width": 32.36,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIT 1",
+      "normalized_text": "UNIT 1",
+      "position": {
+        "x": 21.36,
+        "y": 63.71,
+        "width": 13.75,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNDERSTANDING SENTENCE BASICS 2",
+      "normalized_text": "UNDERSTANDING SENTENCE BASICS 2",
+      "position": {
+        "x": 42.3,
+        "y": 63.92,
+        "width": 87.35,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIT 2",
+      "normalized_text": "UNIT 2",
+      "position": {
+        "x": 21.36,
+        "y": 75.35,
+        "width": 14.17,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNDERSTANDING PARAGRAPH BASICS 32",
+      "normalized_text": "UNDERSTANDING PARAGRAPH BASICS 32",
+      "position": {
+        "x": 42.3,
+        "y": 75.56,
+        "width": 94.54,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIT 3",
+      "normalized_text": "UNIT 3",
+      "position": {
+        "x": 21.36,
+        "y": 86.99,
+        "width": 14.17,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ABOUT THE PRESENT 70",
+      "normalized_text": "WRITING ABOUT THE PRESENT 70",
+      "position": {
+        "x": 42.3,
+        "y": 87.21,
+        "width": 75.93,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIT 4",
+      "normalized_text": "UNIT 4",
+      "position": {
+        "x": 21.36,
+        "y": 98.64,
+        "width": 14.17,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ABOUT THE PAST 98",
+      "normalized_text": "WRITING ABOUT THE PAST 98",
+      "position": {
+        "x": 42.3,
+        "y": 98.85,
+        "width": 67.25,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIT 5",
+      "normalized_text": "UNIT 5",
+      "position": {
+        "x": 21.36,
+        "y": 110.28,
+        "width": 14.17,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "DESCRIBING ACTIONS 128",
+      "normalized_text": "DESCRIBING ACTIONS 128",
+      "position": {
+        "x": 42.51,
+        "y": 110.49,
+        "width": 59.64,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIT 6",
+      "normalized_text": "UNIT 6",
+      "position": {
+        "x": 21.36,
+        "y": 121.92,
+        "width": 14.17,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ABOUT THE FUTURE 1 52",
+      "normalized_text": "WRITING ABOUT THE FUTURE 1 52",
+      "position": {
+        "x": 42.3,
+        "y": 122.13,
+        "width": 75.71,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIT 7",
+      "normalized_text": "UNIT 7",
+      "position": {
+        "x": 21.36,
+        "y": 133.77,
+        "width": 14.17,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING COMPLEX SENTENCES WITH ADJECTIVE CLAUSES 180",
+      "normalized_text": "WRITING COMPLEX SENTENCES WITH ADJECTIVE CLAUSES 180",
+      "position": {
+        "x": 42.3,
+        "y": 133.98,
+        "width": 141.07,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIT 8",
+      "normalized_text": "UNIT 8",
+      "position": {
+        "x": 21.36,
+        "y": 145.41,
+        "width": 14.17,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PULLING IT ALL TOGETHER AND PREPARING FOR MORE 206",
+      "normalized_text": "PULLING IT ALL TOGETHER AND PREPARING FOR MORE 206",
+      "position": {
+        "x": 42.51,
+        "y": 145.62,
+        "width": 133.24,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "BRIEF WRITER'S HANDBOOK 229",
+      "normalized_text": "BRIEF WRITER'S HANDBOOK 229",
+      "position": {
+        "x": 21.36,
+        "y": 157.05,
+        "width": 73.6,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Definitions Of Useful Language Terms 230",
+      "normalized_text": "Definitions Of Useful Language Terms 230",
+      "position": {
+        "x": 42.51,
+        "y": 164.67,
+        "width": 77.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Review Of Verb Tenses 231",
+      "normalized_text": "Review Of Verb Tenses 231",
+      "position": {
+        "x": 42.51,
+        "y": 171.45,
+        "width": 49.28,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Capitalization Rules 232",
+      "normalized_text": "Capitalization Rules 232",
+      "position": {
+        "x": 42.3,
+        "y": 178.01,
+        "width": 45.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Eight Common Comma Rules 232",
+      "normalized_text": "Eight Common Comma Rules 232",
+      "position": {
+        "x": 42.51,
+        "y": 184.78,
+        "width": 61.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Spelling Rules for Regular Simple Present Verbs and Plural Nouns",
+      "normalized_text": "Spelling Rules for Regular Simple Present Verbs and Plural Nouns",
+      "position": {
+        "x": 42.3,
+        "y": 191.56,
+        "width": 116.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "233",
+      "normalized_text": "233",
+      "position": {
+        "x": 163.06,
+        "y": 192.19,
+        "width": 6.13,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Spelling Rules for Regular Simple Past Tense Verbs 234",
+      "normalized_text": "Spelling Rules for Regular Simple Past Tense Verbs 234",
+      "position": {
+        "x": 42.3,
+        "y": 198.12,
+        "width": 100.25,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lrregular Simple Past Tense Verbs 235",
+      "normalized_text": "lrregular Simple Past Tense Verbs 235",
+      "position": {
+        "x": 42.51,
+        "y": 204.89,
+        "width": 69.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Spelling Of the -ing (Present Participle) Form ofVerbs 236",
+      "normalized_text": "Spelling Of the -ing (Present Participle) Form ofVerbs 236",
+      "position": {
+        "x": 42.3,
+        "y": 211.66,
+        "width": 105.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Stative (Non-action) Verbs 236",
+      "normalized_text": "Common Stative (Non-action) Verbs 236",
+      "position": {
+        "x": 42.3,
+        "y": 218.44,
+        "width": 74.45,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Spelling Exceptions for A and An 237",
+      "normalized_text": "Spelling Exceptions for A and An 237",
+      "position": {
+        "x": 42.3,
+        "y": 225.0,
+        "width": 68.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Definite Article The 237",
+      "normalized_text": "Definite Article The 237",
+      "position": {
+        "x": 42.51,
+        "y": 231.77,
+        "width": 45.05,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Non-count Nouns 238",
+      "normalized_text": "Common Non-count Nouns 238",
+      "position": {
+        "x": 42.3,
+        "y": 238.55,
+        "width": 58.79,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Possessive Pronouns 239",
+      "normalized_text": "Possessive Pronouns 239",
+      "position": {
+        "x": 42.51,
+        "y": 245.11,
+        "width": 45.68,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

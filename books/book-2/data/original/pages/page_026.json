@@ -1,0 +1,477 @@
+{
+  "page_id": "PAGE_026",
+  "page_number": 26,
+  "printed_page": 8,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Unit 1 Grammar for Writing rules and structured tables.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_026.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.099
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 25.38,
+        "y": 14.17,
+        "width": 24.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the main purpose Of this paragraph? (Why did the author write this paragraph?)",
+      "normalized_text": "1. What is the main purpose Of this paragraph? (Why did the author write this paragraph?)",
+      "position": {
+        "x": 25.59,
+        "y": 20.94,
+        "width": 141.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. DO y飜1 know another easy recipe? Write the main Steps Of the recipe. Tell it tO your classmates and",
+      "normalized_text": "2. DO y飜1 know another easy recipe? Write the main Steps Of the recipe. Tell it tO your classmates and",
+      "position": {
+        "x": 25.38,
+        "y": 66.21,
+        "width": 157.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "then listen t0 your classmates present their recipes.",
+      "normalized_text": "then listen t0 your classmates present their recipes.",
+      "position": {
+        "x": 30.24,
+        "y": 70.65,
+        "width": 78.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Grammar for Writing",
+      "normalized_text": "Grammar for Writing",
+      "position": {
+        "x": 25.59,
+        "y": 166.69,
+        "width": 75.93,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using the lmperative in Process Paragraphs",
+      "normalized_text": "Using the lmperative in Process Paragraphs",
+      "position": {
+        "x": 25.38,
+        "y": 179.17,
+        "width": 100.04,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmperative sentences give directions or commands.",
+      "normalized_text": "lmperative sentences give directions or commands.",
+      "position": {
+        "x": 25.17,
+        "y": 186.99,
+        "width": 80.79,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Explanation",
+      "normalized_text": "Explanation",
+      "position": {
+        "x": 27.71,
+        "y": 195.88,
+        "width": 19.25,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Examples",
+      "normalized_text": "Examples",
+      "position": {
+        "x": 108.07,
+        "y": 195.88,
+        "width": 15.44,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use the base form 하 the verb 10 begin an",
+      "normalized_text": "Use the base form 하 the verb 10 begin an",
+      "position": {
+        "x": 27.49,
+        "y": 201.38,
+        "width": 63.24,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MiX these ingredients well.",
+      "normalized_text": "MiX these ingredients well.",
+      "position": {
+        "x": 108.07,
+        "y": 201.38,
+        "width": 38.7,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmperatlve sentence.",
+      "normalized_text": "lmperatlve sentence.",
+      "position": {
+        "x": 27.49,
+        "y": 206.24,
+        "width": 29.19,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When you glVe written directions, the sequence or",
+      "normalized_text": "When you glVe written directions, the sequence or",
+      "position": {
+        "x": 27.28,
+        "y": 211.11,
+        "width": 73.6,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "First, bOll tWO eggs for five minutes.",
+      "normalized_text": "First, bOll tWO eggs for five minutes.",
+      "position": {
+        "x": 108.07,
+        "y": 211.11,
+        "width": 52.03,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "order Of the steps is important. Add a sequence",
+      "normalized_text": "order Of the steps is important. Add a sequence",
+      "position": {
+        "x": 27.49,
+        "y": 215.76,
+        "width": 69.58,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Next, peel away the shells.",
+      "normalized_text": "Next, peel away the shells.",
+      "position": {
+        "x": 108.07,
+        "y": 216.4,
+        "width": 38.49,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "word before the imperaüve. Sequence words",
+      "normalized_text": "word before the imperaüve. Sequence words",
+      "position": {
+        "x": 27.28,
+        "y": 220.41,
+        "width": 65.35,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "include First, Second, Third, Next, Then, and Fina/ly.",
+      "normalized_text": "include First, Second, Third, Next, Then, and Fina/ly.",
+      "position": {
+        "x": 27.49,
+        "y": 224.86,
+        "width": 73.39,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Remember 10 add a comma after a sequence word",
+      "normalized_text": "Remember 10 add a comma after a sequence word",
+      "position": {
+        "x": 27.49,
+        "y": 229.51,
+        "width": 72.75,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "or phrase.",
+      "normalized_text": "or phrase.",
+      "position": {
+        "x": 27.49,
+        "y": 234.16,
+        "width": 13.96,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "8",
+      "normalized_text": "8",
+      "position": {
+        "x": 6.98,
+        "y": 266.1,
+        "width": 1.9,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 1 • Paragraphs",
+      "normalized_text": "UNIT 1 • Paragraphs",
+      "position": {
+        "x": 12.9,
+        "y": 265.89,
+        "width": 31.09,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_026_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.96,
+      "y_mm": 194.18,
+      "width_mm": 161.58,
+      "height_mm": 44.21,
+      "coverage_ratio": 0.124
+    }
+  ]
+}

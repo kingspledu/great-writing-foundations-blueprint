@@ -1,0 +1,527 @@
+{
+  "page_id": "PAGE_090",
+  "page_number": 90,
+  "printed_page": 74,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_090.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.068
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ACTI VITY 3 •",
+      "normalized_text": "ACTI VITY 3 •",
+      "position": {
+        "x": 30.88,
+        "y": 10.79,
+        "width": 29.19,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Number the sentences in the correct paragraph order.",
+      "normalized_text": "Number the sentences in the correct paragraph order.",
+      "position": {
+        "x": 28.76,
+        "y": 17.99,
+        "width": 82.9,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jim's DaiIy Routine",
+      "normalized_text": "Jim's DaiIy Routine",
+      "position": {
+        "x": 90.31,
+        "y": 30.06,
+        "width": 38.28,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. After this part-time j0b, he goes home, eatS a quick dinner, studies, and does",
+      "normalized_text": "a. After this part-time j0b, he goes home, eatS a quick dinner, studies, and does",
+      "position": {
+        "x": 50.97,
+        "y": 38.95,
+        "width": 123.09,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "his homework.",
+      "normalized_text": "his homework.",
+      "position": {
+        "x": 55.83,
+        "y": 43.39,
+        "width": 23.05,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2",
+      "normalized_text": "2",
+      "position": {
+        "x": 39.97,
+        "y": 49.95,
+        "width": 2.54,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. He studies engmeering at City C011ege.",
+      "normalized_text": "b. He studies engmeering at City C011ege.",
+      "position": {
+        "x": 50.97,
+        "y": 51.22,
+        "width": 64.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "c• He goes t0 school for six hours.",
+      "normalized_text": "c• He goes t0 school for six hours.",
+      "position": {
+        "x": 50.97,
+        "y": 59.05,
+        "width": 53.3,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "d. Jim knows that this lifestyle is stressful.",
+      "normalized_text": "d. Jim knows that this lifestyle is stressful.",
+      "position": {
+        "x": 51.18,
+        "y": 66.89,
+        "width": 64.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 40.39,
+        "y": 73.45,
+        "width": 1.69,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "e. Jim is a very busy student.",
+      "normalized_text": "e. Jim is a very busy student.",
+      "position": {
+        "x": 51.18,
+        "y": 74.51,
+        "width": 44.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "f. Every morning, he wakes up at 7:00, takes a shower, and then rushes 0fft0 school.",
+      "normalized_text": "f. Every morning, he wakes up at 7:00, takes a shower, and then rushes 0fft0 school.",
+      "position": {
+        "x": 51.18,
+        "y": 82.34,
+        "width": 131.12,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "g. He also knows that the stress will end soon, and he will get a professional job.",
+      "normalized_text": "g. He also knows that the stress will end soon, and he will get a professional job.",
+      "position": {
+        "x": 51.18,
+        "y": 90.17,
+        "width": 124.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "h. After scho()1, he goes tO the 10曰1 mall where he works in a sporting goods store.",
+      "normalized_text": "h. After scho()1, he goes tO the 10曰1 mall where he works in a sporting goods store.",
+      "position": {
+        "x": 51.18,
+        "y": 98.0,
+        "width": 128.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4",
+      "normalized_text": "ACTIVITY 4",
+      "position": {
+        "x": 31.51,
+        "y": 112.82,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Changing SinguIar Verbs tO Plural Verbs",
+      "normalized_text": "Changing SinguIar Verbs tO Plural Verbs",
+      "position": {
+        "x": 58.37,
+        "y": 112.39,
+        "width": 87.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Make the following changes t0 the sentences in Activity 3, and rewrite the paragraph in the",
+      "normalized_text": "Make the following changes t0 the sentences in Activity 3, and rewrite the paragraph in the",
+      "position": {
+        "x": 29.19,
+        "y": 119.8,
+        "width": 140.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "correct order.",
+      "normalized_text": "correct order.",
+      "position": {
+        "x": 29.19,
+        "y": 124.46,
+        "width": 20.73,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Change the subject 0f the Story from Jim tO Jim and Matt.",
+      "normalized_text": "1. Change the subject 0f the Story from Jim tO Jim and Matt.",
+      "position": {
+        "x": 31.51,
+        "y": 132.29,
+        "width": 92.84,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Make any necessary changes tO verb forms, nouns, and pronouns.",
+      "normalized_text": "2. Make any necessary changes tO verb forms, nouns, and pronouns.",
+      "position": {
+        "x": 31.3,
+        "y": 140.12,
+        "width": 105.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 35",
+      "normalized_text": "ExampIe Paragraph 35",
+      "position": {
+        "x": 29.82,
+        "y": 152.4,
+        "width": 47.8,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jim and Matt's Daily Routine",
+      "normalized_text": "Jim and Matt's Daily Routine",
+      "position": {
+        "x": 81.21,
+        "y": 165.94,
+        "width": 57.31,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jim and Matt are very busy students.",
+      "normalized_text": "Jim and Matt are very busy students.",
+      "position": {
+        "x": 39.13,
+        "y": 176.74,
+        "width": 69.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "74",
+      "normalized_text": "74",
+      "position": {
+        "x": 11.84,
+        "y": 261.83,
+        "width": 3.81,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 3 • Writing about the Present",
+      "normalized_text": "UNIT 3 • Writing about the Present",
+      "position": {
+        "x": 19.67,
+        "y": 261.62,
+        "width": 53.08,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

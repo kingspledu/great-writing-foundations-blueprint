@@ -1,0 +1,166 @@
+{
+  "page_id": "PAGE_152",
+  "page_number": 152,
+  "printed_page": 136,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_152.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.271
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6",
+      "normalized_text": "ACTIVITY 6",
+      "position": {
+        "x": 30.88,
+        "y": 12.7,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Scenarios: Writing Compound Sentences with 50 and the",
+      "normalized_text": "Scenarios: Writing Compound Sentences with 50 and the",
+      "position": {
+        "x": 57.95,
+        "y": 12.06,
+        "width": 125.2,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Present Progressive",
+      "normalized_text": "Present Progressive",
+      "position": {
+        "x": 57.95,
+        "y": 16.93,
+        "width": 42.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write a compound sentence with 50 tO describe the action happening ⅱ1 the picture. Use the present",
+      "normalized_text": "Write a compound sentence with 50 tO describe the action happening ⅱ1 the picture. Use the present",
+      "position": {
+        "x": 28.76,
+        "y": 24.34,
+        "width": 154.18,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "progresslve tense.",
+      "normalized_text": "progresslve tense.",
+      "position": {
+        "x": 28.76,
+        "y": 29.63,
+        "width": 27.07,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "136 UNIT 5 • Describing Actions",
+      "normalized_text": "136 UNIT 5 • Describing Actions",
+      "position": {
+        "x": 12.06,
+        "y": 263.52,
+        "width": 51.39,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_152_02",
+      "type": "photo_or_illustration",
+      "x_mm": 28.76,
+      "y_mm": 37.89,
+      "width_mm": 78.68,
+      "height_mm": 163.19,
+      "coverage_ratio": 0.223
+    },
+    {
+      "region_id": "IMG_152_01",
+      "type": "photo_or_illustration",
+      "x_mm": 29.61,
+      "y_mm": 211.24,
+      "width_mm": 78.04,
+      "height_mm": 44.87,
+      "coverage_ratio": 0.061
+    }
+  ]
+}

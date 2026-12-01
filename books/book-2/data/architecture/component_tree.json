@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "hierarchy": {
+    "Book": {
+      "children": [
+        "FrontMatter",
+        "Unit[14]",
+        "WritersHandbook",
+        "Index"
+      ],
+      "Unit": {
+        "children": [
+          {
+            "Section": "OpenerSpread",
+            "components": [
+              "COMP_UNIT_OPENER_LEFT",
+              "COMP_UNIT_OPENER_RIGHT"
+            ]
+          },
+          {
+            "Section": "GrammarForWriting",
+            "components": [
+              "COMP_SECTION_HEADER",
+              "COMP_GRAMMAR_EXPLANATION",
+              "COMP_GRAMMAR_TABLE",
+              "COMP_FEATURE_PHOTO",
+              "COMP_ACTIVITY_HEADER"
+            ]
+          },
+          {
+            "Section": "VocabularyAndSpelling",
+            "components": [
+              "COMP_SECTION_HEADER",
+              "COMP_VOCAB_GRID",
+              "COMP_ACTIVITY_HEADER"
+            ]
+          },
+          {
+            "Section": "SentencesWithVocabulary",
+            "components": [
+              "COMP_SECTION_HEADER",
+              "COMP_SCRAMBLED_SENTENCES",
+              "COMP_ERROR_CORRECTION"
+            ]
+          },
+          {
+            "Section": "Writing",
+            "components": [
+              "COMP_SECTION_HEADER",
+              "COMP_WORD_BANK_PARAGRAPH",
+              "COMP_FEATURE_PHOTO",
+              "COMP_RUNNING_FOOTER"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "book_id": "BOOK_003"
+}

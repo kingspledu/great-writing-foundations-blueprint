@@ -1,0 +1,247 @@
+{
+  "page_id": "PAGE_057",
+  "page_number": 57,
+  "printed_page": 39,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_057.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.036
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 3",
+      "normalized_text": "ACTIVITY 3",
+      "position": {
+        "x": 24.74,
+        "y": 13.96,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brainstorming Practice from ExampIe Paragraphs",
+      "normalized_text": "Brainstorming Practice from ExampIe Paragraphs",
+      "position": {
+        "x": 52.03,
+        "y": 13.75,
+        "width": 107.86,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Choose an example paragraph that you read in Unit 1: \"Chile and Brazil:” \"An Easy Sandwich,” or",
+      "normalized_text": "Choose an example paragraph that you read in Unit 1: \"Chile and Brazil:” \"An Easy Sandwich,” or",
+      "position": {
+        "x": 22.63,
+        "y": 21.15,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"My First Flight.\" Brainstorm ideas that are related to the topic ofone 0f these paragraphs. For example,",
+      "normalized_text": "\"My First Flight.\" Brainstorm ideas that are related to the topic ofone 0f these paragraphs. For example,",
+      "position": {
+        "x": 22.63,
+        "y": 25.6,
+        "width": 159.25,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ifyou choose \"My First Flight;” you might brainstorm about a frightening experience you had on an",
+      "normalized_text": "ifyou choose \"My First Flight;” you might brainstorm about a frightening experience you had on an",
+      "position": {
+        "x": 22.63,
+        "y": 30.25,
+        "width": 153.75,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "airplane or another experience that was SCary.",
+      "normalized_text": "airplane or another experience that was SCary.",
+      "position": {
+        "x": 22.42,
+        "y": 34.9,
+        "width": 70.85,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Which paragraph did you choose?",
+      "normalized_text": "• Which paragraph did you choose?",
+      "position": {
+        "x": 33.42,
+        "y": 42.52,
+        "width": 56.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Why did you choose this paragraph?",
+      "normalized_text": "• Why did you choose this paragraph?",
+      "position": {
+        "x": 33.42,
+        "y": 51.4,
+        "width": 60.06,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use the space below tO brainstorm. lfyou prefer, work with another student whO chose the same topic•",
+      "normalized_text": "Use the space below tO brainstorm. lfyou prefer, work with another student whO chose the same topic•",
+      "position": {
+        "x": 22.42,
+        "y": 68.75,
+        "width": 157.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sometimes when you work with another writer, y이1 get more ideas.",
+      "normalized_text": "Sometimes when you work with another writer, y이1 get more ideas.",
+      "position": {
+        "x": 22.42,
+        "y": 73.19,
+        "width": 104.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "area:",
+      "normalized_text": "area:",
+      "position": {
+        "x": 49.28,
+        "y": 84.4,
+        "width": 11.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

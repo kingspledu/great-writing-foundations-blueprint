@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_118",
+  "page_number": 118,
+  "printed_page": 102,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_118.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.473
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 28.97,
+        "y": 12.28,
+        "width": 24.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. \\Ⅵ10 was Cesar Chavez?",
+      "normalized_text": "1. \\Ⅵ10 was Cesar Chavez?",
+      "position": {
+        "x": 29.19,
+        "y": 19.26,
+        "width": 42.51,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Where was he born?",
+      "normalized_text": "2. Where was he born?",
+      "position": {
+        "x": 29.19,
+        "y": 36.83,
+        "width": 36.38,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What work did his family do?",
+      "normalized_text": "3. What work did his family do?",
+      "position": {
+        "x": 29.4,
+        "y": 54.4,
+        "width": 50.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What did he d0 when he st叩ped school in the eighth grade?",
+      "normalized_text": "4. What did he d0 when he st叩ped school in the eighth grade?",
+      "position": {
+        "x": 29.4,
+        "y": 71.97,
+        "width": 98.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. How did he fight against discrimination?",
+      "normalized_text": "5. How did he fight against discrimination?",
+      "position": {
+        "x": 29.82,
+        "y": 89.96,
+        "width": 67.89,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2",
+      "normalized_text": "ACTIVITY 2",
+      "position": {
+        "x": 32.15,
+        "y": 112.61,
+        "width": 21.78,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing Sentences with the Simple Past Tense",
+      "normalized_text": "Writing Sentences with the Simple Past Tense",
+      "position": {
+        "x": 59.01,
+        "y": 111.76,
+        "width": 99.82,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rewrite the sentences. Change the verbs from the simple present t0 the simple past tense.",
+      "normalized_text": "Rewrite the sentences. Change the verbs from the simple present t0 the simple past tense.",
+      "position": {
+        "x": 30.03,
+        "y": 119.17,
+        "width": 137.26,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Julia Silverman and Jessica Matthews study at Harvard University.",
+      "normalized_text": "1. Julia Silverman and Jessica Matthews study at Harvard University.",
+      "position": {
+        "x": 32.36,
+        "y": 127.0,
+        "width": 105.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Julia Silverman and Jessica Matthews studied at Harvard University.",
+      "normalized_text": "Julia Silverman and Jessica Matthews studied at Harvard University.",
+      "position": {
+        "x": 40.82,
+        "y": 133.98,
+        "width": 127.74,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "恥1t1",
+      "normalized_text": "恥1t1",
+      "position": {
+        "x": 4.23,
+        "y": 199.6,
+        "width": 28.76,
+        "height": 24.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "1914책NITO •yritirfg a>out 원)",
+      "normalized_text": "1914책NITO •yritirfg a>out 원)",
+      "position": {
+        "x": 13.32,
+        "y": 262.04,
+        "width": 48.85,
+        "height": 6.14,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_118_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 146.05,
+      "width_mm": 206.84,
+      "height_mm": 128.69,
+      "coverage_ratio": 0.462
+    }
+  ]
+}

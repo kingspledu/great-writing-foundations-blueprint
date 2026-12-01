@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_112",
+  "page_number": 112,
+  "printed_page": 96,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 3 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_112.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.082
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 24",
+      "normalized_text": "ACTIVITY 24",
+      "position": {
+        "x": 30.03,
+        "y": 10.16,
+        "width": 24.74,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Peer Editing",
+      "normalized_text": "Peer Editing",
+      "position": {
+        "x": 60.06,
+        "y": 9.74,
+        "width": 26.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Exchange papers from Activity 23 with a partner. Read your partner's paragraph. Then use Peer Editing",
+      "normalized_text": "Exchange papers from Activity 23 with a partner. Read your partner's paragraph. Then use Peer Editing",
+      "position": {
+        "x": 28.34,
+        "y": 17.14,
+        "width": 159.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sheet 3 011 NGLCengage.com/GWl to help you comment on your partner's paragraph. Be sure tO Offer",
+      "normalized_text": "Sheet 3 011 NGLCengage.com/GWl to help you comment on your partner's paragraph. Be sure tO Offer",
+      "position": {
+        "x": 28.34,
+        "y": 21.8,
+        "width": 159.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "positive suggestions and comments that will help your partner improve his or her writing• Consider",
+      "normalized_text": "positive suggestions and comments that will help your partner improve his or her writing• Consider",
+      "position": {
+        "x": 28.34,
+        "y": 26.46,
+        "width": 154.18,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "yOur comments as yOu revlse your own paragraph.",
+      "normalized_text": "yOur comments as yOu revlse your own paragraph.",
+      "position": {
+        "x": 28.13,
+        "y": 31.11,
+        "width": 92.63,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Additional Topics for Writing",
+      "normalized_text": "Additional Topics for Writing",
+      "position": {
+        "x": 28.34,
+        "y": 42.12,
+        "width": 73.81,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here are ten ideas for journal writing. Choose ()11e or more ofthem tO write about. Follow your",
+      "normalized_text": "Here are ten ideas for journal writing. Choose ()11e or more ofthem tO write about. Follow your",
+      "position": {
+        "x": 39.34,
+        "y": 49.74,
+        "width": 146.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "teacher's directions. (We recommend that you skip a line after each line that you write. Th1S gives your",
+      "normalized_text": "teacher's directions. (We recommend that you skip a line after each line that you write. Th1S gives your",
+      "position": {
+        "x": 28.34,
+        "y": 54.4,
+        "width": 157.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "teacher a place tO write comments.)",
+      "normalized_text": "teacher a place tO write comments.)",
+      "position": {
+        "x": 28.34,
+        "y": 59.05,
+        "width": 54.78,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PHOTO",
+      "normalized_text": "PHOTO",
+      "position": {
+        "x": 31.09,
+        "y": 69.0,
+        "width": 13.54,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC: Look at the ph0t0 on pages 70_71. Write about your typical routine for a day 0f the week",
+      "normalized_text": "TOPIC: Look at the ph0t0 on pages 70_71. Write about your typical routine for a day 0f the week",
+      "position": {
+        "x": 32.99,
+        "y": 73.45,
+        "width": 152.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lnclude the time that you usually wake up, what y飜1 eat for breakfast, what your activities",
+      "normalized_text": "lnclude the time that you usually wake up, what y飜1 eat for breakfast, what your activities",
+      "position": {
+        "x": 47.59,
+        "y": 78.1,
+        "width": 138.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are during the day, whom you spend your time with, how y()11 enjoy the day, and what time",
+      "normalized_text": "are during the day, whom you spend your time with, how y()11 enjoy the day, and what time",
+      "position": {
+        "x": 47.59,
+        "y": 82.76,
+        "width": 140.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you go tO bed.",
+      "normalized_text": "you go tO bed.",
+      "position": {
+        "x": 47.59,
+        "y": 87.42,
+        "width": 21.78,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 2: Choose a member ofyour family. Write a paragraph about this person. Give general",
+      "normalized_text": "TOPIC 2: Choose a member ofyour family. Write a paragraph about this person. Give general",
+      "position": {
+        "x": 30.45,
+        "y": 93.98,
+        "width": 146.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information. lnclude the person's name, age, nationality, job, hobbies, etc.",
+      "normalized_text": "information. lnclude the person's name, age, nationality, job, hobbies, etc.",
+      "position": {
+        "x": 47.8,
+        "y": 98.64,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 3: Write about a special city m a particular country. lnclude the name 0f the city, the special",
+      "normalized_text": "TOPIC 3: Write about a special city m a particular country. lnclude the name 0f the city, the special",
+      "position": {
+        "x": 30.45,
+        "y": 105.41,
+        "width": 154.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tourist attractions, and why it is a special city fOr )℃u.",
+      "normalized_text": "tourist attractions, and why it is a special city fOr )℃u.",
+      "position": {
+        "x": 47.8,
+        "y": 110.07,
+        "width": 82.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 4: Write about a job that interests you. lnclude the title Of the jOb, the duties ofthe jOb, and",
+      "normalized_text": "TOPIC 4: Write about a job that interests you. lnclude the title Of the jOb, the duties ofthe jOb, and",
+      "position": {
+        "x": 30.45,
+        "y": 116.84,
+        "width": 153.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Why it iS interesting tO you.",
+      "normalized_text": "Why it iS interesting tO you.",
+      "position": {
+        "x": 47.8,
+        "y": 121.28,
+        "width": 41.45,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 5: What is your favorite website? Write about a website that you like. What is the address?",
+      "normalized_text": "TOPIC 5: What is your favorite website? Write about a website that you like. What is the address?",
+      "position": {
+        "x": 30.45,
+        "y": 127.85,
+        "width": 151.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What kind ()[ information does it have? 1,Ⅵ1y dO you like it?",
+      "normalized_text": "What kind ()[ information does it have? 1,Ⅵ1y dO you like it?",
+      "position": {
+        "x": 47.8,
+        "y": 132.5,
+        "width": 91.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 6: Write about your favorite teacher this semester. What is his / her name? What subject does",
+      "normalized_text": "TOPIC 6: Write about your favorite teacher this semester. What is his / her name? What subject does",
+      "position": {
+        "x": 30.67,
+        "y": 139.27,
+        "width": 156.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "he / she teach? What makes this teacher special?",
+      "normalized_text": "he / she teach? What makes this teacher special?",
+      "position": {
+        "x": 48.01,
+        "y": 143.93,
+        "width": 74.02,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 7: Write about a restaurant that you like. What is the name ofthis restaurant? Why dO you",
+      "normalized_text": "TOPIC 7: Write about a restaurant that you like. What is the name ofthis restaurant? Why dO you",
+      "position": {
+        "x": 30.67,
+        "y": 150.7,
+        "width": 152.06,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "like it? What kind Of fOOd does it serve? What is the price range? How is it decorated?",
+      "normalized_text": "like it? What kind Of fOOd does it serve? What is the price range? How is it decorated?",
+      "position": {
+        "x": 48.01,
+        "y": 155.15,
+        "width": 131.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 8: Write about your favorite movie. What is the title? 1Ⅵ10 are the main actors in the movie?",
+      "normalized_text": "TOPIC 8: Write about your favorite movie. What is the title? 1Ⅵ10 are the main actors in the movie?",
+      "position": {
+        "x": 30.67,
+        "y": 161.92,
+        "width": 155.24,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What is the Story about? Why do you like this movie?",
+      "normalized_text": "What is the Story about? Why do you like this movie?",
+      "position": {
+        "x": 48.01,
+        "y": 166.58,
+        "width": 82.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 9: Write about a specific f00d that y飜1 know how tO cook without using a cookbook. What are",
+      "normalized_text": "TOPIC 9: Write about a specific f00d that y飜1 know how tO cook without using a cookbook. What are",
+      "position": {
+        "x": 30.67,
+        "y": 173.14,
+        "width": 158.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the ingredients? lS it easy tO prepare? Are the ingredients expensive?",
+      "normalized_text": "the ingredients? lS it easy tO prepare? Are the ingredients expensive?",
+      "position": {
+        "x": 48.01,
+        "y": 177.8,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 10: Write about a type Of music 111M you dO ,10t 삐매. Why don't you like it? How does it make",
+      "normalized_text": "TOPIC 10: Write about a type Of music 111M you dO ,10t 삐매. Why don't you like it? How does it make",
+      "position": {
+        "x": 28.76,
+        "y": 184.57,
+        "width": 159.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you feel when you hear it?",
+      "normalized_text": "you feel when you hear it?",
+      "position": {
+        "x": 48.01,
+        "y": 189.02,
+        "width": 39.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "96",
+      "normalized_text": "96",
+      "position": {
+        "x": 11.0,
+        "y": 260.77,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 3 • Writing about the Present",
+      "normalized_text": "UNIT 3 • Writing about the Present",
+      "position": {
+        "x": 18.82,
+        "y": 260.98,
+        "width": 52.87,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,807 @@
+{
+  "page_id": "PAGE_202",
+  "page_number": 202,
+  "printed_page": 186,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Unit 7 Grammar for Writing rules and structured tables.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_202.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.122
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "Grammar for Writing",
+      "normalized_text": "Grammar for Writing",
+      "position": {
+        "x": 29.19,
+        "y": 12.28,
+        "width": 75.93,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence Variety: Writing Adjective Clauses",
+      "normalized_text": "Sentence Variety: Writing Adjective Clauses",
+      "position": {
+        "x": 28.97,
+        "y": 25.82,
+        "width": 111.88,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "F0110w these steps tO write a complex sentence using an adjective clause.",
+      "normalized_text": "F0110w these steps tO write a complex sentence using an adjective clause.",
+      "position": {
+        "x": 39.76,
+        "y": 33.44,
+        "width": 111.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Choose the noun you want t0 describe.",
+      "normalized_text": "1. Choose the noun you want t0 describe.",
+      "position": {
+        "x": 39.97,
+        "y": 41.27,
+        "width": 64.51,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Write who or that after the noun.",
+      "normalized_text": "2. Write who or that after the noun.",
+      "position": {
+        "x": 39.76,
+        "y": 49.11,
+        "width": 54.99,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Write a short clause that describes the noun.",
+      "normalized_text": "3. Write a short clause that describes the noun.",
+      "position": {
+        "x": 39.97,
+        "y": 56.73,
+        "width": 72.54,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adjective Clause: That/ Who as Subject",
+      "normalized_text": "Adjective Clause: That/ Who as Subject",
+      "position": {
+        "x": 30.88,
+        "y": 66.46,
+        "width": 64.72,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "That / Who (= Subject) Verb",
+      "normalized_text": "That / Who (= Subject) Verb",
+      "position": {
+        "x": 30.88,
+        "y": 71.97,
+        "width": 45.47,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "who",
+      "normalized_text": "who",
+      "position": {
+        "x": 30.67,
+        "y": 77.26,
+        "width": 6.13,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "very well known",
+      "normalized_text": "very well known",
+      "position": {
+        "x": 84.6,
+        "y": 77.26,
+        "width": 23.05,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TWO sentences:",
+      "normalized_text": "TWO sentences:",
+      "position": {
+        "x": 39.76,
+        "y": 86.36,
+        "width": 21.57,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Joe met a man. The man iS very well known.",
+      "normalized_text": "Joe met a man. The man iS very well known.",
+      "position": {
+        "x": 71.7,
+        "y": 86.36,
+        "width": 64.51,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "adjective clause",
+      "normalized_text": "adjective clause",
+      "position": {
+        "x": 100.46,
+        "y": 91.23,
+        "width": 22.21,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "One sentence.•",
+      "normalized_text": "One sentence.•",
+      "position": {
+        "x": 39.97,
+        "y": 98.0,
+        "width": 20.3,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Joe met a man whO is very well known.",
+      "normalized_text": "Joe met a man whO is very well known.",
+      "position": {
+        "x": 71.7,
+        "y": 98.0,
+        "width": 56.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adjective Clause: That / Who as Object",
+      "normalized_text": "Adjective Clause: That / Who as Object",
+      "position": {
+        "x": 30.88,
+        "y": 108.37,
+        "width": 63.24,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "That/ WhO (= Object) Subject Verb",
+      "normalized_text": "That/ WhO (= Object) Subject Verb",
+      "position": {
+        "x": 30.88,
+        "y": 113.88,
+        "width": 58.37,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that",
+      "normalized_text": "that",
+      "position": {
+        "x": 30.67,
+        "y": 119.17,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "remember the most from SChO이",
+      "normalized_text": "remember the most from SChO이",
+      "position": {
+        "x": 82.27,
+        "y": 119.17,
+        "width": 49.7,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TWO sentences,",
+      "normalized_text": "TWO sentences,",
+      "position": {
+        "x": 39.97,
+        "y": 128.27,
+        "width": 21.36,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The subject is science. | remember this subject the most from school.",
+      "normalized_text": "The subject is science. | remember this subject the most from school.",
+      "position": {
+        "x": 71.7,
+        "y": 128.06,
+        "width": 100.67,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "adjective ClauSe",
+      "normalized_text": "adjective ClauSe",
+      "position": {
+        "x": 105.96,
+        "y": 133.14,
+        "width": 22.21,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "One sentence:",
+      "normalized_text": "One sentence:",
+      "position": {
+        "x": 40.18,
+        "y": 140.76,
+        "width": 20.09,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The subject that | remember the most from schO이 is science.",
+      "normalized_text": "The subject that | remember the most from schO이 is science.",
+      "position": {
+        "x": 71.7,
+        "y": 140.76,
+        "width": 87.56,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An adjective clause must be connected tO a sentence. An adjective clause by itself is a fragment.",
+      "normalized_text": "An adjective clause must be connected tO a sentence. An adjective clause by itself is a fragment.",
+      "position": {
+        "x": 29.19,
+        "y": 150.49,
+        "width": 146.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There is a movie. That | want tO watch.",
+      "normalized_text": "There is a movie. That | want tO watch.",
+      "position": {
+        "x": 46.11,
+        "y": 158.32,
+        "width": 55.2,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ There is a movie that | want 10 watch.",
+      "normalized_text": "/ There is a movie that | want 10 watch.",
+      "position": {
+        "x": 42.09,
+        "y": 165.1,
+        "width": 57.74,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ The 이리 whO goes tO Our 5Ch00 is very smart.",
+      "normalized_text": "/ The 이리 whO goes tO Our 5Ch00 is very smart.",
+      "position": {
+        "x": 42.09,
+        "y": 178.43,
+        "width": 68.31,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2",
+      "normalized_text": "ACTIVITY 2",
+      "position": {
+        "x": 31.51,
+        "y": 191.98,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combining Sentences: Adjective Clauses",
+      "normalized_text": "Combining Sentences: Adjective Clauses",
+      "position": {
+        "x": 58.58,
+        "y": 191.56,
+        "width": 87.98,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at the End Of a Sentence",
+      "normalized_text": "at the End Of a Sentence",
+      "position": {
+        "x": 58.58,
+        "y": 196.21,
+        "width": 53.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln each item, combine the tWO sentences intO using an adjective clause. Change the second",
+      "normalized_text": "ln each item, combine the tWO sentences intO using an adjective clause. Change the second",
+      "position": {
+        "x": 29.4,
+        "y": 203.83,
+        "width": 150.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence into an adjective clause that begins with whO or that. The adjective clause should describe the",
+      "normalized_text": "sentence into an adjective clause that begins with whO or that. The adjective clause should describe the",
+      "position": {
+        "x": 29.4,
+        "y": 208.28,
+        "width": 157.14,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "boldfaced noun.",
+      "normalized_text": "boldfaced noun.",
+      "position": {
+        "x": 29.19,
+        "y": 212.93,
+        "width": 25.8,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. The hula hoop is a toy. This toy became popular in the 1960s.",
+      "normalized_text": "1. The hula hoop is a toy. This toy became popular in the 1960s.",
+      "position": {
+        "x": 29.61,
+        "y": 220.55,
+        "width": 98.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The hula hoop is a toy that became popular in the 19605.",
+      "normalized_text": "The hula hoop is a toy that became popular in the 19605.",
+      "position": {
+        "x": 38.28,
+        "y": 226.9,
+        "width": 103.42,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. New Hampshire is a small state. 끠is small state is in the northeastern part ofthe United States.",
+      "normalized_text": "2. New Hampshire is a small state. 끠is small state is in the northeastern part ofthe United States.",
+      "position": {
+        "x": 29.4,
+        "y": 238.33,
+        "width": 151.64,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "186",
+      "normalized_text": "186",
+      "position": {
+        "x": 11.63,
+        "y": 261.62,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 7 • Writing Complex Sentences with Adjective Clauses",
+      "normalized_text": "UNIT 7 • Writing Complex Sentences with Adjective Clauses",
+      "position": {
+        "x": 21.15,
+        "y": 261.62,
+        "width": 89.04,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

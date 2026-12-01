@@ -1,0 +1,395 @@
+{
+  "page_id": "PAGE_171",
+  "page_number": 171,
+  "printed_page": 153,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 7 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_171.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.388
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Timed Writing",
+      "normalized_text": "Timed Writing",
+      "position": {
+        "x": 23.9,
+        "y": 20.31,
+        "width": 32.99,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "How quickly “11 you write in English? There are many times when you must write quickly, such",
+      "normalized_text": "How quickly “11 you write in English? There are many times when you must write quickly, such",
+      "position": {
+        "x": 34.9,
+        "y": 26.86,
+        "width": 148.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "as 이1 a test. lt is important tO feel comfortable during those times. Timed-writing practice can make",
+      "normalized_text": "as 이1 a test. lt is important tO feel comfortable during those times. Timed-writing practice can make",
+      "position": {
+        "x": 23.9,
+        "y": 31.52,
+        "width": 154.39,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "y飜1 feel better about writing quickly in English.",
+      "normalized_text": "y飜1 feel better about writing quickly in English.",
+      "position": {
+        "x": 23.9,
+        "y": 35.96,
+        "width": 73.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Take out a piece ofpaper.",
+      "normalized_text": "1. Take out a piece ofpaper.",
+      "position": {
+        "x": 35.11,
+        "y": 43.79,
+        "width": 42.72,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Read the writing prompt•",
+      "normalized_text": "2. Read the writing prompt•",
+      "position": {
+        "x": 34.9,
+        "y": 51.61,
+        "width": 42.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Brainstorm ideas for five minutes.",
+      "normalized_text": "3. Brainstorm ideas for five minutes.",
+      "position": {
+        "x": 34.9,
+        "y": 59.23,
+        "width": 56.05,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Write a short paragraph (six t0 ten sentences).",
+      "normalized_text": "4. Write a short paragraph (six t0 ten sentences).",
+      "position": {
+        "x": 34.68,
+        "y": 67.06,
+        "width": 75.29,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. You have 25 minutes to write.",
+      "normalized_text": "5. You have 25 minutes to write.",
+      "position": {
+        "x": 34.9,
+        "y": 74.88,
+        "width": 49.28,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "From time tO time, a bank or other business sends a bill or statement that",
+      "normalized_text": "From time tO time, a bank or other business sends a bill or statement that",
+      "position": {
+        "x": 34.26,
+        "y": 93.07,
+        "width": 135.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "has “ mistake. (For example, “ credit card bill may have charged you",
+      "normalized_text": "has “ mistake. (For example, “ credit card bill may have charged you",
+      "position": {
+        "x": 34.26,
+        "y": 98.36,
+        "width": 127.95,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "twicefor a certain item.) What are the steps in correcting an error 0″ a",
+      "normalized_text": "twicefor a certain item.) What are the steps in correcting an error 0″ a",
+      "position": {
+        "x": 34.47,
+        "y": 103.65,
+        "width": 131.55,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bill?",
+      "normalized_text": "bill?",
+      "position": {
+        "x": 34.47,
+        "y": 108.94,
+        "width": 8.04,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Or",
+      "normalized_text": "Or",
+      "position": {
+        "x": 23.9,
+        "y": 118.67,
+        "width": 5.08,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What should you do ifthe server at “ restaurant has given you your bill",
+      "normalized_text": "What should you do ifthe server at “ restaurant has given you your bill",
+      "position": {
+        "x": 34.68,
+        "y": 130.09,
+        "width": 132.39,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with an error 0,1 it? How can you rectify this situation?",
+      "normalized_text": "with an error 0,1 it? How can you rectify this situation?",
+      "position": {
+        "x": 34.26,
+        "y": 135.38,
+        "width": 102.15,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "153",
+      "normalized_text": "153",
+      "position": {
+        "x": 197.32,
+        "y": 266.53,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_171_03",
+      "type": "photo_or_illustration",
+      "x_mm": 19.67,
+      "y_mm": 14.6,
+      "width_mm": 169.62,
+      "height_mm": 63.25,
+      "coverage_ratio": 0.187
+    },
+    {
+      "region_id": "IMG_171_02",
+      "type": "photo_or_illustration",
+      "x_mm": 19.46,
+      "y_mm": 49.07,
+      "width_mm": 169.41,
+      "height_mm": 100.69,
+      "coverage_ratio": 0.297
+    },
+    {
+      "region_id": "IMG_171_01",
+      "type": "photo_or_illustration",
+      "x_mm": 33.84,
+      "y_mm": 93.07,
+      "width_mm": 137.05,
+      "height_mm": 20.31,
+      "coverage_ratio": 0.048
+    }
+  ]
+}

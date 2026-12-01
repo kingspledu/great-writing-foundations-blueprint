@@ -3,6 +3,8 @@
  */
 (async function () {
   const state = {
+    catalog: null,
+    activeBook: null,
     section: "overview",
     bundle: null,
     selectedPage: 16,
@@ -18,13 +20,13 @@
 
   const SECTION_META = {
     overview: ["01. Overview", "Source textbook telemetry, extraction completeness, and database status"],
-    original: ["02. Original Textbook", "Browse & search all 256 original scanned pages and extracted text blocks"],
+    original: ["02. Original Textbook", "Browse & search all original scanned pages and extracted text blocks"],
     json: ["03. JSON Reference", "Inspect, validate, upload, version, and download canonical JSON datasets"],
-    architecture: ["04. Book Architecture", "256-page macro structure, 14-unit curriculum map, and cross-page dependencies"],
-    blueprint: ["05. Page Blueprint", "Interactive 210×297 mm coordinate wireframe inspector for every page"],
+    architecture: ["04. Book Architecture", "Macro structure, unit curriculum map, and cross-page dependencies"],
+    blueprint: ["05. Page Blueprint", "Interactive coordinate wireframe inspector for every page"],
     design: ["06. Design System", "Reverse-engineered color palette, typography scale, margins, and style tokens"],
-    components: ["07. Component Library", "12 reusable textbook components with fixed geometry and variable slot contracts"],
-    learning: ["08. Learning Structure", "5-stage pedagogical cycle, 14-unit phonics map, and grammar scope & sequence"],
+    components: ["07. Component Library", "Reusable textbook components with fixed geometry and variable slot contracts"],
+    learning: ["08. Learning Structure", "Pedagogical cycle, vocabulary/phonics map, and grammar scope & sequence"],
     rules: ["09. Content Generation Rules", "Immutable fixed boundaries vs. AI-replaceable variable content rules"],
     "ai-instructions": ["10. AI Instructions", "Complete Markdown reference manuals for PDF-free AI textbook reproduction"],
     preview: ["11. Live Preview", "Side-by-side Original Scan vs. New Edition Render with live slot editing"],
@@ -36,15 +38,56 @@
     return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  function renderBookSwitcher() {
+    const listEl = document.getElementById("bookPillList");
+    if (!listEl || !state.catalog) return;
+    listEl.innerHTML = state.catalog.books.map((bk) => `
+      <button class="book-pill-btn ${state.activeBook && bk.id === state.activeBook.id ? "active" : ""}" data-book-id="${bk.id}">
+        <span>${esc(bk.short_label)}</span>
+        <span class="book-pill-meta">${bk.total_pages}p · ${bk.unit_count}u</span>
+      </button>
+    `).join("");
+  }
+
+  async function selectBook(bookId) {
+    const bk = state.catalog.books.find((x) => x.id === bookId) || state.catalog.books[0];
+    state.activeBook = bk;
+    renderBookSwitcher();
+    document.getElementById("viewContainer").innerHTML = `<div class="loading-box">Loading ${esc(bk.title)} (${bk.total_pages} pages)...</div>`;
+    try {
+      state.bundle = await window.BlueprintLoader.loadCoreBundle(bk.base_path);
+      state.reproPayload = JSON.parse(JSON.stringify(state.bundle.sampleNewUnit));
+      state.selectedPage = bk.default_page || 1;
+      state.selectedBlueprintPage = bk.default_page || 1;
+      const firstPrev = state.reproPayload.units?.[0]?.pages?.[0]?.page_id || "PAGE_016";
+      state.selectedPreviewPage = firstPrev;
+      state.searchQuery = "";
+      state.unitFilter = "ALL";
+      const m = state.bundle.metadata;
+      document.getElementById("activeBookSub").textContent = `${bk.short_label} · ${bk.subtitle}`;
+      document.getElementById("topbarStats").textContent =
+        `${bk.short_label}: ${m.total_pages} pp · ${m.total_text_blocks.toLocaleString()} blocks · ${m.total_extracted_chars.toLocaleString()} chars`;
+      renderCurrentSection();
+    } catch (err) {
+      document.getElementById("viewContainer").innerHTML =
+        `<div class="card"><h3>Database Load Error (${esc(bk.title)})</h3><p>${esc(err.message)}</p></div>`;
+    }
+  }
+
   try {
-    state.bundle = await window.BlueprintLoader.loadCoreBundle();
-    state.reproPayload = JSON.parse(JSON.stringify(state.bundle.sampleNewUnit));
-    const m = state.bundle.metadata;
-    document.getElementById("topbarStats").textContent =
-      `${m.total_pages} pp · ${m.total_text_blocks.toLocaleString()} blocks · ${m.total_extracted_chars.toLocaleString()} chars`;
+    state.catalog = await window.BlueprintLoader.loadCatalog();
+    const totalSeriesPages = state.catalog.books.reduce((a, x) => a + x.total_pages, 0);
+    document.getElementById("sidebarPageStatus").textContent = `${totalSeriesPages} / ${totalSeriesPages} Series Pages`;
+    document.getElementById("bookPillList").addEventListener("click", (e) => {
+      const btn = e.target.closest(".book-pill-btn");
+      if (btn && btn.dataset.bookId !== state.activeBook?.id) {
+        selectBook(btn.dataset.bookId);
+      }
+    });
+    await selectBook(state.catalog.books[0].id);
   } catch (err) {
     document.getElementById("viewContainer").innerHTML =
-      `<div class="card"><h3>Database Load Error</h3><p>${esc(err.message)}</p><p>Serve this folder over HTTP (e.g. <code>python -m http.server 8080</code>).</p></div>`;
+      `<div class="card"><h3>Catalog Load Error</h3><p>${esc(err.message)}</p></div>`;
     return;
   }
 
@@ -249,7 +292,7 @@
             <span class="pill pill-teal">${esc(p.layout_id)}</span>
           </div>
           <div class="scan-wrapper">
-            <img src="${esc(p.source_image)}" alt="${p.page_id}" />
+            <img src="${esc(window.BlueprintLoader.resolvePath(p.source_image))}" alt="${p.page_id}" />
             <div class="bbox-layer">${bboxesHtml}</div>
           </div>
           <p style="font-size:12px;color:var(--ink-muted);margin:10px 0 0;">${esc(p.pedagogical_purpose)}</p>
@@ -312,7 +355,7 @@
             <select id="jsonDatasetSel" class="select">
               ${datasets.map((d) => `<option value="${d.path}">${esc(d.label)}</option>`).join("")}
             </select>
-            <input type="number" id="jumpPageInput" class="input" min="1" max="256" value="16" style="width:90px;" />
+            <input type="number" id="jumpPageInput" class="input" min="1" max="${b.metadata.total_pages}" value="${state.selectedPage}" style="width:90px;" />
             <button class="btn btn-sm" id="loadAnyPageBtn">Load Page JSON</button>
             <button class="btn btn-primary btn-sm" id="downloadActiveJsonBtn">Download JSON</button>
           </div>
@@ -352,7 +395,7 @@
 
     document.getElementById("jsonDatasetSel").addEventListener("change", (e) => showPath(e.target.value));
     document.getElementById("loadAnyPageBtn").addEventListener("click", () => {
-      const n = Math.max(1, Math.min(256, parseInt(document.getElementById("jumpPageInput").value || "1", 10)));
+      const n = Math.max(1, Math.min(b.metadata.total_pages, parseInt(document.getElementById("jumpPageInput").value || "1", 10)));
       showPath(`data/original/pages/page_${String(n).padStart(3, "0")}.json`);
     });
     document.getElementById("downloadActiveJsonBtn").addEventListener("click", () => {
@@ -457,14 +500,9 @@
 
     root.innerHTML = `
       <div class="toolbar">
-        <label><strong>Inspect Page (1–256):</strong></label>
-        <input type="number" id="bpPageInput" class="input" min="1" max="256" value="${state.selectedBlueprintPage}" style="width:90px;" />
+        <label><strong>Inspect Page (1–${b.metadata.total_pages}):</strong></label>
+        <input type="number" id="bpPageInput" class="input" min="1" max="${b.metadata.total_pages}" value="${state.selectedBlueprintPage}" style="width:90px;" />
         <button class="btn btn-primary btn-sm" id="bpLoadBtn">Inspect Blueprint</button>
-        <button class="btn btn-sm" data-jump="14">Opener L (p.14)</button>
-        <button class="btn btn-sm" data-jump="16">Grammar Intro (p.16)</button>
-        <button class="btn btn-sm" data-jump="21">Vocab Grid (p.21)</button>
-        <button class="btn btn-sm" data-jump="24">Sentences (p.24)</button>
-        <button class="btn btn-sm" data-jump="26">Writing Cloze (p.26)</button>
       </div>
 
       <div class="two-col">
@@ -496,7 +534,7 @@
     `;
 
     document.getElementById("bpLoadBtn").addEventListener("click", () => {
-      state.selectedBlueprintPage = Math.max(1, Math.min(256, parseInt(document.getElementById("bpPageInput").value || "1", 10)));
+      state.selectedBlueprintPage = Math.max(1, Math.min(b.metadata.total_pages, parseInt(document.getElementById("bpPageInput").value || "1", 10)));
       renderBlueprint(root, b);
     });
     root.querySelectorAll("[data-jump]").forEach((btn) => {
@@ -819,18 +857,19 @@
 
   /* 13. EXPORT */
   function renderExport(root, b) {
+    const rp = (p) => window.BlueprintLoader.resolvePath(p);
     root.innerHTML = `
       <div class="two-col">
         <div class="card">
-          <div class="card-header"><h3 class="card-title">Core JSON Data Downloads</h3></div>
+          <div class="card-header"><h3 class="card-title">Core JSON Data Downloads (${esc(state.activeBook?.short_label || "")})</h3></div>
           <div style="display:flex;flex-direction:column;gap:10px;">
-            <a class="btn btn-primary" href="data/original/original_textbook_master.json" download>Download original_textbook_master.json (All 256 pp.)</a>
-            <a class="btn" href="data/original/book_metadata.json" download>Download book_metadata.json</a>
-            <a class="btn" href="data/original/text_index.json" download>Download text_index.json</a>
-            <a class="btn" href="data/architecture/book_architecture.json" download>Download book_architecture.json</a>
-            <a class="btn" href="data/design/design_tokens.json" download>Download design_tokens.json</a>
-            <a class="btn" href="data/components/components.json" download>Download components.json</a>
-            <a class="btn" href="data/learning/learning_structure.json" download>Download learning_structure.json</a>
+            <a class="btn btn-primary" href="${rp("data/original/original_textbook_master.json")}" download>Download original_textbook_master.json (All ${b.metadata.total_pages} pp.)</a>
+            <a class="btn" href="${rp("data/original/book_metadata.json")}" download>Download book_metadata.json</a>
+            <a class="btn" href="${rp("data/original/text_index.json")}" download>Download text_index.json</a>
+            <a class="btn" href="${rp("data/architecture/book_architecture.json")}" download>Download book_architecture.json</a>
+            <a class="btn" href="${rp("data/design/design_tokens.json")}" download>Download design_tokens.json</a>
+            <a class="btn" href="${rp("data/components/components.json")}" download>Download components.json</a>
+            <a class="btn" href="${rp("data/learning/learning_structure.json")}" download>Download learning_structure.json</a>
           </div>
         </div>
 

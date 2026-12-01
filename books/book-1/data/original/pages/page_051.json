@@ -1,0 +1,347 @@
+{
+  "page_id": "PAGE_051",
+  "page_number": 51,
+  "printed_page": 35,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_051.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.04
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 25.59,
+        "y": 12.91,
+        "width": 21.57,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing: Nouns and Adjectives",
+      "normalized_text": "Editing: Nouns and Adjectives",
+      "position": {
+        "x": 52.66,
+        "y": 12.49,
+        "width": 65.77,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the related sentences into one sentence. You will have to eliminate a few words. Remember to",
+      "normalized_text": "Combine the related sentences into one sentence. You will have to eliminate a few words. Remember to",
+      "position": {
+        "x": 23.48,
+        "y": 19.9,
+        "width": 159.25,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "use a capital letter at the beginning a period at the end Of each sentence.",
+      "normalized_text": "use a capital letter at the beginning a period at the end Of each sentence.",
+      "position": {
+        "x": 23.48,
+        "y": 24.55,
+        "width": 117.38,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. ROb owns a car. The car is red.",
+      "normalized_text": "1. ROb owns a car. The car is red.",
+      "position": {
+        "x": 25.59,
+        "y": 32.38,
+        "width": 50.97,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rob owns a red car.",
+      "normalized_text": "Rob owns a red car.",
+      "position": {
+        "x": 34.26,
+        "y": 39.79,
+        "width": 35.11,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2, I do not like this weather. The weather is humid.",
+      "normalized_text": "2, I do not like this weather. The weather is humid.",
+      "position": {
+        "x": 25.59,
+        "y": 49.95,
+        "width": 78.68,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Paris is a city in France. This city is beautiful.",
+      "normalized_text": "3. Paris is a city in France. This city is beautiful.",
+      "position": {
+        "x": 25.59,
+        "y": 67.73,
+        "width": 73.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Ali has ajob. The jOb is part-time.",
+      "normalized_text": "4. Ali has ajob. The jOb is part-time.",
+      "position": {
+        "x": 25.38,
+        "y": 85.3,
+        "width": 56.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. lhey like to drink soda. The soda is diet.",
+      "normalized_text": "5. lhey like to drink soda. The soda is diet.",
+      "position": {
+        "x": 25.59,
+        "y": 103.08,
+        "width": 66.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Nina reads folk tales. \"lhey are international.",
+      "normalized_text": "6. Nina reads folk tales. \"lhey are international.",
+      "position": {
+        "x": 25.59,
+        "y": 120.86,
+        "width": 72.54,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. My mother grows roses. 'lhe roses are big. roses are beautiful.",
+      "normalized_text": "7. My mother grows roses. 'lhe roses are big. roses are beautiful.",
+      "position": {
+        "x": 25.59,
+        "y": 138.43,
+        "width": 105.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Juan works for a company. The company is small. 1he company is independent.",
+      "normalized_text": "8. Juan works for a company. The company is small. 1he company is independent.",
+      "position": {
+        "x": 25.59,
+        "y": 156.21,
+        "width": 126.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. My grandparents live in a town. lt is a farming town. 11k town is small.",
+      "normalized_text": "9. My grandparents live in a town. lt is a farming town. 11k town is small.",
+      "position": {
+        "x": 25.59,
+        "y": 173.78,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Sharon rents a house 飜1 Smith Street. The house is white. 『[he house is tiny.",
+      "normalized_text": "10. Sharon rents a house 飜1 Smith Street. The house is white. 『[he house is tiny.",
+      "position": {
+        "x": 23.9,
+        "y": 191.34,
+        "width": 121.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "35",
+      "normalized_text": "35",
+      "position": {
+        "x": 199.01,
+        "y": 263.95,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

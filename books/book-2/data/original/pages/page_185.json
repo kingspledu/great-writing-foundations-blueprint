@@ -1,0 +1,426 @@
+{
+  "page_id": "PAGE_185",
+  "page_number": 185,
+  "printed_page": 167,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_185.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.175
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8",
+      "normalized_text": "ACTIVITY 8",
+      "position": {
+        "x": 24.96,
+        "y": 15.23,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Recognizing Adjectives in Parag『aphs",
+      "normalized_text": "Recognizing Adjectives in Parag『aphs",
+      "position": {
+        "x": 52.03,
+        "y": 14.81,
+        "width": 82.27,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The next two descriptive paragraphs are about the same topic. Read the paragraphs and underline the",
+      "normalized_text": "The next two descriptive paragraphs are about the same topic. Read the paragraphs and underline the",
+      "position": {
+        "x": 22.63,
+        "y": 22.21,
+        "width": 156.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "adjectives. There are 13 descriptive adjectives in Example Paragraph 61 and 1 1 descriptive adjectives in",
+      "normalized_text": "adjectives. There are 13 descriptive adjectives in Example Paragraph 61 and 1 1 descriptive adjectives in",
+      "position": {
+        "x": 22.63,
+        "y": 26.86,
+        "width": 158.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 62.11k first adjective in each paragraph has been underlined for you.",
+      "normalized_text": "Example Paragraph 62.11k first adjective in each paragraph has been underlined for you.",
+      "position": {
+        "x": 22.63,
+        "y": 31.31,
+        "width": 137.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 61",
+      "normalized_text": "ExampIe Paragraph 61",
+      "position": {
+        "x": 135.99,
+        "y": 42.73,
+        "width": 47.16,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "'lhe Blue River is an important part Of the forest, and the quality Of",
+      "normalized_text": "'lhe Blue River is an important part Of the forest, and the quality Of",
+      "position": {
+        "x": 38.7,
+        "y": 56.9,
+        "width": 103.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the river shapes the environment around it. The fresh clear water is home",
+      "normalized_text": "the river shapes the environment around it. The fresh clear water is home",
+      "position": {
+        "x": 27.92,
+        "y": 63.88,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 a wide variety 0f fish and plants. C010rful trout compete with other fish",
+      "normalized_text": "t0 a wide variety 0f fish and plants. C010rful trout compete with other fish",
+      "position": {
+        "x": 27.71,
+        "y": 71.07,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for the abundant supply 0f insects near the beautiful river. The tall trees",
+      "normalized_text": "for the abundant supply 0f insects near the beautiful river. The tall trees",
+      "position": {
+        "x": 27.92,
+        "y": 78.05,
+        "width": 110.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "near the river are green and healthy. 1Ⅵld deer come t0 drink the sweet",
+      "normalized_text": "near the river are green and healthy. 1Ⅵld deer come t0 drink the sweet",
+      "position": {
+        "x": 27.71,
+        "y": 85.04,
+        "width": 110.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "water and rest in the shadows cast on the grassy banks Of the river.",
+      "normalized_text": "water and rest in the shadows cast on the grassy banks Of the river.",
+      "position": {
+        "x": 27.71,
+        "y": 92.23,
+        "width": 102.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 62",
+      "normalized_text": "ExampIe Paragraph 62",
+      "position": {
+        "x": 135.78,
+        "y": 157.17,
+        "width": 47.59,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Blue River is an important part ofthe forest, and the quality 0f",
+      "normalized_text": "The Blue River is an important part ofthe forest, and the quality 0f",
+      "position": {
+        "x": 38.49,
+        "y": 171.55,
+        "width": 103.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the river shapes the environment around it. The slow brown water does",
+      "normalized_text": "the river shapes the environment around it. The slow brown water does",
+      "position": {
+        "x": 27.49,
+        "y": 178.53,
+        "width": 110.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not contain fish or plants. Small trout struggle with Other fish tO catch the",
+      "normalized_text": "not contain fish or plants. Small trout struggle with Other fish tO catch the",
+      "position": {
+        "x": 27.49,
+        "y": 185.72,
+        "width": 113.57,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "limited number 0f insects that live near the dirty river. The 01d trees near",
+      "normalized_text": "limited number 0f insects that live near the dirty river. The 01d trees near",
+      "position": {
+        "x": 27.49,
+        "y": 192.7,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the river are almost leafless. 'lhey dO not provide adequate protection for",
+      "normalized_text": "the river are almost leafless. 'lhey dO not provide adequate protection for",
+      "position": {
+        "x": 27.49,
+        "y": 199.68,
+        "width": 112.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the wild animals that come tO drink from the polluted river.",
+      "normalized_text": "the wild animals that come tO drink from the polluted river.",
+      "position": {
+        "x": 27.49,
+        "y": 206.88,
+        "width": 92.42,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_185_02",
+      "type": "photo_or_illustration",
+      "x_mm": 55.2,
+      "y_mm": 98.15,
+      "width_mm": 54.56,
+      "height_mm": 52.46,
+      "coverage_ratio": 0.05
+    },
+    {
+      "region_id": "IMG_185_01",
+      "type": "photo_or_illustration",
+      "x_mm": 54.99,
+      "y_mm": 220.84,
+      "width_mm": 54.56,
+      "height_mm": 44.63,
+      "coverage_ratio": 0.042
+    }
+  ]
+}

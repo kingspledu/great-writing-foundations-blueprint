@@ -1,0 +1,647 @@
+{
+  "page_id": "PAGE_208",
+  "page_number": 208,
+  "printed_page": 190,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 9 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_208.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.079
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4",
+      "normalized_text": "ACTIVITY 4",
+      "position": {
+        "x": 28.13,
+        "y": 11.85,
+        "width": 22.42,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Recognizing Good Topic Sentences for Opinion Pa『agraphs",
+      "normalized_text": "Recognizing Good Topic Sentences for Opinion Pa『agraphs",
+      "position": {
+        "x": 55.62,
+        "y": 11.42,
+        "width": 128.16,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the following sentences. Which ones are good topic sentences for opinion paragraphs? Put a check",
+      "normalized_text": "Read the following sentences. Which ones are good topic sentences for opinion paragraphs? Put a check",
+      "position": {
+        "x": 25.8,
+        "y": 18.83,
+        "width": 161.37,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(7) next 10 those sentences.",
+      "normalized_text": "(7) next 10 those sentences.",
+      "position": {
+        "x": 26.01,
+        "y": 23.27,
+        "width": 43.36,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ". A hospital volunteer usuallyhas many duties.",
+      "normalized_text": ". A hospital volunteer usuallyhas many duties.",
+      "position": {
+        "x": 60.06,
+        "y": 31.31,
+        "width": 72.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Soccer is a much more interesting game tO play and watch than golf.",
+      "normalized_text": "2. Soccer is a much more interesting game tO play and watch than golf.",
+      "position": {
+        "x": 57.95,
+        "y": 41.25,
+        "width": 110.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. 'lhe largest and best-known city in a11 0fFrance is Paris.",
+      "normalized_text": "3. 'lhe largest and best-known city in a11 0fFrance is Paris.",
+      "position": {
+        "x": 57.95,
+        "y": 50.98,
+        "width": 90.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Eating a vegetarian diet is the best way tO Stay healthy.",
+      "normalized_text": "4. Eating a vegetarian diet is the best way tO Stay healthy.",
+      "position": {
+        "x": 57.95,
+        "y": 60.92,
+        "width": 88.19,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Hawaii is the best place for a vacation.",
+      "normalized_text": "5. Hawaii is the best place for a vacation.",
+      "position": {
+        "x": 57.74,
+        "y": 70.86,
+        "width": 63.87,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. The US. government uses a system 0f checks and balances.",
+      "normalized_text": "6. The US. government uses a system 0f checks and balances.",
+      "position": {
+        "x": 57.74,
+        "y": 80.59,
+        "width": 96.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Although Ontario is the fourth largest ofthe thirteen provinces in Canada, it",
+      "normalized_text": "7. Although Ontario is the fourth largest ofthe thirteen provinces in Canada, it",
+      "position": {
+        "x": 57.74,
+        "y": 90.53,
+        "width": 123.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "has about one-third 0f Canada's population and is therefore the most populated",
+      "normalized_text": "has about one-third 0f Canada's population and is therefore the most populated",
+      "position": {
+        "x": 62.6,
+        "y": 95.19,
+        "width": 123.51,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "province in the entire country.",
+      "normalized_text": "province in the entire country.",
+      "position": {
+        "x": 62.6,
+        "y": 99.84,
+        "width": 46.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Security alarms are the most effective way t0 protect homes from burglaries.",
+      "normalized_text": "8. Security alarms are the most effective way t0 protect homes from burglaries.",
+      "position": {
+        "x": 57.53,
+        "y": 109.57,
+        "width": 122.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 27.49,
+        "y": 125.44,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sequencing Sentences in a Paragraph",
+      "normalized_text": "Sequencing Sentences in a Paragraph",
+      "position": {
+        "x": 54.78,
+        "y": 125.01,
+        "width": 82.27,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The following sentences make up a paragraph. Read the sentences and number them from 1 t0 6 t0",
+      "normalized_text": "The following sentences make up a paragraph. Read the sentences and number them from 1 t0 6 t0",
+      "position": {
+        "x": 25.38,
+        "y": 132.42,
+        "width": 153.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "indicate the correct order. Then write 0 or F 예 the line after each sentence tO indicate whether the",
+      "normalized_text": "indicate the correct order. Then write 0 or F 예 the line after each sentence tO indicate whether the",
+      "position": {
+        "x": 25.38,
+        "y": 137.07,
+        "width": 153.33,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence contains an Opinion or a fact",
+      "normalized_text": "sentence contains an Opinion or a fact",
+      "position": {
+        "x": 25.38,
+        "y": 141.73,
+        "width": 58.58,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. damage ofthese rays may not be seen immediately in children, but adults who spent",
+      "normalized_text": "a. damage ofthese rays may not be seen immediately in children, but adults who spent",
+      "position": {
+        "x": 42.3,
+        "y": 149.34,
+        "width": 141.91,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a 10t oftime in the sun when they were children have a much higher chance Of developing",
+      "normalized_text": "a 10t oftime in the sun when they were children have a much higher chance Of developing",
+      "position": {
+        "x": 46.95,
+        "y": 153.99,
+        "width": 139.37,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "skin cancer than adults whO did not spend time in the sun",
+      "normalized_text": "skin cancer than adults whO did not spend time in the sun",
+      "position": {
+        "x": 46.95,
+        "y": 158.65,
+        "width": 90.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. T00 inyoungchildren.",
+      "normalized_text": "b. T00 inyoungchildren.",
+      "position": {
+        "x": 42.3,
+        "y": 168.59,
+        "width": 127.95,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "c. This disease, which can be deadly ifit is not treated quickly, is direct result 0f the sun's",
+      "normalized_text": "c. This disease, which can be deadly ifit is not treated quickly, is direct result 0f the sun's",
+      "position": {
+        "x": 42.09,
+        "y": 178.32,
+        "width": 140.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "harmful ultraviolet rays.",
+      "normalized_text": "harmful ultraviolet rays.",
+      "position": {
+        "x": 46.74,
+        "y": 182.97,
+        "width": 37.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "d. ln conclusion, the information in th1S paragraph is enough evldence t0 persuade parents",
+      "normalized_text": "d. ln conclusion, the information in th1S paragraph is enough evldence t0 persuade parents",
+      "position": {
+        "x": 42.09,
+        "y": 192.92,
+        "width": 142.12,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not tO let their children play outside in the sun without sunscreen.",
+      "normalized_text": "not tO let their children play outside in the sun without sunscreen.",
+      "position": {
+        "x": 46.95,
+        "y": 197.57,
+        "width": 102.57,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "e. Although many people enjoy playrng in the sun, parents should make sure that their",
+      "normalized_text": "e. Although many people enjoy playrng in the sun, parents should make sure that their",
+      "position": {
+        "x": 42.09,
+        "y": 207.3,
+        "width": 135.14,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "children put 011 sunscreen before going outside.",
+      "normalized_text": "children put 011 sunscreen before going outside.",
+      "position": {
+        "x": 46.74,
+        "y": 211.95,
+        "width": 73.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "f. The most serious example ofthis is skin cancer.",
+      "normalized_text": "f. The most serious example ofthis is skin cancer.",
+      "position": {
+        "x": 41.88,
+        "y": 221.68,
+        "width": 77.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "190 UNIT 9 • Opinion paragraphs",
+      "normalized_text": "190 UNIT 9 • Opinion paragraphs",
+      "position": {
+        "x": 6.77,
+        "y": 262.3,
+        "width": 53.51,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

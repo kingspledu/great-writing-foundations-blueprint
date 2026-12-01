@@ -1,0 +1,377 @@
+{
+  "page_id": "PAGE_224",
+  "page_number": 224,
+  "printed_page": 208,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_224.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.543
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Review: Parts Of a Paragraph",
+      "normalized_text": "Review: Parts Of a Paragraph",
+      "position": {
+        "x": 28.97,
+        "y": 12.06,
+        "width": 104.48,
+        "height": 7.83,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When you write a paragraph, there are several ideas to keep in mind.",
+      "normalized_text": "When you write a paragraph, there are several ideas to keep in mind.",
+      "position": {
+        "x": 39.34,
+        "y": 26.03,
+        "width": 106.38,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmportant Parts Of a Paragraph",
+      "normalized_text": "lmportant Parts Of a Paragraph",
+      "position": {
+        "x": 28.97,
+        "y": 37.04,
+        "width": 79.31,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ A 받0d paragraph has a topic sentence that states the main idea•",
+      "normalized_text": "/ A 받0d paragraph has a topic sentence that states the main idea•",
+      "position": {
+        "x": 39.55,
+        "y": 44.66,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ A11 of the sentences in the paragraph are about one topic.",
+      "normalized_text": "/ A11 of the sentences in the paragraph are about one topic.",
+      "position": {
+        "x": 39.55,
+        "y": 51.22,
+        "width": 93.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7 The first line a paragraph is indented.",
+      "normalized_text": "7 The first line a paragraph is indented.",
+      "position": {
+        "x": 39.55,
+        "y": 58.0,
+        "width": 67.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ A good paragraph has a suffcient number 0f supporting sentences.",
+      "normalized_text": "/ A good paragraph has a suffcient number 0f supporting sentences.",
+      "position": {
+        "x": 39.55,
+        "y": 64.77,
+        "width": 109.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ The last sentence, or concluding sentence, brings the paragraph",
+      "normalized_text": "/ The last sentence, or concluding sentence, brings the paragraph",
+      "position": {
+        "x": 39.55,
+        "y": 71.54,
+        "width": 104.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10 a logical concluSiOn, and it Often resembles the tOpiC sentence.",
+      "normalized_text": "10 a logical concluSiOn, and it Often resembles the tOpiC sentence.",
+      "position": {
+        "x": 44.62,
+        "y": 76.2,
+        "width": 99.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 31.09,
+        "y": 89.96,
+        "width": 21.57,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentifying Topic Sentences vs. Supporting Sentences",
+      "normalized_text": "ldentifying Topic Sentences vs. Supporting Sentences",
+      "position": {
+        "x": 58.16,
+        "y": 89.53,
+        "width": 116.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Each pair of sentences is about one topic. ldentify which sentence is the topic sentence (7) and which is",
+      "normalized_text": "Each pair of sentences is about one topic. ldentify which sentence is the topic sentence (7) and which is",
+      "position": {
+        "x": 28.97,
+        "y": 96.94,
+        "width": 159.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a supporting sentence (되. 대int: 'lhe topic sentence gives more general information.)",
+      "normalized_text": "a supporting sentence (되. 대int: 'lhe topic sentence gives more general information.)",
+      "position": {
+        "x": 28.97,
+        "y": 101.6,
+        "width": 131.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Topic: Kennedy Space Center",
+      "normalized_text": "1. Topic: Kennedy Space Center",
+      "position": {
+        "x": 29.19,
+        "y": 109.43,
+        "width": 51.82,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. You can take a tour Of the rocket launch areas and experience a simulated",
+      "normalized_text": "a. You can take a tour Of the rocket launch areas and experience a simulated",
+      "position": {
+        "x": 51.18,
+        "y": 115.15,
+        "width": 117.38,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "shuttle launch.",
+      "normalized_text": "shuttle launch.",
+      "position": {
+        "x": 55.41,
+        "y": 119.8,
+        "width": 22.42,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. Kennedy Space Center is an exciting place t0 visit.",
+      "normalized_text": "b. Kennedy Space Center is an exciting place t0 visit.",
+      "position": {
+        "x": 51.18,
+        "y": 128.48,
+        "width": 81.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_224_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.75,
+      "y_mm": 137.16,
+      "width_mm": 207.05,
+      "height_mm": 137.58,
+      "coverage_ratio": 0.494
+    }
+  ]
+}

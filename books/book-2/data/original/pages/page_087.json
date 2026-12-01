@@ -1,0 +1,257 @@
+{
+  "page_id": "PAGE_087",
+  "page_number": 87,
+  "printed_page": 69,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 3 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_087.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.27
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Timed Writing",
+      "normalized_text": "Timed Writing",
+      "position": {
+        "x": 23.69,
+        "y": 20.52,
+        "width": 32.99,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "HOW quickly can you write in English? lhere are many times when you must write quickly, such",
+      "normalized_text": "HOW quickly can you write in English? lhere are many times when you must write quickly, such",
+      "position": {
+        "x": 34.68,
+        "y": 27.08,
+        "width": 148.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "as on a test. lt is important tO feel comfortable during those times. Timed-writing practice can make",
+      "normalized_text": "as on a test. lt is important tO feel comfortable during those times. Timed-writing practice can make",
+      "position": {
+        "x": 23.69,
+        "y": 31.52,
+        "width": 154.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you feel better about writing quickly in English.",
+      "normalized_text": "you feel better about writing quickly in English.",
+      "position": {
+        "x": 23.69,
+        "y": 36.17,
+        "width": 73.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Take ofpaper•",
+      "normalized_text": "1. Take ofpaper•",
+      "position": {
+        "x": 34.9,
+        "y": 44.0,
+        "width": 43.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Read the writing prompt•",
+      "normalized_text": "2. Read the writing prompt•",
+      "position": {
+        "x": 34.68,
+        "y": 51.82,
+        "width": 43.99,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Brainstorm ideas for five minutes.",
+      "normalized_text": "3. Brainstorm ideas for five minutes.",
+      "position": {
+        "x": 34.68,
+        "y": 59.44,
+        "width": 57.1,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Write a short paragraph (six t0 ten sentences).",
+      "normalized_text": "4. Write a short paragraph (six t0 ten sentences).",
+      "position": {
+        "x": 34.47,
+        "y": 67.27,
+        "width": 76.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. You have 25 minutes tO write your paragraph.",
+      "normalized_text": "5. You have 25 minutes tO write your paragraph.",
+      "position": {
+        "x": 34.68,
+        "y": 75.09,
+        "width": 75.29,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1\" 尹0테r 0Pinion, %,hy do so many people want to learn EngIish? Give afew",
+      "normalized_text": "1\" 尹0테r 0Pinion, %,hy do so many people want to learn EngIish? Give afew",
+      "position": {
+        "x": 34.05,
+        "y": 93.28,
+        "width": 137.47,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "strong examples tO support your answer•",
+      "normalized_text": "strong examples tO support your answer•",
+      "position": {
+        "x": 34.05,
+        "y": 98.78,
+        "width": 75.08,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_087_01",
+      "type": "photo_or_illustration",
+      "x_mm": 19.25,
+      "y_mm": 15.02,
+      "width_mm": 169.83,
+      "height_mm": 94.13,
+      "coverage_ratio": 0.278
+    }
+  ]
+}

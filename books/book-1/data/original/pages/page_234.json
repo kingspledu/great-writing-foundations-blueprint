@@ -1,0 +1,606 @@
+{
+  "page_id": "PAGE_234",
+  "page_number": 234,
+  "printed_page": 218,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_234.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.132
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14",
+      "normalized_text": "ACTIVITY 14",
+      "position": {
+        "x": 30.67,
+        "y": 11.22,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing a Final Draft",
+      "normalized_text": "Writing a Final Draft",
+      "position": {
+        "x": 60.28,
+        "y": 10.79,
+        "width": 45.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine all ofthe changes that you made t0 your original paragraph from Activity 5. Write your final",
+      "normalized_text": "Combine all ofthe changes that you made t0 your original paragraph from Activity 5. Write your final",
+      "position": {
+        "x": 28.76,
+        "y": 18.2,
+        "width": 157.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "version ()[ the paragraph 飜1 the most important invention in history below.",
+      "normalized_text": "version ()[ the paragraph 飜1 the most important invention in history below.",
+      "position": {
+        "x": 28.55,
+        "y": 22.86,
+        "width": 116.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brief Reader Response:",
+      "normalized_text": "Brief Reader Response:",
+      "position": {
+        "x": 29.82,
+        "y": 139.06,
+        "width": 82.48,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing a Response tO Topics in the News",
+      "normalized_text": "Writing a Response tO Topics in the News",
+      "position": {
+        "x": 29.4,
+        "y": 147.53,
+        "width": 149.95,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln academic classes, teachers frequently ask students t0 give their 이)1ⅲ()11s about readings,",
+      "normalized_text": "ln academic classes, teachers frequently ask students t0 give their 이)1ⅲ()11s about readings,",
+      "position": {
+        "x": 40.18,
+        "y": 161.29,
+        "width": 139.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pictures, movies, and Other topiCS, SuCh aS current events in the newS.",
+      "normalized_text": "pictures, movies, and Other topiCS, SuCh aS current events in the newS.",
+      "position": {
+        "x": 29.4,
+        "y": 165.94,
+        "width": 106.8,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Verbs That Express an Opinion",
+      "normalized_text": "Verbs That Express an Opinion",
+      "position": {
+        "x": 29.4,
+        "y": 176.95,
+        "width": 77.19,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When you write about your beliefs 011 a subject, you are giving your opinion. Use the words and",
+      "normalized_text": "When you write about your beliefs 011 a subject, you are giving your opinion. Use the words and",
+      "position": {
+        "x": 40.39,
+        "y": 184.57,
+        "width": 147.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "phrases below when you write about your (꾸lni이1.",
+      "normalized_text": "phrases below when you write about your (꾸lni이1.",
+      "position": {
+        "x": 29.4,
+        "y": 189.23,
+        "width": 78.04,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Opinion Verbs | Examples",
+      "normalized_text": "Common Opinion Verbs | Examples",
+      "position": {
+        "x": 31.94,
+        "y": 196.42,
+        "width": 59.43,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I believe that no 이기e should 노기Oke in public.",
+      "normalized_text": "I believe that no 이기e should 노기Oke in public.",
+      "position": {
+        "x": 76.14,
+        "y": 202.99,
+        "width": 64.72,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "believe",
+      "normalized_text": "believe",
+      "position": {
+        "x": 31.94,
+        "y": 203.2,
+        "width": 11.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "feel",
+      "normalized_text": "feel",
+      "position": {
+        "x": 31.72,
+        "y": 208.28,
+        "width": 5.92,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| feel that smoking IS a persona! decision.",
+      "normalized_text": "| feel that smoking IS a persona! decision.",
+      "position": {
+        "x": 76.14,
+        "y": 208.28,
+        "width": 58.58,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "think",
+      "normalized_text": "think",
+      "position": {
+        "x": 31.72,
+        "y": 213.78,
+        "width": 8.25,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| think that smoking is bad (아 one's health.",
+      "normalized_text": "| think that smoking is bad (아 one's health.",
+      "position": {
+        "x": 76.14,
+        "y": 213.57,
+        "width": 62.18,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "agree",
+      "normalized_text": "agree",
+      "position": {
+        "x": 31.94,
+        "y": 219.92,
+        "width": 8.67,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| agree with the new laws that prohibit smoking.",
+      "normalized_text": "| agree with the new laws that prohibit smoking.",
+      "position": {
+        "x": 76.14,
+        "y": 219.07,
+        "width": 69.79,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "disagree",
+      "normalized_text": "disagree",
+      "position": {
+        "x": 31.94,
+        "y": 224.36,
+        "width": 13.32,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| disagree with the new laws that prohibit smoking.",
+      "normalized_text": "| disagree with the new laws that prohibit smoking.",
+      "position": {
+        "x": 76.14,
+        "y": 224.36,
+        "width": 74.23,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have mixed feelings",
+      "normalized_text": "have mixed feelings",
+      "position": {
+        "x": 31.94,
+        "y": 229.66,
+        "width": 31.51,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I have mixed feelings abOut smoking in public places.",
+      "normalized_text": "I have mixed feelings abOut smoking in public places.",
+      "position": {
+        "x": 76.14,
+        "y": 229.66,
+        "width": 78.68,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(ThiS means the writer has more than 이기e opinion on the tOPlC,",
+      "normalized_text": "(ThiS means the writer has more than 이기e opinion on the tOPlC,",
+      "position": {
+        "x": 79.31,
+        "y": 234.31,
+        "width": 89.67,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and the (기)ini이15 conflict with each other.)",
+      "normalized_text": "and the (기)ini이15 conflict with each other.)",
+      "position": {
+        "x": 79.52,
+        "y": 238.76,
+        "width": 59.85,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "218",
+      "normalized_text": "218",
+      "position": {
+        "x": 11.84,
+        "y": 262.04,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Pulling 11 AII Together and Preparing for More",
+      "normalized_text": "UNIT 8 • Pulling 11 AII Together and Preparing for More",
+      "position": {
+        "x": 21.57,
+        "y": 262.04,
+        "width": 82.69,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_234_02",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 136.52,
+      "width_mm": 187.59,
+      "height_mm": 20.11,
+      "coverage_ratio": 0.065
+    },
+    {
+      "region_id": "IMG_234_01",
+      "type": "photo_or_illustration",
+      "x_mm": 29.4,
+      "y_mm": 196.0,
+      "width_mm": 142.76,
+      "height_mm": 46.99,
+      "coverage_ratio": 0.116
+    }
+  ]
+}

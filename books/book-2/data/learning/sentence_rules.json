@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_003",
+  "sentence_constraints": {
+    "units_1_to_5": {
+      "avg_word_count": "5-9 words",
+      "clause_types": [
+        "Simple SV",
+        "Simple SVO",
+        "Simple S + Be + Complement"
+      ],
+      "punctuation": [
+        "Capitalization",
+        "Period",
+        "Question Mark"
+      ]
+    },
+    "units_6_to_9": {
+      "avg_word_count": "7-12 words",
+      "clause_types": [
+        "Simple with adjectives",
+        "Compound lists with and",
+        "Prepositional phrases"
+      ],
+      "punctuation": [
+        "Commas in series",
+        "Apostrophe in possessives"
+      ]
+    },
+    "units_10_to_14": {
+      "avg_word_count": "9-15 words",
+      "clause_types": [
+        "Compound with and/but/so",
+        "Complex with because/after/before/when/if",
+        "Simple past & present progressive"
+      ],
+      "punctuation": [
+        "Comma before coordinating conjunction",
+        "Comma after initial dependent clause"
+      ]
+    }
+  },
+  "slot_rules": {
+    "scrambled_sentence_chunks": "3 to 5 slash-separated chunks; all lowercase except proper nouns (or deliberately lowercase to test capitalization in Unit 1)",
+    "error_correction_items": "Exactly 1 to 3 targeted errors per sentence; error count explicitly printed in parentheses e.g. (2)",
+    "cloze_paragraph_sentences": "6 to 8 connected sentences forming a unified paragraph with a 2-4 word title"
+  }
+}

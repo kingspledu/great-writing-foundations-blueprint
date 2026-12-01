@@ -1,0 +1,717 @@
+{
+  "page_id": "PAGE_133",
+  "page_number": 133,
+  "printed_page": 115,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 5 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_133.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.346
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 17",
+      "normalized_text": "ACTIVITY 17",
+      "position": {
+        "x": 24.32,
+        "y": 14.6,
+        "width": 24.74,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Peer Editing",
+      "normalized_text": "Peer Editing",
+      "position": {
+        "x": 54.35,
+        "y": 14.17,
+        "width": 26.65,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Exchange papers from Activity 16 with a partner. Read your partner's paragraph. Then use Peer Editing",
+      "normalized_text": "Exchange papers from Activity 16 with a partner. Read your partner's paragraph. Then use Peer Editing",
+      "position": {
+        "x": 22.21,
+        "y": 21.58,
+        "width": 160.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sheet 5 011 NGLCengage.com/GW2 tO help you comment 011 your partner's paragraph. Be sure to offer",
+      "normalized_text": "Sheet 5 011 NGLCengage.com/GW2 tO help you comment 011 your partner's paragraph. Be sure to offer",
+      "position": {
+        "x": 22.42,
+        "y": 26.23,
+        "width": 160.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "positive suggestions and comments that will help your partner rmprove his or her writing. Consider",
+      "normalized_text": "positive suggestions and comments that will help your partner rmprove his or her writing. Consider",
+      "position": {
+        "x": 22.21,
+        "y": 30.88,
+        "width": 154.81,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your partne€s comments as you revise your own paragraph•",
+      "normalized_text": "your partne€s comments as you revise your own paragraph•",
+      "position": {
+        "x": 22.21,
+        "y": 35.33,
+        "width": 93.06,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AdditionaI Topics for Writing",
+      "normalized_text": "AdditionaI Topics for Writing",
+      "position": {
+        "x": 22.21,
+        "y": 46.33,
+        "width": 74.23,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here are some ideas for paragraphs. Select one Of these topics and write an original paragraph.",
+      "normalized_text": "Here are some ideas for paragraphs. Select one Of these topics and write an original paragraph.",
+      "position": {
+        "x": 33.2,
+        "y": 53.94,
+        "width": 146.14,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Remember what you have learned in Units 1 through 5. lfyou need further help, review the writing",
+      "normalized_text": "Remember what you have learned in Units 1 through 5. lfyou need further help, review the writing",
+      "position": {
+        "x": 22.42,
+        "y": 58.59,
+        "width": 154.18,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "process in the Brief WriterS Handbook with Activities, pages 244-250.",
+      "normalized_text": "process in the Brief WriterS Handbook with Activities, pages 244-250.",
+      "position": {
+        "x": 22.21,
+        "y": 63.25,
+        "width": 107.23,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PHOTO",
+      "normalized_text": "PHOTO",
+      "position": {
+        "x": 23.26,
+        "y": 73.19,
+        "width": 13.75,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC: Look the ph0t0 飜1 pages 94-95. Can y이1 write about somethmg interesting t0 do? What",
+      "normalized_text": "TOPIC: Look the ph0t0 飜1 pages 94-95. Can y이1 write about somethmg interesting t0 do? What",
+      "position": {
+        "x": 24.96,
+        "y": 77.63,
+        "width": 155.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is it? What makes it interesting? What can one learn from it?",
+      "normalized_text": "is it? What makes it interesting? What can one learn from it?",
+      "position": {
+        "x": 39.97,
+        "y": 82.29,
+        "width": 93.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 2: What dO you think will be the highest-paying occupation 50 years from now? Give reasons",
+      "normalized_text": "TOPIC 2: What dO you think will be the highest-paying occupation 50 years from now? Give reasons",
+      "position": {
+        "x": 22.21,
+        "y": 88.84,
+        "width": 158.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 support your opl-mon•",
+      "normalized_text": "t0 support your opl-mon•",
+      "position": {
+        "x": 39.76,
+        "y": 94.13,
+        "width": 38.07,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 3: What is the definition Of a perfect parent? What are the characteristics 0f such a person?",
+      "normalized_text": "TOPIC 3: What is the definition Of a perfect parent? What are the characteristics 0f such a person?",
+      "position": {
+        "x": 22.21,
+        "y": 100.27,
+        "width": 153.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 4: Choose a mechanical device, such as a watch, a coffee maker, a smart phone, or an MP3",
+      "normalized_text": "TOPIC 4: Choose a mechanical device, such as a watch, a coffee maker, a smart phone, or an MP3",
+      "position": {
+        "x": 22.21,
+        "y": 107.03,
+        "width": 153.12,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "player. HOW does it work? Explain the process Step by Step.",
+      "normalized_text": "player. HOW does it work? Explain the process Step by Step.",
+      "position": {
+        "x": 39.76,
+        "y": 111.48,
+        "width": 90.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 5: The United Nations was formed in 1945 to promote world peace. However, some people",
+      "normalized_text": "TOPIC 5: The United Nations was formed in 1945 to promote world peace. However, some people",
+      "position": {
+        "x": 22.21,
+        "y": 118.25,
+        "width": 153.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "think that the United Nations is not useful. DO you think the United Nations is doing agood job?",
+      "normalized_text": "think that the United Nations is not useful. DO you think the United Nations is doing agood job?",
+      "position": {
+        "x": 39.76,
+        "y": 122.9,
+        "width": 143.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "91에ld the United Nations continue tO exist? Why or why not?",
+      "normalized_text": "91에ld the United Nations continue tO exist? Why or why not?",
+      "position": {
+        "x": 39.76,
+        "y": 127.34,
+        "width": 97.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Timed Writing",
+      "normalized_text": "Timed Writing",
+      "position": {
+        "x": 22.0,
+        "y": 147.86,
+        "width": 33.42,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "HOW quickly can you write in English? There are many times when you must write quickly, such",
+      "normalized_text": "HOW quickly can you write in English? There are many times when you must write quickly, such",
+      "position": {
+        "x": 33.2,
+        "y": 154.42,
+        "width": 148.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "as 011 a test. lt is important t0 feel comfortable during those times. Timed-writing practice can make",
+      "normalized_text": "as 011 a test. lt is important t0 feel comfortable during those times. Timed-writing practice can make",
+      "position": {
+        "x": 22.21,
+        "y": 159.07,
+        "width": 155.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "y飜1 feel better about writing quickly in English.",
+      "normalized_text": "y飜1 feel better about writing quickly in English.",
+      "position": {
+        "x": 22.21,
+        "y": 163.72,
+        "width": 73.6,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Take out a piece ofpaper.",
+      "normalized_text": "1. Take out a piece ofpaper.",
+      "position": {
+        "x": 33.42,
+        "y": 171.55,
+        "width": 43.14,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Read the writing prompt•",
+      "normalized_text": "2. Read the writing prompt•",
+      "position": {
+        "x": 33.2,
+        "y": 179.38,
+        "width": 43.36,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Brainstorm ideas for five minutes.",
+      "normalized_text": "3. Brainstorm ideas for five minutes.",
+      "position": {
+        "x": 33.2,
+        "y": 186.99,
+        "width": 56.68,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Write a short paragraph (six t0 ten sentences).",
+      "normalized_text": "4. Write a short paragraph (six t0 ten sentences).",
+      "position": {
+        "x": 32.99,
+        "y": 194.82,
+        "width": 75.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Y•이1 have 25 minutes to write.",
+      "normalized_text": "5. Y•이1 have 25 minutes to write.",
+      "position": {
+        "x": 33.2,
+        "y": 202.65,
+        "width": 49.91,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What are the best snackfoods? Be sure tO include a topic sentence, one",
+      "normalized_text": "What are the best snackfoods? Be sure tO include a topic sentence, one",
+      "position": {
+        "x": 33.2,
+        "y": 220.84,
+        "width": 130.07,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "or two strong supporting reasonsfor each of),이ㆍr choices, and “ solid",
+      "normalized_text": "or two strong supporting reasonsfor each of),이ㆍr choices, and “ solid",
+      "position": {
+        "x": 32.78,
+        "y": 226.13,
+        "width": 128.8,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "concluding sentence.",
+      "normalized_text": "concluding sentence.",
+      "position": {
+        "x": 32.78,
+        "y": 231.41,
+        "width": 38.07,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "115",
+      "normalized_text": "115",
+      "position": {
+        "x": 196.48,
+        "y": 265.26,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_133_01",
+      "type": "photo_or_illustration",
+      "x_mm": 17.77,
+      "y_mm": 142.36,
+      "width_mm": 170.25,
+      "height_mm": 99.63,
+      "coverage_ratio": 0.295
+    }
+  ]
+}

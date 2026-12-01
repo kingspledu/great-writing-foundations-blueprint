@@ -1,0 +1,367 @@
+{
+  "page_id": "PAGE_278",
+  "page_number": 278,
+  "printed_page": 262,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_278.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.058
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ACTIVITY 5",
+      "normalized_text": "WRITING ACTIVITY 5",
+      "position": {
+        "x": 30.67,
+        "y": 14.82,
+        "width": 41.24,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing a Paragraph (Unit 3)",
+      "normalized_text": "Writing a Paragraph (Unit 3)",
+      "position": {
+        "x": 76.77,
+        "y": 14.6,
+        "width": 61.76,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraph, and follow the Steps below t0 create a new paragraph. Write the new paragraph",
+      "normalized_text": "Read the paragraph, and follow the Steps below t0 create a new paragraph. Write the new paragraph",
+      "position": {
+        "x": 28.55,
+        "y": 21.38,
+        "width": 154.18,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the lines provided.",
+      "normalized_text": "the lines provided.",
+      "position": {
+        "x": 28.55,
+        "y": 26.88,
+        "width": 28.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 79",
+      "normalized_text": "ExampIe Paragraph 79",
+      "position": {
+        "x": 28.55,
+        "y": 38.31,
+        "width": 47.8,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Desert Plant",
+      "normalized_text": "A Desert Plant",
+      "position": {
+        "x": 72.54,
+        "y": 51.86,
+        "width": 29.4,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lThe cactus is an interesting plant. 21t grows in the desert.",
+      "normalized_text": "lThe cactus is an interesting plant. 21t grows in the desert.",
+      "position": {
+        "x": 45.47,
+        "y": 63.08,
+        "width": 88.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "31t likes very hot temperatures. 41t does 1臥)t need a 10t ofwater tO",
+      "normalized_text": "31t likes very hot temperatures. 41t does 1臥)t need a 10t ofwater tO",
+      "position": {
+        "x": 34.47,
+        "y": 70.27,
+        "width": 99.19,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "live. 51ts leaves are spiky. 6Many people grow this special plant in",
+      "normalized_text": "live. 51ts leaves are spiky. 6Many people grow this special plant in",
+      "position": {
+        "x": 34.47,
+        "y": 77.26,
+        "width": 99.19,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "their gardens•",
+      "normalized_text": "their gardens•",
+      "position": {
+        "x": 34.47,
+        "y": 84.88,
+        "width": 21.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. ln Sentence 1, change the cactus t0 seaweed.",
+      "normalized_text": "1. ln Sentence 1, change the cactus t0 seaweed.",
+      "position": {
+        "x": 30.03,
+        "y": 92.71,
+        "width": 71.48,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ln Sentence 2, change desert t0 ocean. DO the same in the title, and also change tO an•",
+      "normalized_text": "2. ln Sentence 2, change desert t0 ocean. DO the same in the title, and also change tO an•",
+      "position": {
+        "x": 29.82,
+        "y": 99.06,
+        "width": 138.32,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. ln Sentence 3, make the verb likes negative•",
+      "normalized_text": "3. ln Sentence 3, make the verb likes negative•",
+      "position": {
+        "x": 29.82,
+        "y": 106.26,
+        "width": 71.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. ln Sentence 4, make the verb does ,10t need affirmative.",
+      "normalized_text": "4. ln Sentence 4, make the verb does ,10t need affirmative.",
+      "position": {
+        "x": 29.82,
+        "y": 112.61,
+        "width": 89.04,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. ln Sentence 5, change spiky t0 long and thin.",
+      "normalized_text": "5. ln Sentence 5, change spiky t0 long and thin.",
+      "position": {
+        "x": 30.03,
+        "y": 119.59,
+        "width": 72.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. ln Sentence 6, change gardens t0 aquariums•",
+      "normalized_text": "6. ln Sentence 6, change gardens t0 aquariums•",
+      "position": {
+        "x": 30.03,
+        "y": 126.36,
+        "width": 72.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "262 Appendix 2",
+      "normalized_text": "262 Appendix 2",
+      "position": {
+        "x": 13.32,
+        "y": 265.22,
+        "width": 26.23,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

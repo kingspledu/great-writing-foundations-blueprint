@@ -1,0 +1,437 @@
+{
+  "page_id": "PAGE_207",
+  "page_number": 207,
+  "printed_page": 191,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_207.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.392
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Missing sentence ideas: This is the weather. + 1 like this weather the most.",
+      "normalized_text": "Missing sentence ideas: This is the weather. + 1 like this weather the most.",
+      "position": {
+        "x": 33.42,
+        "y": 10.79,
+        "width": 115.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 62",
+      "normalized_text": "Example Paragraph 62",
+      "position": {
+        "x": 135.99,
+        "y": 21.38,
+        "width": 48.01,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "How the Weather Affects Me",
+      "normalized_text": "How the Weather Affects Me",
+      "position": {
+        "x": 54.14,
+        "y": 35.35,
+        "width": 56.47,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Some pe叩le dO not believe that the weather can affect the way",
+      "normalized_text": "Some pe叩le dO not believe that the weather can affect the way",
+      "position": {
+        "x": 38.91,
+        "y": 46.57,
+        "width": 95.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO affect: tO change in",
+      "normalized_text": "tO affect: tO change in",
+      "position": {
+        "x": 150.79,
+        "y": 47.2,
+        "width": 31.3,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "some way",
+      "normalized_text": "some way",
+      "position": {
+        "x": 153.97,
+        "y": 51.65,
+        "width": 13.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they feel, but it certamly affects me. 011 rainy days, feel like watching a",
+      "normalized_text": "they feel, but it certamly affects me. 011 rainy days, feel like watching a",
+      "position": {
+        "x": 28.13,
+        "y": 53.76,
+        "width": 108.28,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "movie or staying ⅱ1 bed. Rainy weather makes me lazy. lt makes me want",
+      "normalized_text": "movie or staying ⅱ1 bed. Rainy weather makes me lazy. lt makes me want",
+      "position": {
+        "x": 28.13,
+        "y": 60.75,
+        "width": 111.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lazy: not active",
+      "normalized_text": "lazy: not active",
+      "position": {
+        "x": 151.01,
+        "y": 61.38,
+        "width": 20.94,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO Stay inside and take it easy. When the weather is bright and sunny, 1 feel",
+      "normalized_text": "tO Stay inside and take it easy. When the weather is bright and sunny, 1 feel",
+      "position": {
+        "x": 28.13,
+        "y": 67.73,
+        "width": 112.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "energetic. This kind weather makes me want t0 go outside. I want t0",
+      "normalized_text": "energetic. This kind weather makes me want t0 go outside. I want t0",
+      "position": {
+        "x": 28.13,
+        "y": 74.93,
+        "width": 107.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "play tennis or go tO the beach. When the temperature is COOI and the sun is",
+      "normalized_text": "play tennis or go tO the beach. When the temperature is COOI and the sun is",
+      "position": {
+        "x": 28.13,
+        "y": 81.91,
+        "width": 113.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "shining, I feel like working. I feel productive.",
+      "normalized_text": "shining, I feel like working. I feel productive.",
+      "position": {
+        "x": 28.34,
+        "y": 89.11,
+        "width": 68.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "productive: able 10 get",
+      "normalized_text": "productive: able 10 get",
+      "position": {
+        "x": 151.01,
+        "y": 89.75,
+        "width": 32.36,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things done",
+      "normalized_text": "things done",
+      "position": {
+        "x": 153.97,
+        "y": 93.56,
+        "width": 16.07,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to influence: to have",
+      "normalized_text": "to influence: to have",
+      "position": {
+        "x": 150.79,
+        "y": 110.7,
+        "width": 29.61,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "As you can see, my mood is definitely influenced by the weather.",
+      "normalized_text": "As you can see, my mood is definitely influenced by the weather.",
+      "position": {
+        "x": 28.34,
+        "y": 114.09,
+        "width": 99.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an effect on",
+      "normalized_text": "an effect on",
+      "position": {
+        "x": 153.97,
+        "y": 114.51,
+        "width": 16.28,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 126.9,
+        "y": 200.02,
+        "width": 3.6,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "191",
+      "normalized_text": "191",
+      "position": {
+        "x": 196.69,
+        "y": 262.89,
+        "width": 5.29,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_207_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.75,
+      "y_mm": 129.33,
+      "width_mm": 207.05,
+      "height_mm": 145.41,
+      "coverage_ratio": 0.522
+    }
+  ]
+}

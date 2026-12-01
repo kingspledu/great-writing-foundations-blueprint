@@ -1,0 +1,137 @@
+{
+  "page_id": "PAGE_149",
+  "page_number": 149,
+  "printed_page": 133,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_149.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.503
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "불구구교사=~는",
+      "normalized_text": "불구구교사=~는",
+      "position": {
+        "x": 4.23,
+        "y": 45.93,
+        "width": 73.81,
+        "height": 10.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Describing a Scene",
+      "normalized_text": "Describing a Scene",
+      "position": {
+        "x": 52.03,
+        "y": 148.38,
+        "width": 40.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write sentences that describe the action in the picture. Use the present progressive. Make at least one Of",
+      "normalized_text": "Write sentences that describe the action in the picture. Use the present progressive. Make at least one Of",
+      "position": {
+        "x": 22.63,
+        "y": 155.78,
+        "width": 159.89,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your sentences negative.",
+      "normalized_text": "your sentences negative.",
+      "position": {
+        "x": 22.63,
+        "y": 160.86,
+        "width": 37.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "133",
+      "normalized_text": "133",
+      "position": {
+        "x": 195.84,
+        "y": 263.95,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_149_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 0.0,
+      "width_mm": 207.26,
+      "height_mm": 139.49,
+      "coverage_ratio": 0.502
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "page_id": "PAGE_241",
+  "page_number": 241,
+  "printed_page": 223,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 11 right opener with continuation photo and Freewrite.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_241.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.855
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "OBJECTIVES TO understand hOW paragraphs and essays are related",
+      "normalized_text": "OBJECTIVES TO understand hOW paragraphs and essays are related",
+      "position": {
+        "x": 4.65,
+        "y": 15.65,
+        "width": 124.15,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO understand the basic steps in composing an essay",
+      "normalized_text": "TO understand the basic steps in composing an essay",
+      "position": {
+        "x": 31.72,
+        "y": 20.73,
+        "width": 95.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO write an essay",
+      "normalized_text": "TO write an essay",
+      "position": {
+        "x": 31.51,
+        "y": 25.6,
+        "width": 31.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Can you write an essay",
+      "normalized_text": "Can you write an essay",
+      "position": {
+        "x": 138.53,
+        "y": 255.74,
+        "width": 53.93,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "about the effect of",
+      "normalized_text": "about the effect of",
+      "position": {
+        "x": 138.32,
+        "y": 261.45,
+        "width": 44.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "technolo in rural laces?",
+      "normalized_text": "technolo in rural laces?",
+      "position": {
+        "x": 138.53,
+        "y": 267.16,
+        "width": 61.97,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_241_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.855
+    }
+  ]
+}

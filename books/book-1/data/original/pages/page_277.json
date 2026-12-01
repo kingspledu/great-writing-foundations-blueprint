@@ -1,0 +1,367 @@
+{
+  "page_id": "PAGE_277",
+  "page_number": 277,
+  "printed_page": 261,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_277.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.062
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Changing Nouns tO Subject Pronouns (Unit 2)",
+      "normalized_text": "Changing Nouns tO Subject Pronouns (Unit 2)",
+      "position": {
+        "x": 71.27,
+        "y": 14.18,
+        "width": 99.4,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fill in each blank with the correct subject pronoun (they, she, he, or it) for the noun(s) in",
+      "normalized_text": "Fill in each blank with the correct subject pronoun (they, she, he, or it) for the noun(s) in",
+      "position": {
+        "x": 23.26,
+        "y": 20.74,
+        "width": 136.62,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "parentheses ( ), Then COPY the new paragraph 011 the lines below. Give the paragraph a title.",
+      "normalized_text": "parentheses ( ), Then COPY the new paragraph 011 the lines below. Give the paragraph a title.",
+      "position": {
+        "x": 23.05,
+        "y": 25.4,
+        "width": 141.07,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 78",
+      "normalized_text": "ExampIe Paragraph 78",
+      "position": {
+        "x": 135.99,
+        "y": 38.52,
+        "width": 48.01,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Susan Brown and Joe Chen are actors. (1. Susan and Joe)",
+      "normalized_text": "Susan Brown and Joe Chen are actors. (1. Susan and Joe)",
+      "position": {
+        "x": 39.13,
+        "y": 52.28,
+        "width": 87.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have very interesting careers. Susan acts in plays in the",
+      "normalized_text": "have very interesting careers. Susan acts in plays in the",
+      "position": {
+        "x": 51.18,
+        "y": 59.27,
+        "width": 84.17,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "theater. (2. Susan)",
+      "normalized_text": "theater. (2. Susan)",
+      "position": {
+        "x": 28.34,
+        "y": 66.25,
+        "width": 27.49,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "works in New York City. (3. New York",
+      "normalized_text": "works in New York City. (3. New York",
+      "position": {
+        "x": 79.94,
+        "y": 66.67,
+        "width": 59.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "City)",
+      "normalized_text": "City)",
+      "position": {
+        "x": 28.34,
+        "y": 73.24,
+        "width": 7.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is the best place t0 work in the theater. Joe acts in",
+      "normalized_text": "is the best place t0 work in the theater. Joe acts in",
+      "position": {
+        "x": 59.85,
+        "y": 73.66,
+        "width": 75.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "movies. (4. Joe)",
+      "normalized_text": "movies. (4. Joe)",
+      "position": {
+        "x": 28.13,
+        "y": 80.43,
+        "width": 23.9,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "works in LOS Angeles. (5. L05 Angeles)",
+      "normalized_text": "works in LOS Angeles. (5. L05 Angeles)",
+      "position": {
+        "x": 76.14,
+        "y": 80.64,
+        "width": 59.64,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is an exciting city. (6• Film studios)",
+      "normalized_text": "is an exciting city. (6• Film studios)",
+      "position": {
+        "x": 51.18,
+        "y": 87.84,
+        "width": 53.51,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lots ofmovies there. Susan and Joe are very happy W1th their jobs.",
+      "normalized_text": "lots ofmovies there. Susan and Joe are very happy W1th their jobs.",
+      "position": {
+        "x": 28.13,
+        "y": 94.4,
+        "width": 100.88,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(7• Susan and Joe)",
+      "normalized_text": "(7• Susan and Joe)",
+      "position": {
+        "x": 28.34,
+        "y": 101.6,
+        "width": 27.49,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "would not d0 anything else.",
+      "normalized_text": "would not d0 anything else.",
+      "position": {
+        "x": 79.94,
+        "y": 102.02,
+        "width": 42.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "EXtra Writing Activities 261",
+      "normalized_text": "EXtra Writing Activities 261",
+      "position": {
+        "x": 156.72,
+        "y": 264.79,
+        "width": 43.99,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

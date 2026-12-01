@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_162",
+  "page_number": 162,
+  "printed_page": 146,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Unit 5 Building Better Sentences workshop.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_162.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.098
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There is a lot of action happening righC now.",
+      "normalized_text": "There is a lot of action happening righC now.",
+      "position": {
+        "x": 32.99,
+        "y": 11.43,
+        "width": 79.52,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14",
+      "normalized_text": "ACTIVITY 14",
+      "position": {
+        "x": 31.51,
+        "y": 112.82,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing: Grammar and Sentence Review",
+      "normalized_text": "Editing: Grammar and Sentence Review",
+      "position": {
+        "x": 61.33,
+        "y": 112.39,
+        "width": 87.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Correct the paragraph. lhere are 13 mistakes.",
+      "normalized_text": "Correct the paragraph. lhere are 13 mistakes.",
+      "position": {
+        "x": 29.61,
+        "y": 119.8,
+        "width": 70.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 compound sentence mistakes",
+      "normalized_text": "2 compound sentence mistakes",
+      "position": {
+        "x": 40.61,
+        "y": 127.63,
+        "width": 48.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 capitalization mistakes",
+      "normalized_text": "2 capitalization mistakes",
+      "position": {
+        "x": 99.82,
+        "y": 127.63,
+        "width": 37.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 adverb mistakes",
+      "normalized_text": "2 adverb mistakes",
+      "position": {
+        "x": 152.91,
+        "y": 127.42,
+        "width": 27.71,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 complex sentenCe mistakes",
+      "normalized_text": "2 complex sentenCe mistakes",
+      "position": {
+        "x": 40.61,
+        "y": 132.29,
+        "width": 44.62,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 adjective mistakes",
+      "normalized_text": "2 adjective mistakes",
+      "position": {
+        "x": 99.82,
+        "y": 132.08,
+        "width": 30.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2 verb mistakes",
+      "normalized_text": "2 verb mistakes",
+      "position": {
+        "x": 152.91,
+        "y": 132.08,
+        "width": 23.9,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 mistake with time words",
+      "normalized_text": "1 mistake with time words",
+      "position": {
+        "x": 40.82,
+        "y": 136.74,
+        "width": 40.61,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 53",
+      "normalized_text": "ExampIe Paragraph 53",
+      "position": {
+        "x": 29.82,
+        "y": 153.24,
+        "width": 47.8,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lhe Squirrel",
+      "normalized_text": "lhe Squirrel",
+      "position": {
+        "x": 77.41,
+        "y": 167.43,
+        "width": 24.53,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A small red squirrel climbing a tree. He is a young squirrel. His",
+      "normalized_text": "A small red squirrel climbing a tree. He is a young squirrel. His",
+      "position": {
+        "x": 46.11,
+        "y": 178.86,
+        "width": 97.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tail is twitching nervously and his nose is moving quick. 1 think he is",
+      "normalized_text": "tail is twitching nervously and his nose is moving quick. 1 think he is",
+      "position": {
+        "x": 35.32,
+        "y": 186.05,
+        "width": 106.38,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nervously: in a worried",
+      "normalized_text": "nervously: in a worried",
+      "position": {
+        "x": 157.98,
+        "y": 186.26,
+        "width": 32.57,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0[ frightened way",
+      "normalized_text": "0[ frightened way",
+      "position": {
+        "x": 160.95,
+        "y": 190.29,
+        "width": 24.53,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "searching for f00d. The squirrel red is nght now on a long tree branch. He",
+      "normalized_text": "searching for f00d. The squirrel red is nght now on a long tree branch. He",
+      "position": {
+        "x": 35.53,
+        "y": 193.04,
+        "width": 113.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wants tO jump t0 another tree. 1he squirrel hears something so he 100ks",
+      "normalized_text": "wants tO jump t0 another tree. 1he squirrel hears something so he 100ks",
+      "position": {
+        "x": 35.53,
+        "y": 200.02,
+        "width": 110.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "down. he is coming down from the tree tall. When he reaches the ground",
+      "normalized_text": "down. he is coming down from the tree tall. When he reaches the ground",
+      "position": {
+        "x": 35.53,
+        "y": 207.22,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO inspect: tO |00k",
+      "normalized_text": "tO inspect: tO |00k",
+      "position": {
+        "x": 157.77,
+        "y": 210.39,
+        "width": 26.23,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "he runs t0 a few pieces Of chocolate chip cookie. These cookie pieces lying",
+      "normalized_text": "he runs t0 a few pieces Of chocolate chip cookie. These cookie pieces lying",
+      "position": {
+        "x": 35.53,
+        "y": 214.2,
+        "width": 113.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at carefully 10 learn",
+      "normalized_text": "at carefully 10 learn",
+      "position": {
+        "x": 161.16,
+        "y": 214.2,
+        "width": 26.01,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "more about it",
+      "normalized_text": "more about it",
+      "position": {
+        "x": 161.16,
+        "y": 218.23,
+        "width": 18.61,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "예 the grass. the squirrel is walking toward the fOOd and inspecting it•",
+      "normalized_text": "예 the grass. the squirrel is walking toward the fOOd and inspecting it•",
+      "position": {
+        "x": 35.53,
+        "y": 221.19,
+        "width": 108.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to stuff: to quickly",
+      "normalized_text": "to stuff: to quickly",
+      "position": {
+        "x": 157.98,
+        "y": 224.15,
+        "width": 26.01,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The squirrel grabs the cookie and stuffs it in his mouth. While he is eating",
+      "normalized_text": "The squirrel grabs the cookie and stuffs it in his mouth. While he is eating",
+      "position": {
+        "x": 35.74,
+        "y": 228.39,
+        "width": 113.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and carelessly put",
+      "normalized_text": "and carelessly put",
+      "position": {
+        "x": 161.16,
+        "y": 227.96,
+        "width": 24.11,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something intO one's",
+      "normalized_text": "something intO one's",
+      "position": {
+        "x": 161.16,
+        "y": 231.98,
+        "width": 28.34,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "his tail is movmg rapid. 11m little red squirrel is now happy.",
+      "normalized_text": "his tail is movmg rapid. 11m little red squirrel is now happy.",
+      "position": {
+        "x": 35.74,
+        "y": 235.37,
+        "width": 90.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "mouth",
+      "normalized_text": "mouth",
+      "position": {
+        "x": 161.16,
+        "y": 235.79,
+        "width": 8.88,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Building Better Sentences: FOr further practice with the sentences and paragraphs in this unit, 90 tO",
+      "normalized_text": "Building Better Sentences: FOr further practice with the sentences and paragraphs in this unit, 90 tO",
+      "position": {
+        "x": 32.36,
+        "y": 244.68,
+        "width": 147.62,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Practice 5 on page 255 in Appendix 1.",
+      "normalized_text": "Practice 5 on page 255 in Appendix 1.",
+      "position": {
+        "x": 32.36,
+        "y": 248.71,
+        "width": 55.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "146",
+      "normalized_text": "146",
+      "position": {
+        "x": 12.69,
+        "y": 263.31,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 5 • Describing Actions",
+      "normalized_text": "UNIT 5 • Describing Actions",
+      "position": {
+        "x": 22.21,
+        "y": 263.31,
+        "width": 41.88,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

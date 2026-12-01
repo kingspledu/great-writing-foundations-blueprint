@@ -1,0 +1,337 @@
+{
+  "page_id": "PAGE_036",
+  "page_number": 36,
+  "printed_page": 18,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_036.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.317
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 7",
+      "normalized_text": "ExampIe Paragraph 7",
+      "position": {
+        "x": 25.8,
+        "y": 14.17,
+        "width": 45.68,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "New York City",
+      "normalized_text": "New York City",
+      "position": {
+        "x": 70.22,
+        "y": 28.13,
+        "width": 28.97,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "First, many movies were made here, 50 people have seen the city",
+      "normalized_text": "First, many movies were made here, 50 people have seen the city",
+      "position": {
+        "x": 42.51,
+        "y": 39.77,
+        "width": 93.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "even iftheyhave here inperson. Second, York Cityhas",
+      "normalized_text": "even iftheyhave here inperson. Second, York Cityhas",
+      "position": {
+        "x": 31.3,
+        "y": 46.54,
+        "width": 106.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "many famous tourist attractions, the Statue 0f Liberty, the Empire",
+      "normalized_text": "many famous tourist attractions, the Statue 0f Liberty, the Empire",
+      "position": {
+        "x": 31.3,
+        "y": 53.73,
+        "width": 109.98,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "State Building, Central Park and Times Square. ln addition, the has",
+      "normalized_text": "State Building, Central Park and Times Square. ln addition, the has",
+      "position": {
+        "x": 31.3,
+        "y": 60.71,
+        "width": 105.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "some ofthe best sh叩ping in the world, and many famous department stores",
+      "normalized_text": "some ofthe best sh叩ping in the world, and many famous department stores",
+      "position": {
+        "x": 31.3,
+        "y": 67.69,
+        "width": 111.46,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "arelocatedhere. Finally, New York Cityis 1ⅵt11",
+      "normalized_text": "arelocatedhere. Finally, New York Cityis 1ⅵt11",
+      "position": {
+        "x": 31.3,
+        "y": 74.88,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "world-class shows. For knows about this city.",
+      "normalized_text": "world-class shows. For knows about this city.",
+      "position": {
+        "x": 31.09,
+        "y": 81.86,
+        "width": 101.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 25.8,
+        "y": 91.17,
+        "width": 24.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the t叩ic Of the paragraph?",
+      "normalized_text": "1. What is the t叩ic Of the paragraph?",
+      "position": {
+        "x": 26.01,
+        "y": 98.15,
+        "width": 59.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Does the paragraph have a topic sentence? If so, write it here. lfnot, create 01k here.",
+      "normalized_text": "Does the paragraph have a topic sentence? If so, write it here. lfnot, create 01k here.",
+      "position": {
+        "x": 30.67,
+        "y": 107.88,
+        "width": 129.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Are all the sentences related tO the topic? If not, write the unrelated sentences here.",
+      "normalized_text": "2. Are all the sentences related tO the topic? If not, write the unrelated sentences here.",
+      "position": {
+        "x": 25.59,
+        "y": 133.26,
+        "width": 133.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. ls the firstlineindented? yes no",
+      "normalized_text": "3. ls the firstlineindented? yes no",
+      "position": {
+        "x": 25.59,
+        "y": 158.65,
+        "width": 65.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What is the concluding sentence?",
+      "normalized_text": "4. What is the concluding sentence?",
+      "position": {
+        "x": 25.59,
+        "y": 168.59,
+        "width": 56.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_036_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 193.13,
+      "width_mm": 209.8,
+      "height_mm": 80.59,
+      "coverage_ratio": 0.294
+    }
+  ]
+}

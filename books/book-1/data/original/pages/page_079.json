@@ -1,0 +1,417 @@
+{
+  "page_id": "PAGE_079",
+  "page_number": 79,
+  "printed_page": 63,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_079.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.532
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 30",
+      "normalized_text": "ExampIe Paragraph 30",
+      "position": {
+        "x": 135.14,
+        "y": 13.97,
+        "width": 48.01,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Hanami",
+      "normalized_text": "Hanami",
+      "position": {
+        "x": 73.6,
+        "y": 28.15,
+        "width": 16.07,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Hanami is a very popular Japanese tradition. Every spring,",
+      "normalized_text": "Hanami is a very popular Japanese tradition. Every spring,",
+      "position": {
+        "x": 38.07,
+        "y": 39.16,
+        "width": 90.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "thousands 0f cherry trees blo훼11 a11 over Japan. For two weeks during",
+      "normalized_text": "thousands 0f cherry trees blo훼11 a11 over Japan. For two weeks during",
+      "position": {
+        "x": 27.49,
+        "y": 46.14,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a cherry: a small red",
+      "normalized_text": "a cherry: a small red",
+      "position": {
+        "x": 150.16,
+        "y": 46.78,
+        "width": 28.34,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "fruit",
+      "normalized_text": "fruit",
+      "position": {
+        "x": 153.33,
+        "y": 50.59,
+        "width": 5.71,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Hanami, friends and families gather in parks and the countryside t0 see",
+      "normalized_text": "Hanami, friends and families gather in parks and the countryside t0 see",
+      "position": {
+        "x": 27.49,
+        "y": 53.34,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the beautiful flowers and celebrate the end of their vacation time. People",
+      "normalized_text": "the beautiful flowers and celebrate the end of their vacation time. People",
+      "position": {
+        "x": 27.49,
+        "y": 60.32,
+        "width": 111.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "make 1이5 offood and have huge picnics under the lovely trees. There is",
+      "normalized_text": "make 1이5 offood and have huge picnics under the lovely trees. There is",
+      "position": {
+        "x": 27.49,
+        "y": 67.52,
+        "width": 109.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lots 0f music and dancing, and large groups 0f people walk through the",
+      "normalized_text": "lots 0f music and dancing, and large groups 0f people walk through the",
+      "position": {
+        "x": 27.49,
+        "y": 74.51,
+        "width": 109.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "parks together. The celebration often continues intO the night, and there",
+      "normalized_text": "parks together. The celebration often continues intO the night, and there",
+      "position": {
+        "x": 27.49,
+        "y": 81.49,
+        "width": 110.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are lanterns everywhere tO light the celebration.",
+      "normalized_text": "are lanterns everywhere tO light the celebration.",
+      "position": {
+        "x": 27.49,
+        "y": 88.69,
+        "width": 73.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a lantern: a light with",
+      "normalized_text": "a lantern: a light with",
+      "position": {
+        "x": 150.16,
+        "y": 89.11,
+        "width": 30.67,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a decorative cover",
+      "normalized_text": "a decorative cover",
+      "position": {
+        "x": 153.33,
+        "y": 93.13,
+        "width": 24.74,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. People like tO be with their family and friends during Hanami.",
+      "normalized_text": "a. People like tO be with their family and friends during Hanami.",
+      "position": {
+        "x": 38.28,
+        "y": 104.14,
+        "width": 100.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. L00king at flowers during Hanami is interesting•",
+      "normalized_text": "b. L00king at flowers during Hanami is interesting•",
+      "position": {
+        "x": 38.28,
+        "y": 111.97,
+        "width": 79.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "c. This is truly a most beloved Japanese custom.",
+      "normalized_text": "c. This is truly a most beloved Japanese custom.",
+      "position": {
+        "x": 38.49,
+        "y": 119.8,
+        "width": 74.02,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "수t.구ö뙤\"",
+      "normalized_text": "수t.구ö뙤\"",
+      "position": {
+        "x": 8.46,
+        "y": 176.1,
+        "width": 140.43,
+        "height": 40.64,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "63",
+      "normalized_text": "63",
+      "position": {
+        "x": 197.96,
+        "y": 263.95,
+        "width": 3.6,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_079_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 129.12,
+      "width_mm": 207.26,
+      "height_mm": 145.62,
+      "coverage_ratio": 0.524
+    }
+  ]
+}

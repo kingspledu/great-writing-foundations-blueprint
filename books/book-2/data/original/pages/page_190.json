@@ -1,0 +1,767 @@
+{
+  "page_id": "PAGE_190",
+  "page_number": 190,
+  "printed_page": 172,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_190.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.093
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12",
+      "normalized_text": "ACTIVITY 12",
+      "position": {
+        "x": 28.34,
+        "y": 14.81,
+        "width": 24.74,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Studying Example Paragraphs with Prepositions",
+      "normalized_text": "Studying Example Paragraphs with Prepositions",
+      "position": {
+        "x": 58.37,
+        "y": 14.38,
+        "width": 105.53,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of Location",
+      "normalized_text": "Of Location",
+      "position": {
+        "x": 58.16,
+        "y": 18.83,
+        "width": 24.74,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Discuss the Preview Questions W1th your classmates. 'lhen read the example paragraphs and answer the",
+      "normalized_text": "Discuss the Preview Questions W1th your classmates. 'lhen read the example paragraphs and answer the",
+      "position": {
+        "x": 26.44,
+        "y": 26.44,
+        "width": 159.89,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "questions that follow.",
+      "normalized_text": "questions that follow.",
+      "position": {
+        "x": 26.23,
+        "y": 30.88,
+        "width": 32.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Paragraph with Prepositions Of Location 1",
+      "normalized_text": "Paragraph with Prepositions Of Location 1",
+      "position": {
+        "x": 26.44,
+        "y": 40.83,
+        "width": 96.86,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The following paragraph describes a room in a house. Notice hOW Often the writer appeals tO the",
+      "normalized_text": "The following paragraph describes a room in a house. Notice hOW Often the writer appeals tO the",
+      "position": {
+        "x": 37.22,
+        "y": 47.59,
+        "width": 148.47,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reader's sense 0f sight by descrlbing the location Of the things in the room.",
+      "normalized_text": "reader's sense 0f sight by descrlbing the location Of the things in the room.",
+      "position": {
+        "x": 26.23,
+        "y": 52.04,
+        "width": 114.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions",
+      "normalized_text": "Preview Questions",
+      "position": {
+        "x": 26.23,
+        "y": 61.77,
+        "width": 34.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What are three things that most people expect t0 find ⅲ a living room?",
+      "normalized_text": "1. What are three things that most people expect t0 find ⅲ a living room?",
+      "position": {
+        "x": 26.44,
+        "y": 68.75,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ls your living room always neat? Usually neat? Almost never neat?",
+      "normalized_text": "2. ls your living room always neat? Usually neat? Almost never neat?",
+      "position": {
+        "x": 26.23,
+        "y": 76.36,
+        "width": 106.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What is in the middle ofyour living ro예1? On the left side? On the right side?",
+      "normalized_text": "3. What is in the middle ofyour living ro예1? On the left side? On the right side?",
+      "position": {
+        "x": 26.23,
+        "y": 84.19,
+        "width": 125.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 63",
+      "normalized_text": "Example Paragraph 63",
+      "position": {
+        "x": 26.01,
+        "y": 97.52,
+        "width": 48.01,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Great Living Room",
+      "normalized_text": "A Great Living Room",
+      "position": {
+        "x": 64.72,
+        "y": 111.69,
+        "width": 42.72,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My living room may be small, but it is tidy and well orgamzed.",
+      "normalized_text": "My living room may be small, but it is tidy and well orgamzed.",
+      "position": {
+        "x": 42.3,
+        "y": 122.69,
+        "width": 96.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tidy: neat, clean,",
+      "normalized_text": "tidy: neat, clean,",
+      "position": {
+        "x": 154.39,
+        "y": 122.9,
+        "width": 23.05,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "arranged, organized",
+      "normalized_text": "arranged, organized",
+      "position": {
+        "x": 157.56,
+        "y": 126.92,
+        "width": 27.28,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "On the right, there is a wooden bookcase with four shelves. 이1 top ofthe",
+      "normalized_text": "On the right, there is a wooden bookcase with four shelves. 이1 top ofthe",
+      "position": {
+        "x": 31.51,
+        "y": 129.67,
+        "width": 113.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bookcase is a small lamp with a dark base and a blue lampshade. The first",
+      "normalized_text": "bookcase is a small lamp with a dark base and a blue lampshade. The first",
+      "position": {
+        "x": 31.3,
+        "y": 136.65,
+        "width": 113.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and third shelves are filled with 501淝 0f my favorite books, including an",
+      "normalized_text": "and third shelves are filled with 501淝 0f my favorite books, including an",
+      "position": {
+        "x": 31.51,
+        "y": 143.84,
+        "width": 111.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "English-French dictionary. On the second shelf, there is an Old clock with",
+      "normalized_text": "English-French dictionary. On the second shelf, there is an Old clock with",
+      "position": {
+        "x": 31.3,
+        "y": 150.82,
+        "width": 113.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "faded numbers it that my grandfather gave me when 1 was young. The",
+      "normalized_text": "faded numbers it that my grandfather gave me when 1 was young. The",
+      "position": {
+        "x": 31.3,
+        "y": 157.8,
+        "width": 113.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "faded: difficult to see",
+      "normalized_text": "faded: difficult to see",
+      "position": {
+        "x": 154.39,
+        "y": 158.22,
+        "width": 29.61,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bottom shelfhas a few picture frames. On the opposite side ofthe room",
+      "normalized_text": "bottom shelfhas a few picture frames. On the opposite side ofthe room",
+      "position": {
+        "x": 31.3,
+        "y": 164.99,
+        "width": 110.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is a television set with a DVD player and my small movie collection 011",
+      "normalized_text": "is a television set with a DVD player and my small movie collection 011",
+      "position": {
+        "x": 31.3,
+        "y": 171.97,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t叩 Of it. Between the television and the bookcase is a large sofa. My cat",
+      "normalized_text": "t叩 Of it. Between the television and the bookcase is a large sofa. My cat",
+      "position": {
+        "x": 31.3,
+        "y": 178.95,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Lucky is sleeping comfortably on the right side ofthe sofa• Lying near the",
+      "normalized_text": "Lucky is sleeping comfortably on the right side ofthe sofa• Lying near the",
+      "position": {
+        "x": 31.3,
+        "y": 186.15,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "other end ofthe sofa is 01W ofhis tOYS. DirectIy in front ofthe sofa, there",
+      "normalized_text": "other end ofthe sofa is 01W ofhis tOYS. DirectIy in front ofthe sofa, there",
+      "position": {
+        "x": 31.3,
+        "y": 193.13,
+        "width": 112.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is a 1이핑 coffee table with short legs. On the right side ofthis table are two",
+      "normalized_text": "is a 1이핑 coffee table with short legs. On the right side ofthis table are two",
+      "position": {
+        "x": 31.3,
+        "y": 200.11,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "magazines. Perhaps the most striking thing in the room is the beautiful",
+      "normalized_text": "magazines. Perhaps the most striking thing in the room is the beautiful",
+      "position": {
+        "x": 31.3,
+        "y": 207.3,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "striking: exceptlonal,",
+      "normalized_text": "striking: exceptlonal,",
+      "position": {
+        "x": 154.39,
+        "y": 207.72,
+        "width": 28.97,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "very noticeable",
+      "normalized_text": "very noticeable",
+      "position": {
+        "x": 157.56,
+        "y": 211.53,
+        "width": 20.09,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "beach painting above the sofa. This beautiful painting shows a peaceful",
+      "normalized_text": "beach painting above the sofa. This beautiful painting shows a peaceful",
+      "position": {
+        "x": 31.3,
+        "y": 214.28,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "beach scene with a sailboat the right, far from the beach. Although it is",
+      "normalized_text": "beach scene with a sailboat the right, far from the beach. Although it is",
+      "position": {
+        "x": 31.3,
+        "y": 221.47,
+        "width": 114.42,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a small room, everything in my living room is in its place•",
+      "normalized_text": "a small room, everything in my living room is in its place•",
+      "position": {
+        "x": 31.3,
+        "y": 228.45,
+        "width": 89.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "172",
+      "normalized_text": "172",
+      "position": {
+        "x": 8.04,
+        "y": 265.47,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Descriptive Paragraphs",
+      "normalized_text": "UNIT 8 • Descriptive Paragraphs",
+      "position": {
+        "x": 17.55,
+        "y": 265.26,
+        "width": 48.22,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

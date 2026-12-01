@@ -1,0 +1,807 @@
+{
+  "page_id": "PAGE_008",
+  "page_number": 8,
+  "printed_page": "viii",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "table_of_contents",
+  "pedagogical_purpose": "Table of Contents.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_008.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.179
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Overview",
+      "normalized_text": "Overview",
+      "position": {
+        "x": 26.23,
+        "y": 27.09,
+        "width": 49.91,
+        "height": 8.47,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Framed by engaging National Geographic images, the new edition of the Great Writing series helps",
+      "normalized_text": "Framed by engaging National Geographic images, the new edition of the Great Writing series helps",
+      "position": {
+        "x": 36.8,
+        "y": 46.14,
+        "width": 154.6,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "students write better sentences, paragraphs, and essays. The new Foundations level meets the needs Of",
+      "normalized_text": "students write better sentences, paragraphs, and essays. The new Foundations level meets the needs Of",
+      "position": {
+        "x": 25.8,
+        "y": 50.8,
+        "width": 158.41,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "low-level learners through basic vocabulary development and spelling practice, 羽ld all levels feature clear",
+      "normalized_text": "low-level learners through basic vocabulary development and spelling practice, 羽ld all levels feature clear",
+      "position": {
+        "x": 25.8,
+        "y": 55.24,
+        "width": 163.27,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "explanations applied directly t0 appropriate practice opportunities. The new edition ofthe Great Writing",
+      "normalized_text": "explanations applied directly t0 appropriate practice opportunities. The new edition ofthe Great Writing",
+      "position": {
+        "x": 26.01,
+        "y": 60.11,
+        "width": 161.79,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "series develops academic writing skills for learners at all levels.",
+      "normalized_text": "series develops academic writing skills for learners at all levels.",
+      "position": {
+        "x": 26.01,
+        "y": 64.98,
+        "width": 96.65,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Writing: FoundationS focuses 이1 basic sentence construction, emphasmng grammar,",
+      "normalized_text": "Great Writing: FoundationS focuses 이1 basic sentence construction, emphasmng grammar,",
+      "position": {
+        "x": 37.22,
+        "y": 71.54,
+        "width": 140.01,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "vocabulary, spelling, and composition•",
+      "normalized_text": "vocabulary, spelling, and composition•",
+      "position": {
+        "x": 59.85,
+        "y": 76.41,
+        "width": 59.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Writing 1 focuses 飜1 sentences as they appear in paragraphs•",
+      "normalized_text": "Great Writing 1 focuses 飜1 sentences as they appear in paragraphs•",
+      "position": {
+        "x": 37.22,
+        "y": 82.97,
+        "width": 102.79,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Writing 2 teaches paragraph development.",
+      "normalized_text": "Great Writing 2 teaches paragraph development.",
+      "position": {
+        "x": 37.43,
+        "y": 89.96,
+        "width": 74.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Writing 3 transitions from paragraphs tO essays.",
+      "normalized_text": "Great Writing 3 transitions from paragraphs tO essays.",
+      "position": {
+        "x": 37.43,
+        "y": 96.52,
+        "width": 82.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Writing 4 focuses 이1 essays.",
+      "normalized_text": "Great Writing 4 focuses 이1 essays.",
+      "position": {
+        "x": 37.43,
+        "y": 103.5,
+        "width": 52.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Writing 5 practices more advanced essays.",
+      "normalized_text": "Great Writing 5 practices more advanced essays.",
+      "position": {
+        "x": 37.43,
+        "y": 110.07,
+        "width": 73.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The earliest ESL composition textbooks were merely extensions 0f ESL grammar classes. The",
+      "normalized_text": "The earliest ESL composition textbooks were merely extensions 0f ESL grammar classes. The",
+      "position": {
+        "x": 37.43,
+        "y": 116.2,
+        "width": 143.6,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "activities in these books did 1渺t practice English composition as much as they did ESL grammar points•",
+      "normalized_text": "activities in these books did 1渺t practice English composition as much as they did ESL grammar points•",
+      "position": {
+        "x": 26.65,
+        "y": 121.07,
+        "width": 160.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Later books, 이1 the other hand, tended [0 focus t00 much 011 the composing process. We feel that this",
+      "normalized_text": "Later books, 이1 the other hand, tended [0 focus t00 much 011 the composing process. We feel that this",
+      "position": {
+        "x": 26.65,
+        "y": 125.52,
+        "width": 157.14,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "focus ignores the important fact that the real goal for English learners is both t0 produce a presentable",
+      "normalized_text": "focus ignores the important fact that the real goal for English learners is both t0 produce a presentable",
+      "position": {
+        "x": 26.65,
+        "y": 129.96,
+        "width": 157.77,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "product and tO understand the composing process. From our years of FSL and other L2 teaching",
+      "normalized_text": "product and tO understand the composing process. From our years of FSL and other L2 teaching",
+      "position": {
+        "x": 26.65,
+        "y": 134.83,
+        "width": 149.1,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "experience, we believe that the Great Writing series allows English learners t0 achieve this goal.",
+      "normalized_text": "experience, we believe that the Great Writing series allows English learners t0 achieve this goal.",
+      "position": {
+        "x": 26.65,
+        "y": 139.27,
+        "width": 146.35,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Writing 1: Great Sentencesfor Great Paragraphs offers introductory material on writing",
+      "normalized_text": "Great Writing 1: Great Sentencesfor Great Paragraphs offers introductory material on writing",
+      "position": {
+        "x": 38.07,
+        "y": 146.05,
+        "width": 142.76,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "correct sentences within simple paragraphs. The book is designed for high-beginning tO 10W intermediate-",
+      "normalized_text": "correct sentences within simple paragraphs. The book is designed for high-beginning tO 10W intermediate-",
+      "position": {
+        "x": 26.86,
+        "y": 150.49,
+        "width": 164.33,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "students. Depending 011 the class level and the amount ofwriting that is d011e outside Of class, there is",
+      "normalized_text": "students. Depending 011 the class level and the amount ofwriting that is d011e outside Of class, there is",
+      "position": {
+        "x": 27.07,
+        "y": 155.15,
+        "width": 156.29,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "enough material for 60 to 80 classroom hours. 표 a more substantial amount Of writing is done outside Of",
+      "normalized_text": "enough material for 60 to 80 classroom hours. 표 a more substantial amount Of writing is done outside Of",
+      "position": {
+        "x": 27.07,
+        "y": 159.59,
+        "width": 161.37,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "class, the number Of hours for a faster group can be as few as 50.",
+      "normalized_text": "class, the number Of hours for a faster group can be as few as 50.",
+      "position": {
+        "x": 27.07,
+        "y": 164.67,
+        "width": 98.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Organization",
+      "normalized_text": "Organization",
+      "position": {
+        "x": 27.07,
+        "y": 174.83,
+        "width": 32.99,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln Great Writing 1, Units 1 and 2 provide 치1 overview ofbasic sentence and paragraph structure.",
+      "normalized_text": "ln Great Writing 1, Units 1 and 2 provide 치1 overview ofbasic sentence and paragraph structure.",
+      "position": {
+        "x": 38.28,
+        "y": 181.82,
+        "width": 146.35,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Units 3 through 7 focus 011 helping students 10 write syntactically correct sentences withln the framework",
+      "normalized_text": "Units 3 through 7 focus 011 helping students 10 write syntactically correct sentences withln the framework",
+      "position": {
+        "x": 27.28,
+        "y": 186.26,
+        "width": 160.52,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "of five commonly taught grammatical structures. 1Ⅵlile it is 1표)t necessary t0 cover these five pmnts in their",
+      "normalized_text": "of five commonly taught grammatical structures. 1Ⅵlile it is 1표)t necessary t0 cover these five pmnts in their",
+      "position": {
+        "x": 27.28,
+        "y": 190.71,
+        "width": 163.48,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "gwen order, the current sequencing allows for recycling 0f grammatical, syntactical, and lexical items. Unit 8",
+      "normalized_text": "gwen order, the current sequencing allows for recycling 0f grammatical, syntactical, and lexical items. Unit 8",
+      "position": {
+        "x": 27.28,
+        "y": 195.58,
+        "width": 164.75,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is 1渺w a streamlined review unit that provides additional guided and free writing practice based 이1 learning",
+      "normalized_text": "is 1渺w a streamlined review unit that provides additional guided and free writing practice based 이1 learning",
+      "position": {
+        "x": 27.28,
+        "y": 200.02,
+        "width": 164.54,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "objectives from Units 1 to 7. The Brief WriterS Handb00k provtdes additional reference material, while the",
+      "normalized_text": "objectives from Units 1 to 7. The Brief WriterS Handb00k provtdes additional reference material, while the",
+      "position": {
+        "x": 27.49,
+        "y": 204.47,
+        "width": 161.16,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Appendices contain extra pracuce material tO support both the process and the mechanics ofwriting.",
+      "normalized_text": "Appendices contain extra pracuce material tO support both the process and the mechanics ofwriting.",
+      "position": {
+        "x": 27.49,
+        "y": 209.34,
+        "width": 153.75,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Contents of a Unit",
+      "normalized_text": "Contents of a Unit",
+      "position": {
+        "x": 27.49,
+        "y": 219.5,
+        "width": 46.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Although each unit has specific writing objectives (listed at the beginning Ofthe unit), the following",
+      "normalized_text": "Although each unit has specific writing objectives (listed at the beginning Ofthe unit), the following",
+      "position": {
+        "x": 38.7,
+        "y": 226.48,
+        "width": 153.97,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "features appear in every unit:",
+      "normalized_text": "features appear in every unit:",
+      "position": {
+        "x": 27.71,
+        "y": 231.98,
+        "width": 44.62,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraphs",
+      "normalized_text": "Example Paragraphs",
+      "position": {
+        "x": 27.71,
+        "y": 241.51,
+        "width": 37.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because we believe that writing and reading are inextricably related, the 74 example paragraphs",
+      "normalized_text": "Because we believe that writing and reading are inextricably related, the 74 example paragraphs",
+      "position": {
+        "x": 38.91,
+        "y": 247.65,
+        "width": 146.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "model a grammar or sentence structure and/or provide editing activities. Models are often followed by",
+      "normalized_text": "model a grammar or sentence structure and/or provide editing activities. Models are often followed by",
+      "position": {
+        "x": 27.71,
+        "y": 252.09,
+        "width": 158.2,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "viii",
+      "normalized_text": "viii",
+      "position": {
+        "x": 12.06,
+        "y": 265.0,
+        "width": 4.86,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,317 @@
+{
+  "page_id": "PAGE_054",
+  "page_number": 54,
+  "printed_page": 36,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_054.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.424
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2",
+      "normalized_text": "ACTIVITY 2",
+      "position": {
+        "x": 28.13,
+        "y": 14.38,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brainsto『ming Practice",
+      "normalized_text": "Brainsto『ming Practice",
+      "position": {
+        "x": 55.41,
+        "y": 13.96,
+        "width": 49.91,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Follow these steps for each 0f the example topics:",
+      "normalized_text": "Follow these steps for each 0f the example topics:",
+      "position": {
+        "x": 25.8,
+        "y": 21.36,
+        "width": 75.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Read the topic and brainstorm about the t叩ic in the box. Make a list Of ideas in English or use the",
+      "normalized_text": "1. Read the topic and brainstorm about the t叩ic in the box. Make a list Of ideas in English or use the",
+      "position": {
+        "x": 26.01,
+        "y": 29.19,
+        "width": 156.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "diagram 이1 page 35 as an example 0f how t0 connect ideas",
+      "normalized_text": "diagram 이1 page 35 as an example 0f how t0 connect ideas",
+      "position": {
+        "x": 30.67,
+        "y": 33.84,
+        "width": 90.73,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Circle the ideas that you think are the best 01匯S tO include in a paragraph•",
+      "normalized_text": "2. Circle the ideas that you think are the best 01匯S tO include in a paragraph•",
+      "position": {
+        "x": 25.8,
+        "y": 41.46,
+        "width": 118.86,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Compare and discuss your ideas with a partner. When you compare your notes, be prepared tO say",
+      "normalized_text": "3. Compare and discuss your ideas with a partner. When you compare your notes, be prepared tO say",
+      "position": {
+        "x": 25.8,
+        "y": 49.29,
+        "width": 157.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "why you want t0 keep some ideas and why you want t0 take 0飜 others. What information will be in",
+      "normalized_text": "why you want t0 keep some ideas and why you want t0 take 0飜 others. What information will be in",
+      "position": {
+        "x": 30.67,
+        "y": 53.73,
+        "width": 153.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the final paragraph?",
+      "normalized_text": "the final paragraph?",
+      "position": {
+        "x": 30.67,
+        "y": 58.38,
+        "width": 30.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Topic A: Terrifying Events",
+      "normalized_text": "Topic A: Terrifying Events",
+      "position": {
+        "x": 25.59,
+        "y": 68.32,
+        "width": 58.58,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brainstorm area:",
+      "normalized_text": "Brainstorm area:",
+      "position": {
+        "x": 26.01,
+        "y": 77.42,
+        "width": 37.65,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 149.52,
+        "y": 186.99,
+        "width": 1.9,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "•국되",
+      "normalized_text": "•국되",
+      "position": {
+        "x": 87.77,
+        "y": 188.68,
+        "width": 7.19,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 2 • Developing ldeas for Writing a Paragraph",
+      "normalized_text": "UNIT 2 • Developing ldeas for Writing a Paragraph",
+      "position": {
+        "x": 15.02,
+        "y": 264.84,
+        "width": 75.93,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_054_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 154.42,
+      "width_mm": 204.72,
+      "height_mm": 119.3,
+      "coverage_ratio": 0.425
+    }
+  ]
+}

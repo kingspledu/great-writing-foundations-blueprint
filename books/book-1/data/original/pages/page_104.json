@@ -1,0 +1,257 @@
+{
+  "page_id": "PAGE_104",
+  "page_number": 104,
+  "printed_page": 88,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_104.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.51
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combining Simple Sentences intO Compound Sentences",
+      "normalized_text": "Combining Simple Sentences intO Compound Sentences",
+      "position": {
+        "x": 60.06,
+        "y": 13.12,
+        "width": 123.09,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 16",
+      "normalized_text": "ACTIVITY 16",
+      "position": {
+        "x": 30.45,
+        "y": 13.97,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine each pair Of S1mple sentences intO 011e compound sentence. Use a comma and a connecting",
+      "normalized_text": "Combine each pair Of S1mple sentences intO 011e compound sentence. Use a comma and a connecting",
+      "position": {
+        "x": 28.34,
+        "y": 20.74,
+        "width": 156.29,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "word: and, but, Or, or $0. Some sentences can be connected With more than one connecting word.",
+      "normalized_text": "word: and, but, Or, or $0. Some sentences can be connected With more than one connecting word.",
+      "position": {
+        "x": 28.34,
+        "y": 25.4,
+        "width": 149.95,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Be prepared t0 explain your choice.",
+      "normalized_text": "Be prepared t0 explain your choice.",
+      "position": {
+        "x": 28.34,
+        "y": 30.06,
+        "width": 54.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Seher lives in Turkey. Seher's sister lives in Canada.",
+      "normalized_text": "1. Seher lives in Turkey. Seher's sister lives in Canada.",
+      "position": {
+        "x": 28.76,
+        "y": 41.27,
+        "width": 83.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. CarloS works on Saturday. He cannot come tO the movies with us.",
+      "normalized_text": "2. CarloS works on Saturday. He cannot come tO the movies with us.",
+      "position": {
+        "x": 28.76,
+        "y": 59.05,
+        "width": 106.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. We 탭) tO scho이 every day. We play tennis on weekends.",
+      "normalized_text": "3. We 탭) tO scho이 every day. We play tennis on weekends.",
+      "position": {
+        "x": 28.76,
+        "y": 76.62,
+        "width": 91.15,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Luis and Kathy are related. lhey are not brother and sister.",
+      "normalized_text": "4. Luis and Kathy are related. lhey are not brother and sister.",
+      "position": {
+        "x": 28.97,
+        "y": 94.4,
+        "width": 94.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Hurricanes begin in the Atlantic Ocean. Typhoons begin in the Pacific.",
+      "normalized_text": "5. Hurricanes begin in the Atlantic Ocean. Typhoons begin in the Pacific.",
+      "position": {
+        "x": 28.97,
+        "y": 111.97,
+        "width": 114.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "88 AhePrésent",
+      "normalized_text": "88 AhePrésent",
+      "position": {
+        "x": 12.06,
+        "y": 263.1,
+        "width": 60.91,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_104_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.75,
+      "y_mm": 134.83,
+      "width_mm": 207.05,
+      "height_mm": 139.91,
+      "coverage_ratio": 0.503
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "page_id": "PAGE_085",
+  "page_number": 85,
+  "printed_page": 69,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_085.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.462
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "구U卜톻17",
+      "normalized_text": "구U卜톻17",
+      "position": {
+        "x": 4.23,
+        "y": 2.75,
+        "width": 187.17,
+        "height": 61.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 6: Write about your favorite kind 0f music. Why d0 y飜1 like this music? HOW d0 you feel",
+      "normalized_text": "TOPIC 6: Write about your favorite kind 0f music. Why d0 y飜1 like this music? HOW d0 you feel",
+      "position": {
+        "x": 25.8,
+        "y": 136.31,
+        "width": 150.58,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "when yOu listen tO this music?",
+      "normalized_text": "when yOu listen tO this music?",
+      "position": {
+        "x": 43.57,
+        "y": 141.18,
+        "width": 46.53,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 7: Choose a person in your class tO write about. Explain how the pe蔿011100k 치1d what his or",
+      "normalized_text": "TOPIC 7: Choose a person in your class tO write about. Explain how the pe蔿011100k 치1d what his or",
+      "position": {
+        "x": 25.8,
+        "y": 147.74,
+        "width": 158.83,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "her personality is like.",
+      "normalized_text": "her personality is like.",
+      "position": {
+        "x": 43.78,
+        "y": 152.4,
+        "width": 33.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 8: Write about a famous pe蔿()11 you like. Wh0 is tlus person? What is this person's job? Why",
+      "normalized_text": "TOPIC 8: Write about a famous pe蔿()11 you like. Wh0 is tlus person? What is this person's job? Why",
+      "position": {
+        "x": 25.8,
+        "y": 159.17,
+        "width": 156.29,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "d0 四11 like this person?",
+      "normalized_text": "d0 四11 like this person?",
+      "position": {
+        "x": 43.57,
+        "y": 163.62,
+        "width": 36.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 9: Write about something that you d0 not like. Give three reasons why you dO not like this",
+      "normalized_text": "TOPIC 9: Write about something that you d0 not like. Give three reasons why you dO not like this",
+      "position": {
+        "x": 25.8,
+        "y": 170.39,
+        "width": 152.7,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "thing. E„xplain how this thing makes you feel.",
+      "normalized_text": "thing. E„xplain how this thing makes you feel.",
+      "position": {
+        "x": 43.57,
+        "y": 175.05,
+        "width": 69.37,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC IO: Write about your favorite subject in school. Why dO you like this subject? What kinds Of",
+      "normalized_text": "TOPIC IO: Write about your favorite subject in school. Why dO you like this subject? What kinds Of",
+      "position": {
+        "x": 23.9,
+        "y": 181.61,
+        "width": 155.87,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things d0 you practice in this subject?",
+      "normalized_text": "things d0 you practice in this subject?",
+      "position": {
+        "x": 43.57,
+        "y": 186.26,
+        "width": 57.95,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_085_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 0.0,
+      "width_mm": 206.84,
+      "height_mm": 127.63,
+      "coverage_ratio": 0.458
+    }
+  ]
+}

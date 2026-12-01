@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_003",
+  "page_size_mm": {
+    "width": 209.8,
+    "height": 273.72
+  },
+  "margins_mm": {
+    "top": 20.0,
+    "bottom": 18.0,
+    "left_even": 25.0,
+    "right_even": 25.0,
+    "left_odd": 25.0,
+    "right_odd": 25.0
+  },
+  "columns": {
+    "single_column_width_mm": 160.0,
+    "two_column_gutter_mm": 8.0,
+    "two_column_width_mm": 76.0,
+    "three_column_gutter_mm": 6.0,
+    "three_column_width_mm": 49.33
+  },
+  "baseline_grid_mm": 4.2,
+  "zones_mm": {
+    "top_bar": {
+      "x": 0.0,
+      "y": 8.0,
+      "width": 210.0,
+      "height": 4.5
+    },
+    "section_header": {
+      "x": 25.0,
+      "y": 19.0,
+      "width": 160.0,
+      "height": 14.0
+    },
+    "main_body": {
+      "x": 25.0,
+      "y": 36.0,
+      "width": 160.0,
+      "height": 238.0
+    },
+    "bottom_photo_band": {
+      "x": 0.0,
+      "y": 152.0,
+      "width": 210.0,
+      "height": 135.0
+    },
+    "opener_overlay_band": {
+      "x": 0.0,
+      "y": 232.0,
+      "width": 210.0,
+      "height": 55.0
+    },
+    "footer": {
+      "x": 25.0,
+      "y": 282.0,
+      "width": 160.0,
+      "height": 8.0
+    }
+  }
+}

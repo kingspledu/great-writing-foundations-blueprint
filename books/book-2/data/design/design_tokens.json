@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_003",
+  "book_title": "Great Writing 2: Great Paragraphs (Fourth Edition)",
+  "tokens": {
+    "page": {
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "width_pt": 594.7,
+      "height_pt": 775.9,
+      "aspect_ratio": "1:1.414",
+      "margin_top_mm": 20.0,
+      "margin_bottom_mm": 18.0,
+      "margin_left_mm": 25.0,
+      "margin_right_mm": 25.0,
+      "content_width_mm": 160.0
+    },
+    "color": {
+      "brand_teal_primary": "#0066A4",
+      "brand_teal_dark": "#9A5B36",
+      "brand_blue_accent": "#3D6EB5",
+      "brand_taupe_activity": "#7D6E6B",
+      "brand_aw_badge": "#6B8E78",
+      "brand_handwriting_blue": "#2C82A0",
+      "brand_opener_overlay": "rgba(54, 42, 30, 0.88)",
+      "ngl_yellow": "#FFCC00",
+      "text_primary": "#2B2B2B",
+      "text_secondary": "#595959",
+      "text_inverse": "#FFFFFF",
+      "border_light": "#B8C5CE",
+      "border_table": "#9AAAB5",
+      "writing_line": "#9A9A9A",
+      "surface_page": "#FFFFFF",
+      "surface_subtle": "#F6F9FB"
+    },
+    "spacing_mm": {
+      "xs": 2.0,
+      "sm": 4.0,
+      "md": 7.0,
+      "lg": 11.0,
+      "xl": 16.0,
+      "section_gap": 10.0,
+      "activity_gap": 9.0,
+      "item_gap": 5.5,
+      "writing_line_height": 8.5
+    },
+    "radii_mm": {
+      "none": 0.0,
+      "badge": 0.6,
+      "checkbox": 0.4,
+      "box": 0.5
+    },
+    "strokes_mm": {
+      "top_band_height": 4.5,
+      "section_rule": 0.3,
+      "table_border": 0.25,
+      "vocab_box_left_accent": 1.2,
+      "writing_line": 0.25
+    }
+  }
+}

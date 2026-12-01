@@ -1,0 +1,826 @@
+{
+  "page_id": "PAGE_028",
+  "page_number": 28,
+  "printed_page": 10,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_028.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.478
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 3",
+      "normalized_text": "ExampIe Paragraph 3",
+      "position": {
+        "x": 24.96,
+        "y": 15.65,
+        "width": 45.47,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My First FIight",
+      "normalized_text": "My First FIight",
+      "position": {
+        "x": 64.29,
+        "y": 29.61,
+        "width": 29.82,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO wonder: tO ask yourself",
+      "normalized_text": "tO wonder: tO ask yourself",
+      "position": {
+        "x": 142.55,
+        "y": 29.61,
+        "width": 37.01,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "abO니1 something, 10 imagine",
+      "normalized_text": "abO니1 something, 10 imagine",
+      "position": {
+        "x": 145.72,
+        "y": 33.42,
+        "width": 39.34,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "what something 5 like",
+      "normalized_text": "what something 5 like",
+      "position": {
+        "x": 145.51,
+        "y": 37.23,
+        "width": 30.24,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Although the first time I flew on a plane was many years",
+      "normalized_text": "Although the first time I flew on a plane was many years",
+      "position": {
+        "x": 41.66,
+        "y": 41.04,
+        "width": 86.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO board: tO get 예 a plane (or",
+      "normalized_text": "tO board: tO get 예 a plane (or",
+      "position": {
+        "x": 142.33,
+        "y": 43.36,
+        "width": 42.72,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "찜이 1 can still remember how afraid I was that day. All my life, I",
+      "normalized_text": "찜이 1 can still remember how afraid I was that day. All my life, I",
+      "position": {
+        "x": 30.67,
+        "y": 48.23,
+        "width": 98.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Other form 하 transportation)",
+      "normalized_text": "Other form 하 transportation)",
+      "position": {
+        "x": 145.72,
+        "y": 47.17,
+        "width": 39.13,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an aisle: the rOW between seats",
+      "normalized_text": "an aisle: the rOW between seats",
+      "position": {
+        "x": 142.55,
+        "y": 53.09,
+        "width": 43.78,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "had wondered what it would be like t0 fly in an airplane. Finally,",
+      "normalized_text": "had wondered what it would be like t0 fly in an airplane. Finally,",
+      "position": {
+        "x": 30.67,
+        "y": 55.21,
+        "width": 99.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "이1 a plane (or bus or train)",
+      "normalized_text": "이1 a plane (or bus or train)",
+      "position": {
+        "x": 145.72,
+        "y": 56.9,
+        "width": 35.95,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in March 0f 1990, I boarded my first flight. I flew from New",
+      "normalized_text": "in March 0f 1990, I boarded my first flight. I flew from New",
+      "position": {
+        "x": 30.67,
+        "y": 62.19,
+        "width": 92.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SO『t Of: somewhat, rather",
+      "normalized_text": "SO『t Of: somewhat, rather",
+      "position": {
+        "x": 142.55,
+        "y": 63.04,
+        "width": 35.53,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Orleans, Louisiana, tO Managua, Nicaragua, 이1 SAHSA Airlines.",
+      "normalized_text": "Orleans, Louisiana, tO Managua, Nicaragua, 이1 SAHSA Airlines.",
+      "position": {
+        "x": 30.67,
+        "y": 69.38,
+        "width": 99.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the turbulence: rough air",
+      "normalized_text": "the turbulence: rough air",
+      "position": {
+        "x": 142.33,
+        "y": 68.96,
+        "width": 35.95,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "during a flight, bumpiness",
+      "normalized_text": "during a flight, bumpiness",
+      "position": {
+        "x": 145.72,
+        "y": 72.98,
+        "width": 35.32,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt was a Boeing 727 jet. There were three seatS on each side of",
+      "normalized_text": "lt was a Boeing 727 jet. There were three seatS on each side of",
+      "position": {
+        "x": 30.67,
+        "y": 76.36,
+        "width": 94.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO turn: tO change, become",
+      "normalized_text": "tO turn: tO change, become",
+      "position": {
+        "x": 142.33,
+        "y": 78.9,
+        "width": 38.28,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the aisle. lt was sort 0f crowded, and this 예ly made me more",
+      "normalized_text": "the aisle. lt was sort 0f crowded, and this 예ly made me more",
+      "position": {
+        "x": 30.45,
+        "y": 83.34,
+        "width": 95.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "entire: complete, whole",
+      "normalized_text": "entire: complete, whole",
+      "position": {
+        "x": 142.55,
+        "y": 84.82,
+        "width": 32.78,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nervous. Every time we hit a little turbulence, my hands turned",
+      "normalized_text": "nervous. Every time we hit a little turbulence, my hands turned",
+      "position": {
+        "x": 30.67,
+        "y": 90.53,
+        "width": 99.19,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 be relieved: the feeling",
+      "normalized_text": "t0 be relieved: the feeling",
+      "position": {
+        "x": 142.33,
+        "y": 90.75,
+        "width": 36.8,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "when a person no longer",
+      "normalized_text": "when a person no longer",
+      "position": {
+        "x": 145.51,
+        "y": 94.77,
+        "width": 34.26,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "white. 1 was SO nervous during the entire flight that I did not eat",
+      "normalized_text": "white. 1 was SO nervous during the entire flight that I did not eat",
+      "position": {
+        "x": 30.45,
+        "y": 97.52,
+        "width": 99.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "feels pressure about",
+      "normalized_text": "feels pressure about",
+      "position": {
+        "x": 145.51,
+        "y": 98.57,
+        "width": 27.07,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the meal they gave me. I would not even go tO the bathroom. 1",
+      "normalized_text": "the meal they gave me. I would not even go tO the bathroom. 1",
+      "position": {
+        "x": 30.45,
+        "y": 104.5,
+        "width": 96.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something",
+      "normalized_text": "something",
+      "position": {
+        "x": 145.51,
+        "y": 102.59,
+        "width": 14.17,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your destination: the final",
+      "normalized_text": "your destination: the final",
+      "position": {
+        "x": 142.33,
+        "y": 108.51,
+        "width": 37.43,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cannot tell you how relieved I was when the plane finally landed",
+      "normalized_text": "cannot tell you how relieved I was when the plane finally landed",
+      "position": {
+        "x": 30.45,
+        "y": 111.69,
+        "width": 99.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "place that y이』 are traveling tO",
+      "normalized_text": "place that y이』 are traveling tO",
+      "position": {
+        "x": 145.72,
+        "y": 112.53,
+        "width": 40.18,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at our destination. Since then, I have been 011 0`℃r 011e hundred",
+      "normalized_text": "at our destination. Since then, I have been 011 0`℃r 011e hundred",
+      "position": {
+        "x": 30.45,
+        "y": 118.67,
+        "width": 99.61,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "over: more than",
+      "normalized_text": "over: more than",
+      "position": {
+        "x": 142.33,
+        "y": 118.46,
+        "width": 22.42,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "flights, but 1 can still remember many small details 0f my first",
+      "normalized_text": "flights, but 1 can still remember many small details 0f my first",
+      "position": {
+        "x": 30.45,
+        "y": 125.65,
+        "width": 95.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a detail: a fact about",
+      "normalized_text": "a detail: a fact about",
+      "position": {
+        "x": 142.33,
+        "y": 124.38,
+        "width": 29.4,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something",
+      "normalized_text": "something",
+      "position": {
+        "x": 145.51,
+        "y": 128.4,
+        "width": 14.17,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "airplane flight•",
+      "normalized_text": "airplane flight•",
+      "position": {
+        "x": 30.67,
+        "y": 132.84,
+        "width": 22.21,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "10",
+      "normalized_text": "10",
+      "position": {
+        "x": 7.19,
+        "y": 265.26,
+        "width": 3.6,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 1 • Paragraphs",
+      "normalized_text": "UNIT 1 • Paragraphs",
+      "position": {
+        "x": 14.8,
+        "y": 265.26,
+        "width": 30.88,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_028_02",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 142.99,
+      "width_mm": 204.72,
+      "height_mm": 130.73,
+      "coverage_ratio": 0.466
+    },
+    {
+      "region_id": "IMG_028_01",
+      "type": "photo_or_illustration",
+      "x_mm": 154.18,
+      "y_mm": 154.63,
+      "width_mm": 50.55,
+      "height_mm": 80.8,
+      "coverage_ratio": 0.071
+    }
+  ]
+}

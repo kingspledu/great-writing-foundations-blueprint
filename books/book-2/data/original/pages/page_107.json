@@ -1,0 +1,377 @@
+{
+  "page_id": "PAGE_107",
+  "page_number": 107,
+  "printed_page": 89,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_107.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.465
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 31",
+      "normalized_text": "ExampIe Paragraph 31",
+      "position": {
+        "x": 137.68,
+        "y": 130.94,
+        "width": 46.95,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Different Names for the Same Kind of Storm",
+      "normalized_text": "Different Names for the Same Kind of Storm",
+      "position": {
+        "x": 40.18,
+        "y": 144.48,
+        "width": 87.98,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When bad weather, thunder, and strong winds mix, the result is a",
+      "normalized_text": "When bad weather, thunder, and strong winds mix, the result is a",
+      "position": {
+        "x": 40.39,
+        "y": 156.11,
+        "width": 100.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dangerous storm, but the name for that Storm differs according t0 where",
+      "normalized_text": "dangerous storm, but the name for that Storm differs according t0 where",
+      "position": {
+        "x": 29.4,
+        "y": 163.09,
+        "width": 111.88,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the storm OCCurs. When a stOrm forms in the Atlantic or eastern Pacific",
+      "normalized_text": "the storm OCCurs. When a stOrm forms in the Atlantic or eastern Pacific",
+      "position": {
+        "x": 29.4,
+        "y": 170.07,
+        "width": 110.61,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ocean, it is called a hurricane. This type 0f StO題1 can be dangerous",
+      "normalized_text": "Ocean, it is called a hurricane. This type 0f StO題1 can be dangerous",
+      "position": {
+        "x": 29.4,
+        "y": 177.26,
+        "width": 103.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10 people living in the United States, Mexico, Central America, or the",
+      "normalized_text": "10 people living in the United States, Mexico, Central America, or the",
+      "position": {
+        "x": 29.19,
+        "y": 184.24,
+        "width": 107.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Caribbean islands. When a large storm begins in the southern Pacific",
+      "normalized_text": "Caribbean islands. When a large storm begins in the southern Pacific",
+      "position": {
+        "x": 29.4,
+        "y": 191.43,
+        "width": 106.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ocean, this same type 0f storm is called a cyclone. Cyclones are less",
+      "normalized_text": "Ocean, this same type 0f storm is called a cyclone. Cyclones are less",
+      "position": {
+        "x": 29.4,
+        "y": 198.42,
+        "width": 104.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "common due t0 the colder temperature the water there. F1nally, if",
+      "normalized_text": "common due t0 the colder temperature the water there. F1nally, if",
+      "position": {
+        "x": 29.19,
+        "y": 205.4,
+        "width": 105.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "due to: because of",
+      "normalized_text": "due to: because of",
+      "position": {
+        "x": 152.27,
+        "y": 206.03,
+        "width": 26.01,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this same storm begins in the western Pacific Ocean, it is referred tO",
+      "normalized_text": "this same storm begins in the western Pacific Ocean, it is referred tO",
+      "position": {
+        "x": 29.19,
+        "y": 212.59,
+        "width": 104.9,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "as a typhoon. Typhoons are usually stronger than hurricanes, and they",
+      "normalized_text": "as a typhoon. Typhoons are usually stronger than hurricanes, and they",
+      "position": {
+        "x": 29.19,
+        "y": 219.57,
+        "width": 108.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "endanger people living in areas such as Japan, Guam, or the philippines.",
+      "normalized_text": "endanger people living in areas such as Japan, Guam, or the philippines.",
+      "position": {
+        "x": 29.19,
+        "y": 226.55,
+        "width": 111.88,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO endanger: put in",
+      "normalized_text": "tO endanger: put in",
+      "position": {
+        "x": 152.06,
+        "y": 227.39,
+        "width": 27.92,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "danger",
+      "normalized_text": "danger",
+      "position": {
+        "x": 155.45,
+        "y": 231.41,
+        "width": 9.52,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "89",
+      "normalized_text": "89",
+      "position": {
+        "x": 199.44,
+        "y": 266.53,
+        "width": 3.6,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_107_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 0.0,
+      "width_mm": 204.72,
+      "height_mm": 121.0,
+      "coverage_ratio": 0.431
+    }
+  ]
+}

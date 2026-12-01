@@ -1,0 +1,247 @@
+{
+  "page_id": "PAGE_244",
+  "page_number": 244,
+  "printed_page": 228,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_244.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.032
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 7: The governments ofsome countries require entertainers (for example Lady Gaga and Katie",
+      "normalized_text": "TOPIC 7: The governments ofsome countries require entertainers (for example Lady Gaga and Katie",
+      "position": {
+        "x": 29.61,
+        "y": 10.58,
+        "width": 158.62,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Perry) t0 change parts Of their actS before they can perform in their countries. Should the",
+      "normalized_text": "Perry) t0 change parts Of their actS before they can perform in their countries. Should the",
+      "position": {
+        "x": 47.59,
+        "y": 15.24,
+        "width": 138.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "entertainers change their actS, or should they refuse t0 perform there? Explain.",
+      "normalized_text": "entertainers change their actS, or should they refuse t0 perform there? Explain.",
+      "position": {
+        "x": 47.59,
+        "y": 19.9,
+        "width": 121.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 8: Localvores are people 1ⅵ10 believe it is good t0 eat 01궎y food that is grown very close tO",
+      "normalized_text": "TOPIC 8: Localvores are people 1ⅵ10 believe it is good t0 eat 01궎y food that is grown very close tO",
+      "position": {
+        "x": 29.82,
+        "y": 26.67,
+        "width": 152.49,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "where they live. They believe this helps the environment and local farmers. HOW d0 you",
+      "normalized_text": "where they live. They believe this helps the environment and local farmers. HOW d0 you",
+      "position": {
+        "x": 47.59,
+        "y": 31.33,
+        "width": 135.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "feel about this idea? Do you believe you could successfully be a localvore? Why or why not?",
+      "normalized_text": "feel about this idea? Do you believe you could successfully be a localvore? Why or why not?",
+      "position": {
+        "x": 47.8,
+        "y": 35.77,
+        "width": 141.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 9: ln the United States, music CDs that contain explicit lyrics receive a warning sticker. DO you",
+      "normalized_text": "TOPIC 9: ln the United States, music CDs that contain explicit lyrics receive a warning sticker. DO you",
+      "position": {
+        "x": 30.24,
+        "y": 42.54,
+        "width": 154.6,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "believe that it is necessary for music t0 have this type oflabel? Explain why you feel this",
+      "normalized_text": "believe that it is necessary for music t0 have this type oflabel? Explain why you feel this",
+      "position": {
+        "x": 47.8,
+        "y": 47.2,
+        "width": 129.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 10: 『仆ink Ofa situation that is currently affecting your school, community, or city. Why do",
+      "normalized_text": "TOPIC 10: 『仆ink Ofa situation that is currently affecting your school, community, or city. Why do",
+      "position": {
+        "x": 28.13,
+        "y": 53.76,
+        "width": 153.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "people disagree about this situation? What is your 叩ⅱⅱ훼1? ls there a good solution?",
+      "normalized_text": "people disagree about this situation? What is your 叩ⅱⅱ훼1? ls there a good solution?",
+      "position": {
+        "x": 47.8,
+        "y": 58.42,
+        "width": 130.49,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "228 UNIT 8 • Pulling lt AII Together and Preparing for More",
+      "normalized_text": "228 UNIT 8 • Pulling lt AII Together and Preparing for More",
+      "position": {
+        "x": 11.42,
+        "y": 262.46,
+        "width": 92.63,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_075",
+  "page_number": 75,
+  "printed_page": 57,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_075.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.484
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 16",
+      "normalized_text": "Example Paragraph 16",
+      "position": {
+        "x": 133.24,
+        "y": 16.08,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Differences Between ReptiIes and Dinosaurs",
+      "normalized_text": "Differences Between ReptiIes and Dinosaurs",
+      "position": {
+        "x": 40.61,
+        "y": 29.61,
+        "width": 87.77,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "One is size. Most modern reptiles are small. Dinosaurs were much, much",
+      "normalized_text": "One is size. Most modern reptiles are small. Dinosaurs were much, much",
+      "position": {
+        "x": 29.61,
+        "y": 68.96,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "larger than any reptile that we have on earth today. Second, the legs 0f",
+      "normalized_text": "larger than any reptile that we have on earth today. Second, the legs 0f",
+      "position": {
+        "x": 29.4,
+        "y": 76.15,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "most reptiles today are 이1 the sides oftheir body. However, dinosaurs'",
+      "normalized_text": "most reptiles today are 이1 the sides oftheir body. However, dinosaurs'",
+      "position": {
+        "x": 29.61,
+        "y": 83.13,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "legs were on the bottom 0f their body. ln this way, dinosaurs could stand",
+      "normalized_text": "legs were on the bottom 0f their body. ln this way, dinosaurs could stand",
+      "position": {
+        "x": 29.4,
+        "y": 90.11,
+        "width": 112.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "up their back legs. Third, todays reptiles use the environment t0",
+      "normalized_text": "up their back legs. Third, todays reptiles use the environment t0",
+      "position": {
+        "x": 29.4,
+        "y": 97.3,
+        "width": 104.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "control their body temperature. ln contrast, dinosaurs controlled their",
+      "normalized_text": "control their body temperature. ln contrast, dinosaurs controlled their",
+      "position": {
+        "x": 29.4,
+        "y": 104.28,
+        "width": 108.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "own body temperature. They did not depend 011 their surroundings•",
+      "normalized_text": "own body temperature. They did not depend 011 their surroundings•",
+      "position": {
+        "x": 29.4,
+        "y": 111.26,
+        "width": 105.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "While reptiles and dinosaurs may seem very similar, they are actually",
+      "normalized_text": "While reptiles and dinosaurs may seem very similar, they are actually",
+      "position": {
+        "x": 29.4,
+        "y": 118.46,
+        "width": 107.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "quite different.",
+      "normalized_text": "quite different.",
+      "position": {
+        "x": 29.4,
+        "y": 125.44,
+        "width": 22.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "하를•",
+      "normalized_text": "하를•",
+      "position": {
+        "x": 57.74,
+        "y": 163.72,
+        "width": 12.27,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "~壟팋;서觱",
+      "normalized_text": "~壟팋;서觱",
+      "position": {
+        "x": 118.22,
+        "y": 236.91,
+        "width": 29.82,
+        "height": 8.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_075_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 146.38,
+      "width_mm": 209.8,
+      "height_mm": 127.34,
+      "coverage_ratio": 0.465
+    }
+  ]
+}

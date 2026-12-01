@@ -1,0 +1,367 @@
+{
+  "page_id": "PAGE_275",
+  "page_number": 275,
+  "printed_page": 259,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_275.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.059
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ACTIVITY 2",
+      "normalized_text": "WRITING ACTIVITY 2",
+      "position": {
+        "x": 24.53,
+        "y": 12.7,
+        "width": 40.82,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing a Paragraph (Unit 2)",
+      "normalized_text": "Writing a Paragraph (Unit 2)",
+      "position": {
+        "x": 70.43,
+        "y": 13.12,
+        "width": 61.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraph, and follow the Steps below t0 create a new paragraph. Write the new paragraph on",
+      "normalized_text": "Read the paragraph, and follow the Steps below t0 create a new paragraph. Write the new paragraph on",
+      "position": {
+        "x": 22.42,
+        "y": 19.68,
+        "width": 159.25,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the lines provided.",
+      "normalized_text": "the lines provided.",
+      "position": {
+        "x": 22.21,
+        "y": 24.34,
+        "width": 28.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 76",
+      "normalized_text": "ExampIe Paragraph 76",
+      "position": {
+        "x": 135.35,
+        "y": 37.04,
+        "width": 48.01,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My Older Sister",
+      "normalized_text": "My Older Sister",
+      "position": {
+        "x": 64.93,
+        "y": 50.8,
+        "width": 31.09,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "would like tO tell you about 뼈 older sister. 2Her name is",
+      "normalized_text": "would like tO tell you about 뼈 older sister. 2Her name is",
+      "position": {
+        "x": 41.88,
+        "y": 62.02,
+        "width": 87.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Natalie. 39k is 26 years old. 4市e is an elementary school teacher.",
+      "normalized_text": "Natalie. 39k is 26 years old. 4市e is an elementary school teacher.",
+      "position": {
+        "x": 27.71,
+        "y": 69.0,
+        "width": 100.46,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5She loves children. 6She is very patient and kind. 7My sister Natalie",
+      "normalized_text": "5She loves children. 6She is very patient and kind. 7My sister Natalie",
+      "position": {
+        "x": 27.71,
+        "y": 75.99,
+        "width": 104.05,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is a wonderful person.",
+      "normalized_text": "is a wonderful person.",
+      "position": {
+        "x": 27.71,
+        "y": 83.4,
+        "width": 34.05,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. ln Sentences 1 and 7, change sister tO brother. Do the same for the title.",
+      "normalized_text": "1. ln Sentences 1 and 7, change sister tO brother. Do the same for the title.",
+      "position": {
+        "x": 23.05,
+        "y": 94.19,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ln Sentences 3, 4, 5, and 6, change she t0 he.",
+      "normalized_text": "2. ln Sentences 3, 4, 5, and 6, change she t0 he.",
+      "position": {
+        "x": 22.84,
+        "y": 100.96,
+        "width": 71.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. ln Sentence 2, change her t0 his. Be sure t0 use a capital letter.",
+      "normalized_text": "3. ln Sentence 2, change her t0 his. Be sure t0 use a capital letter.",
+      "position": {
+        "x": 22.84,
+        "y": 107.74,
+        "width": 98.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Natalie is a girl's name. ln Sentences 2 and 7, change Natalie t0 a boy's name ofyour choice.",
+      "normalized_text": "4. Natalie is a girl's name. ln Sentences 2 and 7, change Natalie t0 a boy's name ofyour choice.",
+      "position": {
+        "x": 22.84,
+        "y": 114.3,
+        "width": 144.66,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. ln sentence 7, change wonderful tO great•",
+      "normalized_text": "5. ln sentence 7, change wonderful tO great•",
+      "position": {
+        "x": 22.84,
+        "y": 121.07,
+        "width": 67.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Extra Writing Activities",
+      "normalized_text": "Extra Writing Activities",
+      "position": {
+        "x": 157.14,
+        "y": 263.1,
+        "width": 34.68,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "259",
+      "normalized_text": "259",
+      "position": {
+        "x": 195.84,
+        "y": 263.1,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

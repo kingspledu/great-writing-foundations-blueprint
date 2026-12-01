@@ -1,0 +1,1315 @@
+{
+  "page_id": "PAGE_265",
+  "page_number": 265,
+  "printed_page": 249,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_265.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.218
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046",
+    "BLOCK_047",
+    "BLOCK_048",
+    "BLOCK_049",
+    "BLOCK_050",
+    "BLOCK_051",
+    "BLOCK_052",
+    "BLOCK_053",
+    "BLOCK_054",
+    "BLOCK_055",
+    "BLOCK_056",
+    "BLOCK_057",
+    "BLOCK_058",
+    "BLOCK_059",
+    "BLOCK_060",
+    "BLOCK_061",
+    "BLOCK_062",
+    "BLOCK_063"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SUBJECT + BE + known / famous for its NOUN.",
+      "normalized_text": "SUBJECT + BE + known / famous for its NOUN.",
+      "position": {
+        "x": 24.74,
+        "y": 11.01,
+        "width": 59.43,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "France is fⅧ0니5 for its cheese.",
+      "normalized_text": "France is fⅧ0니5 for its cheese.",
+      "position": {
+        "x": 88.83,
+        "y": 11.22,
+        "width": 39.34,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Adverbs of manner: quickly, s/ow/y, quietly,",
+      "normalized_text": "Adverbs of manner: quickly, s/ow/y, quietly,",
+      "position": {
+        "x": 24.74,
+        "y": 17.99,
+        "width": 53.72,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| quick/ywrote his phone number 예 a scrap 0f paper that | found",
+      "normalized_text": "| quick/ywrote his phone number 예 a scrap 0f paper that | found",
+      "position": {
+        "x": 88.83,
+        "y": 17.99,
+        "width": 83.75,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "happi/y..",
+      "normalized_text": "happi/y..",
+      "position": {
+        "x": 24.96,
+        "y": 22.22,
+        "width": 11.0,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "예 the table.",
+      "normalized_text": "예 the table.",
+      "position": {
+        "x": 88.62,
+        "y": 22.22,
+        "width": 16.07,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Stating an Opinion",
+      "normalized_text": "Stating an Opinion",
+      "position": {
+        "x": 24.96,
+        "y": 34.5,
+        "width": 37.01,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words and phrases",
+      "normalized_text": "Words and phrases",
+      "position": {
+        "x": 24.96,
+        "y": 41.91,
+        "width": 37.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Examples",
+      "normalized_text": "Examples",
+      "position": {
+        "x": 89.04,
+        "y": 41.91,
+        "width": 18.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Personally, I believe / think / feel / agree /",
+      "normalized_text": "Personally, I believe / think / feel / agree /",
+      "position": {
+        "x": 24.96,
+        "y": 49.32,
+        "width": 52.24,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Personally, believe that New York City should ban large sugary drinks.",
+      "normalized_text": "Personally, believe that New York City should ban large sugary drinks.",
+      "position": {
+        "x": 89.04,
+        "y": 49.32,
+        "width": 89.25,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "disagree / 5叩P050 (that) 5 + \\'.",
+      "normalized_text": "disagree / 5叩P050 (that) 5 + \\'.",
+      "position": {
+        "x": 24.96,
+        "y": 53.55,
+        "width": 38.91,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VERB + -ING should not be allowed.",
+      "normalized_text": "VERB + -ING should not be allowed.",
+      "position": {
+        "x": 24.96,
+        "y": 60.32,
+        "width": 45.89,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Smoking in public should not be allowed.",
+      "normalized_text": "Smoking in public should not be allowed.",
+      "position": {
+        "x": 88.83,
+        "y": 60.32,
+        "width": 52.24,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/n my opinion / view / experience 5 + V.",
+      "normalized_text": "/n my opinion / view / experience 5 + V.",
+      "position": {
+        "x": 25.17,
+        "y": 67.1,
+        "width": 49.91,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln my opmion, smoking is rude.",
+      "normalized_text": "ln my opmion, smoking is rude.",
+      "position": {
+        "x": 89.04,
+        "y": 67.1,
+        "width": 39.13,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For this reason, 5 + 17.",
+      "normalized_text": "For this reason, 5 + 17.",
+      "position": {
+        "x": 25.17,
+        "y": 73.87,
+        "width": 26.86,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "That is why I think that smoking should not be allowed in restaurants.",
+      "normalized_text": "That is why I think that smoking should not be allowed in restaurants.",
+      "position": {
+        "x": 89.25,
+        "y": 73.87,
+        "width": 88.19,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "That iswhy lthink thatS +V.",
+      "normalized_text": "That iswhy lthink thatS +V.",
+      "position": {
+        "x": 25.38,
+        "y": 78.1,
+        "width": 36.38,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are many benefits / advantages tO VERB",
+      "normalized_text": "There are many benefits / advantages tO VERB",
+      "position": {
+        "x": 25.38,
+        "y": 84.67,
+        "width": 57.74,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are many benefits t0 swimming every day.",
+      "normalized_text": "There are many benefits t0 swimming every day.",
+      "position": {
+        "x": 89.25,
+        "y": 84.88,
+        "width": 60.91,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "十 -ING.",
+      "normalized_text": "十 -ING.",
+      "position": {
+        "x": 24.96,
+        "y": 89.32,
+        "width": 9.31,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are many drawbacks / disadvantages tO",
+      "normalized_text": "There are many drawbacks / disadvantages tO",
+      "position": {
+        "x": 25.38,
+        "y": 95.67,
+        "width": 57.53,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are many drawbacks tO eating most Of your meals at a restaurant.",
+      "normalized_text": "There are many drawbacks tO eating most Of your meals at a restaurant.",
+      "position": {
+        "x": 89.25,
+        "y": 95.88,
+        "width": 91.15,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VERB + -ING.",
+      "normalized_text": "VERB + -ING.",
+      "position": {
+        "x": 24.96,
+        "y": 100.12,
+        "width": 16.92,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I preferX INOUNI t0Y [NOUNI.",
+      "normalized_text": "I preferX INOUNI t0Y [NOUNI.",
+      "position": {
+        "x": 25.17,
+        "y": 106.89,
+        "width": 39.55,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I prefer 50貳er tO football.",
+      "normalized_text": "I prefer 50貳er tO football.",
+      "position": {
+        "x": 89.04,
+        "y": 106.68,
+        "width": 32.36,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "To me, VERB + -/NG makes (perfect) sense.",
+      "normalized_text": "To me, VERB + -/NG makes (perfect) sense.",
+      "position": {
+        "x": 25.38,
+        "y": 113.66,
+        "width": 53.51,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TO me, exercising every day makes perfect sense.",
+      "normalized_text": "TO me, exercising every day makes perfect sense.",
+      "position": {
+        "x": 89.25,
+        "y": 113.66,
+        "width": 61.33,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For all 0f these important reasons I think /",
+      "normalized_text": "For all 0f these important reasons I think /",
+      "position": {
+        "x": 25.38,
+        "y": 120.23,
+        "width": 53.51,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For 훼 0f these important reasons I think smoking is bad for your health.",
+      "normalized_text": "For 훼 0f these important reasons I think smoking is bad for your health.",
+      "position": {
+        "x": 89.25,
+        "y": 120.23,
+        "width": 91.79,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "believe (that) 5 + V.",
+      "normalized_text": "believe (that) 5 + V.",
+      "position": {
+        "x": 25.17,
+        "y": 124.46,
+        "width": 24.53,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Arguing and Persuading",
+      "normalized_text": "Arguing and Persuading",
+      "position": {
+        "x": 25.17,
+        "y": 136.74,
+        "width": 47.8,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words and phrases",
+      "normalized_text": "Words and phrases",
+      "position": {
+        "x": 25.17,
+        "y": 144.14,
+        "width": 37.65,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Examples",
+      "normalized_text": "Examples",
+      "position": {
+        "x": 89.04,
+        "y": 144.35,
+        "width": 18.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is important tO remember that S+V.",
+      "normalized_text": "lt is important tO remember that S+V.",
+      "position": {
+        "x": 25.38,
+        "y": 151.55,
+        "width": 46.95,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is important tO remember that students 예사 wear their uniforms",
+      "normalized_text": "lt is important tO remember that students 예사 wear their uniforms",
+      "position": {
+        "x": 88.83,
+        "y": 151.55,
+        "width": 84.39,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "during 5(h0이 hours.",
+      "normalized_text": "during 5(h0이 hours.",
+      "position": {
+        "x": 88.62,
+        "y": 155.78,
+        "width": 25.59,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "According t0 a recent survey / poll, + V.",
+      "normalized_text": "According t0 a recent survey / poll, + V.",
+      "position": {
+        "x": 25.17,
+        "y": 162.56,
+        "width": 51.6,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "According t0 a recent poll, 85 percent 0f high sch001 students felt",
+      "normalized_text": "According t0 a recent poll, 85 percent 0f high sch001 students felt",
+      "position": {
+        "x": 88.62,
+        "y": 162.56,
+        "width": 83.12,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they had t00 much homework.",
+      "normalized_text": "they had t00 much homework.",
+      "position": {
+        "x": 88.62,
+        "y": 166.79,
+        "width": 38.91,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_041",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Even more important, + '7.",
+      "normalized_text": "Even more important, + '7.",
+      "position": {
+        "x": 25.38,
+        "y": 173.78,
+        "width": 34.9,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_042",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Even more important, statistics show the positive effects 0f scho이",
+      "normalized_text": "Even more important, statistics show the positive effects 0f scho이",
+      "position": {
+        "x": 89.04,
+        "y": 173.56,
+        "width": 83.33,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_043",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "uniforms 이) student behavior.",
+      "normalized_text": "uniforms 이) student behavior.",
+      "position": {
+        "x": 88.83,
+        "y": 177.8,
+        "width": 37.65,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_044",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SUBJECT must / should / ought to VERB.",
+      "normalized_text": "SUBJECT must / should / ought to VERB.",
+      "position": {
+        "x": 25.38,
+        "y": 184.57,
+        "width": 50.12,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_045",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Researchers muststop unethical animal testing.",
+      "normalized_text": "Researchers muststop unethical animal testing.",
+      "position": {
+        "x": 88.83,
+        "y": 184.57,
+        "width": 60.49,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_046",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_047",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I agree thatS + V. However, S V.",
+      "normalized_text": "I agree thatS + V. However, S V.",
+      "position": {
+        "x": 25.59,
+        "y": 191.34,
+        "width": 42.3,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_047",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_048",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I agree that eating healthily is important. However, the government",
+      "normalized_text": "I agree that eating healthily is important. However, the government",
+      "position": {
+        "x": 89.04,
+        "y": 191.34,
+        "width": 85.02,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_048",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_049",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "should not make food choices for us.",
+      "normalized_text": "should not make food choices for us.",
+      "position": {
+        "x": 88.83,
+        "y": 195.58,
+        "width": 46.11,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_049",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_050",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Reacting/Responding",
+      "normalized_text": "Reacting/Responding",
+      "position": {
+        "x": 25.59,
+        "y": 207.85,
+        "width": 41.66,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_050",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_051",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Words and phrases",
+      "normalized_text": "Words and phrases",
+      "position": {
+        "x": 25.38,
+        "y": 215.26,
+        "width": 37.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_051",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_052",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Examples",
+      "normalized_text": "Examples",
+      "position": {
+        "x": 89.46,
+        "y": 215.26,
+        "width": 18.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_052",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_053",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TITLE by AUTHOR is a / an (ADJECTIVE) NOUN.",
+      "normalized_text": "TITLE by AUTHOR is a / an (ADJECTIVE) NOUN.",
+      "position": {
+        "x": 25.38,
+        "y": 222.67,
+        "width": 58.79,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_053",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_054",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Har0, POtter and the Goblet Of fire by J.K. Rowling is an entertaining",
+      "normalized_text": "Har0, POtter and the Goblet Of fire by J.K. Rowling is an entertaining",
+      "position": {
+        "x": 89.46,
+        "y": 222.67,
+        "width": 85.87,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_054",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_055",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bOOk tO read.",
+      "normalized_text": "bOOk tO read.",
+      "position": {
+        "x": 89.25,
+        "y": 226.9,
+        "width": 16.71,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_055",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_056",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My first reaction tO the prompt / news / article /",
+      "normalized_text": "My first reaction tO the prompt / news / article /",
+      "position": {
+        "x": 25.59,
+        "y": 233.47,
+        "width": 60.06,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_056",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_057",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My first reaction tO the article was anger.",
+      "normalized_text": "My first reaction tO the article was anger.",
+      "position": {
+        "x": 89.25,
+        "y": 233.47,
+        "width": 51.6,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_057",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_058",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "question was / is NOUN.",
+      "normalized_text": "question was / is NOUN.",
+      "position": {
+        "x": 25.59,
+        "y": 237.91,
+        "width": 30.45,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_058",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_059",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When I read / looked at / thought about NOUN,",
+      "normalized_text": "When I read / looked at / thought about NOUN,",
+      "position": {
+        "x": 25.8,
+        "y": 244.47,
+        "width": 59.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_059",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_060",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When I readthe article, I was surprised t0 learn 0f his athletic ability.",
+      "normalized_text": "When I readthe article, I was surprised t0 learn 0f his athletic ability.",
+      "position": {
+        "x": 89.46,
+        "y": 244.47,
+        "width": 86.29,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_060",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_061",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "I was amazed / shocked / surprised",
+      "normalized_text": "I was amazed / shocked / surprised",
+      "position": {
+        "x": 25.59,
+        "y": 248.71,
+        "width": 43.99,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_062",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Useful Vocabulary for Better Writing",
+      "normalized_text": "Useful Vocabulary for Better Writing",
+      "position": {
+        "x": 136.62,
+        "y": 262.89,
+        "width": 54.78,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_063",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "249",
+      "normalized_text": "249",
+      "position": {
+        "x": 196.48,
+        "y": 263.1,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_265_03",
+      "type": "photo_or_illustration",
+      "x_mm": 22.63,
+      "y_mm": 33.87,
+      "width_mm": 160.95,
+      "height_mm": 95.88,
+      "coverage_ratio": 0.268
+    },
+    {
+      "region_id": "IMG_265_02",
+      "type": "photo_or_illustration",
+      "x_mm": 23.05,
+      "y_mm": 135.89,
+      "width_mm": 160.31,
+      "height_mm": 64.77,
+      "coverage_ratio": 0.18
+    },
+    {
+      "region_id": "IMG_265_01",
+      "type": "photo_or_illustration",
+      "x_mm": 23.05,
+      "y_mm": 206.58,
+      "width_mm": 160.31,
+      "height_mm": 47.2,
+      "coverage_ratio": 0.131
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "page_id": "PAGE_188",
+  "page_number": 188,
+  "printed_page": 172,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 6 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_188.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.068
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Why d0 some people like t0 drive fast?",
+      "normalized_text": "5. Why d0 some people like t0 drive fast?",
+      "position": {
+        "x": 30.24,
+        "y": 11.43,
+        "width": 64.29,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Why dO you like your hobby?",
+      "normalized_text": "6. Why dO you like your hobby?",
+      "position": {
+        "x": 30.24,
+        "y": 29.21,
+        "width": 50.34,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Why d0 you write letters t0 your family?",
+      "normalized_text": "7. Why d0 you write letters t0 your family?",
+      "position": {
+        "x": 30.45,
+        "y": 46.78,
+        "width": 66.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Why did you skip breakfast this morning?",
+      "normalized_text": "8. Why did you skip breakfast this morning?",
+      "position": {
+        "x": 30.45,
+        "y": 64.56,
+        "width": 69.58,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "9, Why d0 children learn t0 print before they learn cursive writing?",
+      "normalized_text": "9, Why d0 children learn t0 print before they learn cursive writing?",
+      "position": {
+        "x": 30.67,
+        "y": 82.13,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Why did the man Stop at the fOOd cart?",
+      "normalized_text": "10. Why did the man Stop at the fOOd cart?",
+      "position": {
+        "x": 28.97,
+        "y": 99.91,
+        "width": 66.62,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer's Note",
+      "normalized_text": "Writer's Note",
+      "position": {
+        "x": 34.05,
+        "y": 122.98,
+        "width": 28.34,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Paying Attention tO Commas",
+      "normalized_text": "Paying Attention tO Commas",
+      "position": {
+        "x": 34.05,
+        "y": 130.81,
+        "width": 47.8,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is very impOrtant tO pay attention tO commas in yOur writing. Ask yourself why you are using",
+      "normalized_text": "lt is very impOrtant tO pay attention tO commas in yOur writing. Ask yourself why you are using",
+      "position": {
+        "x": 34.05,
+        "y": 136.31,
+        "width": 146.99,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a comma in the sentence. lfyou cannot explain the rule, the comma probably does 1표)t be101뼌 i11",
+      "normalized_text": "a comma in the sentence. lfyou cannot explain the rule, the comma probably does 1표)t be101뼌 i11",
+      "position": {
+        "x": 34.05,
+        "y": 140.97,
+        "width": 149.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the sentence. Every time YOLI write, take a moment tO review all your commas",
+      "normalized_text": "the sentence. Every time YOLI write, take a moment tO review all your commas",
+      "position": {
+        "x": 34.26,
+        "y": 145.62,
+        "width": 119.49,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There is a list Of ㈆mrn이1 cOmma rules 0,) pageS 232-233 in the Brief Writer's Handbook.",
+      "normalized_text": "There is a list Of ㈆mrn이1 cOmma rules 0,) pageS 232-233 in the Brief Writer's Handbook.",
+      "position": {
+        "x": 30.88,
+        "y": 160.86,
+        "width": 130.91,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Practicing Comma Rules",
+      "normalized_text": "Practicing Comma Rules",
+      "position": {
+        "x": 60.7,
+        "y": 173.35,
+        "width": 52.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 15",
+      "normalized_text": "ACTIVITY 15",
+      "position": {
+        "x": 31.09,
+        "y": 173.56,
+        "width": 24.32,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For each item, combine the tWO sentences intO one sentence. Remember the comma rules for",
+      "normalized_text": "For each item, combine the tWO sentences intO one sentence. Remember the comma rules for",
+      "position": {
+        "x": 28.97,
+        "y": 180.76,
+        "width": 143.18,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "compound sentences, complex sentences, lists. YOu may have tO change Or delete 5()1Ⅵe words.",
+      "normalized_text": "compound sentences, complex sentences, lists. YOu may have tO change Or delete 5()1Ⅵe words.",
+      "position": {
+        "x": 28.97,
+        "y": 185.42,
+        "width": 150.79,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Be prepared t0 explain the comma rule that y飜1 use.",
+      "normalized_text": "Be prepared t0 explain the comma rule that y飜1 use.",
+      "position": {
+        "x": 28.97,
+        "y": 189.86,
+        "width": 80.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. At the party, we ate f00d. We talked with our friends, and we played games•",
+      "normalized_text": "1. At the party, we ate f00d. We talked with our friends, and we played games•",
+      "position": {
+        "x": 29.4,
+        "y": 197.69,
+        "width": 120.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. First, we are going tO go tO the store. Then we are going tO make dinner.",
+      "normalized_text": "2. First, we are going tO go tO the store. Then we are going tO make dinner.",
+      "position": {
+        "x": 29.19,
+        "y": 230.93,
+        "width": 114.63,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "172",
+      "normalized_text": "172",
+      "position": {
+        "x": 11.63,
+        "y": 263.31,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 6 • Writing about the Future",
+      "normalized_text": "UNIT 6 • Writing about the Future",
+      "position": {
+        "x": 21.15,
+        "y": 263.31,
+        "width": 51.6,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_188_01",
+      "type": "photo_or_illustration",
+      "x_mm": 28.76,
+      "y_mm": 120.23,
+      "width_mm": 161.16,
+      "height_mm": 33.44,
+      "coverage_ratio": 0.094
+    }
+  ]
+}

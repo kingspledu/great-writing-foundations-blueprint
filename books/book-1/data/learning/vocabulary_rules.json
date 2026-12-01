@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_002",
+  "phonics_curriculum_14_units": [
+    {
+      "unit": 1,
+      "sound": "Understanding Sentence Basics",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 2,
+      "sound": "Understanding Paragraph Basics",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 3,
+      "sound": "Writing about the Present",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 4,
+      "sound": "Writing about the Past",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 5,
+      "sound": "Describing Actions",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 6,
+      "sound": "Writing about the Future",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 7,
+      "sound": "Writing Complex Sentences with Adjective Clauses",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    },
+    {
+      "unit": 8,
+      "sound": "Pulling It All Together and Preparing for More",
+      "ipa": "AWL / Collocations",
+      "primary_spellings": [
+        "Word Associations",
+        "Using Collocations",
+        "Parts of Speech"
+      ]
+    }
+  ],
+  "generation_rules": {
+    "academic_word_focus": true,
+    "recycle_in_writing": true,
+    "cefr_band": "A2 (High-Beginner)"
+  }
+}

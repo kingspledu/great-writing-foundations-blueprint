@@ -1,0 +1,737 @@
+{
+  "page_id": "PAGE_206",
+  "page_number": 206,
+  "printed_page": 188,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 9 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_206.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.119
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Facts and Opinions",
+      "normalized_text": "Facts and Opinions",
+      "position": {
+        "x": 27.28,
+        "y": 13.11,
+        "width": 68.52,
+        "height": 7.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A fact is mformation that can be verified or proved. A fact is always true• ln contrast, an opinion",
+      "normalized_text": "A fact is mformation that can be verified or proved. A fact is always true• ln contrast, an opinion",
+      "position": {
+        "x": 37.65,
+        "y": 26.23,
+        "width": 149.95,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is what someone thinks or believes to be true. An opini飜1 may be true or false.",
+      "normalized_text": "is what someone thinks or believes to be true. An opini飜1 may be true or false.",
+      "position": {
+        "x": 26.65,
+        "y": 30.67,
+        "width": 121.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Facts",
+      "normalized_text": "Facts",
+      "position": {
+        "x": 28.34,
+        "y": 41.25,
+        "width": 7.83,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Opinions",
+      "normalized_text": "Opinions",
+      "position": {
+        "x": 104.05,
+        "y": 41.46,
+        "width": 14.59,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Orlando is located in central Florida.",
+      "normalized_text": "Orlando is located in central Florida.",
+      "position": {
+        "x": 28.13,
+        "y": 46.54,
+        "width": 51.39,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Orlando is a great city for peop e Of ages.",
+      "normalized_text": "Orlando is a great city for peop e Of ages.",
+      "position": {
+        "x": 103.84,
+        "y": 46.75,
+        "width": 63.24,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Orlando is home tO several large theme parks.",
+      "normalized_text": "Orlando is home tO several large theme parks.",
+      "position": {
+        "x": 28.13,
+        "y": 51.82,
+        "width": 65.77,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are many fun places tO visit in OrlandO.",
+      "normalized_text": "There are many fun places tO visit in OrlandO.",
+      "position": {
+        "x": 103.84,
+        "y": 52.04,
+        "width": 64.51,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The University Of Central Florida is located in",
+      "normalized_text": "The University Of Central Florida is located in",
+      "position": {
+        "x": 27.92,
+        "y": 57.11,
+        "width": 63.66,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The University Of Central Florida is an excellent unlversity.",
+      "normalized_text": "The University Of Central Florida is an excellent unlversity.",
+      "position": {
+        "x": 103.63,
+        "y": 57.32,
+        "width": 81.64,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Orlando.",
+      "normalized_text": "Orlando.",
+      "position": {
+        "x": 28.13,
+        "y": 61.77,
+        "width": 12.27,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The average annual temperature is 730 F.",
+      "normalized_text": "The average annual temperature is 730 F.",
+      "position": {
+        "x": 27.92,
+        "y": 67.06,
+        "width": 58.37,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I like the weather in Orlando very much.",
+      "normalized_text": "I like the weather in Orlando very much.",
+      "position": {
+        "x": 103.84,
+        "y": 67.27,
+        "width": 57.1,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When you write an opinion paragraph, it is very important t0 include facts. lfyou choose helpful",
+      "normalized_text": "When you write an opinion paragraph, it is very important t0 include facts. lfyou choose helpful",
+      "position": {
+        "x": 37.22,
+        "y": 82.5,
+        "width": 150.37,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "supporting facts W1th examples that the reader can clearly relate tO, your opinion paragraph will be",
+      "normalized_text": "supporting facts W1th examples that the reader can clearly relate tO, your opinion paragraph will be",
+      "position": {
+        "x": 26.44,
+        "y": 87.15,
+        "width": 152.49,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "stronger and you may even convince readers t0 agree with you. Readers will remember good, related",
+      "normalized_text": "stronger and you may even convince readers t0 agree with you. Readers will remember good, related",
+      "position": {
+        "x": 26.44,
+        "y": 91.8,
+        "width": 155.45,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "supporting examples, SO you should try t0 write the most convincmg examples.",
+      "normalized_text": "supporting examples, SO you should try t0 write the most convincmg examples.",
+      "position": {
+        "x": 26.23,
+        "y": 96.46,
+        "width": 122.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldentifying Facts and Opinions",
+      "normalized_text": "ldentifying Facts and Opinions",
+      "position": {
+        "x": 55.83,
+        "y": 110.63,
+        "width": 67.25,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2",
+      "normalized_text": "ACTIVITY 2",
+      "position": {
+        "x": 28.34,
+        "y": 111.05,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the following statements and decide ifthey are facts or oprnions. Write F for fact and 0 for",
+      "normalized_text": "Read the following statements and decide ifthey are facts or oprnions. Write F for fact and 0 for",
+      "position": {
+        "x": 26.23,
+        "y": 118.25,
+        "width": 148.89,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0 plmon.",
+      "normalized_text": "0 plmon.",
+      "position": {
+        "x": 26.23,
+        "y": 123.75,
+        "width": 12.9,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 32.15,
+        "y": 129.46,
+        "width": 2.75,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Soccer is a much more interesting game t0 play and watch than golf",
+      "normalized_text": "1. Soccer is a much more interesting game t0 play and watch than golf",
+      "position": {
+        "x": 45.26,
+        "y": 130.73,
+        "width": 110.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "- 2. %e Nile River splits intO the White Nile and Blue Nile in Sudan.",
+      "normalized_text": "- 2. %e Nile River splits intO the White Nile and Blue Nile in Sudan.",
+      "position": {
+        "x": 25.8,
+        "y": 139.82,
+        "width": 123.72,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. lhe most beautiful city in the world is Paris.",
+      "normalized_text": "3. lhe most beautiful city in the world is Paris.",
+      "position": {
+        "x": 45.05,
+        "y": 150.19,
+        "width": 72.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Citrus fruits include oranges, lemons, and grapefruit.",
+      "normalized_text": "4. Citrus fruits include oranges, lemons, and grapefruit.",
+      "position": {
+        "x": 44.84,
+        "y": 160.34,
+        "width": 87.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Hawaii is the best place for a vacation.",
+      "normalized_text": "5. Hawaii is the best place for a vacation.",
+      "position": {
+        "x": 44.84,
+        "y": 170.07,
+        "width": 63.87,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. capital 0fThailand is Bangkok.",
+      "normalized_text": "6. capital 0fThailand is Bangkok.",
+      "position": {
+        "x": 44.84,
+        "y": 180.01,
+        "width": 59.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Security alarms are the most effective way tO protect homes from burglaries•",
+      "normalized_text": "7. Security alarms are the most effective way tO protect homes from burglaries•",
+      "position": {
+        "x": 44.84,
+        "y": 189.95,
+        "width": 122.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Sch001 uniforms should be mandatory for a11 students.",
+      "normalized_text": "8. Sch001 uniforms should be mandatory for a11 students.",
+      "position": {
+        "x": 44.84,
+        "y": 199.68,
+        "width": 89.25,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. A glass ofmilk has more calcium in it than a glass 0f apple juice.",
+      "normalized_text": "9. A glass ofmilk has more calcium in it than a glass 0f apple juice.",
+      "position": {
+        "x": 44.62,
+        "y": 209.63,
+        "width": 104.48,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Apple juice tastes better than milk.",
+      "normalized_text": "10. Apple juice tastes better than milk.",
+      "position": {
+        "x": 42.93,
+        "y": 219.57,
+        "width": 60.28,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "188",
+      "normalized_text": "188",
+      "position": {
+        "x": 7.61,
+        "y": 262.09,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 9 • Opinion Paragraphs",
+      "normalized_text": "UNIT 9 • Opinion Paragraphs",
+      "position": {
+        "x": 17.13,
+        "y": 262.09,
+        "width": 43.99,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_206_01",
+      "type": "photo_or_illustration",
+      "x_mm": 26.23,
+      "y_mm": 39.56,
+      "width_mm": 162.0,
+      "height_mm": 32.36,
+      "coverage_ratio": 0.091
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "page_id": "PAGE_153",
+  "page_number": 153,
+  "printed_page": 137,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_153.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.197
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5.",
+      "normalized_text": "5.",
+      "position": {
+        "x": 109.76,
+        "y": 11.43,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6.",
+      "normalized_text": "6.",
+      "position": {
+        "x": 109.55,
+        "y": 73.24,
+        "width": 2.96,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer's NOte",
+      "normalized_text": "Writer's NOte",
+      "position": {
+        "x": 28.55,
+        "y": 142.45,
+        "width": 28.13,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Other U교5 of 50",
+      "normalized_text": "Other U교5 of 50",
+      "position": {
+        "x": 28.55,
+        "y": 150.28,
+        "width": 27.71,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "One use Of 코) iS as a connector in compound sentences tO ShOW a cause and result. However, 코)",
+      "normalized_text": "One use Of 코) iS as a connector in compound sentences tO ShOW a cause and result. However, 코)",
+      "position": {
+        "x": 28.55,
+        "y": 155.78,
+        "width": 145.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "has several other meanings•",
+      "normalized_text": "has several other meanings•",
+      "position": {
+        "x": 28.55,
+        "y": 160.44,
+        "width": 42.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COmpound sentences, We use a comma with 50, but We dO not use a comma With the Other uses",
+      "normalized_text": "COmpound sentences, We use a comma with 50, but We dO not use a comma With the Other uses",
+      "position": {
+        "x": 32.78,
+        "y": 168.27,
+        "width": 145.72,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of SO.",
+      "normalized_text": "Of SO.",
+      "position": {
+        "x": 28.55,
+        "y": 172.72,
+        "width": 7.83,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Other Meanings Of 50",
+      "normalized_text": "Other Meanings Of 50",
+      "position": {
+        "x": 30.88,
+        "y": 181.61,
+        "width": 36.17,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Meaning",
+      "normalized_text": "Meaning",
+      "position": {
+        "x": 31.09,
+        "y": 187.11,
+        "width": 14.17,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Examples",
+      "normalized_text": "Examples",
+      "position": {
+        "x": 105.96,
+        "y": 187.32,
+        "width": 15.44,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An adverb that me해15 very 아 extreme/y",
+      "normalized_text": "An adverb that me해15 very 아 extreme/y",
+      "position": {
+        "x": 30.88,
+        "y": 192.61,
+        "width": 56.68,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt 50 hOt today.",
+      "normalized_text": "lt 50 hOt today.",
+      "position": {
+        "x": 105.75,
+        "y": 192.83,
+        "width": 24.53,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You speak English 50 well.",
+      "normalized_text": "You speak English 50 well.",
+      "position": {
+        "x": 105.75,
+        "y": 198.12,
+        "width": 37.22,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A COnneCtOr that means in order tO. The full form",
+      "normalized_text": "A COnneCtOr that means in order tO. The full form",
+      "position": {
+        "x": 30.88,
+        "y": 203.2,
+        "width": 70.0,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Lina went to the bank 50 that she could get",
+      "normalized_text": "Lina went to the bank 50 that she could get",
+      "position": {
+        "x": 105.75,
+        "y": 203.41,
+        "width": 63.24,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is 50 that. 50 that is more formal than 50, but the",
+      "normalized_text": "is 50 that. 50 that is more formal than 50, but the",
+      "position": {
+        "x": 30.88,
+        "y": 207.85,
+        "width": 69.79,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5이11E (크Sh",
+      "normalized_text": "5이11E (크Sh",
+      "position": {
+        "x": 105.75,
+        "y": 208.07,
+        "width": 14.8,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "meaning iS the same.",
+      "normalized_text": "meaning iS the same.",
+      "position": {
+        "x": 30.88,
+        "y": 212.51,
+        "width": 29.82,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Lina went tO the bank 50 she (예년 get 5이飜e",
+      "normalized_text": "Lina went tO the bank 50 she (예년 get 5이飜e",
+      "position": {
+        "x": 105.75,
+        "y": 213.36,
+        "width": 64.29,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cash.",
+      "normalized_text": "cash.",
+      "position": {
+        "x": 105.75,
+        "y": 217.8,
+        "width": 6.98,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A common word at the beginning Of a statement",
+      "normalized_text": "A common word at the beginning Of a statement",
+      "position": {
+        "x": 30.88,
+        "y": 223.09,
+        "width": 70.0,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Carlos: We were at the beach all day yesterday.",
+      "normalized_text": "Carlos: We were at the beach all day yesterday.",
+      "position": {
+        "x": 105.75,
+        "y": 223.31,
+        "width": 66.83,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "아 question 10 continue a conversation. lt iS not",
+      "normalized_text": "아 question 10 continue a conversation. lt iS not",
+      "position": {
+        "x": 30.88,
+        "y": 227.75,
+        "width": 67.04,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Maria: 50 what time did you finally get horne?",
+      "normalized_text": "Maria: 50 what time did you finally get horne?",
+      "position": {
+        "x": 105.75,
+        "y": 228.6,
+        "width": 66.41,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "used in academic writing.",
+      "normalized_text": "used in academic writing.",
+      "position": {
+        "x": 30.88,
+        "y": 232.2,
+        "width": 35.95,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "137",
+      "normalized_text": "137",
+      "position": {
+        "x": 196.48,
+        "y": 263.31,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_153_03",
+      "type": "photo_or_illustration",
+      "x_mm": 23.69,
+      "y_mm": 11.01,
+      "width_mm": 59.22,
+      "height_mm": 51.65,
+      "coverage_ratio": 0.053
+    },
+    {
+      "region_id": "IMG_153_02",
+      "type": "photo_or_illustration",
+      "x_mm": 23.26,
+      "y_mm": 72.81,
+      "width_mm": 77.62,
+      "height_mm": 50.59,
+      "coverage_ratio": 0.068
+    },
+    {
+      "region_id": "IMG_153_01",
+      "type": "photo_or_illustration",
+      "x_mm": 23.26,
+      "y_mm": 139.91,
+      "width_mm": 160.95,
+      "height_mm": 102.02,
+      "coverage_ratio": 0.285
+    }
+  ]
+}

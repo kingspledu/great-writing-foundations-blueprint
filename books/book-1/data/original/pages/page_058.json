@@ -1,0 +1,547 @@
+{
+  "page_id": "PAGE_058",
+  "page_number": 58,
+  "printed_page": 42,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_058.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.065
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Answer these questions in complete sentences.",
+      "normalized_text": "4. Answer these questions in complete sentences.",
+      "position": {
+        "x": 28.76,
+        "y": 11.64,
+        "width": 76.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. Where is the building?",
+      "normalized_text": "a. Where is the building?",
+      "position": {
+        "x": 33.84,
+        "y": 21.59,
+        "width": 39.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. How old is the building?",
+      "normalized_text": "b. How old is the building?",
+      "position": {
+        "x": 33.84,
+        "y": 39.37,
+        "width": 42.51,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "c. What color is the building?",
+      "normalized_text": "c. What color is the building?",
+      "position": {
+        "x": 34.05,
+        "y": 56.94,
+        "width": 46.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "d. HOW many floors does the building have in total?",
+      "normalized_text": "d. HOW many floors does the building have in total?",
+      "position": {
+        "x": 34.05,
+        "y": 74.51,
+        "width": 80.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Read the paragraph again. Find at least four adjectives and write them below.",
+      "normalized_text": "5. Read the paragraph again. Find at least four adjectives and write them below.",
+      "position": {
+        "x": 29.19,
+        "y": 92.29,
+        "width": 123.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Read the topic (first) sentence and the concluding (last) sentence Of the paragraph. Write down the",
+      "normalized_text": "6. Read the topic (first) sentence and the concluding (last) sentence Of the paragraph. Write down the",
+      "position": {
+        "x": 29.4,
+        "y": 109.85,
+        "width": 157.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ideas that these tWO sentences have in C이nm011.",
+      "normalized_text": "ideas that these tWO sentences have in C이nm011.",
+      "position": {
+        "x": 34.47,
+        "y": 114.51,
+        "width": 73.39,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Title Of a Paragraph",
+      "normalized_text": "The Title Of a Paragraph",
+      "position": {
+        "x": 29.4,
+        "y": 136.52,
+        "width": 61.12,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What is the title of this textbook? Look 예 the front cover. Write the title here.",
+      "normalized_text": "What is the title of this textbook? Look 예 the front cover. Write the title here.",
+      "position": {
+        "x": 40.61,
+        "y": 146.26,
+        "width": 119.7,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1Ⅵ1“t is the title 0f Fxample Paragraph 6 011 page 37? Write the title here.",
+      "normalized_text": "1Ⅵ1“t is the title 0f Fxample Paragraph 6 011 page 37? Write the title here.",
+      "position": {
+        "x": 40.61,
+        "y": 161.92,
+        "width": 111.88,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A title gives the reader information about what iS in a bOOk, magazine, SOng, 1표()ⅵe, or",
+      "normalized_text": "A title gives the reader information about what iS in a bOOk, magazine, SOng, 1표()ⅵe, or",
+      "position": {
+        "x": 40.82,
+        "y": 177.37,
+        "width": 133.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph. Here are some rules t0 follow when you write a title for your paragraphs.",
+      "normalized_text": "paragraph. Here are some rules t0 follow when you write a title for your paragraphs.",
+      "position": {
+        "x": 29.82,
+        "y": 182.03,
+        "width": 129.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rule #1: A good title is usually short. Sometimes it is only one word. Titanic and Help are titles.",
+      "normalized_text": "Rule #1: A good title is usually short. Sometimes it is only one word. Titanic and Help are titles.",
+      "position": {
+        "x": 29.82,
+        "y": 191.98,
+        "width": 147.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rule #2: A good title is usually 원한 a complete sentence. Some examples ofparagraph titles ⅲ this book",
+      "normalized_text": "Rule #2: A good title is usually 원한 a complete sentence. Some examples ofparagraph titles ⅲ this book",
+      "position": {
+        "x": 30.03,
+        "y": 198.54,
+        "width": 160.52,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "are Staying Healthy, A World Traveler, and An Old Family Photo.",
+      "normalized_text": "are Staying Healthy, A World Traveler, and An Old Family Photo.",
+      "position": {
+        "x": 45.05,
+        "y": 203.2,
+        "width": 97.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rule #3: A 및)Od title catches a reader's interest. lt tells the reader abOut the main tOpiC, but it does",
+      "normalized_text": "Rule #3: A 및)Od title catches a reader's interest. lt tells the reader abOut the main tOpiC, but it does",
+      "position": {
+        "x": 30.03,
+        "y": 209.97,
+        "width": 151.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not tell about everything in the paragraph• A Long Fhght, An lmportant lnvention, and My",
+      "normalized_text": "not tell about everything in the paragraph• A Long Fhght, An lmportant lnvention, and My",
+      "position": {
+        "x": 45.26,
+        "y": 214.42,
+        "width": 137.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "First Car are all titles ()[ paragraphs in this book. Each 이le gwes you a good idea of what the",
+      "normalized_text": "First Car are all titles ()[ paragraphs in this book. Each 이le gwes you a good idea of what the",
+      "position": {
+        "x": 45.26,
+        "y": 219.07,
+        "width": 141.07,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph will be about. However, it does not give you all the information.",
+      "normalized_text": "paragraph will be about. However, it does not give you all the information.",
+      "position": {
+        "x": 45.26,
+        "y": 223.73,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rule #4: A good title also follows special capitalizaåon rules. Always capitalize the first letter of the first",
+      "normalized_text": "Rule #4: A good title also follows special capitalizaåon rules. Always capitalize the first letter of the first",
+      "position": {
+        "x": 30.03,
+        "y": 230.29,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "word. Only capitalize the first letter of the important words in the title. Do not capitalize a",
+      "normalized_text": "word. Only capitalize the first letter of the important words in the title. Do not capitalize a",
+      "position": {
+        "x": 45.26,
+        "y": 234.95,
+        "width": 138.1,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "preposition or an article unless it iS the firSt word.",
+      "normalized_text": "preposition or an article unless it iS the firSt word.",
+      "position": {
+        "x": 45.26,
+        "y": 239.6,
+        "width": 76.14,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rule #5: A title never has a period at the end.",
+      "normalized_text": "Rule #5: A title never has a period at the end.",
+      "position": {
+        "x": 30.24,
+        "y": 246.17,
+        "width": 70.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "42",
+      "normalized_text": "42",
+      "position": {
+        "x": 12.06,
+        "y": 263.73,
+        "width": 3.81,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 2 • Understanding Paragraph Basics",
+      "normalized_text": "UNIT 2 • Understanding Paragraph Basics",
+      "position": {
+        "x": 20.09,
+        "y": 263.52,
+        "width": 62.18,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

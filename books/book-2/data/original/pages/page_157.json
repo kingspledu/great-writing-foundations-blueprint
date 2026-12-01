@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_157",
+  "page_number": 157,
+  "printed_page": 139,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 7 right opener with continuation photo and Freewrite.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_157.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.954
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "OB』드CTIV드5 TO learn hOW tO write a 한0뚀SS paragraph",
+      "normalized_text": "OB』드CTIV드5 TO learn hOW tO write a 한0뚀SS paragraph",
+      "position": {
+        "x": 4.65,
+        "y": 19.04,
+        "width": 103.0,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO use transition words and chronological order",
+      "normalized_text": "TO use transition words and chronological order",
+      "position": {
+        "x": 31.3,
+        "y": 24.11,
+        "width": 86.08,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 178.5,
+        "y": 78.69,
+        "width": 20.09,
+        "height": 21.79,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "M +411i01",
+      "normalized_text": "M +411i01",
+      "position": {
+        "x": 28.34,
+        "y": 144.69,
+        "width": 18.19,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "'17E+4/7/78",
+      "normalized_text": "'17E+4/7/78",
+      "position": {
+        "x": 28.55,
+        "y": 173.03,
+        "width": 18.4,
+        "height": 7.19,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Can you write the Steps",
+      "normalized_text": "Can you write the Steps",
+      "position": {
+        "x": 138.32,
+        "y": 254.26,
+        "width": 54.99,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "in a process for dOing",
+      "normalized_text": "in a process for dOing",
+      "position": {
+        "x": 138.1,
+        "y": 259.97,
+        "width": 50.34,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "something?",
+      "normalized_text": "something?",
+      "position": {
+        "x": 138.1,
+        "y": 265.68,
+        "width": 27.28,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_157_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.954
+    }
+  ]
+}

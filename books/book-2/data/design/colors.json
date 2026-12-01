@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_003",
+  "palette": [
+    {
+      "token": "brand_teal_primary",
+      "hex": "#0066A4",
+      "rgb": [
+        59,
+        110,
+        140
+      ],
+      "role": "Primary section headers, top accent band, grammar table headers, TOC unit numbers"
+    },
+    {
+      "token": "brand_teal_dark",
+      "hex": "#9A5B36",
+      "rgb": [
+        31,
+        94,
+        120
+      ],
+      "role": "Cover title typography, high-contrast emphasis"
+    },
+    {
+      "token": "brand_blue_accent",
+      "hex": "#3D6EB5",
+      "rgb": [
+        61,
+        110,
+        181
+      ],
+      "role": "Level badge (Foundations) on cover/title page"
+    },
+    {
+      "token": "brand_taupe_activity",
+      "hex": "#7D6E6B",
+      "rgb": [
+        125,
+        110,
+        107
+      ],
+      "role": "ACTIVITY N | labels and titles"
+    },
+    {
+      "token": "brand_aw_badge",
+      "hex": "#6B8E78",
+      "rgb": [
+        107,
+        142,
+        120
+      ],
+      "role": "Academic Word List (AW) pill badge in vocabulary boxes"
+    },
+    {
+      "token": "brand_handwriting_blue",
+      "hex": "#2C82A0",
+      "rgb": [
+        44,
+        130,
+        160
+      ],
+      "role": "Model answer handwriting text in exercises"
+    },
+    {
+      "token": "brand_opener_overlay",
+      "hex": "#362A1E",
+      "alpha": 0.88,
+      "role": "Unit opener OBJECTIVES and FREEWRITE bottom band"
+    },
+    {
+      "token": "ngl_yellow",
+      "hex": "#FFCC00",
+      "rgb": [
+        255,
+        204,
+        0
+      ],
+      "role": "Publisher brand emblem border"
+    },
+    {
+      "token": "text_primary",
+      "hex": "#2B2B2B",
+      "rgb": [
+        43,
+        43,
+        43
+      ],
+      "role": "All primary body copy, sentences, vocabulary words"
+    },
+    {
+      "token": "text_secondary",
+      "hex": "#595959",
+      "rgb": [
+        89,
+        89,
+        89
+      ],
+      "role": "Running footers, footnotes, subtle labels"
+    },
+    {
+      "token": "border_light",
+      "hex": "#B8C5CE",
+      "rgb": [
+        184,
+        197,
+        206
+      ],
+      "role": "Section divider rules, box outlines"
+    },
+    {
+      "token": "writing_line",
+      "hex": "#9A9A9A",
+      "rgb": [
+        154,
+        154,
+        154
+      ],
+      "role": "Student fill-in and sentence writing lines"
+    },
+    {
+      "token": "surface_page",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "role": "Standard instructional page background"
+    }
+  ]
+}

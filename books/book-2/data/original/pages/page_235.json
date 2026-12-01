@@ -1,0 +1,477 @@
+{
+  "page_id": "PAGE_235",
+  "page_number": 235,
+  "printed_page": 217,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_235.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.415
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 79",
+      "normalized_text": "ExampIe Paragraph 79",
+      "position": {
+        "x": 136.62,
+        "y": 107.25,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A TraveI Nightmare",
+      "normalized_text": "A TraveI Nightmare",
+      "position": {
+        "x": 63.24,
+        "y": 117.4,
+        "width": 39.76,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When I decided tO travel across Europe with a backpack, 1 did not",
+      "normalized_text": "When I decided tO travel across Europe with a backpack, 1 did not",
+      "position": {
+        "x": 39.34,
+        "y": 128.82,
+        "width": 97.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "think I would meet the local police. My best friend and 1 were S1tting in",
+      "normalized_text": "think I would meet the local police. My best friend and 1 were S1tting in",
+      "position": {
+        "x": 28.34,
+        "y": 135.8,
+        "width": 105.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Frankfurt on a train bound for Paris when the nightmare began. A young",
+      "normalized_text": "Frankfurt on a train bound for Paris when the nightmare began. A young",
+      "position": {
+        "x": 28.34,
+        "y": 142.99,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "man comes tO the window ofthe train and asks me what time the train leaves.",
+      "normalized_text": "man comes tO the window ofthe train and asks me what time the train leaves.",
+      "position": {
+        "x": 28.34,
+        "y": 149.97,
+        "width": 114.84,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt t00k us only ten seconds t0 open the and answerhim. When we",
+      "normalized_text": "lt t00k us only ten seconds t0 open the and answerhim. When we",
+      "position": {
+        "x": 28.34,
+        "y": 156.96,
+        "width": 110.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "turned away from the window and sat down in our seats. we noticed that",
+      "normalized_text": "turned away from the window and sat down in our seats. we noticed that",
+      "position": {
+        "x": 28.34,
+        "y": 164.15,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "our backpacks were missing. Qmckly, we got Off the traln and went tO the",
+      "normalized_text": "our backpacks were missing. Qmckly, we got Off the traln and went tO the",
+      "position": {
+        "x": 28.34,
+        "y": 171.13,
+        "width": 108.28,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "police headquarters inside the station. We explained what happened. The",
+      "normalized_text": "police headquarters inside the station. We explained what happened. The",
+      "position": {
+        "x": 28.13,
+        "y": 178.11,
+        "width": 108.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "police offcers did not 100k surprised. They say it is a common way 0f stealing",
+      "normalized_text": "police offcers did not 100k surprised. They say it is a common way 0f stealing",
+      "position": {
+        "x": 28.34,
+        "y": 185.3,
+        "width": 114.63,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bags. One person stays outside the train and asks a passenger for help or",
+      "normalized_text": "bags. One person stays outside the train and asks a passenger for help or",
+      "position": {
+        "x": 28.34,
+        "y": 192.49,
+        "width": 106.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information. VVhile the passenger is talking t0 this person, someone else",
+      "normalized_text": "information. VVhile the passenger is talking t0 this person, someone else",
+      "position": {
+        "x": 28.34,
+        "y": 199.47,
+        "width": 106.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comes quietly into the train car and steals bags, purses, or other valuables.",
+      "normalized_text": "comes quietly into the train car and steals bags, purses, or other valuables.",
+      "position": {
+        "x": 28.34,
+        "y": 206.45,
+        "width": 108.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "team players are so at itthat they can steal what",
+      "normalized_text": "team players are so at itthat they can steal what",
+      "position": {
+        "x": 34.9,
+        "y": 213.65,
+        "width": 78.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "than three seconds. The police offcers tell 16 that there is really nothing we",
+      "normalized_text": "than three seconds. The police offcers tell 16 that there is really nothing we",
+      "position": {
+        "x": 28.34,
+        "y": 220.63,
+        "width": 110.82,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "can do, but they suggest that we 100k through the garbage cans and hope",
+      "normalized_text": "can do, but they suggest that we 100k through the garbage cans and hope",
+      "position": {
+        "x": 28.34,
+        "y": 227.82,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the robbers tOOk 01규y 0町 money and threw our passports and bags away. We",
+      "normalized_text": "the robbers tOOk 01규y 0町 money and threw our passports and bags away. We",
+      "position": {
+        "x": 28.34,
+        "y": 234.8,
+        "width": 114.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "100k and 100k found bags The morning, in",
+      "normalized_text": "100k and 100k found bags The morning, in",
+      "position": {
+        "x": 28.34,
+        "y": 241.99,
+        "width": 113.15,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Paris; we are at our embassy in Frankfurt, waiting for new passportS.",
+      "normalized_text": "Paris; we are at our embassy in Frankfurt, waiting for new passportS.",
+      "position": {
+        "x": 28.55,
+        "y": 248.97,
+        "width": 100.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Teacher Comment:",
+      "normalized_text": "Teacher Comment:",
+      "position": {
+        "x": 23.05,
+        "y": 259.12,
+        "width": 30.88,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "217",
+      "normalized_text": "217",
+      "position": {
+        "x": 197.53,
+        "y": 266.95,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_235_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 100.27,
+      "coverage_ratio": 0.366
+    }
+  ]
+}

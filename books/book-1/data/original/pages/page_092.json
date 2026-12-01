@@ -1,0 +1,57 @@
+{
+  "page_id": "PAGE_092",
+  "page_number": 92,
+  "printed_page": 76,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_092.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.708
+  },
+  "reading_order": [
+    "BLOCK_001"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "76 UNIT 3 • Writing about the Present",
+      "normalized_text": "76 UNIT 3 • Writing about the Present",
+      "position": {
+        "x": 12.06,
+        "y": 261.83,
+        "width": 60.7,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_092_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 274.74,
+      "coverage_ratio": 0.708
+    }
+  ]
+}

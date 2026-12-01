@@ -1,0 +1,267 @@
+{
+  "page_id": "PAGE_186",
+  "page_number": 186,
+  "printed_page": 168,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_186.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.04
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Briefly, what is being described in each paragraph?",
+      "normalized_text": "1. Briefly, what is being described in each paragraph?",
+      "position": {
+        "x": 27.07,
+        "y": 13.75,
+        "width": 82.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 61",
+      "normalized_text": "Example Paragraph 61",
+      "position": {
+        "x": 31.72,
+        "y": 23.69,
+        "width": 34.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fxample Paragraph 62",
+      "normalized_text": "Fxample Paragraph 62",
+      "position": {
+        "x": 31.94,
+        "y": 33.63,
+        "width": 34.68,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What is your impression ofthe topic in Example Paragraph 61 ? What words helped you form this",
+      "normalized_text": "2. What is your impression ofthe topic in Example Paragraph 61 ? What words helped you form this",
+      "position": {
+        "x": 26.86,
+        "y": 43.36,
+        "width": 155.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "OPinion ?",
+      "normalized_text": "OPinion ?",
+      "position": {
+        "x": 31.72,
+        "y": 48.23,
+        "width": 13.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What is your impression ofthe topic in Example Paragraph 62? What words helped you form this",
+      "normalized_text": "3. What is your impression ofthe topic in Example Paragraph 62? What words helped you form this",
+      "position": {
+        "x": 26.65,
+        "y": 88.84,
+        "width": 155.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "opinion?",
+      "normalized_text": "opinion?",
+      "position": {
+        "x": 31.51,
+        "y": 93.71,
+        "width": 13.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Can you find an adjective in one paragraph that has the opposite meaning 0f an adjective in the",
+      "normalized_text": "4. Can you find an adjective in one paragraph that has the opposite meaning 0f an adjective in the",
+      "position": {
+        "x": 26.65,
+        "y": 134.53,
+        "width": 152.27,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Other paragraph? For example, we can say that clear in Example Paragraph 61 is 0뼽0텂te in meaning",
+      "normalized_text": "Other paragraph? For example, we can say that clear in Example Paragraph 61 is 0뼽0텂te in meaning",
+      "position": {
+        "x": 31.51,
+        "y": 139.19,
+        "width": 155.45,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 brown in Fxample Paragraph 62. Can you find other examples?",
+      "normalized_text": "t0 brown in Fxample Paragraph 62. Can you find other examples?",
+      "position": {
+        "x": 31.51,
+        "y": 143.63,
+        "width": 101.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "168",
+      "normalized_text": "168",
+      "position": {
+        "x": 8.67,
+        "y": 265.68,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Descriptive Paragraphs",
+      "normalized_text": "UNIT 8 • Descriptive Paragraphs",
+      "position": {
+        "x": 18.19,
+        "y": 265.47,
+        "width": 48.43,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

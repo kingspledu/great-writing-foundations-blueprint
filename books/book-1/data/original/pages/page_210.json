@@ -1,0 +1,217 @@
+{
+  "page_id": "PAGE_210",
+  "page_number": 210,
+  "printed_page": 194,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_210.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.531
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 8",
+      "normalized_text": "ACTIVITY 8",
+      "position": {
+        "x": 30.24,
+        "y": 12.7,
+        "width": 22.21,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using Modals",
+      "normalized_text": "Using Modals",
+      "position": {
+        "x": 57.31,
+        "y": 12.06,
+        "width": 29.4,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Answer the following questions about cooking a dinner for your friends. Use should, must, might, or can.",
+      "normalized_text": "Answer the following questions about cooking a dinner for your friends. Use should, must, might, or can.",
+      "position": {
+        "x": 28.13,
+        "y": 19.26,
+        "width": 161.16,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What should you dO before your friends arrive at your house?",
+      "normalized_text": "1. What should you dO before your friends arrive at your house?",
+      "position": {
+        "x": 28.34,
+        "y": 29.42,
+        "width": 100.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What must you d0 t0 the fOOd before dinner?",
+      "normalized_text": "2. What must you d0 t0 the fOOd before dinner?",
+      "position": {
+        "x": 28.34,
+        "y": 47.41,
+        "width": 75.08,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. What “11 your friends d0 t0 help with the dinner?",
+      "normalized_text": "3. What “11 your friends d0 t0 help with the dinner?",
+      "position": {
+        "x": 28.55,
+        "y": 64.98,
+        "width": 82.48,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What might you cook ifthere are twenty guests?",
+      "normalized_text": "4. What might you cook ifthere are twenty guests?",
+      "position": {
+        "x": 28.76,
+        "y": 82.76,
+        "width": 79.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. What should you d0 ifone ofthe guests has a f00d allergy?",
+      "normalized_text": "5. What should you d0 ifone ofthe guests has a f00d allergy?",
+      "position": {
+        "x": 28.97,
+        "y": 100.33,
+        "width": 95.59,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": ",1 UNIT7 • WritingC |춘 Setiten with djective Clauses",
+      "normalized_text": ",1 UNIT7 • WritingC |춘 Setiten with djective Clauses",
+      "position": {
+        "x": 11.84,
+        "y": 263.31,
+        "width": 99.19,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_210_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 128.69,
+      "width_mm": 206.84,
+      "height_mm": 146.05,
+      "coverage_ratio": 0.524
+    }
+  ]
+}

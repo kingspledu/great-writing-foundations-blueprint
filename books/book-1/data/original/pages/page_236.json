@@ -1,0 +1,727 @@
+{
+  "page_id": "PAGE_236",
+  "page_number": 236,
+  "printed_page": 220,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 8 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_236.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.068
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Opinion 2",
+      "normalized_text": "Opinion 2",
+      "position": {
+        "x": 28.55,
+        "y": 16.3,
+        "width": 16.28,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Scott:",
+      "normalized_text": "Scott:",
+      "position": {
+        "x": 28.55,
+        "y": 24.13,
+        "width": 8.46,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I am not a smoker, but 1 disagree with the new laws that prohibit",
+      "normalized_text": "I am not a smoker, but 1 disagree with the new laws that prohibit",
+      "position": {
+        "x": 39.34,
+        "y": 31.75,
+        "width": 97.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "smoking. 1 think it is unfair t0 single out smokers and make them feel",
+      "normalized_text": "smoking. 1 think it is unfair t0 single out smokers and make them feel",
+      "position": {
+        "x": 28.55,
+        "y": 36.41,
+        "width": 105.53,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "single out: tO Pay",
+      "normalized_text": "single out: tO Pay",
+      "position": {
+        "x": 156.08,
+        "y": 36.83,
+        "width": 24.74,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "unaccepted. People in public places like restaurants are allowed to eat as",
+      "normalized_text": "unaccepted. People in public places like restaurants are allowed to eat as",
+      "position": {
+        "x": 28.55,
+        "y": 41.06,
+        "width": 107.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "special negative",
+      "normalized_text": "special negative",
+      "position": {
+        "x": 155.24,
+        "y": 40.85,
+        "width": 21.15,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "much greasy, unhealthy f00d as they want, which c飜1 cause a heart attack",
+      "normalized_text": "much greasy, unhealthy f00d as they want, which c飜1 cause a heart attack",
+      "position": {
+        "x": 28.55,
+        "y": 45.51,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "attentlon tO someone",
+      "normalized_text": "attentlon tO someone",
+      "position": {
+        "x": 155.24,
+        "y": 45.08,
+        "width": 28.97,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and other serious health problems. Overeating is just as unhealthy as",
+      "normalized_text": "and other serious health problems. Overeating is just as unhealthy as",
+      "position": {
+        "x": 28.55,
+        "y": 50.16,
+        "width": 103.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "smoking yet 이규y the smokers are punished. Adults should be able t0 make",
+      "normalized_text": "smoking yet 이규y the smokers are punished. Adults should be able t0 make",
+      "position": {
+        "x": 28.55,
+        "y": 54.82,
+        "width": 116.53,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "their ()`Ⅵ1 decision about smoking. I think that fewer smokers will want tO",
+      "normalized_text": "their ()`Ⅵ1 decision about smoking. I think that fewer smokers will want tO",
+      "position": {
+        "x": 28.76,
+        "y": 59.48,
+        "width": 111.24,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "visit public places as much, and businesses 1ⅵ1| suffer because 0f this 1”.",
+      "normalized_text": "visit public places as much, and businesses 1ⅵ1| suffer because 0f this 1”.",
+      "position": {
+        "x": 28.55,
+        "y": 63.92,
+        "width": 108.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 28.76,
+        "y": 72.39,
+        "width": 24.11,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the topic sentence of Scott's paragraph?",
+      "normalized_text": "1. What is the topic sentence of Scott's paragraph?",
+      "position": {
+        "x": 28.97,
+        "y": 79.37,
+        "width": 77.83,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ln your own words, write one sentence abOut hOw ScOtt feels about this issue.",
+      "normalized_text": "2. ln your own words, write one sentence abOut hOw ScOtt feels about this issue.",
+      "position": {
+        "x": 28.76,
+        "y": 96.94,
+        "width": 123.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. List one argument that SCOtt uses tO support his opinion.",
+      "normalized_text": "3. List one argument that SCOtt uses tO support his opinion.",
+      "position": {
+        "x": 28.97,
+        "y": 122.55,
+        "width": 92.21,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Opinion 3",
+      "normalized_text": "Opinion 3",
+      "position": {
+        "x": 28.97,
+        "y": 158.96,
+        "width": 16.5,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Amanda:",
+      "normalized_text": "Amanda:",
+      "position": {
+        "x": 28.97,
+        "y": 166.58,
+        "width": 14.17,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 have mixed feelings about this new law. On the one hand, I am",
+      "normalized_text": "1 have mixed feelings about this new law. On the one hand, I am",
+      "position": {
+        "x": 39.97,
+        "y": 174.41,
+        "width": 98.34,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "glad that when go intO a restaurant, cigarette smoke does nOt ruin the",
+      "normalized_text": "glad that when go intO a restaurant, cigarette smoke does nOt ruin the",
+      "position": {
+        "x": 28.97,
+        "y": 178.86,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "smell and flavor Of my [00d. ln the past, some restaurants were SO smoky",
+      "normalized_text": "smell and flavor Of my [00d. ln the past, some restaurants were SO smoky",
+      "position": {
+        "x": 29.19,
+        "y": 183.51,
+        "width": 111.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that 1 had tO leave because I could 1渺t enjoy my food. Now, that will not",
+      "normalized_text": "that 1 had tO leave because I could 1渺t enjoy my food. Now, that will not",
+      "position": {
+        "x": 29.19,
+        "y": 188.17,
+        "width": 110.4,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "happen 10 me again. 011 the other hand, 1 believe that there can be a",
+      "normalized_text": "happen 10 me again. 011 the other hand, 1 believe that there can be a",
+      "position": {
+        "x": 28.97,
+        "y": 192.61,
+        "width": 104.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a compromise: a",
+      "normalized_text": "a compromise: a",
+      "position": {
+        "x": 151.85,
+        "y": 193.25,
+        "width": 23.69,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "compromise. go t0 places like 70(涇 and airports that have special areas",
+      "normalized_text": "compromise. go t0 places like 70(涇 and airports that have special areas",
+      "position": {
+        "x": 28.97,
+        "y": 197.27,
+        "width": 111.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "decision that everyone",
+      "normalized_text": "decision that everyone",
+      "position": {
+        "x": 154.81,
+        "y": 197.27,
+        "width": 30.24,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for smoking, and 1 have no problems there. Maybe the two groups can",
+      "normalized_text": "for smoking, and 1 have no problems there. Maybe the two groups can",
+      "position": {
+        "x": 28.97,
+        "y": 201.93,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(해) agree 10",
+      "normalized_text": "(해) agree 10",
+      "position": {
+        "x": 154.81,
+        "y": 201.5,
+        "width": 16.71,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reach a compromise that Will satisfy everyone.",
+      "normalized_text": "reach a compromise that Will satisfy everyone.",
+      "position": {
+        "x": 29.19,
+        "y": 206.58,
+        "width": 70.64,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 29.19,
+        "y": 214.84,
+        "width": 24.11,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the topic sentence 0f Amanda's paragraph?",
+      "normalized_text": "1. What is the topic sentence 0f Amanda's paragraph?",
+      "position": {
+        "x": 29.4,
+        "y": 221.61,
+        "width": 82.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ln your own words, write one sentence abOut hOw Amanda feels about this issue,",
+      "normalized_text": "2. ln your own words, write one sentence abOut hOw Amanda feels about this issue,",
+      "position": {
+        "x": 29.19,
+        "y": 239.39,
+        "width": 128.8,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "220",
+      "normalized_text": "220",
+      "position": {
+        "x": 11.42,
+        "y": 262.25,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Pulling lt AII Together and Preparing for More",
+      "normalized_text": "UNIT 8 • Pulling lt AII Together and Preparing for More",
+      "position": {
+        "x": 20.94,
+        "y": 262.25,
+        "width": 82.69,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

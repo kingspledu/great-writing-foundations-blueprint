@@ -1,0 +1,48 @@
+{
+  "series_title": "Great Writing Series (National Geographic Learning)",
+  "updated_at": "2026-12-01",
+  "books": [
+    {
+      "id": "foundations",
+      "book_id": "BOOK_001",
+      "short_label": "Foundations",
+      "title": "Great Writing Foundations",
+      "subtitle": "5th Edition · Keith S. Folse",
+      "edition": "Fifth Edition",
+      "cefr": "A1–A2",
+      "total_pages": 256,
+      "unit_count": 14,
+      "accent_color": "#3B6E8C",
+      "base_path": "",
+      "default_page": 16
+    },
+    {
+      "id": "book-1",
+      "book_id": "BOOK_002",
+      "short_label": "Book 1",
+      "title": "Great Writing 1: Great Sentences for Great Paragraphs",
+      "subtitle": "4th Edition · Folse, Muchmore-Vokoun, Solomon",
+      "edition": "Fourth Edition",
+      "cefr": "A2",
+      "total_pages": 286,
+      "unit_count": 8,
+      "accent_color": "#9B3A2E",
+      "base_path": "books/book-1/",
+      "default_page": 18
+    },
+    {
+      "id": "book-2",
+      "book_id": "BOOK_003",
+      "short_label": "Book 2",
+      "title": "Great Writing 2: Great Paragraphs",
+      "subtitle": "4th Edition · Folse, Muchmore-Vokoun, Solomon",
+      "edition": "Fourth Edition",
+      "cefr": "A2–B1",
+      "total_pages": 322,
+      "unit_count": 11,
+      "accent_color": "#9A5B36",
+      "base_path": "books/book-2/",
+      "default_page": 20
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "page_id": "PAGE_126",
+  "page_number": 126,
+  "printed_page": 108,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_126.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.453
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ", Proofreading for Comma Errors",
+      "normalized_text": ", Proofreading for Comma Errors",
+      "position": {
+        "x": 52.24,
+        "y": 14.81,
+        "width": 75.5,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Below is a writing assignment that a student turned in t0 his teacher. Unfortunately, he did not",
+      "normalized_text": "Below is a writing assignment that a student turned in t0 his teacher. Unfortunately, he did not",
+      "position": {
+        "x": 26.86,
+        "y": 22.42,
+        "width": 145.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "proofread it, it has nine comma mistakes. Correct the comma mistakes 치ld rewrite the paragraph",
+      "normalized_text": "proofread it, it has nine comma mistakes. Correct the comma mistakes 치ld rewrite the paragraph",
+      "position": {
+        "x": 26.86,
+        "y": 27.08,
+        "width": 157.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "예1 the lines on page 109. (For help with comma errors, see page 60 or pages 258-259 in the Brief",
+      "normalized_text": "예1 the lines on page 109. (For help with comma errors, see page 60 or pages 258-259 in the Brief",
+      "position": {
+        "x": 26.86,
+        "y": 31.52,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer& Handbook with Activities.)",
+      "normalized_text": "Writer& Handbook with Activities.)",
+      "position": {
+        "x": 27.07,
+        "y": 36.17,
+        "width": 52.87,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 41",
+      "normalized_text": "ExampIe Paragraph 41",
+      "position": {
+        "x": 26.65,
+        "y": 48.02,
+        "width": 47.59,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Great Place to Visit in California",
+      "normalized_text": "A Great Place to Visit in California",
+      "position": {
+        "x": 52.24,
+        "y": 61.77,
+        "width": 69.37,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When you go tO California San Diego is a great 뼾0t t0 visit",
+      "normalized_text": "When you go tO California San Diego is a great 뼾0t t0 visit",
+      "position": {
+        "x": 42.93,
+        "y": 75.73,
+        "width": 92.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a spot: a place, a",
+      "normalized_text": "a spot: a place, a",
+      "position": {
+        "x": 155.02,
+        "y": 76.15,
+        "width": 23.69,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "locatiOn",
+      "normalized_text": "locatiOn",
+      "position": {
+        "x": 158.41,
+        "y": 79.96,
+        "width": 10.36,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "because ofthe many exciting things t0 see and d0 there. First you should",
+      "normalized_text": "because ofthe many exciting things t0 see and d0 there. First you should",
+      "position": {
+        "x": 31.94,
+        "y": 82.92,
+        "width": 112.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "visit the Gaslamp Quarter. ln this historic area, you can easily find",
+      "normalized_text": "visit the Gaslamp Quarter. ln this historic area, you can easily find",
+      "position": {
+        "x": 31.94,
+        "y": 89.9,
+        "width": 102.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "great fOOd fun and culture. Next, you should visit SeaWorld t0 see the",
+      "normalized_text": "great fOOd fun and culture. Next, you should visit SeaWorld t0 see the",
+      "position": {
+        "x": 31.94,
+        "y": 96.88,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "amazing animal shows. After you visit SeaWorld you should see 1 football",
+      "normalized_text": "amazing animal shows. After you visit SeaWorld you should see 1 football",
+      "position": {
+        "x": 31.94,
+        "y": 104.07,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "or baseball game at Qualcomm Stadium. Finallyyou ought tO see the",
+      "normalized_text": "or baseball game at Qualcomm Stadium. Finallyyou ought tO see the",
+      "position": {
+        "x": 31.94,
+        "y": 111.05,
+        "width": 107.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ought to: should",
+      "normalized_text": "ought to: should",
+      "position": {
+        "x": 155.02,
+        "y": 111.69,
+        "width": 23.69,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "animals at the world-famous San Diego Z00. lfyou decide t0 go t0 the",
+      "normalized_text": "animals at the world-famous San Diego Z00. lfyou decide t0 go t0 the",
+      "position": {
+        "x": 31.94,
+        "y": 118.25,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "200 d0 not forget t0 see the giant pandas. lfyou visit one tWO or all Of",
+      "normalized_text": "200 d0 not forget t0 see the giant pandas. lfyou visit one tWO or all Of",
+      "position": {
+        "x": 31.94,
+        "y": 125.23,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a site: a place, a",
+      "normalized_text": "a site: a place, a",
+      "position": {
+        "x": 154.81,
+        "y": 129.03,
+        "width": 22.63,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "these San Diego sites, it will certainly be a fun and interesting day!",
+      "normalized_text": "these San Diego sites, it will certainly be a fun and interesting day!",
+      "position": {
+        "x": 31.94,
+        "y": 132.42,
+        "width": 102.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "location",
+      "normalized_text": "location",
+      "position": {
+        "x": 158.2,
+        "y": 132.84,
+        "width": 10.57,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "및,",
+      "normalized_text": "및,",
+      "position": {
+        "x": 76.14,
+        "y": 235.86,
+        "width": 4.23,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "108 UNIT 5 •PSrågraøh 褕fe`까)",
+      "normalized_text": "108 UNIT 5 •PSrågraøh 褕fe`까)",
+      "position": {
+        "x": 8.46,
+        "y": 265.68,
+        "width": 50.76,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_126_03",
+      "type": "photo_or_illustration",
+      "x_mm": 26.65,
+      "y_mm": 13.75,
+      "width_mm": 101.09,
+      "height_mm": 20.1,
+      "coverage_ratio": 0.035
+    },
+    {
+      "region_id": "IMG_126_02",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 160.13,
+      "width_mm": 209.8,
+      "height_mm": 113.59,
+      "coverage_ratio": 0.415
+    },
+    {
+      "region_id": "IMG_126_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 245.8,
+      "width_mm": 33.2,
+      "height_mm": 27.92,
+      "coverage_ratio": 0.016
+    }
+  ]
+}

@@ -1,0 +1,807 @@
+{
+  "page_id": "PAGE_276",
+  "page_number": 276,
+  "printed_page": 258,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_276.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.077
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. exclamation point (!) An exclamation point is used at the end 0f an exclamation. lt is less common",
+      "normalized_text": "3. exclamation point (!) An exclamation point is used at the end 0f an exclamation. lt is less common",
+      "position": {
+        "x": 27.49,
+        "y": 12.69,
+        "width": 159.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "than the other two marks.",
+      "normalized_text": "than the other two marks.",
+      "position": {
+        "x": 32.57,
+        "y": 17.35,
+        "width": 40.18,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| cannot bereve you think this topic is difficult!",
+      "normalized_text": "| cannot bereve you think this topic is difficult!",
+      "position": {
+        "x": 38.7,
+        "y": 24.11,
+        "width": 66.62,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This is the best writing bOOk in the world!",
+      "normalized_text": "This is the best writing bOOk in the world!",
+      "position": {
+        "x": 38.49,
+        "y": 30.88,
+        "width": 60.06,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOW | understand 해 Of these examples!",
+      "normalized_text": "NOW | understand 해 Of these examples!",
+      "position": {
+        "x": 38.7,
+        "y": 37.44,
+        "width": 57.53,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 30.67,
+        "y": 47.81,
+        "width": 22.0,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Add the correct end punctuation.",
+      "normalized_text": "Add the correct end punctuation.",
+      "position": {
+        "x": 27.49,
+        "y": 54.15,
+        "width": 51.82,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Congratulations",
+      "normalized_text": "1. Congratulations",
+      "position": {
+        "x": 27.71,
+        "y": 60.92,
+        "width": 30.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. DO most pe叩le think that the governor was unaware ofthe theft",
+      "normalized_text": "2. DO most pe叩le think that the governor was unaware ofthe theft",
+      "position": {
+        "x": 27.28,
+        "y": 67.69,
+        "width": 105.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. DO not 叩en your test booklet until you are told t0 d0 SO",
+      "normalized_text": "3. DO not 叩en your test booklet until you are told t0 d0 SO",
+      "position": {
+        "x": 27.49,
+        "y": 74.25,
+        "width": 92.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Will the president attend the meeting",
+      "normalized_text": "4. Will the president attend the meeting",
+      "position": {
+        "x": 27.28,
+        "y": 81.02,
+        "width": 63.24,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Jason put the dishes in the dishwasher and then watched TV",
+      "normalized_text": "5. Jason put the dishes in the dishwasher and then watched TV",
+      "position": {
+        "x": 27.49,
+        "y": 87.57,
+        "width": 98.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2",
+      "normalized_text": "ACTIVITY 2",
+      "position": {
+        "x": 30.45,
+        "y": 97.94,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "L00k at an article in any English newspaper or maganne. Circle every end punctuation mark. Then",
+      "normalized_text": "L00k at an article in any English newspaper or maganne. Circle every end punctuation mark. Then",
+      "position": {
+        "x": 27.49,
+        "y": 104.5,
+        "width": 153.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "answer these questions.",
+      "normalized_text": "answer these questions.",
+      "position": {
+        "x": 27.28,
+        "y": 109.15,
+        "width": 36.38,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. HOW many final periods are there?",
+      "normalized_text": "1. HOW many final periods are there?",
+      "position": {
+        "x": 27.49,
+        "y": 115.71,
+        "width": 58.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(or",
+      "normalized_text": "(or",
+      "position": {
+        "x": 121.82,
+        "y": 115.92,
+        "width": 4.65,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. HOW many final question marks are there?",
+      "normalized_text": "2. HOW many final question marks are there?",
+      "position": {
+        "x": 27.28,
+        "y": 122.48,
+        "width": 68.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(or",
+      "normalized_text": "(or",
+      "position": {
+        "x": 132.18,
+        "y": 122.69,
+        "width": 4.44,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. HOW exclamation points are there?",
+      "normalized_text": "3. HOW exclamation points are there?",
+      "position": {
+        "x": 27.28,
+        "y": 129.24,
+        "width": 73.6,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What is the total number of sentences?",
+      "normalized_text": "4. What is the total number of sentences?",
+      "position": {
+        "x": 27.28,
+        "y": 135.8,
+        "width": 65.14,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use this last number t0 calculate the percentages for each the categories. Does the periOd occur most often?",
+      "normalized_text": "Use this last number t0 calculate the percentages for each the categories. Does the periOd occur most often?",
+      "position": {
+        "x": 27.28,
+        "y": 143.63,
+        "width": 161.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Commas",
+      "normalized_text": "Commas",
+      "position": {
+        "x": 27.49,
+        "y": 154.84,
+        "width": 23.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The comma has several different functions in English. Here are some ofthe most common ones.",
+      "normalized_text": "The comma has several different functions in English. Here are some ofthe most common ones.",
+      "position": {
+        "x": 38.28,
+        "y": 161.82,
+        "width": 149.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. A comma separates a list ofthree or more things. There should be a comma between the items in a list.",
+      "normalized_text": "1. A comma separates a list ofthree or more things. There should be a comma between the items in a list.",
+      "position": {
+        "x": 27.49,
+        "y": 168.38,
+        "width": 161.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "He speaks French and English. (No comma is needed because there are 01ⅱy two items.)",
+      "normalized_text": "He speaks French and English. (No comma is needed because there are 01ⅱy two items.)",
+      "position": {
+        "x": 46.53,
+        "y": 175.15,
+        "width": 131.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "She speaks French, English, and Chinese.",
+      "normalized_text": "She speaks French, English, and Chinese.",
+      "position": {
+        "x": 46.53,
+        "y": 182.13,
+        "width": 58.37,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. A comma separates tWO sentences when there is a combining word (coordinating (01恥mction)",
+      "normalized_text": "2. A comma separates tWO sentences when there is a combining word (coordinating (01恥mction)",
+      "position": {
+        "x": 27.28,
+        "y": 190.59,
+        "width": 151.85,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "such as and, but, 04 50, for, nor, and yet. The easy way t0 remember these conjunctions is FANBOYS",
+      "normalized_text": "such as and, but, 04 50, for, nor, and yet. The easy way t0 remember these conjunctions is FANBOYS",
+      "position": {
+        "x": 32.15,
+        "y": 195.24,
+        "width": 153.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(for, and, nor, but, 04 yet, so).",
+      "normalized_text": "(for, and, nor, but, 04 yet, so).",
+      "position": {
+        "x": 32.36,
+        "y": 199.9,
+        "width": 44.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Six people tOOk the course, but only five of them passed the test",
+      "normalized_text": "Six people tOOk the course, but only five of them passed the test",
+      "position": {
+        "x": 46.32,
+        "y": 206.88,
+        "width": 92.42,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sammy bought the cake, and Paul paid for the ice cream.",
+      "normalized_text": "Sammy bought the cake, and Paul paid for the ice cream.",
+      "position": {
+        "x": 46.32,
+        "y": 213.43,
+        "width": 82.27,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Students can register for classes in person, or they may submit their applications by mail.",
+      "normalized_text": "Students can register for classes in person, or they may submit their applications by mail.",
+      "position": {
+        "x": 46.32,
+        "y": 220.2,
+        "width": 126.9,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. A comma is used tO separate an introductory word or phrase from the rest 0f the sentence.",
+      "normalized_text": "3. A comma is used tO separate an introductory word or phrase from the rest 0f the sentence.",
+      "position": {
+        "x": 27.28,
+        "y": 228.88,
+        "width": 145.08,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln (에cl田i에, doctors are advising people tO take more vitamins.",
+      "normalized_text": "ln (에cl田i에, doctors are advising people tO take more vitamins.",
+      "position": {
+        "x": 46.32,
+        "y": 235.64,
+        "width": 92.84,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "First, Y이』 will need a pencil.",
+      "normalized_text": "First, Y이』 will need a pencil.",
+      "position": {
+        "x": 46.32,
+        "y": 242.41,
+        "width": 39.34,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Because 하 the heavy rains, many of the roads were flooded.",
+      "normalized_text": "Because 하 the heavy rains, many of the roads were flooded.",
+      "position": {
+        "x": 46.32,
+        "y": 249.18,
+        "width": 86.71,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Finally, add the nuts tO the batter.",
+      "normalized_text": "Finally, add the nuts tO the batter.",
+      "position": {
+        "x": 46.32,
+        "y": 255.95,
+        "width": 48.22,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "258 Brief Writer's Handbook with Activities",
+      "normalized_text": "258 Brief Writer's Handbook with Activities",
+      "position": {
+        "x": 8.88,
+        "y": 264.2,
+        "width": 67.89,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,747 @@
+{
+  "page_id": "PAGE_269",
+  "page_number": 269,
+  "printed_page": 251,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_269.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.106
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Editing Your Writing",
+      "normalized_text": "Editing Your Writing",
+      "position": {
+        "x": 24.11,
+        "y": 13.75,
+        "width": 71.7,
+        "height": 6.98,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "While you must be comfortable writing quickly, you also need tO be comfortable with improving",
+      "normalized_text": "While you must be comfortable writing quickly, you also need tO be comfortable with improving",
+      "position": {
+        "x": 34.68,
+        "y": 23.06,
+        "width": 149.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "YOur work. Writing an assignment iS never a one-step process. For even the 1飜OSt gifted writers, it iS",
+      "normalized_text": "YOur work. Writing an assignment iS never a one-step process. For even the 1飜OSt gifted writers, it iS",
+      "position": {
+        "x": 23.69,
+        "y": 27.5,
+        "width": 154.18,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "often a multiple-step process. When you were completing your assignments in this b00k, you probably",
+      "normalized_text": "often a multiple-step process. When you were completing your assignments in this b00k, you probably",
+      "position": {
+        "x": 23.9,
+        "y": 32.15,
+        "width": 159.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "made some changes tO your work tO make it better. However, you may not have fixed all Of the errors",
+      "normalized_text": "made some changes tO your work tO make it better. However, you may not have fixed all Of the errors",
+      "position": {
+        "x": 23.9,
+        "y": 36.81,
+        "width": 156.08,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The paper that you turned ⅱ1 t0 your teacher is called a first draft, which is sometimes referred t0 as 1",
+      "normalized_text": "The paper that you turned ⅱ1 t0 your teacher is called a first draft, which is sometimes referred t0 as 1",
+      "position": {
+        "x": 23.69,
+        "y": 41.25,
+        "width": 158.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "rough draft.",
+      "normalized_text": "rough draft.",
+      "position": {
+        "x": 23.69,
+        "y": 45.9,
+        "width": 20.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A first draft can almost always be improved- One way t0 improve your writing is tO ask a",
+      "normalized_text": "A first draft can almost always be improved- One way t0 improve your writing is tO ask a",
+      "position": {
+        "x": 34.68,
+        "y": 50.34,
+        "width": 137.26,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "classmate, friend, or teacher tO read it and make suggestions. Your reader may discover that one Ofyour",
+      "normalized_text": "classmate, friend, or teacher tO read it and make suggestions. Your reader may discover that one Ofyour",
+      "position": {
+        "x": 23.69,
+        "y": 55.0,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraphs is missing a topic sentence, that you have made grammar mistakes, or that your essay needs",
+      "normalized_text": "paragraphs is missing a topic sentence, that you have made grammar mistakes, or that your essay needs",
+      "position": {
+        "x": 23.69,
+        "y": 59.65,
+        "width": 160.1,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "different vocabulary choices. You may not always like or agree with the comments from a reader, but",
+      "normalized_text": "different vocabulary choices. You may not always like or agree with the comments from a reader, but",
+      "position": {
+        "x": 23.69,
+        "y": 64.31,
+        "width": 156.08,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "being open tO changes will make you a better writer.",
+      "normalized_text": "being open tO changes will make you a better writer.",
+      "position": {
+        "x": 23.69,
+        "y": 68.75,
+        "width": 80.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This section will help you become more familiar with how t0 identify and correct errors in your",
+      "normalized_text": "This section will help you become more familiar with how t0 identify and correct errors in your",
+      "position": {
+        "x": 34.68,
+        "y": 73.4,
+        "width": 148.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "writing•",
+      "normalized_text": "writing•",
+      "position": {
+        "x": 23.69,
+        "y": 78.27,
+        "width": 12.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Step 1",
+      "normalized_text": "Step 1",
+      "position": {
+        "x": 23.9,
+        "y": 89.05,
+        "width": 17.34,
+        "height": 5.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Below is 1 studen€s first draft for a timed writing. The writing prompt for this assignment, was",
+      "normalized_text": "Below is 1 studen€s first draft for a timed writing. The writing prompt for this assignment, was",
+      "position": {
+        "x": 34.68,
+        "y": 96.03,
+        "width": 146.56,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"Many schools now offer classes online. Which dO you prefer and why?\" AS you read the first draft,",
+      "normalized_text": "\"Many schools now offer classes online. Which dO you prefer and why?\" AS you read the first draft,",
+      "position": {
+        "x": 23.69,
+        "y": 100.48,
+        "width": 153.54,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "100k for areas that need improvement and write your comments. For example, does every sentence",
+      "normalized_text": "100k for areas that need improvement and write your comments. For example, does every sentence",
+      "position": {
+        "x": 23.69,
+        "y": 105.13,
+        "width": 152.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "have a subject and a verb? Does the writer always use the correct verb tense and punctuation? Does",
+      "normalized_text": "have a subject and a verb? Does the writer always use the correct verb tense and punctuation? Does",
+      "position": {
+        "x": 23.69,
+        "y": 109.78,
+        "width": 153.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the paragraph have a topic sentence with controlling ideas? ls the 1℃cabulary suitable for the intended",
+      "normalized_text": "the paragraph have a topic sentence with controlling ideas? ls the 1℃cabulary suitable for the intended",
+      "position": {
+        "x": 23.69,
+        "y": 114.44,
+        "width": 157.98,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "audience? What d0 y飜1 think 0f the content?",
+      "normalized_text": "audience? What d0 y飜1 think 0f the content?",
+      "position": {
+        "x": 23.69,
+        "y": 118.88,
+        "width": 69.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Online Courses",
+      "normalized_text": "The Online Courses",
+      "position": {
+        "x": 88.4,
+        "y": 137.71,
+        "width": 32.57,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Online courses are very popular at my university. I prefered traditional face-to-face",
+      "normalized_text": "Online courses are very popular at my university. I prefered traditional face-to-face",
+      "position": {
+        "x": 41.45,
+        "y": 144.69,
+        "width": 128.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "classes. At my university, students have a choice between courses that are taught online in a",
+      "normalized_text": "classes. At my university, students have a choice between courses that are taught online in a",
+      "position": {
+        "x": 30.24,
+        "y": 151.88,
+        "width": 141.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "virtual classroom and the regular kind 0f classroom. I know that many students prefer online",
+      "normalized_text": "virtual classroom and the regular kind 0f classroom. I know that many students prefer online",
+      "position": {
+        "x": 30.03,
+        "y": 158.86,
+        "width": 144.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "classes, but 1 c쀄110t adjust tO that style 0f educate. For me, is important t0 have a professor who",
+      "normalized_text": "classes, but 1 c쀄110t adjust tO that style 0f educate. For me, is important t0 have a professor who",
+      "position": {
+        "x": 30.24,
+        "y": 166.05,
+        "width": 148.26,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "explams the material t0 everyone \"live” and then answer any questions that we have. Sometimes",
+      "normalized_text": "explams the material t0 everyone \"live” and then answer any questions that we have. Sometimes",
+      "position": {
+        "x": 30.24,
+        "y": 173.03,
+        "width": 148.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "students might think they understand the material until the professor questions, and then we",
+      "normalized_text": "students might think they understand the material until the professor questions, and then we",
+      "position": {
+        "x": 30.03,
+        "y": 180.01,
+        "width": 144.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "realize that we did not understand everything. At that moment, the professor then offers other",
+      "normalized_text": "realize that we did not understand everything. At that moment, the professor then offers other",
+      "position": {
+        "x": 30.24,
+        "y": 187.2,
+        "width": 146.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "explanation t0 help bridge the gap• I d0 not see this kind Of spontaneous learning and teaching",
+      "normalized_text": "explanation t0 help bridge the gap• I d0 not see this kind Of spontaneous learning and teaching",
+      "position": {
+        "x": 30.03,
+        "y": 194.18,
+        "width": 146.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "can take place online. I have never taken an online course until now. Some Of my friends like",
+      "normalized_text": "can take place online. I have never taken an online course until now. Some Of my friends like",
+      "position": {
+        "x": 30.03,
+        "y": 201.17,
+        "width": 143.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "online courses because they can take the class at his 0Ⅷ convenience instead ofhave t0 assist",
+      "normalized_text": "online courses because they can take the class at his 0Ⅷ convenience instead ofhave t0 assist",
+      "position": {
+        "x": 30.03,
+        "y": 208.36,
+        "width": 145.08,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "class at a set time. However, these supposed conveniences are not outwelgh the educational",
+      "normalized_text": "class at a set time. However, these supposed conveniences are not outwelgh the educational",
+      "position": {
+        "x": 30.03,
+        "y": 215.34,
+        "width": 141.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "advantages that traditional face-to-face classes offer.",
+      "normalized_text": "advantages that traditional face-to-face classes offer.",
+      "position": {
+        "x": 30.03,
+        "y": 222.32,
+        "width": 80.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Editing Your Writing",
+      "normalized_text": "Editing Your Writing",
+      "position": {
+        "x": 163.48,
+        "y": 265.26,
+        "width": 30.67,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "251",
+      "normalized_text": "251",
+      "position": {
+        "x": 197.96,
+        "y": 265.47,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,417 @@
+{
+  "page_id": "PAGE_073",
+  "page_number": 73,
+  "printed_page": 57,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_073.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.52
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 16",
+      "normalized_text": "ACTIVITY 16",
+      "position": {
+        "x": 25.17,
+        "y": 141.39,
+        "width": 24.53,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Working with the Body of a Paragraph",
+      "normalized_text": "Working with the Body of a Paragraph",
+      "position": {
+        "x": 54.78,
+        "y": 140.76,
+        "width": 84.39,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read each paragraph carefully. ln each paragraph, there are two sentences that d0 not belong. Put",
+      "normalized_text": "Read each paragraph carefully. ln each paragraph, there are two sentences that d0 not belong. Put",
+      "position": {
+        "x": 23.26,
+        "y": 148.38,
+        "width": 150.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "parentheses ( ) around the two unrelated sentences.",
+      "normalized_text": "parentheses ( ) around the two unrelated sentences.",
+      "position": {
+        "x": 23.26,
+        "y": 153.03,
+        "width": 78.89,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 25",
+      "normalized_text": "ExampIe Paragraph 25",
+      "position": {
+        "x": 136.2,
+        "y": 165.31,
+        "width": 47.59,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The New States",
+      "normalized_text": "The New States",
+      "position": {
+        "x": 68.31,
+        "y": 179.49,
+        "width": 29.19,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Four U.S. states begin with the word new. New Hampshire, New",
+      "normalized_text": "Four U.S. states begin with the word new. New Hampshire, New",
+      "position": {
+        "x": 39.76,
+        "y": 190.92,
+        "width": 97.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jersey, and New York are in the Northeast, but New Mexico is in the",
+      "normalized_text": "Jersey, and New York are in the Northeast, but New Mexico is in the",
+      "position": {
+        "x": 28.76,
+        "y": 198.12,
+        "width": 103.84,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Southwest. Arizona is also in the Southwest. New Hampshire is a small",
+      "normalized_text": "Southwest. Arizona is also in the Southwest. New Hampshire is a small",
+      "position": {
+        "x": 28.76,
+        "y": 205.1,
+        "width": 108.28,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "state with just 0`℃r one million people. New Jersey is also a small state, but",
+      "normalized_text": "state with just 0`℃r one million people. New Jersey is also a small state, but",
+      "position": {
+        "x": 28.76,
+        "y": 212.3,
+        "width": 113.78,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "its population is almost nine million people. The most well-known Of the",
+      "normalized_text": "its population is almost nine million people. The most well-known Of the",
+      "position": {
+        "x": 28.76,
+        "y": 219.07,
+        "width": 112.09,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "well-known: popular,",
+      "normalized_text": "well-known: popular,",
+      "position": {
+        "x": 151.01,
+        "y": 219.71,
+        "width": 30.45,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "familiar, famous",
+      "normalized_text": "familiar, famous",
+      "position": {
+        "x": 154.18,
+        "y": 223.52,
+        "width": 21.57,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ",1” states is New York. With twenty million people, its population is the",
+      "normalized_text": ",1” states is New York. With twenty million people, its population is the",
+      "position": {
+        "x": 28.97,
+        "y": 226.27,
+        "width": 110.61,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "largest all the new states. Finally, there is New Mexico. lt is the largest in",
+      "normalized_text": "largest all the new states. Finally, there is New Mexico. lt is the largest in",
+      "position": {
+        "x": 28.76,
+        "y": 233.25,
+        "width": 113.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "size Of these four states, but its population is really quite small with a little",
+      "normalized_text": "size Of these four states, but its population is really quite small with a little",
+      "position": {
+        "x": 28.97,
+        "y": 240.45,
+        "width": 112.3,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "over two million people. There are no states that begin with the word old.",
+      "normalized_text": "over two million people. There are no states that begin with the word old.",
+      "position": {
+        "x": 28.97,
+        "y": 247.44,
+        "width": 111.46,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Although all these states begin with new, they are all very different.",
+      "normalized_text": "Although all these states begin with new, they are all very different.",
+      "position": {
+        "x": 28.97,
+        "y": 254.42,
+        "width": 102.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "57",
+      "normalized_text": "57",
+      "position": {
+        "x": 198.8,
+        "y": 263.52,
+        "width": 3.6,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_073_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 0.0,
+      "width_mm": 206.84,
+      "height_mm": 133.77,
+      "coverage_ratio": 0.48
+    }
+  ]
+}

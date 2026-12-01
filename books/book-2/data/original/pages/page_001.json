@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_001",
+  "page_number": 1,
+  "printed_page": "i",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "cover_title",
+  "pedagogical_purpose": "Book cover / title page.",
+  "layout_id": "TPL_COVER_TITLE",
+  "source_image": "assets/original_pages/page_001.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.888
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "원獸0쳡쉬력4후:• cÉ NCAGE",
+      "normalized_text": "원獸0쳡쉬력4후:• cÉ NCAGE",
+      "position": {
+        "x": 4.23,
+        "y": 8.67,
+        "width": 71.7,
+        "height": 10.36,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "G「eat",
+      "normalized_text": "G「eat",
+      "position": {
+        "x": 159.89,
+        "y": 9.94,
+        "width": 14.38,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Pa「agraphs",
+      "normalized_text": "Pa「agraphs",
+      "position": {
+        "x": 153.75,
+        "y": 16.29,
+        "width": 26.86,
+        "height": 5.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "ÅTlRfA",
+      "normalized_text": "ÅTlRfA",
+      "position": {
+        "x": 10.15,
+        "y": 66.0,
+        "width": 126.9,
+        "height": 62.61,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MHITING",
+      "normalized_text": "MHITING",
+      "position": {
+        "x": 38.91,
+        "y": 123.53,
+        "width": 115.05,
+        "height": 44.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FOURTH EDITION",
+      "normalized_text": "FOURTH EDITION",
+      "position": {
+        "x": 159.25,
+        "y": 242.2,
+        "width": 39.13,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Keith S. Folse/April Muchmore-V0koun,",
+      "normalized_text": "Keith S. Folse/April Muchmore-V0koun,",
+      "position": {
+        "x": 129.43,
+        "y": 247.07,
+        "width": 69.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "and Elena Vestri Solomon",
+      "normalized_text": "and Elena Vestri Solomon",
+      "position": {
+        "x": 154.6,
+        "y": 252.14,
+        "width": 43.78,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_001_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.888
+    }
+  ]
+}

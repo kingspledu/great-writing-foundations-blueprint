@@ -1,0 +1,607 @@
+{
+  "page_id": "PAGE_086",
+  "page_number": 86,
+  "printed_page": 68,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 3 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_086.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.086
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Original Writing Practice",
+      "normalized_text": "Original Writing Practice",
+      "position": {
+        "x": 58.58,
+        "y": 15.02,
+        "width": 53.72,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use your brainstorming notes from Activity 13 page 67 tO write a paragraph•",
+      "normalized_text": "Use your brainstorming notes from Activity 13 page 67 tO write a paragraph•",
+      "position": {
+        "x": 26.65,
+        "y": 22.42,
+        "width": 123.09,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Make sure that your paragraph has the four features explained on page 12.",
+      "normalized_text": "• Make sure that your paragraph has the four features explained on page 12.",
+      "position": {
+        "x": 37.65,
+        "y": 30.04,
+        "width": 117.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Use at least two ofthe vocabulary words or phrases presented in Activity 1 1 and Acuvity 12.",
+      "normalized_text": "• Use at least two ofthe vocabulary words or phrases presented in Activity 1 1 and Acuvity 12.",
+      "position": {
+        "x": 37.65,
+        "y": 36.81,
+        "width": 145.29,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline the words and phrases in your paragraph•",
+      "normalized_text": "Underline the words and phrases in your paragraph•",
+      "position": {
+        "x": 41.88,
+        "y": 41.46,
+        "width": 80.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If you need ideas for words and phrases, see the Useful Vocabulary for Better Writing on pages 277-281.",
+      "normalized_text": "If you need ideas for words and phrases, see the Useful Vocabulary for Better Writing on pages 277-281.",
+      "position": {
+        "x": 28.34,
+        "y": 51.4,
+        "width": 154.6,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 15",
+      "normalized_text": "ACTIVITY 15",
+      "position": {
+        "x": 28.55,
+        "y": 68.54,
+        "width": 24.74,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Peer Editing",
+      "normalized_text": "Peer Editing",
+      "position": {
+        "x": 58.37,
+        "y": 68.11,
+        "width": 26.65,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Exchange papers from Acuvity 14 W1th a partner. Read your partner's paragraph. lhen use Peer EdIting",
+      "normalized_text": "Exchange papers from Acuvity 14 W1th a partner. Read your partner's paragraph. lhen use Peer EdIting",
+      "position": {
+        "x": 26.44,
+        "y": 75.52,
+        "width": 159.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sheet 3 011 page NGL.Cengage.com/GW2 to help you comment 이1 your partner's paragraph. Be sure",
+      "normalized_text": "Sheet 3 011 page NGL.Cengage.com/GW2 to help you comment 이1 your partner's paragraph. Be sure",
+      "position": {
+        "x": 26.44,
+        "y": 80.17,
+        "width": 155.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to offer positive suggestions and comments that will help your partner improve his or her writing.",
+      "normalized_text": "to offer positive suggestions and comments that will help your partner improve his or her writing.",
+      "position": {
+        "x": 26.44,
+        "y": 84.82,
+        "width": 151.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Consider your partnerk comments as you revise your 01m paragraph",
+      "normalized_text": "Consider your partnerk comments as you revise your 01m paragraph",
+      "position": {
+        "x": 26.44,
+        "y": 89.27,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Additional Topics for Writing",
+      "normalized_text": "Additional Topics for Writing",
+      "position": {
+        "x": 26.44,
+        "y": 104.5,
+        "width": 74.02,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here are more ideas for writing. Start by brainstorming. When you write your paragraph, be sure",
+      "normalized_text": "Here are more ideas for writing. Start by brainstorming. When you write your paragraph, be sure",
+      "position": {
+        "x": 37.43,
+        "y": 112.32,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO include the four features Of a paragraph•",
+      "normalized_text": "tO include the four features Of a paragraph•",
+      "position": {
+        "x": 26.44,
+        "y": 116.98,
+        "width": 65.99,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PHOTO",
+      "normalized_text": "PHOTO",
+      "position": {
+        "x": 28.34,
+        "y": 126.92,
+        "width": 13.54,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC: L00k at the ph0tO 이1 pages 46-47. Write about learning something new. What would",
+      "normalized_text": "TOPIC: L00k at the ph0tO 이1 pages 46-47. Write about learning something new. What would",
+      "position": {
+        "x": 29.19,
+        "y": 131.36,
+        "width": 146.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you learn? Would you learn about it inside or outside? What would you d0 with the new",
+      "normalized_text": "you learn? Would you learn about it inside or outside? What would you d0 with the new",
+      "position": {
+        "x": 43.99,
+        "y": 136.01,
+        "width": 136.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information or skill?",
+      "normalized_text": "information or skill?",
+      "position": {
+        "x": 43.99,
+        "y": 140.46,
+        "width": 31.72,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 2: Write about your daily routine. What dO you dO and when? HOW many things d0 y飜1 dO in a",
+      "normalized_text": "TOPIC 2: Write about your daily routine. What dO you dO and when? HOW many things d0 y飜1 dO in a",
+      "position": {
+        "x": 26.44,
+        "y": 147.22,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "day? What is the best part ofyour day or week?",
+      "normalized_text": "day? What is the best part ofyour day or week?",
+      "position": {
+        "x": 43.99,
+        "y": 151.88,
+        "width": 72.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 3: Write about a famous person you would like tO meet. What has this person done that is",
+      "normalized_text": "TOPIC 3: Write about a famous person you would like tO meet. What has this person done that is",
+      "position": {
+        "x": 26.44,
+        "y": 158.65,
+        "width": 152.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "interesting t0 you? What would you talk about? What would you hope tO learn from the",
+      "normalized_text": "interesting t0 you? What would you talk about? What would you hope tO learn from the",
+      "position": {
+        "x": 43.99,
+        "y": 163.09,
+        "width": 135.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 4: Write about two vacation destinations. Which is better? Compare the sights. What is srmilar,",
+      "normalized_text": "TOPIC 4: Write about two vacation destinations. Which is better? Compare the sights. What is srmilar,",
+      "position": {
+        "x": 26.44,
+        "y": 174.51,
+        "width": 160.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and what is different? What are some activities you can dO while in each these places?",
+      "normalized_text": "and what is different? What are some activities you can dO while in each these places?",
+      "position": {
+        "x": 43.78,
+        "y": 178.95,
+        "width": 135.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 5: Write about your favorite relative. 1Ⅶ0 is this person? What qualities make this person",
+      "normalized_text": "TOPIC 5: Write about your favorite relative. 1Ⅶ0 is this person? What qualities make this person",
+      "position": {
+        "x": 26.23,
+        "y": 185.72,
+        "width": 152.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "special? HOW does this person make others feel?",
+      "normalized_text": "special? HOW does this person make others feel?",
+      "position": {
+        "x": 43.78,
+        "y": 190.38,
+        "width": 74.23,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "68",
+      "normalized_text": "68",
+      "position": {
+        "x": 8.04,
+        "y": 266.1,
+        "width": 3.81,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 3 • TOPiC Sentences",
+      "normalized_text": "UNIT 3 • TOPiC Sentences",
+      "position": {
+        "x": 15.86,
+        "y": 265.89,
+        "width": 37.86,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

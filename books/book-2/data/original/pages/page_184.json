@@ -1,0 +1,757 @@
+{
+  "page_id": "PAGE_184",
+  "page_number": 184,
+  "printed_page": 166,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Unit 8 Building Better Sentences workshop.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_184.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.142
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Brittany wore a",
+      "normalized_text": "8. Brittany wore a",
+      "position": {
+        "x": 27.49,
+        "y": 13.11,
+        "width": 28.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dress to the",
+      "normalized_text": "dress to the",
+      "position": {
+        "x": 87.98,
+        "y": 13.11,
+        "width": 17.77,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "partY last night•",
+      "normalized_text": "partY last night•",
+      "position": {
+        "x": 137.47,
+        "y": 13.11,
+        "width": 24.11,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. The",
+      "normalized_text": "9. The",
+      "position": {
+        "x": 27.28,
+        "y": 22.85,
+        "width": 10.79,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "COW ate",
+      "normalized_text": "COW ate",
+      "position": {
+        "x": 70.0,
+        "y": 23.48,
+        "width": 11.42,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "grass in the",
+      "normalized_text": "grass in the",
+      "position": {
+        "x": 113.36,
+        "y": 23.06,
+        "width": 17.77,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "field.",
+      "normalized_text": "field.",
+      "position": {
+        "x": 162.85,
+        "y": 22.85,
+        "width": 7.4,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. A",
+      "normalized_text": "10. A",
+      "position": {
+        "x": 25.59,
+        "y": 33.0,
+        "width": 9.31,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "boy sat on the",
+      "normalized_text": "boy sat on the",
+      "position": {
+        "x": 66.83,
+        "y": 32.79,
+        "width": 21.57,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ground and played with",
+      "normalized_text": "ground and played with",
+      "position": {
+        "x": 120.34,
+        "y": 32.79,
+        "width": 36.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SOme",
+      "normalized_text": "SOme",
+      "position": {
+        "x": 32.15,
+        "y": 41.88,
+        "width": 8.46,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7",
+      "normalized_text": "ACTIVITY 7",
+      "position": {
+        "x": 27.71,
+        "y": 52.46,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing Descriptive Sentences Using Adjectives",
+      "normalized_text": "Writing Descriptive Sentences Using Adjectives",
+      "position": {
+        "x": 54.99,
+        "y": 52.04,
+        "width": 103.42,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read each set Of nouns Using the nouns, write an original sentence with least tWO adjectives. Circle",
+      "normalized_text": "Read each set Of nouns Using the nouns, write an original sentence with least tWO adjectives. Circle",
+      "position": {
+        "x": 25.38,
+        "y": 59.44,
+        "width": 157.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the adjectives.",
+      "normalized_text": "the adjectives.",
+      "position": {
+        "x": 25.38,
+        "y": 64.09,
+        "width": 21.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. vacation / California",
+      "normalized_text": "1. vacation / California",
+      "position": {
+        "x": 25.59,
+        "y": 71.92,
+        "width": 36.8,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "People who want the erfec vacation should visitéG)California.",
+      "normalized_text": "People who want the erfec vacation should visitéG)California.",
+      "position": {
+        "x": 35.11,
+        "y": 76.79,
+        "width": 130.49,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. students / computers",
+      "normalized_text": "2. students / computers",
+      "position": {
+        "x": 25.38,
+        "y": 87.36,
+        "width": 37.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. dictionaries / libraries",
+      "normalized_text": "3. dictionaries / libraries",
+      "position": {
+        "x": 25.38,
+        "y": 103.02,
+        "width": 38.91,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. trees / forest",
+      "normalized_text": "4. trees / forest",
+      "position": {
+        "x": 25.17,
+        "y": 118.46,
+        "width": 24.32,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. skyscraper / city",
+      "normalized_text": "5. skyscraper / city",
+      "position": {
+        "x": 25.38,
+        "y": 134.11,
+        "width": 30.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this part Of the unit,",
+      "normalized_text": "Building Better Sentences: For further practice with the sentences and paragraphs in this part Of the unit,",
+      "position": {
+        "x": 27.07,
+        "y": 153.36,
+        "width": 156.08,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "90 tO Practice 15 on pages 294-295 in Appendix 1.",
+      "normalized_text": "90 tO Practice 15 on pages 294-295 in Appendix 1.",
+      "position": {
+        "x": 27.07,
+        "y": 157.38,
+        "width": 74.45,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using Positive and Negative Adjectives",
+      "normalized_text": "Using Positive and Negative Adjectives",
+      "position": {
+        "x": 25.8,
+        "y": 182.76,
+        "width": 141.49,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for More Precise Meanings",
+      "normalized_text": "for More Precise Meanings",
+      "position": {
+        "x": 25.38,
+        "y": 191.01,
+        "width": 97.07,
+        "height": 7.83,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1Ⅵ1에1 you write, it is important tO use words that have the precise meaning that you want. Many",
+      "normalized_text": "1Ⅵ1에1 you write, it is important tO use words that have the precise meaning that you want. Many",
+      "position": {
+        "x": 36.17,
+        "y": 204.34,
+        "width": 149.1,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "times English has tWO or more adjectives that have the same basic meaning, but 이le IS positive and the",
+      "normalized_text": "times English has tWO or more adjectives that have the same basic meaning, but 이le IS positive and the",
+      "position": {
+        "x": 25.17,
+        "y": 208.99,
+        "width": 158.2,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Other is negative. Knowing multiple adjectives is important tO make your writing more preclse.",
+      "normalized_text": "Other is negative. Knowing multiple adjectives is important tO make your writing more preclse.",
+      "position": {
+        "x": 25.17,
+        "y": 213.43,
+        "width": 146.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The thrifty Old man saved all his money for his retirement. (positive meaning)",
+      "normalized_text": "The thrifty Old man saved all his money for his retirement. (positive meaning)",
+      "position": {
+        "x": 46.95,
+        "y": 221.26,
+        "width": 114.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The stingy Old man saved all his money for his retirement. (negative meaning)",
+      "normalized_text": "The stingy Old man saved all his money for his retirement. (negative meaning)",
+      "position": {
+        "x": 46.95,
+        "y": 228.03,
+        "width": 114.21,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "L00k up thrifty and stingy in your dictionary. The basic meanings for these words are similar—",
+      "normalized_text": "L00k up thrifty and stingy in your dictionary. The basic meanings for these words are similar—",
+      "position": {
+        "x": 36.17,
+        "y": 234.59,
+        "width": 146.14,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they both describe 5()1Ⅸ()1肥 who is careful with money. However, there is a big difference in the feeling",
+      "normalized_text": "they both describe 5()1Ⅸ()1肥 who is careful with money. However, there is a big difference in the feeling",
+      "position": {
+        "x": 25.17,
+        "y": 239.24,
+        "width": 159.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "these words give tO the reader or listener. The thrifty person is and economical with money, but the",
+      "normalized_text": "these words give tO the reader or listener. The thrifty person is and economical with money, but the",
+      "position": {
+        "x": 25.17,
+        "y": 243.89,
+        "width": 160.95,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "stingy person is greedy and does not want tO spend or share money.",
+      "normalized_text": "stingy person is greedy and does not want tO spend or share money.",
+      "position": {
+        "x": 25.17,
+        "y": 248.34,
+        "width": 104.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "166",
+      "normalized_text": "166",
+      "position": {
+        "x": 7.19,
+        "y": 264.62,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 8 • Descriptive Paragraphs",
+      "normalized_text": "UNIT 8 • Descriptive Paragraphs",
+      "position": {
+        "x": 16.92,
+        "y": 264.41,
+        "width": 48.22,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_184_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 180.22,
+      "width_mm": 186.54,
+      "height_mm": 20.31,
+      "coverage_ratio": 0.066
+    }
+  ]
+}

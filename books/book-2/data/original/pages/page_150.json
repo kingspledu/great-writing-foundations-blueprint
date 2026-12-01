@@ -1,0 +1,717 @@
+{
+  "page_id": "PAGE_150",
+  "page_number": 150,
+  "printed_page": 132,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 6 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_150.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.264
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 50",
+      "normalized_text": "ExampIe Paragraph 50",
+      "position": {
+        "x": 26.65,
+        "y": 15.86,
+        "width": 48.43,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Seward's FoIIy",
+      "normalized_text": "Seward's FoIIy",
+      "position": {
+        "x": 73.18,
+        "y": 29.61,
+        "width": 28.13,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A folly is a foolish act that has a bad or an absurd result. The",
+      "normalized_text": "A folly is a foolish act that has a bad or an absurd result. The",
+      "position": {
+        "x": 43.14,
+        "y": 41.04,
+        "width": 93.9,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "absurd: craZY",
+      "normalized_text": "absurd: craZY",
+      "position": {
+        "x": 155.45,
+        "y": 41.46,
+        "width": 18.82,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "purchase Of Alaska, which is now the largest oil-producing State in the",
+      "normalized_text": "purchase Of Alaska, which is now the largest oil-producing State in the",
+      "position": {
+        "x": 32.15,
+        "y": 48.23,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "United States, was once considered a foolish act. ln fact, for this reason,",
+      "normalized_text": "United States, was once considered a foolish act. ln fact, for this reason,",
+      "position": {
+        "x": 32.15,
+        "y": 55.21,
+        "width": 110.61,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Alaska was called \"SewarcB FOlly:” 끠is name refers t0 Secretary 0f State",
+      "normalized_text": "Alaska was called \"SewarcB FOlly:” 끠is name refers t0 Secretary 0f State",
+      "position": {
+        "x": 32.15,
+        "y": 62.19,
+        "width": 111.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "William Seward, who convinced Congress in 1867 that buying Alaska",
+      "normalized_text": "William Seward, who convinced Congress in 1867 that buying Alaska",
+      "position": {
+        "x": 32.15,
+        "y": 69.38,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "from Russia was a good idea. At that time, many Americans thought",
+      "normalized_text": "from Russia was a good idea. At that time, many Americans thought",
+      "position": {
+        "x": 32.15,
+        "y": 76.36,
+        "width": 105.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that it was a waste ofmoney tO buy a cold, empty land for several million",
+      "normalized_text": "that it was a waste ofmoney tO buy a cold, empty land for several million",
+      "position": {
+        "x": 32.15,
+        "y": 83.34,
+        "width": 112.73,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dollars. However, they were wrong•",
+      "normalized_text": "dollars. However, they were wrong•",
+      "position": {
+        "x": 32.15,
+        "y": 90.53,
+        "width": 54.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Large amounts 0f 3)ld and other minerals have been found in Alaska.",
+      "normalized_text": "Large amounts 0f 3)ld and other minerals have been found in Alaska.",
+      "position": {
+        "x": 32.15,
+        "y": 108.51,
+        "width": 106.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Alaska is an important source Of Oil for the United States. ln addition,",
+      "normalized_text": "Alaska is an important source Of Oil for the United States. ln addition,",
+      "position": {
+        "x": 31.94,
+        "y": 115.5,
+        "width": 107.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the source: the origin;",
+      "normalized_text": "the source: the origin;",
+      "position": {
+        "x": 155.24,
+        "y": 116.13,
+        "width": 31.09,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "where something",
+      "normalized_text": "where something",
+      "position": {
+        "x": 158.41,
+        "y": 119.94,
+        "width": 23.48,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "thousands 0f people visit Alaska each year t0 see the natural beauty Of the",
+      "normalized_text": "thousands 0f people visit Alaska each year t0 see the natural beauty Of the",
+      "position": {
+        "x": 31.94,
+        "y": 122.69,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "comes from",
+      "normalized_text": "comes from",
+      "position": {
+        "x": 158.41,
+        "y": 123.96,
+        "width": 16.07,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "state. The purchase 0f Alaska in 1867 may have seemed like a bad decision",
+      "normalized_text": "state. The purchase 0f Alaska in 1867 may have seemed like a bad decision",
+      "position": {
+        "x": 31.94,
+        "y": 129.67,
+        "width": 113.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the time, but tOday we know that buying Alaska was certainly not a folly.",
+      "normalized_text": "the time, but tOday we know that buying Alaska was certainly not a folly.",
+      "position": {
+        "x": 35.53,
+        "y": 136.65,
+        "width": 111.03,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ldeas:",
+      "normalized_text": "ldeas:",
+      "position": {
+        "x": 36.8,
+        "y": 145.53,
+        "width": 8.88,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Alaska is not a cold place a11 the time.",
+      "normalized_text": "• Alaska is not a cold place a11 the time.",
+      "position": {
+        "x": 36.8,
+        "y": 152.3,
+        "width": 61.54,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• lt was not a waste Of money.",
+      "normalized_text": "• lt was not a waste Of money.",
+      "position": {
+        "x": 117.17,
+        "y": 152.51,
+        "width": 46.53,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Alaska is 1沁t a barren place all the time.",
+      "normalized_text": "• Alaska is 1沁t a barren place all the time.",
+      "position": {
+        "x": 36.8,
+        "y": 158.22,
+        "width": 65.14,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "- RUSSIA",
+      "normalized_text": "- RUSSIA",
+      "position": {
+        "x": 63.87,
+        "y": 174.72,
+        "width": 16.07,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Arctic Ocean",
+      "normalized_text": "Arctic Ocean",
+      "position": {
+        "x": 95.59,
+        "y": 177.47,
+        "width": 19.03,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 157.35,
+        "y": 181.92,
+        "width": 6.34,
+        "height": 7.19,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Bering",
+      "normalized_text": "Bering",
+      "position": {
+        "x": 58.37,
+        "y": 185.09,
+        "width": 9.52,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sea",
+      "normalized_text": "Sea",
+      "position": {
+        "x": 60.7,
+        "y": 190.17,
+        "width": 4.65,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Alaska",
+      "normalized_text": "Alaska",
+      "position": {
+        "x": 78.89,
+        "y": 198.2,
+        "width": 10.15,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(Ⅵ5.)",
+      "normalized_text": "(Ⅵ5.)",
+      "position": {
+        "x": 81.21,
+        "y": 201.38,
+        "width": 5.5,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A M E R I",
+      "normalized_text": "A M E R I",
+      "position": {
+        "x": 96.02,
+        "y": 241.78,
+        "width": 26.23,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "U N 1 T E D S T A T E S",
+      "normalized_text": "U N 1 T E D S T A T E S",
+      "position": {
+        "x": 96.44,
+        "y": 252.57,
+        "width": 41.45,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "132",
+      "normalized_text": "132",
+      "position": {
+        "x": 8.46,
+        "y": 265.47,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 6 • Definition Paragraphs",
+      "normalized_text": "UNIT 6 • Definition Paragraphs",
+      "position": {
+        "x": 17.98,
+        "y": 265.26,
+        "width": 46.95,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_150_01",
+      "type": "photo_or_illustration",
+      "x_mm": 44.41,
+      "y_mm": 165.84,
+      "width_mm": 124.57,
+      "height_mm": 96.46,
+      "coverage_ratio": 0.209
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "page_id": "PAGE_219",
+  "page_number": 219,
+  "printed_page": 201,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_219.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.11
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 70",
+      "normalized_text": "ExampIe Paragraph 70",
+      "position": {
+        "x": 137.26,
+        "y": 15.44,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Background 0f lneverthoughtl could dO it, butl finally conquered my Of",
+      "normalized_text": "Background 0f lneverthoughtl could dO it, butl finally conquered my Of",
+      "position": {
+        "x": 23.48,
+        "y": 28.98,
+        "width": 152.49,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(topic sentence)",
+      "normalized_text": "(topic sentence)",
+      "position": {
+        "x": 23.48,
+        "y": 32.79,
+        "width": 21.57,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "public speaking• At the beginning 0f the semester, 뼈 English teacher",
+      "normalized_text": "public speaking• At the beginning 0f the semester, 뼈 English teacher",
+      "position": {
+        "x": 70.43,
+        "y": 33.63,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "assigned us the difficult task 0f speaking in front 0f the class for three",
+      "normalized_text": "assigned us the difficult task 0f speaking in front 0f the class for three",
+      "position": {
+        "x": 70.43,
+        "y": 38.29,
+        "width": 106.8,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Beginning ofstory -- minutes, and I worried about it fOr the next twO months. have always",
+      "normalized_text": "Beginning ofstory -- minutes, and I worried about it fOr the next twO months. have always",
+      "position": {
+        "x": 23.48,
+        "y": 42.73,
+        "width": 155.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "been afraid 0f making a speech in public. I wrote all Of my ideas note",
+      "normalized_text": "been afraid 0f making a speech in public. I wrote all Of my ideas note",
+      "position": {
+        "x": 70.43,
+        "y": 47.38,
+        "width": 111.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cards. 1 practiced my speech with my notes in front of a mirror, in front of",
+      "normalized_text": "cards. 1 practiced my speech with my notes in front of a mirror, in front of",
+      "position": {
+        "x": 70.43,
+        "y": 52.04,
+        "width": 114.84,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "my cat, and in front Ofmy husband. Would 1 be able tO make my speech",
+      "normalized_text": "my cat, and in front Ofmy husband. Would 1 be able tO make my speech",
+      "position": {
+        "x": 70.43,
+        "y": 56.48,
+        "width": 111.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Middle of story",
+      "normalized_text": "Middle of story",
+      "position": {
+        "x": 23.48,
+        "y": 61.34,
+        "width": 20.73,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "- in front 0f my class? When the day 0f my speech came, I was ready•",
+      "normalized_text": "- in front 0f my class? When the day 0f my speech came, I was ready•",
+      "position": {
+        "x": 51.82,
+        "y": 61.13,
+        "width": 122.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AS I reached the podium, 1 looked at my audience and smiled. lhen I",
+      "normalized_text": "AS I reached the podium, 1 looked at my audience and smiled. lhen I",
+      "position": {
+        "x": 70.43,
+        "y": 65.79,
+        "width": 107.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "looked down at my note cards. At that moment, realized that I had the",
+      "normalized_text": "looked down at my note cards. At that moment, realized that I had the",
+      "position": {
+        "x": 70.22,
+        "y": 70.44,
+        "width": 111.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wrong information. These were the notes for my biology test, 1沁t the",
+      "normalized_text": "wrong information. These were the notes for my biology test, 1沁t the",
+      "position": {
+        "x": 70.22,
+        "y": 74.88,
+        "width": 106.38,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information about my speech! 1 closed my eyes and t00k a deep breath.",
+      "normalized_text": "information about my speech! 1 closed my eyes and t00k a deep breath.",
+      "position": {
+        "x": 70.43,
+        "y": 79.54,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Without further hesitation, began the speech. TO my surprise, the",
+      "normalized_text": "Without further hesitation, began the speech. TO my surprise, the",
+      "position": {
+        "x": 70.22,
+        "y": 84.19,
+        "width": 103.42,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "End of 다한,/",
+      "normalized_text": "End of 다한,/",
+      "position": {
+        "x": 23.26,
+        "y": 88.84,
+        "width": 16.71,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "- words flowed from my mouth. Three minutes later, it was 이℃r. Everyone",
+      "normalized_text": "- words flowed from my mouth. Three minutes later, it was 이℃r. Everyone",
+      "position": {
+        "x": 51.6,
+        "y": 88.63,
+        "width": 130.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "applauded my speech that day, and I left that room feeling like a winner.",
+      "normalized_text": "applauded my speech that day, and I left that room feeling like a winner.",
+      "position": {
+        "x": 70.22,
+        "y": 93.28,
+        "width": 111.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Topic Sentence",
+      "normalized_text": "The Topic Sentence",
+      "position": {
+        "x": 23.48,
+        "y": 110.21,
+        "width": 34.9,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The first sentence in the paragraph—the topic sentence—gives background information about",
+      "normalized_text": "The first sentence in the paragraph—the topic sentence—gives background information about",
+      "position": {
+        "x": 34.26,
+        "y": 116.98,
+        "width": 145.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the Story. The writer introduces the main character—the writer herself—and prepares her readers for",
+      "normalized_text": "the Story. The writer introduces the main character—the writer herself—and prepares her readers for",
+      "position": {
+        "x": 23.05,
+        "y": 121.63,
+        "width": 156.29,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the action that will come. The reader can guess from this first sentence that the Story will probably be",
+      "normalized_text": "the action that will come. The reader can guess from this first sentence that the Story will probably be",
+      "position": {
+        "x": 23.26,
+        "y": 126.07,
+        "width": 156.29,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "about what the writer did or what happened that made her less afraid 0f public speaking",
+      "normalized_text": "about what the writer did or what happened that made her less afraid 0f public speaking",
+      "position": {
+        "x": 23.26,
+        "y": 130.73,
+        "width": 136.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Beginning Of the Story",
+      "normalized_text": "The Beginning Of the Story",
+      "position": {
+        "x": 23.48,
+        "y": 144.69,
+        "width": 49.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "topic sentence is the beginning ofthe paragraph, but it is not usually the beginning 0f the",
+      "normalized_text": "topic sentence is the beginning ofthe paragraph, but it is not usually the beginning 0f the",
+      "position": {
+        "x": 40.82,
+        "y": 151.67,
+        "width": 138.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "story. The main action begins after the topic sentence. NOt all narratives contain action. lhey may be",
+      "normalized_text": "story. The main action begins after the topic sentence. NOt all narratives contain action. lhey may be",
+      "position": {
+        "x": 23.26,
+        "y": 156.11,
+        "width": 155.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "about a problem or a conflict. ln this paragraph, the writer has a problem—she has t0 make a speech in",
+      "normalized_text": "about a problem or a conflict. ln this paragraph, the writer has a problem—she has t0 make a speech in",
+      "position": {
+        "x": 23.26,
+        "y": 160.76,
+        "width": 159.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "front Of the class, but she is afraid 0f public speaking",
+      "normalized_text": "front Of the class, but she is afraid 0f public speaking",
+      "position": {
+        "x": 23.05,
+        "y": 165.42,
+        "width": 81.42,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Middle Of the Story",
+      "normalized_text": "The Middle Of the Story",
+      "position": {
+        "x": 23.26,
+        "y": 179.17,
+        "width": 43.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "After the beginning part, you W11161M the middle part Of the Story. The middle part is where the",
+      "normalized_text": "After the beginning part, you W11161M the middle part Of the Story. The middle part is where the",
+      "position": {
+        "x": 34.05,
+        "y": 186.15,
+        "width": 148.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "main action or problem occurs. ln this paragraph, that action or problem is the speech. When the writer",
+      "normalized_text": "main action or problem occurs. ln this paragraph, that action or problem is the speech. When the writer",
+      "position": {
+        "x": 23.05,
+        "y": 190.8,
+        "width": 161.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "st00d in front ofthe class, she discovered that she had biology notes instead 0f speech notes.",
+      "normalized_text": "st00d in front ofthe class, she discovered that she had biology notes instead 0f speech notes.",
+      "position": {
+        "x": 23.05,
+        "y": 195.45,
+        "width": 142.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The End of the Story",
+      "normalized_text": "The End of the Story",
+      "position": {
+        "x": 23.26,
+        "y": 209.2,
+        "width": 37.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "11k end ofthe story gives the final action or result. If there is a problem or conflict in the Story,",
+      "normalized_text": "11k end ofthe story gives the final action or result. If there is a problem or conflict in the Story,",
+      "position": {
+        "x": 34.05,
+        "y": 216.18,
+        "width": 146.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the 5이uti이1 is presented here. ln this paragraph, the story has a happy ending. Because the writer had",
+      "normalized_text": "the 5이uti이1 is presented here. ln this paragraph, the story has a happy ending. Because the writer had",
+      "position": {
+        "x": 23.05,
+        "y": 220.84,
+        "width": 157.35,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "practiced the speech 50 many umes, she was able tO remember it without her notes. The writer learned",
+      "normalized_text": "practiced the speech 50 many umes, she was able tO remember it without her notes. The writer learned",
+      "position": {
+        "x": 23.05,
+        "y": 225.49,
+        "width": 158.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that she had the ability t0 make a speech in front 0f a group•",
+      "normalized_text": "that she had the ability t0 make a speech in front 0f a group•",
+      "position": {
+        "x": 23.05,
+        "y": 229.93,
+        "width": 92.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,85 @@
+{
+  "project_id": "REPRO_BOOK_002",
+  "target_book_id": "BOOK_002",
+  "theme": "Sustainable Cities & Ocean Innovation",
+  "cefr_level": "A2 (High-Beginner)",
+  "generated_without_pdf": true,
+  "units": [
+    {
+      "unit_id": "UNIT_001",
+      "new_title": "Understanding Sentence Basics",
+      "new_theme": "Eco-Architecture & Smart Transit",
+      "pages": [
+        {
+          "page_id": "PAGE_018",
+          "printed_page": 2,
+          "layout_id": "TPL_UNIT_OPENER_LEFT",
+          "slots": {
+            "unit_number": 1,
+            "unit_title": "Understanding Sentence Basics",
+            "photo_prompt": "Aerial view of a green rooftop garden tower in Singapore at sunrise",
+            "objectives": [
+              "Master understanding sentence basics structure",
+              "Apply academic collocations and editing techniques",
+              "Write a cohesive paragraph about a sustainable city"
+            ]
+          }
+        },
+        {
+          "page_id": "PAGE_019",
+          "printed_page": 3,
+          "layout_id": "TPL_UNIT_OPENER_RIGHT",
+          "slots": {
+            "photo_caption": "Vertical forest apartments in a coastal metropolis",
+            "freewrite_prompt": "Write five sentences describing how nature and cities work together in this photo."
+          }
+        },
+        {
+          "page_id": "PAGE_020",
+          "printed_page": 4,
+          "layout_id": "TPL_GRAMMAR_INTRO",
+          "slots": {
+            "section_title": "GRAMMAR FOR WRITING",
+            "subsection_title": "Understanding Sentence Basics",
+            "intro_text": "Strong academic writing relies on clear clause structure and unified ideas:",
+            "bullet_points": [
+              "Every sentence requires a clear subject and main verb",
+              "Supporting sentences connect directly to the controlling idea",
+              "Consistent punctuation and capitalization ensure readability"
+            ],
+            "closing_intro": "Study how the subject, verb, and controlling idea work together in each model sentence.",
+            "table_headers": [
+              "SENTENCE",
+              "SUBJECT",
+              "VERB"
+            ],
+            "table_rows": [
+              [
+                "Solar panels power the green library.",
+                "Solar panels",
+                "power"
+              ],
+              [
+                "Urban parks cool busy neighborhoods.",
+                "Urban parks",
+                "cool"
+              ],
+              [
+                "Electric ferries cross the harbor quietly.",
+                "Electric ferries",
+                "cross"
+              ]
+            ],
+            "punctuation_note": "Check every sentence for subject-verb agreement and end punctuation before finalizing your paragraph.",
+            "examples": [
+              "Singapore designs gardens on tall buildings. (statement)",
+              "How can cities reduce heat naturally? (question)"
+            ],
+            "photo_caption": "Architects inspect rainwater gardens atop a municipal transit hub.",
+            "running_footer": "4   UNIT 1 • Understanding Sentence Basics"
+          }
+        }
+      ]
+    }
+  ]
+}

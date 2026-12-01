@@ -1,0 +1,666 @@
+{
+  "page_id": "PAGE_259",
+  "page_number": 259,
+  "printed_page": 243,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_259.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.103
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Step 2",
+      "normalized_text": "Step 2",
+      "position": {
+        "x": 22.63,
+        "y": 8.25,
+        "width": 17.34,
+        "height": 5.29,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the teacher comments on the first draft 0f \"My Saddest Day.\" Are these the same things that",
+      "normalized_text": "Read the teacher comments on the first draft 0f \"My Saddest Day.\" Are these the same things that",
+      "position": {
+        "x": 33.2,
+        "y": 15.45,
+        "width": 150.16,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "y飜1 noticed?",
+      "normalized_text": "y飜1 noticed?",
+      "position": {
+        "x": 22.42,
+        "y": 19.9,
+        "width": 19.25,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My Saddest Day",
+      "normalized_text": "My Saddest Day",
+      "position": {
+        "x": 86.5,
+        "y": 36.62,
+        "width": 31.94,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Revwevwber",
+      "normalized_text": "Revwevwber",
+      "position": {
+        "x": 28.34,
+        "y": 41.49,
+        "width": 17.34,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO",
+      "normalized_text": "tO",
+      "position": {
+        "x": 28.34,
+        "y": 45.93,
+        "width": 2.96,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "The day 1 came for the U.S.@my saddest. That night my family gave me 1 big party.We@)",
+      "normalized_text": "The day 1 came for the U.S.@my saddest. That night my family gave me 1 big party.We@)",
+      "position": {
+        "x": 28.55,
+        "y": 49.32,
+        "width": 147.2,
+        "height": 6.35,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There \"be\" form with past",
+      "normalized_text": "There \"be\" form with past",
+      "position": {
+        "x": 56.47,
+        "y": 54.82,
+        "width": 63.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "up a11 night. ln the morning, 궤 the people@ö)to the airport. Weaand said good-bye.",
+      "normalized_text": "up a11 night. ln the morning, 궤 the people@ö)to the airport. Weaand said good-bye.",
+      "position": {
+        "x": 28.76,
+        "y": 58.84,
+        "width": 146.14,
+        "height": 5.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for six months. now i feel better. that was my saddest day.",
+      "normalized_text": "for six months. now i feel better. that was my saddest day.",
+      "position": {
+        "x": 28.55,
+        "y": 77.68,
+        "width": 87.98,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "丫이4 have S이1&4 900d ideas paraøraph. reaLLU 년0凶r tOPiO sewtewoe",
+      "normalized_text": "丫이4 have S이1&4 900d ideas paraøraph. reaLLU 년0凶r tOPiO sewtewoe",
+      "position": {
+        "x": 39.13,
+        "y": 86.78,
+        "width": 129.86,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sewtewoe. FtoweVer, wriEe about three differewt frames 丫bk",
+      "normalized_text": "sewtewoe. FtoweVer, wriEe about three differewt frames 丫bk",
+      "position": {
+        "x": 56.68,
+        "y": 91.23,
+        "width": 113.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "about the b이4 Left UOkr 0이æwer년, arrLVed 0,& the L4wited States,",
+      "normalized_text": "about the b이4 Left UOkr 0이æwer년, arrLVed 0,& the L4wited States,",
+      "position": {
+        "x": 37.86,
+        "y": 95.04,
+        "width": 136.62,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "awd Si,K movvths after UO,4 arrived. Chooce OWe of these times avvd write about that. t'd",
+      "normalized_text": "awd Si,K movvths after UO,4 arrived. Chooce OWe of these times avvd write about that. t'd",
+      "position": {
+        "x": 28.34,
+        "y": 99.27,
+        "width": 142.33,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reaLLb tO ab0kt",
+      "normalized_text": "reaLLb tO ab0kt",
+      "position": {
+        "x": 28.55,
+        "y": 103.72,
+        "width": 42.09,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "verbs: 丫0“ review the ruLes for 丫b眞 had a",
+      "normalized_text": "verbs: 丫0“ review the ruLes for 丫b眞 had a",
+      "position": {
+        "x": 39.13,
+        "y": 112.18,
+        "width": 129.43,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "VerU hard ALSO, be earefuL with fOrms. The forms",
+      "normalized_text": "VerU hard ALSO, be earefuL with fOrms. The forms",
+      "position": {
+        "x": 28.34,
+        "y": 116.42,
+        "width": 139.16,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "distraot from bour ideas. | oorreoted UOkr first mistake. the others |'`'4 ciroLed.",
+      "normalized_text": "distraot from bour ideas. | oorreoted UOkr first mistake. the others |'`'4 ciroLed.",
+      "position": {
+        "x": 28.34,
+        "y": 120.44,
+        "width": 137.89,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| kvvderLü•ved some errors. PLease these, tOO.",
+      "normalized_text": "| kvvderLü•ved some errors. PLease these, tOO.",
+      "position": {
+        "x": 39.34,
+        "y": 128.9,
+        "width": 101.09,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Step 3",
+      "normalized_text": "Step 3",
+      "position": {
+        "x": 22.21,
+        "y": 152.61,
+        "width": 17.34,
+        "height": 5.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOW read the second draft ofthis paper. HOW is it the same as the first draft? How is it different?",
+      "normalized_text": "NOW read the second draft ofthis paper. HOW is it the same as the first draft? How is it different?",
+      "position": {
+        "x": 32.78,
+        "y": 159.81,
+        "width": 148.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Did the writer fix a11 the sentence mistakes?",
+      "normalized_text": "Did the writer fix a11 the sentence mistakes?",
+      "position": {
+        "x": 22.0,
+        "y": 164.25,
+        "width": 66.83,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My Saddest Day",
+      "normalized_text": "My Saddest Day",
+      "position": {
+        "x": 89.04,
+        "y": 182.45,
+        "width": 26.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The mght before I came for the U.S. was my saddest day. That night my family gave me",
+      "normalized_text": "The mght before I came for the U.S. was my saddest day. That night my family gave me",
+      "position": {
+        "x": 39.13,
+        "y": 189.23,
+        "width": 133.87,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a big party. All my family and friends were come tO it. We sang, danced, and ate many food. We",
+      "normalized_text": "a big party. All my family and friends were come tO it. We sang, danced, and ate many food. We",
+      "position": {
+        "x": 28.34,
+        "y": 196.0,
+        "width": 146.56,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "stayed up all night. We talked about my new life. When everyone left, we cried and said good-",
+      "normalized_text": "stayed up all night. We talked about my new life. When everyone left, we cried and said good-",
+      "position": {
+        "x": 28.34,
+        "y": 203.2,
+        "width": 144.03,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bye. They kissed and hugged me. 1 think I will not see them ever again. Finally, I went tO bed at",
+      "normalized_text": "bye. They kissed and hugged me. 1 think I will not see them ever again. Finally, I went tO bed at",
+      "position": {
+        "x": 28.13,
+        "y": 210.18,
+        "width": 146.14,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4:00 in the morning• However, I could not sleep because I was SO sad. 1 was sad in the United",
+      "normalized_text": "4:00 in the morning• However, I could not sleep because I was SO sad. 1 was sad in the United",
+      "position": {
+        "x": 28.13,
+        "y": 217.38,
+        "width": 142.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "States for six months. Now I feel better, but that was my saddest day.",
+      "normalized_text": "States for six months. Now I feel better, but that was my saddest day.",
+      "position": {
+        "x": 28.34,
+        "y": 224.36,
+        "width": 104.27,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Editing Your Writing",
+      "normalized_text": "Editing Your Writing",
+      "position": {
+        "x": 159.04,
+        "y": 263.31,
+        "width": 30.67,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "243",
+      "normalized_text": "243",
+      "position": {
+        "x": 194.57,
+        "y": 263.73,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_259_02",
+      "type": "photo_or_illustration",
+      "x_mm": 56.68,
+      "y_mm": 46.35,
+      "width_mm": 116.96,
+      "height_mm": 26.88,
+      "coverage_ratio": 0.055
+    },
+    {
+      "region_id": "IMG_259_01",
+      "type": "photo_or_illustration",
+      "x_mm": 28.34,
+      "y_mm": 86.99,
+      "width_mm": 145.93,
+      "height_mm": 20.74,
+      "coverage_ratio": 0.053
+    }
+  ]
+}

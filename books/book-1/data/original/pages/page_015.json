@@ -1,0 +1,617 @@
+{
+  "page_id": "PAGE_015",
+  "page_number": 15,
+  "printed_page": "xv",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "preface_overview",
+  "pedagogical_purpose": "Front matter overview and series introduction.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_015.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.057
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Lynn Meng, Union County C011ege—Elizabeth, New Jersey",
+      "normalized_text": "Lynn Meng, Union County C011ege—Elizabeth, New Jersey",
+      "position": {
+        "x": 31.51,
+        "y": 11.01,
+        "width": 92.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Zoe lsaacson, Queens College, New York",
+      "normalized_text": "Zoe lsaacson, Queens College, New York",
+      "position": {
+        "x": 31.51,
+        "y": 15.66,
+        "width": 64.08,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sherwin Kizner, Queens C011ege, New York",
+      "normalized_text": "Sherwin Kizner, Queens C011ege, New York",
+      "position": {
+        "x": 31.51,
+        "y": 20.11,
+        "width": 68.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Linnea Spitzer, Portland State University, Oregon",
+      "normalized_text": "Linnea Spitzer, Portland State University, Oregon",
+      "position": {
+        "x": 31.51,
+        "y": 24.76,
+        "width": 77.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jennifer Stenseth, Portland State University, Oregon",
+      "normalized_text": "Jennifer Stenseth, Portland State University, Oregon",
+      "position": {
+        "x": 31.51,
+        "y": 29.42,
+        "width": 81.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rebecca Valdovinos, Oregon State University, (1)re뿌)11",
+      "normalized_text": "Rebecca Valdovinos, Oregon State University, (1)re뿌)11",
+      "position": {
+        "x": 31.72,
+        "y": 34.08,
+        "width": 84.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Renata Ruff, Prince M0hammed University, Saudi Arabia",
+      "normalized_text": "Renata Ruff, Prince M0hammed University, Saudi Arabia",
+      "position": {
+        "x": 31.51,
+        "y": 38.52,
+        "width": 89.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ya Li 대”, National Taichung University Of Science and Technology, Taiwan",
+      "normalized_text": "Ya Li 대”, National Taichung University Of Science and Technology, Taiwan",
+      "position": {
+        "x": 31.51,
+        "y": 43.18,
+        "width": 119.7,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Kuei-ping Hsu, National Tsing Hua University, Taiwan",
+      "normalized_text": "Kuei-ping Hsu, National Tsing Hua University, Taiwan",
+      "position": {
+        "x": 31.72,
+        "y": 47.84,
+        "width": 85.02,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Morris Huang, National Taiwan University of Science Technology, Taiwan",
+      "normalized_text": "Morris Huang, National Taiwan University of Science Technology, Taiwan",
+      "position": {
+        "x": 31.51,
+        "y": 52.49,
+        "width": 122.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Cheng-Che Lin, Tainan University 0fTechnology, Taiwan",
+      "normalized_text": "Cheng-Che Lin, Tainan University 0fTechnology, Taiwan",
+      "position": {
+        "x": 31.72,
+        "y": 56.94,
+        "width": 89.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Rita Yeh, Chia Nan University of Pharmacy and Science, Taiwan",
+      "normalized_text": "Rita Yeh, Chia Nan University of Pharmacy and Science, Taiwan",
+      "position": {
+        "x": 31.51,
+        "y": 61.59,
+        "width": 100.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Nguyen Chanh Tri, Vietnam Australia lnternational Scho이, Vietnam",
+      "normalized_text": "Nguyen Chanh Tri, Vietnam Australia lnternational Scho이, Vietnam",
+      "position": {
+        "x": 31.51,
+        "y": 66.25,
+        "width": 108.07,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Mai Minh Tien, Vietnam Australia lnternational Scho()1, Vietnam",
+      "normalized_text": "Mai Minh Tien, Vietnam Australia lnternational Scho()1, Vietnam",
+      "position": {
+        "x": 31.51,
+        "y": 70.91,
+        "width": 102.36,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tuan Nguyen, Vietnam Australia lnternational School, Vietnam",
+      "normalized_text": "Tuan Nguyen, Vietnam Australia lnternational School, Vietnam",
+      "position": {
+        "x": 31.51,
+        "y": 75.35,
+        "width": 99.61,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Nguyen Thi Thanh The, Vietnam Australia lnternational School, Vietnam",
+      "normalized_text": "Nguyen Thi Thanh The, Vietnam Australia lnternational School, Vietnam",
+      "position": {
+        "x": 31.51,
+        "y": 80.01,
+        "width": 115.69,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Nguyen Vu Minh Phuong, Vietnam Australia lnternational Sch001, Vietnam",
+      "normalized_text": "Nguyen Vu Minh Phuong, Vietnam Australia lnternational Sch001, Vietnam",
+      "position": {
+        "x": 31.51,
+        "y": 84.67,
+        "width": 119.07,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Colleen Comidy, Seattle Central Community College, Washington",
+      "normalized_text": "Colleen Comidy, Seattle Central Community College, Washington",
+      "position": {
+        "x": 31.72,
+        "y": 89.11,
+        "width": 103.42,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Cindy Etter, Umversity 0fWashington, Washington",
+      "normalized_text": "Cindy Etter, Umversity 0fWashington, Washington",
+      "position": {
+        "x": 31.72,
+        "y": 93.77,
+        "width": 80.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Kris Hardy, Seattle Central Community C011ege, Washington",
+      "normalized_text": "Kris Hardy, Seattle Central Community C011ege, Washington",
+      "position": {
+        "x": 31.72,
+        "y": 98.42,
+        "width": 94.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Liese Rajesh, Seattle Central Community C011ege, Washington",
+      "normalized_text": "Liese Rajesh, Seattle Central Community C011ege, Washington",
+      "position": {
+        "x": 31.51,
+        "y": 103.08,
+        "width": 97.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Finally, many thanks go t0 the thousands ofour students who have taught us throughout our",
+      "normalized_text": "Finally, many thanks go t0 the thousands ofour students who have taught us throughout our",
+      "position": {
+        "x": 31.72,
+        "y": 112.82,
+        "width": 143.18,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "teaching careers what ESL/EFL C011WOSiti011 ought tO be. Without them, this work would have been",
+      "normalized_text": "teaching careers what ESL/EFL C011WOSiti011 ought tO be. Without them, this work would have been",
+      "position": {
+        "x": 20.73,
+        "y": 117.26,
+        "width": 153.54,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "impossible.",
+      "normalized_text": "impossible.",
+      "position": {
+        "x": 20.73,
+        "y": 121.92,
+        "width": 17.13,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Keith S. Folse",
+      "normalized_text": "Keith S. Folse",
+      "position": {
+        "x": 164.75,
+        "y": 129.12,
+        "width": 21.15,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "April Muchmore- VOkoun",
+      "normalized_text": "April Muchmore- VOkoun",
+      "position": {
+        "x": 145.72,
+        "y": 133.77,
+        "width": 40.18,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Elena Vestri Solomon",
+      "normalized_text": "Elena Vestri Solomon",
+      "position": {
+        "x": 151.64,
+        "y": 138.43,
+        "width": 34.26,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Acknowledgements",
+      "normalized_text": "Acknowledgements",
+      "position": {
+        "x": 164.54,
+        "y": 263.1,
+        "width": 29.61,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "XV",
+      "normalized_text": "XV",
+      "position": {
+        "x": 197.96,
+        "y": 263.95,
+        "width": 4.02,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_015_01",
+      "type": "photo_or_illustration",
+      "x_mm": 31.94,
+      "y_mm": 17.57,
+      "width_mm": 31.09,
+      "height_mm": 55.46,
+      "coverage_ratio": 0.03
+    }
+  ]
+}

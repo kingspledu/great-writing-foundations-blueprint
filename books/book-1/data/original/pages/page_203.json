@@ -1,0 +1,207 @@
+{
+  "page_id": "PAGE_203",
+  "page_number": 203,
+  "printed_page": 187,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_203.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.038
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Romansch is a language. This language comes from Latin.",
+      "normalized_text": "3. Romansch is a language. This language comes from Latin.",
+      "position": {
+        "x": 25.8,
+        "y": 10.79,
+        "width": 94.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Bolivia is a South American country. Th1S country does not have a coastline.",
+      "normalized_text": "4. Bolivia is a South American country. Th1S country does not have a coastline.",
+      "position": {
+        "x": 25.8,
+        "y": 36.19,
+        "width": 122.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Nasi lemak is a Malaysian dish. 'lhis dish uses white rice and coconut milk.",
+      "normalized_text": "5. Nasi lemak is a Malaysian dish. 'lhis dish uses white rice and coconut milk.",
+      "position": {
+        "x": 26.01,
+        "y": 61.59,
+        "width": 120.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Dante Alighieri was an ltalian writer. He wrote 1he Divine Comedy.",
+      "normalized_text": "6. Dante Alighieri was an ltalian writer. He wrote 1he Divine Comedy.",
+      "position": {
+        "x": 26.23,
+        "y": 87.21,
+        "width": 108.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. A meerkat is a rodent. lt is a native Africa.",
+      "normalized_text": "7. A meerkat is a rodent. lt is a native Africa.",
+      "position": {
+        "x": 26.44,
+        "y": 112.61,
+        "width": 73.81,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. lhe Titanicwas a ship. lt sank in the North Atlantic Ocean in 1912.",
+      "normalized_text": "8. lhe Titanicwas a ship. lt sank in the North Atlantic Ocean in 1912.",
+      "position": {
+        "x": 26.44,
+        "y": 138.0,
+        "width": 108.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. A coach is a person. 'lhis person trains athletes t0 perform well in sports.",
+      "normalized_text": "9. A coach is a person. 'lhis person trains athletes t0 perform well in sports.",
+      "position": {
+        "x": 26.65,
+        "y": 163.4,
+        "width": 117.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. The Burj AI Arab is a famous building is 예 the coast 0fDubai.",
+      "normalized_text": "10. The Burj AI Arab is a famous building is 예 the coast 0fDubai.",
+      "position": {
+        "x": 24.96,
+        "y": 188.8,
+        "width": 107.86,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "187",
+      "normalized_text": "187",
+      "position": {
+        "x": 198.38,
+        "y": 262.25,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,127 @@
+{
+  "page_id": "PAGE_318",
+  "page_number": 318,
+  "printed_page": 300,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_318.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.02
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. lsthe paragraph indented? ayes 그no lfyouanswered ,10, the areawhere it should be",
+      "normalized_text": "7. lsthe paragraph indented? ayes 그no lfyouanswered ,10, the areawhere it should be",
+      "position": {
+        "x": 27.92,
+        "y": 12.48,
+        "width": 156.93,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "indented.",
+      "normalized_text": "indented.",
+      "position": {
+        "x": 32.78,
+        "y": 22.85,
+        "width": 14.59,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Are any key nouns repeated? yes 그 no give an example.",
+      "normalized_text": "8. Are any key nouns repeated? yes 그 no give an example.",
+      "position": {
+        "x": 27.71,
+        "y": 33.0,
+        "width": 112.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. lfyou have ideas or suggestions for making the paragraph better, write them here.",
+      "normalized_text": "9. lfyou have ideas or suggestions for making the paragraph better, write them here.",
+      "position": {
+        "x": 27.71,
+        "y": 57.32,
+        "width": 131.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "300 Appendix 2",
+      "normalized_text": "300 Appendix 2",
+      "position": {
+        "x": 9.31,
+        "y": 264.2,
+        "width": 26.23,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

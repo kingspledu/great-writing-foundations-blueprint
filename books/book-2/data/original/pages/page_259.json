@@ -1,0 +1,377 @@
+{
+  "page_id": "PAGE_259",
+  "page_number": 259,
+  "printed_page": 241,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 11 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_259.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.354
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Timed Writing",
+      "normalized_text": "Timed Writing",
+      "position": {
+        "x": 22.21,
+        "y": 20.73,
+        "width": 33.63,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln many classes, you will be asked t0 write short essays wlthin a limited amount oftime. G00d",
+      "normalized_text": "ln many classes, you will be asked t0 write short essays wlthin a limited amount oftime. G00d",
+      "position": {
+        "x": 33.42,
+        "y": 27.5,
+        "width": 145.93,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "writers use their time msely by reading the writing prompt two or three times, spending a few minutes",
+      "normalized_text": "writers use their time msely by reading the writing prompt two or three times, spending a few minutes",
+      "position": {
+        "x": 22.21,
+        "y": 32.15,
+        "width": 159.46,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "brainstorming the t叩ic, and outlining their ideas before they begin writing their draft. By doing these",
+      "normalized_text": "brainstorming the t叩ic, and outlining their ideas before they begin writing their draft. By doing these",
+      "position": {
+        "x": 22.21,
+        "y": 36.59,
+        "width": 158.41,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "steps, they Often have time t0 review their writing before they turn it in. ln this assignment, your",
+      "normalized_text": "steps, they Often have time t0 review their writing before they turn it in. ln this assignment, your",
+      "position": {
+        "x": 22.21,
+        "y": 41.25,
+        "width": 149.52,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "instructor will give you a time limit for writing a basic essay in class.",
+      "normalized_text": "instructor will give you a time limit for writing a basic essay in class.",
+      "position": {
+        "x": 22.21,
+        "y": 45.9,
+        "width": 105.75,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the essay guidelines and writing prompt below. 011 a piece Of paper, write a basic outline",
+      "normalized_text": "Read the essay guidelines and writing prompt below. 011 a piece Of paper, write a basic outline",
+      "position": {
+        "x": 33.42,
+        "y": 53.52,
+        "width": 145.08,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for this writing prompt (include the thesis statement and your three main points). 1Ⅵ1라1 you have",
+      "normalized_text": "for this writing prompt (include the thesis statement and your three main points). 1Ⅵ1라1 you have",
+      "position": {
+        "x": 22.21,
+        "y": 57.96,
+        "width": 151.85,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "completed your outline (try t0 use no more than five minutes), write a five-paragraph essay. lhe total",
+      "normalized_text": "completed your outline (try t0 use no more than five minutes), write a five-paragraph essay. lhe total",
+      "position": {
+        "x": 22.21,
+        "y": 62.82,
+        "width": 156.5,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "time for all your writing is 40 minutes.",
+      "normalized_text": "time for all your writing is 40 minutes.",
+      "position": {
+        "x": 22.0,
+        "y": 67.27,
+        "width": 59.85,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Essay Guidelines",
+      "normalized_text": "Essay Guidelines",
+      "position": {
+        "x": 27.28,
+        "y": 75.09,
+        "width": 27.71,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Remember t0 gwe your essay a title.",
+      "normalized_text": "• Remember t0 gwe your essay a title.",
+      "position": {
+        "x": 33.2,
+        "y": 82.92,
+        "width": 59.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Double-space your writing•",
+      "normalized_text": "• Double-space your writing•",
+      "position": {
+        "x": 33.2,
+        "y": 89.48,
+        "width": 45.68,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Write as legibly as possible (ifyou are not using 1 computer).",
+      "normalized_text": "• Write as legibly as possible (ifyou are not using 1 computer).",
+      "position": {
+        "x": 33.2,
+        "y": 96.25,
+        "width": 97.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• lnclude short introduction (with a thesis statement), three body paragraphs, and a conclusion.",
+      "normalized_text": "• lnclude short introduction (with a thesis statement), three body paragraphs, and a conclusion.",
+      "position": {
+        "x": 33.2,
+        "y": 103.02,
+        "width": 150.16,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What should happen tO students who are caught cheating on an exam?",
+      "normalized_text": "What should happen tO students who are caught cheating on an exam?",
+      "position": {
+        "x": 32.99,
+        "y": 120.15,
+        "width": 131.12,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Why?",
+      "normalized_text": "Why?",
+      "position": {
+        "x": 32.99,
+        "y": 125.44,
+        "width": 10.36,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_259_01",
+      "type": "photo_or_illustration",
+      "x_mm": 17.77,
+      "y_mm": 15.23,
+      "width_mm": 170.46,
+      "height_mm": 121.0,
+      "coverage_ratio": 0.359
+    }
+  ]
+}

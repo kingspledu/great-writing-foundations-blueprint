@@ -1,0 +1,607 @@
+{
+  "page_id": "PAGE_156",
+  "page_number": 156,
+  "printed_page": 140,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Unit 5 Grammar for Writing rules and structured tables.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_156.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.098
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "Grammar for Writing",
+      "normalized_text": "Grammar for Writing",
+      "position": {
+        "x": 28.34,
+        "y": 13.97,
+        "width": 75.93,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Verbs in Complex Sentences",
+      "normalized_text": "Verbs in Complex Sentences",
+      "position": {
+        "x": 28.13,
+        "y": 27.52,
+        "width": 72.12,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When, while, before and after are connecting words that are commonly used tO describe actions",
+      "normalized_text": "When, while, before and after are connecting words that are commonly used tO describe actions",
+      "position": {
+        "x": 39.34,
+        "y": 35.14,
+        "width": 146.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in the present in complex sentences.",
+      "normalized_text": "in the present in complex sentences.",
+      "position": {
+        "x": 28.13,
+        "y": 39.79,
+        "width": 55.62,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "While can describe tWO actions that occur at the same time. Y()11 can use present progressive in",
+      "normalized_text": "While can describe tWO actions that occur at the same time. Y()11 can use present progressive in",
+      "position": {
+        "x": 42.72,
+        "y": 47.62,
+        "width": 145.51,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "each part ofthe sentence, or you can use present progressive in 011e clause simple present",
+      "normalized_text": "each part ofthe sentence, or you can use present progressive in 011e clause simple present",
+      "position": {
+        "x": 43.36,
+        "y": 52.07,
+        "width": 144.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "iS no meaning.",
+      "normalized_text": "iS no meaning.",
+      "position": {
+        "x": 72.75,
+        "y": 56.94,
+        "width": 42.93,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Mark is listening 10 music while he !s_>yd_i_o_g the lnternet.",
+      "normalized_text": "Mark is listening 10 music while he !s_>yd_i_o_g the lnternet.",
+      "position": {
+        "x": 54.14,
+        "y": 63.71,
+        "width": 82.69,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Mark tO music while he surfs the lnternet.",
+      "normalized_text": "Mark tO music while he surfs the lnternet.",
+      "position": {
+        "x": 54.14,
+        "y": 68.37,
+        "width": 76.56,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When, after, before help describe the time order 0f activities in the present. The simple",
+      "normalized_text": "When, after, before help describe the time order 0f activities in the present. The simple",
+      "position": {
+        "x": 42.93,
+        "y": 74.72,
+        "width": 138.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "present tense (not present progressive) iS most Often used in bOth clauses.",
+      "normalized_text": "present tense (not present progressive) iS most Often used in bOth clauses.",
+      "position": {
+        "x": 43.36,
+        "y": 79.37,
+        "width": 113.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Mark listens tO music when he surfs the lnternet.",
+      "normalized_text": "Mark listens tO music when he surfs the lnternet.",
+      "position": {
+        "x": 54.14,
+        "y": 86.36,
+        "width": 70.64,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "After Mark finishes his homework, he watches television.",
+      "normalized_text": "After Mark finishes his homework, he watches television.",
+      "position": {
+        "x": 54.14,
+        "y": 90.8,
+        "width": 82.27,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Before Mark qoes tO bed, he brushes his teeth",
+      "normalized_text": "Before Mark qoes tO bed, he brushes his teeth",
+      "position": {
+        "x": 54.14,
+        "y": 95.46,
+        "width": 67.04,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "REMEMBER: When a connecting word begins the sentence, put a comma at the end Of the clause. DO",
+      "normalized_text": "REMEMBER: When a connecting word begins the sentence, put a comma at the end Of the clause. DO",
+      "position": {
+        "x": 28.55,
+        "y": 103.08,
+        "width": 157.14,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nOt use a comma when the connecting WOrd iS in the middle Of the sentence.",
+      "normalized_text": "nOt use a comma when the connecting WOrd iS in the middle Of the sentence.",
+      "position": {
+        "x": 28.55,
+        "y": 107.74,
+        "width": 118.22,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GO back and 100k at your paragraph about the soccer game in Activity 8. Can you add a complex",
+      "normalized_text": "GO back and 100k at your paragraph about the soccer game in Activity 8. Can you add a complex",
+      "position": {
+        "x": 39.34,
+        "y": 115.57,
+        "width": 149.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence tO it?",
+      "normalized_text": "sentence tO it?",
+      "position": {
+        "x": 28.55,
+        "y": 120.23,
+        "width": 21.78,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Practicing Complex Sentences in the Present",
+      "normalized_text": "Practicing Complex Sentences in the Present",
+      "position": {
+        "x": 57.74,
+        "y": 134.41,
+        "width": 97.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 9",
+      "normalized_text": "ACTIVITY 9",
+      "position": {
+        "x": 30.67,
+        "y": 134.83,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ask a partner the questions. Write his or her answers using a complex sentence. Use the appropriate",
+      "normalized_text": "Ask a partner the questions. Write his or her answers using a complex sentence. Use the appropriate",
+      "position": {
+        "x": 28.55,
+        "y": 142.03,
+        "width": 153.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "connecting WOrd.",
+      "normalized_text": "connecting WOrd.",
+      "position": {
+        "x": 28.55,
+        "y": 146.47,
+        "width": 26.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What are you doing while you are sitting in class?",
+      "normalized_text": "1. What are you doing while you are sitting in class?",
+      "position": {
+        "x": 28.97,
+        "y": 154.3,
+        "width": 80.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What do you usually dO when you wake up?",
+      "normalized_text": "2. What do you usually dO when you wake up?",
+      "position": {
+        "x": 28.76,
+        "y": 172.08,
+        "width": 72.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. After you eat breakfast in the morning, what d0 you do?",
+      "normalized_text": "3. After you eat breakfast in the morning, what d0 you do?",
+      "position": {
+        "x": 28.76,
+        "y": 189.65,
+        "width": 90.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. What dO you dO when you are not at school?",
+      "normalized_text": "4. What dO you dO when you are not at school?",
+      "position": {
+        "x": 28.76,
+        "y": 207.22,
+        "width": 73.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. While you are completing your classwork, what is your teacher doing?",
+      "normalized_text": "5. While you are completing your classwork, what is your teacher doing?",
+      "position": {
+        "x": 28.97,
+        "y": 225.0,
+        "width": 112.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "140",
+      "normalized_text": "140",
+      "position": {
+        "x": 11.21,
+        "y": 263.52,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 5 • Describing ACtions",
+      "normalized_text": "UNIT 5 • Describing ACtions",
+      "position": {
+        "x": 20.73,
+        "y": 263.52,
+        "width": 41.88,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

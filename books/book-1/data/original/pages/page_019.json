@@ -1,0 +1,177 @@
+{
+  "page_id": "PAGE_019",
+  "page_number": 19,
+  "printed_page": 3,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 1 right opener with continuation photo and Freewrite.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_019.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.963
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "OBJECTIVES To learn hOW tO write correct simple sentences",
+      "normalized_text": "OBJECTIVES To learn hOW tO write correct simple sentences",
+      "position": {
+        "x": 3.81,
+        "y": 4.66,
+        "width": 103.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO learn about subjects, verbs, and objects",
+      "normalized_text": "TO learn about subjects, verbs, and objects",
+      "position": {
+        "x": 30.03,
+        "y": 9.31,
+        "width": 70.0,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO practice the verb be and prepositions Of place",
+      "normalized_text": "TO practice the verb be and prepositions Of place",
+      "position": {
+        "x": 30.03,
+        "y": 13.97,
+        "width": 80.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "10 practice correct capitalization and punctuation",
+      "normalized_text": "10 practice correct capitalization and punctuation",
+      "position": {
+        "x": 30.03,
+        "y": 18.63,
+        "width": 81.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO understand editing and journaling",
+      "normalized_text": "TO understand editing and journaling",
+      "position": {
+        "x": 30.03,
+        "y": 23.07,
+        "width": 61.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Can you describe an",
+      "normalized_text": "Can you describe an",
+      "position": {
+        "x": 137.05,
+        "y": 255.48,
+        "width": 45.26,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "amazing place?",
+      "normalized_text": "amazing place?",
+      "position": {
+        "x": 136.84,
+        "y": 261.19,
+        "width": 34.9,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_019_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 274.74,
+      "coverage_ratio": 0.963
+    }
+  ]
+}

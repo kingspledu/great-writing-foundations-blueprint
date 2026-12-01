@@ -1,0 +1,637 @@
+{
+  "page_id": "PAGE_268",
+  "page_number": 268,
+  "printed_page": 250,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_268.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.204
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Step 6: Revise the First Draft",
+      "normalized_text": "Step 6: Revise the First Draft",
+      "position": {
+        "x": 27.07,
+        "y": 12.69,
+        "width": 68.1,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln this step, you will see how Susan used the suggestions and information tO revise her",
+      "normalized_text": "ln this step, you will see how Susan used the suggestions and information tO revise her",
+      "position": {
+        "x": 37.86,
+        "y": 17.98,
+        "width": 133.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph. This step consists ofthree parts:",
+      "normalized_text": "paragraph. This step consists ofthree parts:",
+      "position": {
+        "x": 26.86,
+        "y": 22.63,
+        "width": 67.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. React t0 the comments 예 the peer edlting sheet•",
+      "normalized_text": "1. React t0 the comments 예 the peer edlting sheet•",
+      "position": {
+        "x": 27.07,
+        "y": 29.19,
+        "width": 80.37,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Reread the paragraph and make changes.",
+      "normalized_text": "2. Reread the paragraph and make changes.",
+      "position": {
+        "x": 26.86,
+        "y": 35.96,
+        "width": 68.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Rewrite the paragraph one more time.",
+      "normalized_text": "3. Rewrite the paragraph one more time.",
+      "position": {
+        "x": 26.86,
+        "y": 42.52,
+        "width": 63.87,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here is what Susan wrote about the changes she decided tO make.",
+      "normalized_text": "Here is what Susan wrote about the changes she decided tO make.",
+      "position": {
+        "x": 37.65,
+        "y": 49.29,
+        "width": 101.3,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ read my paragraph again several tirnæ, Each time I read itL ! founå",
+      "normalized_text": "/ read my paragraph again several tirnæ, Each time I read itL ! founå",
+      "position": {
+        "x": 62.18,
+        "y": 69.8,
+        "width": 118.86,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things that [watlted 『0 chanøe in somewavSometimes / corrected an obvious",
+      "normalized_text": "things that [watlted 『0 chanøe in somewavSometimes / corrected an obvious",
+      "position": {
+        "x": 47.16,
+        "y": 76.15,
+        "width": 134.51,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 37.65,
+        "y": 80.38,
+        "width": 4.44,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "error Other tirnes ! added word5 tO make t71Y writing clear tO the reader: 力5囫",
+      "normalized_text": "error Other tirnes ! added word5 tO make t71Y writing clear tO the reader: 力5囫",
+      "position": {
+        "x": 46.95,
+        "y": 82.29,
+        "width": 133.03,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "on Jim's 5四965&ion, ! 니5多결 \"thi$ 결훼ci에545h” atld o하1을r 을犁t亐5회에5 instead of",
+      "normalized_text": "on Jim's 5四965&ion, ! 니5多결 \"thi$ 결훼ci에545h” atld o하1을r 을犁t亐5회에5 instead of",
+      "position": {
+        "x": 46.95,
+        "y": 88.42,
+        "width": 134.72,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "repeatinögumbo;so many times.",
+      "normalized_text": "repeatinögumbo;so many times.",
+      "position": {
+        "x": 46.95,
+        "y": 94.77,
+        "width": 55.41,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I used some ofJim'ssuggætions, but did not all ofthem thought -",
+      "normalized_text": "I used some ofJim'ssuggætions, but did not all ofthem thought -",
+      "position": {
+        "x": 62.18,
+        "y": 101.11,
+        "width": 119.28,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that $0tne Of his 던!糝sti에5 were int,多n亐$ti다4鬱1堪후k形 ans가窿r亐 4,류r聳 not reallse",
+      "normalized_text": "that $0tne Of his 던!糝sti에5 were int,多n亐$ti다4鬱1堪후k形 ans가窿r亐 4,류r聳 not reallse",
+      "position": {
+        "x": 46.95,
+        "y": 107.25,
+        "width": 134.72,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "part ofthe purposeofthi$ paragraph, which \"/裊5 to define 4니,沙o,,",
+      "normalized_text": "part ofthe purposeofthi$ paragraph, which \"/裊5 to define 4니,沙o,,",
+      "position": {
+        "x": 46.74,
+        "y": 113.59,
+        "width": 108.71,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "[ 昭5 happy that the peer editor ,1결5 able to understand my ideas",
+      "normalized_text": "[ 昭5 happy that the peer editor ,1결5 able to understand my ideas",
+      "position": {
+        "x": 62.18,
+        "y": 119.94,
+        "width": 119.28,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "fullYTo tn4 thi$tneat75$hav my 脚i身n豸 i$ 9004 다IOI,4心",
+      "normalized_text": "fullYTo tn4 thi$tneat75$hav my 脚i身n豸 i$ 9004 다IOI,4心",
+      "position": {
+        "x": 46.95,
+        "y": 126.07,
+        "width": 94.33,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 37.43,
+        "y": 130.3,
+        "width": 4.44,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SusanS notes about changes",
+      "normalized_text": "SusanS notes about changes",
+      "position": {
+        "x": 145.29,
+        "y": 144.26,
+        "width": 41.24,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "she decided to make",
+      "normalized_text": "she decided to make",
+      "position": {
+        "x": 145.08,
+        "y": 148.07,
+        "width": 29.61,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Step 7: Proofread the Final Draft",
+      "normalized_text": "Step 7: Proofread the Final Draft",
+      "position": {
+        "x": 26.44,
+        "y": 160.97,
+        "width": 77.19,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "MO코 ofthe hard work should be over 바 now. ln this Step, the writer pretends t0 be a brand-new",
+      "normalized_text": "MO코 ofthe hard work should be over 바 now. ln this Step, the writer pretends t0 be a brand-new",
+      "position": {
+        "x": 37.22,
+        "y": 166.26,
+        "width": 149.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reader who has never seen the paper before. The writer reads the paper t0 see ifthe sentences and ideas",
+      "normalized_text": "reader who has never seen the paper before. The writer reads the paper t0 see ifthe sentences and ideas",
+      "position": {
+        "x": 26.23,
+        "y": 170.7,
+        "width": 160.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "flow smoothly.",
+      "normalized_text": "flow smoothly.",
+      "position": {
+        "x": 26.23,
+        "y": 175.36,
+        "width": 22.84,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read Susan's final paper agarn on page 244. NOtice any changes in vocabulary, grammar, spelling,",
+      "normalized_text": "Read Susan's final paper agarn on page 244. NOtice any changes in vocabulary, grammar, spelling,",
+      "position": {
+        "x": 37.22,
+        "y": 179.8,
+        "width": 150.37,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "or punctuation that She made at this stage.",
+      "normalized_text": "or punctuation that She made at this stage.",
+      "position": {
+        "x": 26.23,
+        "y": 184.67,
+        "width": 65.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of course, the very last Step is tO turn the paper in t0 your teacher and hope that you get a good",
+      "normalized_text": "Of course, the very last Step is tO turn the paper in t0 your teacher and hope that you get a good",
+      "position": {
+        "x": 37.01,
+        "y": 189.11,
+        "width": 148.04,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "grade!",
+      "normalized_text": "grade!",
+      "position": {
+        "x": 26.23,
+        "y": 193.76,
+        "width": 9.31,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "250 Brief Writer's Handbook with Activities",
+      "normalized_text": "250 Brief Writer's Handbook with Activities",
+      "position": {
+        "x": 7.61,
+        "y": 264.2,
+        "width": 68.1,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_268_01",
+      "type": "photo_or_illustration",
+      "x_mm": 28.76,
+      "y_mm": 62.19,
+      "width_mm": 152.7,
+      "height_mm": 76.57,
+      "coverage_ratio": 0.204
+    }
+  ]
+}

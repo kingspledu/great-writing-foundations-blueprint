@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_099",
+  "page_number": 99,
+  "printed_page": 81,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_099.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.543
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 26",
+      "normalized_text": "ExampIe Paragraph 26",
+      "position": {
+        "x": 137.47,
+        "y": 15.86,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TraveIing between Rome and Paris",
+      "normalized_text": "TraveIing between Rome and Paris",
+      "position": {
+        "x": 47.8,
+        "y": 27.29,
+        "width": 68.73,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are three good options for traveling between Rome and",
+      "normalized_text": "There are three good options for traveling between Rome and",
+      "position": {
+        "x": 40.18,
+        "y": 38.08,
+        "width": 94.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Paris. lhe fastest way is plane. However, flying between these two",
+      "normalized_text": "Paris. lhe fastest way is plane. However, flying between these two",
+      "position": {
+        "x": 29.19,
+        "y": 45.06,
+        "width": 105.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cities can be a little expensive unless you “11 find a discounted airline",
+      "normalized_text": "cities can be a little expensive unless you “11 find a discounted airline",
+      "position": {
+        "x": 28.97,
+        "y": 52.25,
+        "width": 107.65,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ticket. The second way is 바 train, which is very popular W1th many",
+      "normalized_text": "ticket. The second way is 바 train, which is very popular W1th many",
+      "position": {
+        "x": 28.97,
+        "y": 59.23,
+        "width": 104.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tourists. ln fact, Rome and Paris are visited each year by millions Of",
+      "normalized_text": "tourists. ln fact, Rome and Paris are visited each year by millions Of",
+      "position": {
+        "x": 28.97,
+        "y": 66.21,
+        "width": 104.48,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "students from 고! over. The train fare is not 50 expensive and the service",
+      "normalized_text": "students from 고! over. The train fare is not 50 expensive and the service",
+      "position": {
+        "x": 28.97,
+        "y": 73.19,
+        "width": 110.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is very 뾰0d, but the overnight tnp takes about 14 hours. Finally,",
+      "normalized_text": "is very 뾰0d, but the overnight tnp takes about 14 hours. Finally,",
+      "position": {
+        "x": 28.97,
+        "y": 80.38,
+        "width": 100.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "many people take a bus. The bus is the cheapest ofthe three 아tions,",
+      "normalized_text": "many people take a bus. The bus is the cheapest ofthe three 아tions,",
+      "position": {
+        "x": 28.97,
+        "y": 87.36,
+        "width": 105.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "but it takes up tO 22 hours, which means it takes the most time. lfyou",
+      "normalized_text": "but it takes up tO 22 hours, which means it takes the most time. lfyou",
+      "position": {
+        "x": 28.97,
+        "y": 94.55,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "research each ofthese three travel 叩tions, you will find the best way for",
+      "normalized_text": "research each ofthese three travel 叩tions, you will find the best way for",
+      "position": {
+        "x": 28.97,
+        "y": 101.53,
+        "width": 111.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you tO travel between Rome and Paris.",
+      "normalized_text": "you tO travel between Rome and Paris.",
+      "position": {
+        "x": 28.97,
+        "y": 108.73,
+        "width": 59.43,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_099_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 143.63,
+      "width_mm": 204.72,
+      "height_mm": 130.09,
+      "coverage_ratio": 0.464
+    }
+  ]
+}

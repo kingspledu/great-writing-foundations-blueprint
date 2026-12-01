@@ -1,0 +1,637 @@
+{
+  "page_id": "PAGE_222",
+  "page_number": 222,
+  "printed_page": 204,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_222.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.524
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 72",
+      "normalized_text": "ExampIe Paragraph 72",
+      "position": {
+        "x": 24.11,
+        "y": 14.17,
+        "width": 48.22,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Talent Show Disaster",
+      "normalized_text": "Talent Show Disaster",
+      "position": {
+        "x": 65.99,
+        "y": 27.92,
+        "width": 42.09,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a disaster: a complete failure",
+      "normalized_text": "a disaster: a complete failure",
+      "position": {
+        "x": 155.45,
+        "y": 28.98,
+        "width": 40.61,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My most embarrassing moment happened during a talent show at",
+      "normalized_text": "My most embarrassing moment happened during a talent show at",
+      "position": {
+        "x": 43.14,
+        "y": 41.88,
+        "width": 103.42,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "embarrassing: causing someone tO",
+      "normalized_text": "embarrassing: causing someone tO",
+      "position": {
+        "x": 155.45,
+        "y": 42.52,
+        "width": 49.07,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "fee uncomfortable",
+      "normalized_text": "fee uncomfortable",
+      "position": {
+        "x": 158.62,
+        "y": 46.33,
+        "width": 25.8,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "my high schO이. Many other students chose t0 play a musical instrument,",
+      "normalized_text": "my high schO이. Many other students chose t0 play a musical instrument,",
+      "position": {
+        "x": 32.15,
+        "y": 49.07,
+        "width": 113.15,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dO a magic trick, or tell a joke, but decided t0 sing my favorite song.",
+      "normalized_text": "dO a magic trick, or tell a joke, but decided t0 sing my favorite song.",
+      "position": {
+        "x": 32.15,
+        "y": 56.06,
+        "width": 107.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I had practiced the song for many weeks and could sing it perfectly.",
+      "normalized_text": "I had practiced the song for many weeks and could sing it perfectly.",
+      "position": {
+        "x": 32.15,
+        "y": 63.04,
+        "width": 104.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "However, this day dld not go as 1 had planned. When my name was",
+      "normalized_text": "However, this day dld not go as 1 had planned. When my name was",
+      "position": {
+        "x": 32.15,
+        "y": 70.02,
+        "width": 104.27,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the stage: a raised area in a building",
+      "normalized_text": "the stage: a raised area in a building",
+      "position": {
+        "x": 155.24,
+        "y": 69.8,
+        "width": 50.34,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Or a room where people make",
+      "normalized_text": "Or a room where people make",
+      "position": {
+        "x": 158.41,
+        "y": 73.82,
+        "width": 41.03,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "called, 1 walked 예 the Stage and the curtains opened. All Of a sudden,",
+      "normalized_text": "called, 1 walked 예 the Stage and the curtains opened. All Of a sudden,",
+      "position": {
+        "x": 31.94,
+        "y": 77.21,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "speeches 아 perform",
+      "normalized_text": "speeches 아 perform",
+      "position": {
+        "x": 158.41,
+        "y": 77.84,
+        "width": 27.71,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "300 people were watching 1 held the microphone in my hand, but",
+      "normalized_text": "300 people were watching 1 held the microphone in my hand, but",
+      "position": {
+        "x": 32.15,
+        "y": 84.19,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the lyrics: the words 0f a song",
+      "normalized_text": "the lyrics: the words 0f a song",
+      "position": {
+        "x": 155.24,
+        "y": 85.67,
+        "width": 42.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "my hands were shaking. lhen the music came 훼1. When it was time for",
+      "normalized_text": "my hands were shaking. lhen the music came 훼1. When it was time for",
+      "position": {
+        "x": 31.94,
+        "y": 91.38,
+        "width": 110.61,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the chorus: the part 0f a 5이19 that",
+      "normalized_text": "the chorus: the part 0f a 5이19 that",
+      "position": {
+        "x": 155.24,
+        "y": 91.59,
+        "width": 48.22,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "repeats",
+      "normalized_text": "repeats",
+      "position": {
+        "x": 158.62,
+        "y": 95.82,
+        "width": 9.52,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "me t0 sing, I fO뼌0t the song lyrics and missed the entire first part. Then",
+      "normalized_text": "me t0 sing, I fO뼌0t the song lyrics and missed the entire first part. Then",
+      "position": {
+        "x": 31.94,
+        "y": 98.36,
+        "width": 111.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the audience: a grouP 하 people",
+      "normalized_text": "the audience: a grouP 하 people",
+      "position": {
+        "x": 155.02,
+        "y": 100.9,
+        "width": 45.47,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "whO watch a show 아 Other public",
+      "normalized_text": "whO watch a show 아 Other public",
+      "position": {
+        "x": 158.41,
+        "y": 104.92,
+        "width": 46.53,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I sang the chorus horribly. The audience tried not t0 laugh, but I was so",
+      "normalized_text": "I sang the chorus horribly. The audience tried not t0 laugh, but I was so",
+      "position": {
+        "x": 31.94,
+        "y": 105.34,
+        "width": 111.46,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "event",
+      "normalized_text": "event",
+      "position": {
+        "x": 158.41,
+        "y": 109.15,
+        "width": 7.4,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "embarrassed! When the song ended, I did not 100k at the audience and",
+      "normalized_text": "embarrassed! When the song ended, I did not 100k at the audience and",
+      "position": {
+        "x": 31.94,
+        "y": 112.53,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a tea『: water from your eyes when",
+      "normalized_text": "a tea『: water from your eyes when",
+      "position": {
+        "x": 155.24,
+        "y": 115.5,
+        "width": 47.37,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ran 0仟 the stage in tears.",
+      "normalized_text": "ran 0仟 the stage in tears.",
+      "position": {
+        "x": 31.94,
+        "y": 119.51,
+        "width": 38.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "YOu (마",
+      "normalized_text": "YOu (마",
+      "position": {
+        "x": 158.41,
+        "y": 120.15,
+        "width": 9.73,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "204",
+      "normalized_text": "204",
+      "position": {
+        "x": 8.04,
+        "y": 263.99,
+        "width": 5.92,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 10 • Narrative Paragraphs",
+      "normalized_text": "UNIT 10 • Narrative Paragraphs",
+      "position": {
+        "x": 17.77,
+        "y": 263.78,
+        "width": 47.59,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_222_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 140.67,
+      "width_mm": 209.8,
+      "height_mm": 133.05,
+      "coverage_ratio": 0.486
+    }
+  ]
+}

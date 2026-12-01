@@ -1,0 +1,427 @@
+{
+  "page_id": "PAGE_276",
+  "page_number": 276,
+  "printed_page": 260,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_276.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.069
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ACTIVITY 3",
+      "normalized_text": "WRITING ACTIVITY 3",
+      "position": {
+        "x": 30.24,
+        "y": 13.55,
+        "width": 41.24,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing a Paragraph (Unit 2)",
+      "normalized_text": "Writing a Paragraph (Unit 2)",
+      "position": {
+        "x": 76.35,
+        "y": 13.55,
+        "width": 61.76,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraph, and f0110`\", the steps below tO create a new paragraph. Write the new paragraph 011",
+      "normalized_text": "Read the paragraph, and f0110`\", the steps below tO create a new paragraph. Write the new paragraph 011",
+      "position": {
+        "x": 28.13,
+        "y": 20.32,
+        "width": 159.04,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the lines provided.",
+      "normalized_text": "the lines provided.",
+      "position": {
+        "x": 28.13,
+        "y": 25.19,
+        "width": 28.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 77",
+      "normalized_text": "ExampIe Paragraph 77",
+      "position": {
+        "x": 28.13,
+        "y": 36.62,
+        "width": 47.8,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My House",
+      "normalized_text": "My House",
+      "position": {
+        "x": 76.56,
+        "y": 51.01,
+        "width": 20.09,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "나 live in a big house. 21t is located 011 Princeton Street. 3My",
+      "normalized_text": "나 live in a big house. 21t is located 011 Princeton Street. 3My",
+      "position": {
+        "x": 44.84,
+        "y": 62.02,
+        "width": 90.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "house number is 915. 4My house is new. 51t is tWO years old. 6The sides",
+      "normalized_text": "house number is 915. 4My house is new. 51t is tWO years old. 6The sides",
+      "position": {
+        "x": 33.84,
+        "y": 69.21,
+        "width": 108.28,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0f my house are light yellow. 7The roofis light gray. 81n front Of the",
+      "normalized_text": "0f my house are light yellow. 7The roofis light gray. 81n front Of the",
+      "position": {
+        "x": 33.84,
+        "y": 76.2,
+        "width": 102.79,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "house, there are many flowers. 91 am SO lucky tO live ⅱ1 this house!",
+      "normalized_text": "house, there are many flowers. 91 am SO lucky tO live ⅱ1 this house!",
+      "position": {
+        "x": 33.84,
+        "y": 83.4,
+        "width": 101.52,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. ln Sentence 1, change bigto little.",
+      "normalized_text": "1. ln Sentence 1, change bigto little.",
+      "position": {
+        "x": 29.4,
+        "y": 94.19,
+        "width": 55.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ln Sentence 2, change the name ofthe street from Princeton Street 10 Hillside Road.",
+      "normalized_text": "2. ln Sentence 2, change the name ofthe street from Princeton Street 10 Hillside Road.",
+      "position": {
+        "x": 29.19,
+        "y": 100.75,
+        "width": 131.76,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. ln Sentence 3, change the house number from 915 to 710.",
+      "normalized_text": "3. ln Sentence 3, change the house number from 915 to 710.",
+      "position": {
+        "x": 29.19,
+        "y": 107.74,
+        "width": 93.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. ln Sentence 4, change ,1” tO very Old.",
+      "normalized_text": "4. ln Sentence 4, change ,1” tO very Old.",
+      "position": {
+        "x": 29.19,
+        "y": 114.3,
+        "width": 62.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. ln Sentence 5, change the number t0 an appropriate number for a very Old house.",
+      "normalized_text": "5. ln Sentence 5, change the number t0 an appropriate number for a very Old house.",
+      "position": {
+        "x": 28.97,
+        "y": 121.07,
+        "width": 136.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. ln Sentences 6 and 7, change the color Ofthe sides Of the house from light yel/ow tO white. Change the",
+      "normalized_text": "6. ln Sentences 6 and 7, change the color Ofthe sides Of the house from light yel/ow tO white. Change the",
+      "position": {
+        "x": 29.19,
+        "y": 127.63,
+        "width": 160.52,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "color ofthe roof from light 『마, t0 dark 『매•",
+      "normalized_text": "color ofthe roof from light 『마, t0 dark 『매•",
+      "position": {
+        "x": 34.05,
+        "y": 132.5,
+        "width": 68.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. ln Sentence 8, change the phrase manyßowers t0 some small bushes and trees.",
+      "normalized_text": "7. ln Sentence 8, change the phrase manyßowers t0 some small bushes and trees.",
+      "position": {
+        "x": 29.4,
+        "y": 139.06,
+        "width": 123.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. The current title is simple. Write a better or more interesting title for your paragraph•",
+      "normalized_text": "8. The current title is simple. Write a better or more interesting title for your paragraph•",
+      "position": {
+        "x": 29.4,
+        "y": 145.84,
+        "width": 135.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "260 Appendix 2",
+      "normalized_text": "260 Appendix 2",
+      "position": {
+        "x": 12.06,
+        "y": 263.52,
+        "width": 26.01,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

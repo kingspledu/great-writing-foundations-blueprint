@@ -1,0 +1,257 @@
+{
+  "page_id": "PAGE_076",
+  "page_number": 76,
+  "printed_page": 58,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_076.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.528
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 17",
+      "normalized_text": "Example Paragraph 17",
+      "position": {
+        "x": 24.32,
+        "y": 152.94,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Reasons for Exercise",
+      "normalized_text": "Reasons for Exercise",
+      "position": {
+        "x": 64.29,
+        "y": 166.9,
+        "width": 40.82,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "First, your body will 100k better. Exercise is perfect for staying tnm and",
+      "normalized_text": "First, your body will 100k better. Exercise is perfect for staying tnm and",
+      "position": {
+        "x": 30.03,
+        "y": 206.24,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "healthy looking, and it does not have tO take a 101평 time. Second, you",
+      "normalized_text": "healthy looking, and it does not have tO take a 101평 time. Second, you",
+      "position": {
+        "x": 29.82,
+        "y": 213.22,
+        "width": 107.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "will actually have more energy• A pe蔿011 who exercises will have fewer",
+      "normalized_text": "will actually have more energy• A pe蔿011 who exercises will have fewer",
+      "position": {
+        "x": 30.03,
+        "y": 220.41,
+        "width": 109.34,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "problems walking up stairs or climbing hllls ln addition, your heart will",
+      "normalized_text": "problems walking up stairs or climbing hllls ln addition, your heart will",
+      "position": {
+        "x": 29.82,
+        "y": 227.39,
+        "width": 111.88,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "be healthier. A good, strong heart is necessary for a 101병, healthy life.",
+      "normalized_text": "be healthier. A good, strong heart is necessary for a 101병, healthy life.",
+      "position": {
+        "x": 29.82,
+        "y": 234.38,
+        "width": 106.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Finally, exercise reduces stress and keeps your mind in shape. Therefore,",
+      "normalized_text": "Finally, exercise reduces stress and keeps your mind in shape. Therefore,",
+      "position": {
+        "x": 30.03,
+        "y": 241.57,
+        "width": 111.67,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "ifyou want tO improve your overall health, you should exercise three or",
+      "normalized_text": "ifyou want tO improve your overall health, you should exercise three or",
+      "position": {
+        "x": 30.03,
+        "y": 248.55,
+        "width": 110.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "four times each week t0 accomplish this g에1.",
+      "normalized_text": "four times each week t0 accomplish this g에1.",
+      "position": {
+        "x": 30.03,
+        "y": 255.53,
+        "width": 69.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "58 UNIT 3 • TOPiC Sentences",
+      "normalized_text": "58 UNIT 3 • TOPiC Sentences",
+      "position": {
+        "x": 6.77,
+        "y": 263.99,
+        "width": 45.47,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_076_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 139.19,
+      "coverage_ratio": 0.509
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "page_id": "PAGE_120",
+  "page_number": 120,
+  "printed_page": 104,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_120.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.461
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 3",
+      "normalized_text": "ACTIVITY 3",
+      "position": {
+        "x": 30.03,
+        "y": 12.7,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing: Plural tO Singular",
+      "normalized_text": "Editing: Plural tO Singular",
+      "position": {
+        "x": 57.1,
+        "y": 12.06,
+        "width": 56.89,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle a11 0f the simple past tense verbs. Then follow the directions, and make changes tO the paragraph.",
+      "normalized_text": "Circle a11 0f the simple past tense verbs. Then follow the directions, and make changes tO the paragraph.",
+      "position": {
+        "x": 27.92,
+        "y": 19.47,
+        "width": 160.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "See Unit 2 tO review subject pronouns and possessive adjectives.",
+      "normalized_text": "See Unit 2 tO review subject pronouns and possessive adjectives.",
+      "position": {
+        "x": 30.03,
+        "y": 30.9,
+        "width": 94.75,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 44",
+      "normalized_text": "ExampIe Paragraph 44",
+      "position": {
+        "x": 28.13,
+        "y": 45.51,
+        "width": 48.01,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Top of the CIass",
+      "normalized_text": "Top of the CIass",
+      "position": {
+        "x": 76.56,
+        "y": 59.48,
+        "width": 31.3,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln 2008, Antoni0 Salazar and Marcus Quagli0@the t叩",
+      "normalized_text": "ln 2008, Antoni0 Salazar and Marcus Quagli0@the t叩",
+      "position": {
+        "x": 44.41,
+        "y": 70.06,
+        "width": 92.84,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "students at the University 0f North Carolina. They studied in the history",
+      "normalized_text": "students at the University 0f North Carolina. They studied in the history",
+      "position": {
+        "x": 33.63,
+        "y": 78.1,
+        "width": 111.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "department. They excelled in their studies. ln class, they answered all of",
+      "normalized_text": "department. They excelled in their studies. ln class, they answered all of",
+      "position": {
+        "x": 33.84,
+        "y": 85.09,
+        "width": 111.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO excel: 10 dO",
+      "normalized_text": "tO excel: 10 dO",
+      "position": {
+        "x": 156.5,
+        "y": 85.51,
+        "width": 20.94,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "something very, very",
+      "normalized_text": "something very, very",
+      "position": {
+        "x": 159.89,
+        "y": 89.32,
+        "width": 27.71,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "their instructors' questions. Their test scores were better than the Other",
+      "normalized_text": "their instructors' questions. Their test scores were better than the Other",
+      "position": {
+        "x": 33.84,
+        "y": 92.29,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "well",
+      "normalized_text": "well",
+      "position": {
+        "x": 159.89,
+        "y": 93.34,
+        "width": 5.29,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "students', and their class projects received excellent marks. \\vⅥ1리1 they",
+      "normalized_text": "students', and their class projects received excellent marks. \\vⅥ1리1 they",
+      "position": {
+        "x": 33.84,
+        "y": 99.27,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "graduated ⅱ1 2012, they finished at the top ofthe class. AII ofthe teachers",
+      "normalized_text": "graduated ⅱ1 2012, they finished at the top ofthe class. AII ofthe teachers",
+      "position": {
+        "x": 33.84,
+        "y": 106.47,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "were very proud Of Antonio and Marcus.",
+      "normalized_text": "were very proud Of Antonio and Marcus.",
+      "position": {
+        "x": 33.84,
+        "y": 113.66,
+        "width": 62.81,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Now rewrite the paragraph 飜1 the lines 이1 page 105 with these changes:",
+      "normalized_text": "Now rewrite the paragraph 飜1 the lines 이1 page 105 with these changes:",
+      "position": {
+        "x": 28.76,
+        "y": 125.31,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Change the male students' names 10 Fatima Al-Otaibi. (NOTE: Fatima is a woman's name.)",
+      "normalized_text": "1. Change the male students' names 10 Fatima Al-Otaibi. (NOTE: Fatima is a woman's name.)",
+      "position": {
+        "x": 39.97,
+        "y": 132.93,
+        "width": 144.66,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Change any pronouns or possessive adjectives t0 go with Fatima.",
+      "normalized_text": "2. Change any pronouns or possessive adjectives t0 go with Fatima.",
+      "position": {
+        "x": 39.76,
+        "y": 140.76,
+        "width": 104.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Change any other words necessary (such as students t0 student in the first sentence).",
+      "normalized_text": "3. Change any other words necessary (such as students t0 student in the first sentence).",
+      "position": {
+        "x": 39.76,
+        "y": 148.59,
+        "width": 134.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 160.73,
+        "y": 244.9,
+        "width": 1.48,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "104",
+      "normalized_text": "104",
+      "position": {
+        "x": 11.63,
+        "y": 263.73,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 4 • Writing about t",
+      "normalized_text": "UNIT 4 • Writing about t",
+      "position": {
+        "x": 21.36,
+        "y": 263.73,
+        "width": 37.01,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "7",
+      "normalized_text": "7",
+      "position": {
+        "x": 147.2,
+        "y": 262.68,
+        "width": 2.33,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_120_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 155.57,
+      "width_mm": 206.84,
+      "height_mm": 119.17,
+      "coverage_ratio": 0.428
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+{
+  "page_id": "PAGE_043",
+  "page_number": 43,
+  "printed_page": 25,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_043.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.085
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Title Of a Paragraph",
+      "normalized_text": "The Title Of a Paragraph",
+      "position": {
+        "x": 23.05,
+        "y": 13.11,
+        "width": 55.83,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What is the title this textbook? Look the front cover. Write the title here.",
+      "normalized_text": "What is the title this textbook? Look the front cover. Write the title here.",
+      "position": {
+        "x": 34.26,
+        "y": 20.94,
+        "width": 120.13,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What is the title 0fExample Paragraph 11 on page 24? Write the title here.",
+      "normalized_text": "What is the title 0fExample Paragraph 11 on page 24? Write the title here.",
+      "position": {
+        "x": 34.05,
+        "y": 36.38,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A title tells you what you will 61M in a bOOk, a movie, a story, or a paragraph• A title is not a",
+      "normalized_text": "A title tells you what you will 61M in a bOOk, a movie, a story, or a paragraph• A title is not a",
+      "position": {
+        "x": 34.26,
+        "y": 51.82,
+        "width": 141.49,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence. A title is usually very short. Sometimes the title is only 이le word, such as the movie titles",
+      "normalized_text": "sentence. A title is usually very short. Sometimes the title is only 이le word, such as the movie titles",
+      "position": {
+        "x": 23.26,
+        "y": 56.48,
+        "width": 151.85,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Spiderman, Batman, or Titanic. Can you think ofother movie titles in English that are only one or two",
+      "normalized_text": "Spiderman, Batman, or Titanic. Can you think ofother movie titles in English that are only one or two",
+      "position": {
+        "x": 23.26,
+        "y": 61.13,
+        "width": 157.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "words 101핑?",
+      "normalized_text": "words 101핑?",
+      "position": {
+        "x": 23.05,
+        "y": 65.79,
+        "width": 18.82,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A 匹0d paragraph title is catchy. lt has somethmg that catches the reader's interest, but it does",
+      "normalized_text": "A 匹0d paragraph title is catchy. lt has somethmg that catches the reader's interest, but it does",
+      "position": {
+        "x": 34.05,
+        "y": 73.4,
+        "width": 144.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not tell everything about the paragraph. As an example, imagine that you wrote a paragraph about a",
+      "normalized_text": "not tell everything about the paragraph. As an example, imagine that you wrote a paragraph about a",
+      "position": {
+        "x": 23.26,
+        "y": 78.05,
+        "width": 153.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "time when you burned some scrambled eggs• Consider these titles.",
+      "normalized_text": "time when you burned some scrambled eggs• Consider these titles.",
+      "position": {
+        "x": 23.05,
+        "y": 82.5,
+        "width": 103.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Title",
+      "normalized_text": "Title",
+      "position": {
+        "x": 25.38,
+        "y": 95.19,
+        "width": 7.19,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Comment",
+      "normalized_text": "Comment",
+      "position": {
+        "x": 105.96,
+        "y": 95.4,
+        "width": 15.86,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "I Burned the Eggs",
+      "normalized_text": "I Burned the Eggs",
+      "position": {
+        "x": 25.38,
+        "y": 102.17,
+        "width": 27.92,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "POor title. A title should not be a sentence.",
+      "normalized_text": "POor title. A title should not be a sentence.",
+      "position": {
+        "x": 106.17,
+        "y": 101.96,
+        "width": 60.49,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Burning the Eggs",
+      "normalized_text": "Burning the Eggs",
+      "position": {
+        "x": 25.38,
+        "y": 108.94,
+        "width": 27.28,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "POOr title. The meaning iS not accurate. ThiS sounds",
+      "normalized_text": "POOr title. The meaning iS not accurate. ThiS sounds",
+      "position": {
+        "x": 106.17,
+        "y": 108.73,
+        "width": 73.18,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "like you will tell how to burn the eggs.",
+      "normalized_text": "like you will tell how to burn the eggs.",
+      "position": {
+        "x": 106.17,
+        "y": 113.38,
+        "width": 54.35,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Cooking scrambled Eggs",
+      "normalized_text": "Cooking scrambled Eggs",
+      "position": {
+        "x": 25.59,
+        "y": 120.15,
+        "width": 38.7,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "POOr title. The meaning iS not accurate. ThiS",
+      "normalized_text": "POOr title. The meaning iS not accurate. ThiS",
+      "position": {
+        "x": 106.17,
+        "y": 120.15,
+        "width": 62.18,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sounds like you WIII tell only how tO cook scrambled",
+      "normalized_text": "sounds like you WIII tell only how tO cook scrambled",
+      "position": {
+        "x": 105.96,
+        "y": 124.59,
+        "width": 74.02,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Bad Experience with Scrambled Eggs",
+      "normalized_text": "A Bad Experience with Scrambled Eggs",
+      "position": {
+        "x": 25.17,
+        "y": 136.23,
+        "width": 61.76,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This is a little better, but it is not clear if this is about",
+      "normalized_text": "This is a little better, but it is not clear if this is about",
+      "position": {
+        "x": 105.75,
+        "y": 136.01,
+        "width": 74.45,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "eating eggs or making eggs.",
+      "normalized_text": "eating eggs or making eggs.",
+      "position": {
+        "x": 105.96,
+        "y": 140.67,
+        "width": 40.39,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Day I Tried to Make Scrambled Eggs",
+      "normalized_text": "The Day I Tried to Make Scrambled Eggs",
+      "position": {
+        "x": 25.59,
+        "y": 147.44,
+        "width": 63.02,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This is acceptable if the paragraph tells the events Of",
+      "normalized_text": "This is acceptable if the paragraph tells the events Of",
+      "position": {
+        "x": 105.75,
+        "y": 147.44,
+        "width": 74.87,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that day.",
+      "normalized_text": "that day.",
+      "position": {
+        "x": 105.75,
+        "y": 152.09,
+        "width": 12.27,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Cooking Disaster",
+      "normalized_text": "A Cooking Disaster",
+      "position": {
+        "x": 25.17,
+        "y": 158.86,
+        "width": 30.67,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GOOd title. lt sums up the paragraph but d究5 not",
+      "normalized_text": "GOOd title. lt sums up the paragraph but d究5 not",
+      "position": {
+        "x": 105.96,
+        "y": 158.65,
+        "width": 71.27,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tell exactly what happened,",
+      "normalized_text": "tell exactly what happened,",
+      "position": {
+        "x": 105.75,
+        "y": 163.3,
+        "width": 39.13,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Good title. lt sums up the paragraph but does not",
+      "normalized_text": "Good title. lt sums up the paragraph but does not",
+      "position": {
+        "x": 105.96,
+        "y": 170.07,
+        "width": 71.27,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Kitchen Disaster",
+      "normalized_text": "A Kitchen Disaster",
+      "position": {
+        "x": 25.17,
+        "y": 170.28,
+        "width": 29.4,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tell exactly what happened.",
+      "normalized_text": "tell exactly what happened.",
+      "position": {
+        "x": 105.96,
+        "y": 174.72,
+        "width": 39.13,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "25",
+      "normalized_text": "25",
+      "position": {
+        "x": 198.8,
+        "y": 265.05,
+        "width": 3.81,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_043_01",
+      "type": "photo_or_illustration",
+      "x_mm": 23.05,
+      "y_mm": 92.86,
+      "width_mm": 161.16,
+      "height_mm": 86.73,
+      "coverage_ratio": 0.243
+    }
+  ]
+}

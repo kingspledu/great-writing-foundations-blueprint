@@ -1,0 +1,177 @@
+{
+  "page_id": "PAGE_222",
+  "page_number": 222,
+  "printed_page": 206,
+  "unit_id": "UNIT_008",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 8 left opener with hero photograph and objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_222.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.954
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 15.65,
+        "y": 5.93,
+        "width": 9.52,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "PuIIing lt AII Together and",
+      "normalized_text": "PuIIing lt AII Together and",
+      "position": {
+        "x": 45.68,
+        "y": 10.79,
+        "width": 111.46,
+        "height": 9.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Preparing for More",
+      "normalized_text": "Preparing for More",
+      "position": {
+        "x": 45.68,
+        "y": 19.68,
+        "width": 81.85,
+        "height": 8.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "Graffiti-covered cadillacs are stuck in the",
+      "normalized_text": "Graffiti-covered cadillacs are stuck in the",
+      "position": {
+        "x": 10.15,
+        "y": 226.06,
+        "width": 62.39,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• ground at the Cadillåc RanCh in Amarillo;",
+      "normalized_text": "• ground at the Cadillåc RanCh in Amarillo;",
+      "position": {
+        "x": 8.67,
+        "y": 230.08,
+        "width": 64.08,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "TeXas.",
+      "normalized_text": "TeXas.",
+      "position": {
+        "x": 10.15,
+        "y": 234.1,
+        "width": 9.09,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "206",
+      "normalized_text": "206",
+      "position": {
+        "x": 10.15,
+        "y": 262.25,
+        "width": 5.92,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_222_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 274.74,
+      "coverage_ratio": 0.954
+    }
+  ]
+}

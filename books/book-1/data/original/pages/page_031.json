@@ -1,0 +1,607 @@
+{
+  "page_id": "PAGE_031",
+  "page_number": 31,
+  "printed_page": 15,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_031.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.093
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Capitalization and Punctuation in a Sentence",
+      "normalized_text": "Capitalization and Punctuation in a Sentence",
+      "position": {
+        "x": 23.26,
+        "y": 13.33,
+        "width": 155.66,
+        "height": 7.41,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln addition tO having a SubjeCt and verb, a Correct sentence must have correct capitahzation and",
+      "normalized_text": "ln addition tO having a SubjeCt and verb, a Correct sentence must have correct capitahzation and",
+      "position": {
+        "x": 33.84,
+        "y": 27.09,
+        "width": 148.26,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "punctuatlon.",
+      "normalized_text": "punctuatlon.",
+      "position": {
+        "x": 23.05,
+        "y": 32.17,
+        "width": 19.46,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Beginning a Sentence with a Capital Letter",
+      "normalized_text": "Beginning a Sentence with a Capital Letter",
+      "position": {
+        "x": 23.26,
+        "y": 41.7,
+        "width": 109.76,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln English, there are two kinds ofletters. capital letters 대, R) and lowercase letters (h, 0.",
+      "normalized_text": "ln English, there are two kinds ofletters. capital letters 대, R) and lowercase letters (h, 0.",
+      "position": {
+        "x": 34.05,
+        "y": 49.32,
+        "width": 139.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CAPITAL LETTERS",
+      "normalized_text": "CAPITAL LETTERS",
+      "position": {
+        "x": 25.38,
+        "y": 58.42,
+        "width": 27.92,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A B C 0 E F H |] K L M N 0 P R T U VVV X YZ",
+      "normalized_text": "A B C 0 E F H |] K L M N 0 P R T U VVV X YZ",
+      "position": {
+        "x": 57.74,
+        "y": 58.42,
+        "width": 122.24,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lowercase letters",
+      "normalized_text": "lowercase letters",
+      "position": {
+        "x": 25.38,
+        "y": 63.71,
+        "width": 27.71,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "abc d ef h ij kl 0 pq r StU V W XY 7",
+      "normalized_text": "abc d ef h ij kl 0 pq r StU V W XY 7",
+      "position": {
+        "x": 57.74,
+        "y": 63.71,
+        "width": 122.24,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Most ofthe time, we use lowercase letters. However, we always begin a sentence with a CAPITAL letter.",
+      "normalized_text": "Most ofthe time, we use lowercase letters. However, we always begin a sentence with a CAPITAL letter.",
+      "position": {
+        "x": 34.05,
+        "y": 71.54,
+        "width": 150.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the boxes 이1 the table are heavy-",
+      "normalized_text": "the boxes 이1 the table are heavy-",
+      "position": {
+        "x": 38.28,
+        "y": 79.59,
+        "width": 46.95,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ The bOxes on the table are heavy",
+      "normalized_text": "/ The bOxes on the table are heavy",
+      "position": {
+        "x": 34.05,
+        "y": 86.15,
+        "width": 51.82,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X where d0 you live?",
+      "normalized_text": "X where d0 you live?",
+      "position": {
+        "x": 33.84,
+        "y": 95.04,
+        "width": 31.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ Where d0 you live?",
+      "normalized_text": "/ Where d0 you live?",
+      "position": {
+        "x": 34.05,
+        "y": 101.6,
+        "width": 31.72,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Ending a Sentence with a Period",
+      "normalized_text": "Ending a Sentence with a Period",
+      "position": {
+        "x": 23.26,
+        "y": 110.49,
+        "width": 82.69,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "11k most ㈀mm이1 way tO end a sentence is with a period (.).",
+      "normalized_text": "11k most ㈀mm이1 way tO end a sentence is with a period (.).",
+      "position": {
+        "x": 34.05,
+        "y": 118.11,
+        "width": 94.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "X Brazil is a large country (no period)",
+      "normalized_text": "X Brazil is a large country (no period)",
+      "position": {
+        "x": 34.05,
+        "y": 126.15,
+        "width": 53.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ Brazil is a large country.",
+      "normalized_text": "/ Brazil is a large country.",
+      "position": {
+        "x": 34.05,
+        "y": 132.71,
+        "width": 37.65,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": ".( | dO not like coffee with Sugar (noperiod)",
+      "normalized_text": ".( | dO not like coffee with Sugar (noperiod)",
+      "position": {
+        "x": 34.05,
+        "y": 141.6,
+        "width": 63.24,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ I dO not like coffee with sugar.",
+      "normalized_text": "/ I dO not like coffee with sugar.",
+      "position": {
+        "x": 34.26,
+        "y": 148.16,
+        "width": 47.37,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12",
+      "normalized_text": "ACTIVITY 12",
+      "position": {
+        "x": 25.17,
+        "y": 157.69,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Practicing Capitalization and Punctuation",
+      "normalized_text": "Practicing Capitalization and Punctuation",
+      "position": {
+        "x": 54.99,
+        "y": 157.48,
+        "width": 90.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words tO write simple sentences. Use correct capitalization and punctuation.",
+      "normalized_text": "Unscramble the words tO write simple sentences. Use correct capitalization and punctuation.",
+      "position": {
+        "x": 23.26,
+        "y": 164.89,
+        "width": 142.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1• spaghetti / most kids / like",
+      "normalized_text": "1• spaghetti / most kids / like",
+      "position": {
+        "x": 23.69,
+        "y": 172.72,
+        "width": 45.26,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2• enyoy / they / the taste 0f spaghetti",
+      "normalized_text": "2• enyoy / they / the taste 0f spaghetti",
+      "position": {
+        "x": 23.26,
+        "y": 188.17,
+        "width": 57.74,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. tomato sauce / 飜1 their spaghetti / some kids / put",
+      "normalized_text": "3. tomato sauce / 飜1 their spaghetti / some kids / put",
+      "position": {
+        "x": 23.48,
+        "y": 203.62,
+        "width": 81.64,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. the color ofspaghetti with the sauce / they / 10`℃",
+      "normalized_text": "4. the color ofspaghetti with the sauce / they / 10`℃",
+      "position": {
+        "x": 23.26,
+        "y": 219.07,
+        "width": 79.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. like / on their spaghettl / cheese / other kids",
+      "normalized_text": "5. like / on their spaghettl / cheese / other kids",
+      "position": {
+        "x": 23.48,
+        "y": 234.52,
+        "width": 72.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "6. love to eat / most kids / spaghetti",
+      "normalized_text": "6. love to eat / most kids / spaghetti",
+      "position": {
+        "x": 23.48,
+        "y": 250.19,
+        "width": 55.62,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

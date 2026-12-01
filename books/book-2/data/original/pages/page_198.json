@@ -1,0 +1,157 @@
+{
+  "page_id": "PAGE_198",
+  "page_number": 198,
+  "printed_page": 180,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 9 left opener with hero photograph and objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_198.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.963
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Unit",
+      "normalized_text": "Unit",
+      "position": {
+        "x": 14.38,
+        "y": 10.36,
+        "width": 9.73,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Opinion Paragraphs",
+      "normalized_text": "Opinion Paragraphs",
+      "position": {
+        "x": 44.84,
+        "y": 22.21,
+        "width": 85.44,
+        "height": 9.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "Giant panda Wei Wei walks around",
+      "normalized_text": "Giant panda Wei Wei walks around",
+      "position": {
+        "x": 8.88,
+        "y": 230.36,
+        "width": 54.14,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "a birthday cake made Of fruits and",
+      "normalized_text": "a birthday cake made Of fruits and",
+      "position": {
+        "x": 8.88,
+        "y": 234.16,
+        "width": 53.08,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "bamboo in Wuhan 700.",
+      "normalized_text": "bamboo in Wuhan 700.",
+      "position": {
+        "x": 9.09,
+        "y": 238.18,
+        "width": 35.95,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "180",
+      "normalized_text": "180",
+      "position": {
+        "x": 9.09,
+        "y": 266.74,
+        "width": 5.92,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_198_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.963
+    }
+  ]
+}

@@ -1,0 +1,657 @@
+{
+  "page_id": "PAGE_245",
+  "page_number": 245,
+  "printed_page": 227,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 11 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_245.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.392
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "What D005 an Essay LOOk Like?",
+      "normalized_text": "What D005 an Essay LOOk Like?",
+      "position": {
+        "x": 22.42,
+        "y": 16.29,
+        "width": 114.42,
+        "height": 7.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are many dlfferent kinds Of essays just as there are many different kinds Of paragraphs. The",
+      "normalized_text": "There are many dlfferent kinds Of essays just as there are many different kinds Of paragraphs. The",
+      "position": {
+        "x": 33.42,
+        "y": 29.83,
+        "width": 149.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "following example essay is simple, clearly organized, and easy t0 understand. lt was written a student",
+      "normalized_text": "following example essay is simple, clearly organized, and easy t0 understand. lt was written a student",
+      "position": {
+        "x": 22.21,
+        "y": 34.48,
+        "width": 160.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in an English composition class. This was the assignment:",
+      "normalized_text": "in an English composition class. This was the assignment:",
+      "position": {
+        "x": 22.42,
+        "y": 39.13,
+        "width": 89.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Many inventions」 in the past 100 years have changed peopleS llves. ln your opinvon, which",
+      "normalized_text": "Many inventions」 in the past 100 years have changed peopleS llves. ln your opinvon, which",
+      "position": {
+        "x": 37.65,
+        "y": 49.29,
+        "width": 123.3,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "invention has been the most important and why? Use speclfic examples and details in your essay.",
+      "normalized_text": "invention has been the most important and why? Use speclfic examples and details in your essay.",
+      "position": {
+        "x": 37.65,
+        "y": 53.94,
+        "width": 133.03,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "As you read the essay, notice the thesis statement that states the main idea ofthe essay, the topic",
+      "normalized_text": "As you read the essay, notice the thesis statement that states the main idea ofthe essay, the topic",
+      "position": {
+        "x": 33.42,
+        "y": 62.61,
+        "width": 148.26,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence in each paragraph, and the transition words that help connect ideas.",
+      "normalized_text": "sentence in each paragraph, and the transition words that help connect ideas.",
+      "position": {
+        "x": 22.21,
+        "y": 67.06,
+        "width": 119.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Essay 1",
+      "normalized_text": "ExampIe Essay 1",
+      "position": {
+        "x": 147.2,
+        "y": 76.57,
+        "width": 34.47,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Most lmportant lnvention in the Last Century",
+      "normalized_text": "The Most lmportant lnvention in the Last Century",
+      "position": {
+        "x": 53.3,
+        "y": 90.53,
+        "width": 100.88,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When you woke up today, you turned 飜1 the lights, ran the",
+      "normalized_text": "When you woke up today, you turned 飜1 the lights, ran the",
+      "position": {
+        "x": 59.85,
+        "y": 104.5,
+        "width": 97.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hot water ⅱ1 the shower, put 이1 mass-produced clothmg, watched",
+      "normalized_text": "hot water ⅱ1 the shower, put 이1 mass-produced clothmg, watched",
+      "position": {
+        "x": 48.85,
+        "y": 111.69,
+        "width": 107.65,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "television, drove tO work in your car, and checked your e-mail on",
+      "normalized_text": "television, drove tO work in your car, and checked your e-mail on",
+      "position": {
+        "x": 49.07,
+        "y": 118.67,
+        "width": 107.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your computer or phone. Every day we are surrounded by thousands",
+      "normalized_text": "your computer or phone. Every day we are surrounded by thousands",
+      "position": {
+        "x": 48.85,
+        "y": 125.65,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of useful things that were invented 01ⅱy a relatively short time ago.",
+      "normalized_text": "Of useful things that were invented 01ⅱy a relatively short time ago.",
+      "position": {
+        "x": 48.85,
+        "y": 132.63,
+        "width": 109.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln fact, we depend on these things for the good quality oflife",
+      "normalized_text": "ln fact, we depend on these things for the good quality oflife",
+      "position": {
+        "x": 48.85,
+        "y": 139.82,
+        "width": 100.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Transition -- that we have now. All Of these inventions have been very important tO",
+      "normalized_text": "Transition -- that we have now. All Of these inventions have been very important tO",
+      "position": {
+        "x": 22.42,
+        "y": 146.8,
+        "width": 141.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Phrase",
+      "normalized_text": "Phrase",
+      "position": {
+        "x": 22.21,
+        "y": 151.46,
+        "width": 10.79,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "humans, but the 이le that has been the most important in lmprovmg",
+      "normalized_text": "humans, but the 이le that has been the most important in lmprovmg",
+      "position": {
+        "x": 48.85,
+        "y": 153.99,
+        "width": 111.88,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Thesis -",
+      "normalized_text": "Thesis -",
+      "position": {
+        "x": 22.42,
+        "y": 158.22,
+        "width": 24.32,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "people's health over the centuries iS the discovery Of antibiotics.",
+      "normalized_text": "people's health over the centuries iS the discovery Of antibiotics.",
+      "position": {
+        "x": 48.85,
+        "y": 160.97,
+        "width": 104.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Statement",
+      "normalized_text": "Statement",
+      "position": {
+        "x": 22.21,
+        "y": 162.88,
+        "width": 17.34,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2",
+      "normalized_text": "2",
+      "position": {
+        "x": 43.57,
+        "y": 171.55,
+        "width": 1.9,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The bubonic plague, which killed millions Of Europeans 600",
+      "normalized_text": "The bubonic plague, which killed millions Of Europeans 600",
+      "position": {
+        "x": 59.64,
+        "y": 171.34,
+        "width": 93.06,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Topic",
+      "normalized_text": "Topic",
+      "position": {
+        "x": 22.21,
+        "y": 177.05,
+        "width": 8.46,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "yearS a읠0, was nothing more than bacteria. lt was spread 바 rats and",
+      "normalized_text": "yearS a읠0, was nothing more than bacteria. lt was spread 바 rats and",
+      "position": {
+        "x": 48.64,
+        "y": 178.32,
+        "width": 105.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence",
+      "normalized_text": "Sentence",
+      "position": {
+        "x": 22.0,
+        "y": 181.7,
+        "width": 15.23,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "`7츈&닣譬",
+      "normalized_text": "`7츈&닣譬",
+      "position": {
+        "x": 12.9,
+        "y": 186.99,
+        "width": 37.01,
+        "height": 12.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "•岺작로결",
+      "normalized_text": "•岺작로결",
+      "position": {
+        "x": 9.52,
+        "y": 255.53,
+        "width": 14.38,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 68.52,
+        "y": 256.37,
+        "width": 2.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "227",
+      "normalized_text": "227",
+      "position": {
+        "x": 196.48,
+        "y": 265.68,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_245_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 186.99,
+      "width_mm": 209.8,
+      "height_mm": 86.73,
+      "coverage_ratio": 0.317
+    }
+  ]
+}

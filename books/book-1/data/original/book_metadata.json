@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_002",
+  "book_title": "Great Writing 1: Great Sentences for Great Paragraphs",
+  "edition": "Fourth Edition",
+  "authors": [
+    "Keith S. Folse",
+    "April Muchmore-Vokoun",
+    "Elena Vestri Solomon"
+  ],
+  "publisher": "National Geographic Learning",
+  "source_pdf": "GREAT WRITING1.pdf",
+  "file_size_bytes": 151646000,
+  "total_pages": 286,
+  "page_dimensions_mm": {
+    "width": 209.8,
+    "height": 274.74
+  },
+  "page_dimensions_pt": {
+    "width": 594.7,
+    "height": 778.8
+  },
+  "is_scanned": true,
+  "scan_producer": "SAMSUNG MFP (PDF - 300X300 dpi)",
+  "ocr_engine": "Windows.Media.Ocr + OpenCV Visual Region Analysis",
+  "pagination_offset": 16,
+  "unit_count": 8,
+  "total_text_blocks": 10125,
+  "total_extracted_chars": 326549,
+  "gold_verified_pages": [
+    18,
+    19
+  ],
+  "page_type_distribution": {
+    "cover_title": 1,
+    "preface_overview": 10,
+    "table_of_contents": 3,
+    "scope_and_sequence": 3,
+    "unit_opener_left": 8,
+    "unit_opener_right": 8,
+    "grammar_activity": 148,
+    "grammar_intro": 36,
+    "sentences_workshop": 5,
+    "writing_production": 20,
+    "vocabulary_grid": 2,
+    "handbook_reference": 22,
+    "appendix_practice": 17,
+    "index_page": 3
+  },
+  "layout_distribution": {
+    "TPL_COVER_TITLE": 1,
+    "TPL_FRONT_MATTER": 16,
+    "TPL_UNIT_OPENER_LEFT": 8,
+    "TPL_UNIT_OPENER_RIGHT": 8,
+    "TPL_GRAMMAR_ACTIVITY": 165,
+    "TPL_GRAMMAR_INTRO": 36,
+    "TPL_SENTENCES_WORKSHOP": 5,
+    "TPL_WRITING_PRODUCTION": 20,
+    "TPL_VOCAB_GRID": 2,
+    "TPL_HANDBOOK_REFERENCE": 22,
+    "TPL_INDEX": 3
+  },
+  "generated_at": "2026-12-01T18:41:59"
+}

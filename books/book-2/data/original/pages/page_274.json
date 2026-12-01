@@ -1,0 +1,567 @@
+{
+  "page_id": "PAGE_274",
+  "page_number": 274,
+  "printed_page": 256,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_274.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.093
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4",
+      "normalized_text": "ACTIVITY 4",
+      "position": {
+        "x": 29.82,
+        "y": 15.02,
+        "width": 22.42,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the following paragraph. Circle the capitalization errors and make corrections above the errors.",
+      "normalized_text": "Read the following paragraph. Circle the capitalization errors and make corrections above the errors.",
+      "position": {
+        "x": 26.65,
+        "y": 21.58,
+        "width": 156.08,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 81",
+      "normalized_text": "ExampIe Paragraph 81",
+      "position": {
+        "x": 26.44,
+        "y": 34.9,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A visit to Cuba",
+      "normalized_text": "A visit to Cuba",
+      "position": {
+        "x": 71.91,
+        "y": 49.07,
+        "width": 29.82,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "according tO an article in last week's issue 0f time, the prime",
+      "normalized_text": "according tO an article in last week's issue 0f time, the prime",
+      "position": {
+        "x": 42.93,
+        "y": 61.13,
+        "width": 92.42,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "minister Of canada will visit cuba soon in order to establish better",
+      "normalized_text": "minister Of canada will visit cuba soon in order to establish better",
+      "position": {
+        "x": 31.72,
+        "y": 68.11,
+        "width": 101.73,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "economic ties between the tWO countries. because the united states does",
+      "normalized_text": "economic ties between the tWO countries. because the united states does",
+      "position": {
+        "x": 31.72,
+        "y": 75.09,
+        "width": 111.46,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1渺t have a history Of good relations with cuba, canada's recent decision",
+      "normalized_text": "1渺t have a history Of good relations with cuba, canada's recent decision",
+      "position": {
+        "x": 31.72,
+        "y": 82.07,
+        "width": 109.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "may result in problems between washington and ottawa. ln an interview,",
+      "normalized_text": "may result in problems between washington and ottawa. ln an interview,",
+      "position": {
+        "x": 31.51,
+        "y": 89.27,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the canadian prime minister indicated that his country was ready tO",
+      "normalized_text": "the canadian prime minister indicated that his country was ready tO",
+      "position": {
+        "x": 31.51,
+        "y": 96.25,
+        "width": 105.53,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reestablish some sort 0f cooperation with cuba and that canada would dO",
+      "normalized_text": "reestablish some sort 0f cooperation with cuba and that canada would dO",
+      "position": {
+        "x": 31.51,
+        "y": 103.23,
+        "width": 113.57,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SO as quickly as possible. there is no doubt that this new development will",
+      "normalized_text": "SO as quickly as possible. there is no doubt that this new development will",
+      "position": {
+        "x": 31.51,
+        "y": 110.42,
+        "width": 113.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "be discussed at the openmg session 0f congress next tuesday",
+      "normalized_text": "be discussed at the openmg session 0f congress next tuesday",
+      "position": {
+        "x": 31.51,
+        "y": 117.4,
+        "width": 93.9,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 28.97,
+        "y": 137.71,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the f0110`ⅵng paragraph. Circle the capitalization errors and make corrections above the errors.",
+      "normalized_text": "Read the f0110`ⅵng paragraph. Circle the capitalization errors and make corrections above the errors.",
+      "position": {
+        "x": 25.8,
+        "y": 144.26,
+        "width": 156.29,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 82",
+      "normalized_text": "ExampIe Paragraph 82",
+      "position": {
+        "x": 25.59,
+        "y": 157.59,
+        "width": 48.22,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "crossmg the atlantic from atlanta",
+      "normalized_text": "crossmg the atlantic from atlanta",
+      "position": {
+        "x": 53.08,
+        "y": 171.55,
+        "width": 65.99,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "used to be difficult tO travel directly from atlanta tO europe, but",
+      "normalized_text": "used to be difficult tO travel directly from atlanta tO europe, but",
+      "position": {
+        "x": 45.05,
+        "y": 183.82,
+        "width": 98.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this is certainly not the case nowadays. union airways Offers several daily",
+      "normalized_text": "this is certainly not the case nowadays. union airways Offers several daily",
+      "position": {
+        "x": 31.09,
+        "y": 190.59,
+        "width": 112.94,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "flights t0 london. jetwings express offers flights every day t0 frankfurt",
+      "normalized_text": "flights t0 london. jetwings express offers flights every day t0 frankfurt",
+      "position": {
+        "x": 30.88,
+        "y": 197.78,
+        "width": 108.5,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and twice a week to berlin. other european air carriers that offer direct",
+      "normalized_text": "and twice a week to berlin. other european air carriers that offer direct",
+      "position": {
+        "x": 30.88,
+        "y": 204.97,
+        "width": 109.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "flights from atlanta tO europe are valuair and luxliner. However, the",
+      "normalized_text": "flights from atlanta tO europe are valuair and luxliner. However, the",
+      "position": {
+        "x": 30.88,
+        "y": 211.95,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "airline with the largest number 0f direct flights t0 any european city is not",
+      "normalized_text": "airline with the largest number 0f direct flights t0 any european city is not",
+      "position": {
+        "x": 30.88,
+        "y": 218.93,
+        "width": 114.63,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a european airline. smead airlines, which is a new and rising airline in the",
+      "normalized_text": "a european airline. smead airlines, which is a new and rising airline in the",
+      "position": {
+        "x": 30.88,
+        "y": 226.13,
+        "width": 114.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "united States, offers 17 flights a day t0 12 european cities, including paris,",
+      "normalized_text": "united States, offers 17 flights a day t0 12 european cities, including paris,",
+      "position": {
+        "x": 30.67,
+        "y": 233.11,
+        "width": 113.57,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lond飜1, frankfurt, zurich, rome, and athens.",
+      "normalized_text": "lond飜1, frankfurt, zurich, rome, and athens.",
+      "position": {
+        "x": 30.67,
+        "y": 240.09,
+        "width": 68.52,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "256 Brief Writer's Handbook with Activities",
+      "normalized_text": "256 Brief Writer's Handbook with Activities",
+      "position": {
+        "x": 6.98,
+        "y": 264.62,
+        "width": 68.1,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

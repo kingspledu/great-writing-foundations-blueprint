@@ -1,0 +1,577 @@
+{
+  "page_id": "PAGE_044",
+  "page_number": 44,
+  "printed_page": 28,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 1 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_044.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.066
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer's Note",
+      "normalized_text": "Writer's Note",
+      "position": {
+        "x": 32.78,
+        "y": 11.01,
+        "width": 28.13,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing Helpful and Polite Peer Editing Comments",
+      "normalized_text": "Writing Helpful and Polite Peer Editing Comments",
+      "position": {
+        "x": 32.78,
+        "y": 18.84,
+        "width": 82.9,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When you peer edit a classmatek writing, d10쬬e your words carefully. Make sure that:",
+      "normalized_text": "When you peer edit a classmatek writing, d10쬬e your words carefully. Make sure that:",
+      "position": {
+        "x": 38.28,
+        "y": 24.34,
+        "width": 133.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Your comments are helpful. Be specific about the mistakes.",
+      "normalized_text": "• Your comments are helpful. Be specific about the mistakes.",
+      "position": {
+        "x": 38.49,
+        "y": 32.17,
+        "width": 94.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Nothelpful: \"This is incorrect. “",
+      "normalized_text": "Nothelpful: \"This is incorrect. “",
+      "position": {
+        "x": 48.85,
+        "y": 38.95,
+        "width": 54.14,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Helpful:",
+      "normalized_text": "Helpful:",
+      "position": {
+        "x": 54.99,
+        "y": 45.72,
+        "width": 12.27,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"You forgot tO put the word at here. •",
+      "normalized_text": "\"You forgot tO put the word at here. •",
+      "position": {
+        "x": 75.71,
+        "y": 45.72,
+        "width": 55.83,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Your comments are polite. Say things the way y()11 w()111d want someone tO tell y飜1!",
+      "normalized_text": "• Your comments are polite. Say things the way y()11 w()111d want someone tO tell y飜1!",
+      "position": {
+        "x": 38.49,
+        "y": 52.49,
+        "width": 131.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "N0t polite: \"What is this?? lt doesn't make any sense at 해! ••",
+      "normalized_text": "N0t polite: \"What is this?? lt doesn't make any sense at 해! ••",
+      "position": {
+        "x": 49.07,
+        "y": 59.05,
+        "width": 97.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Polite:",
+      "normalized_text": "Polite:",
+      "position": {
+        "x": 55.83,
+        "y": 65.83,
+        "width": 9.52,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"What does this sentence mean? Can you make the meaning clearer?\"",
+      "normalized_text": "\"What does this sentence mean? Can you make the meaning clearer?\"",
+      "position": {
+        "x": 72.96,
+        "y": 66.04,
+        "width": 107.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Before you write a comment, ask yourself, \"Will this be helpful tO the writer? (뉴 will it just",
+      "normalized_text": "Before you write a comment, ask yourself, \"Will this be helpful tO the writer? (뉴 will it just",
+      "position": {
+        "x": 38.07,
+        "y": 72.6,
+        "width": 140.01,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "make the writer feel bad?\" Make sure your comments are helpful and polite.",
+      "normalized_text": "make the writer feel bad?\" Make sure your comments are helpful and polite.",
+      "position": {
+        "x": 32.99,
+        "y": 77.05,
+        "width": 116.96,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 25",
+      "normalized_text": "ACTIVITY 25",
+      "position": {
+        "x": 29.61,
+        "y": 95.67,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing: Practice with Peer Editing Comments",
+      "normalized_text": "Editing: Practice with Peer Editing Comments",
+      "position": {
+        "x": 59.43,
+        "y": 95.25,
+        "width": 99.61,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "L00k at the paragraph you edited in Activ1ty 24. lmagine that you must give feedback t0 the writer.",
+      "normalized_text": "L00k at the paragraph you edited in Activ1ty 24. lmagine that you must give feedback t0 the writer.",
+      "position": {
+        "x": 27.71,
+        "y": 102.66,
+        "width": 152.27,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Complete the feedback below. (Remember tO keep your comments polite and helpful.) Then compare",
+      "normalized_text": "Complete the feedback below. (Remember tO keep your comments polite and helpful.) Then compare",
+      "position": {
+        "x": 27.71,
+        "y": 107.53,
+        "width": 156.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "YOur comments With a classmate.",
+      "normalized_text": "YOur comments With a classmate.",
+      "position": {
+        "x": 27.49,
+        "y": 111.97,
+        "width": 51.18,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Write One positive comment 한1 the paragraph.",
+      "normalized_text": "1. Write One positive comment 한1 the paragraph.",
+      "position": {
+        "x": 27.92,
+        "y": 119.8,
+        "width": 76.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Write one thing the writer can improve when he or she rewrites the paragraph•",
+      "normalized_text": "2. Write one thing the writer can improve when he or she rewrites the paragraph•",
+      "position": {
+        "x": 27.71,
+        "y": 136.31,
+        "width": 126.05,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 26",
+      "normalized_text": "ACTIVITY 26",
+      "position": {
+        "x": 29.61,
+        "y": 160.02,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Peer Editing",
+      "normalized_text": "Peer Editing",
+      "position": {
+        "x": 59.43,
+        "y": 159.59,
+        "width": 26.44,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Exchange books with a partner and 100k at Activity 22. Read your partner's sentences. Then use Peer",
+      "normalized_text": "Exchange books with a partner and 100k at Activity 22. Read your partner's sentences. Then use Peer",
+      "position": {
+        "x": 27.71,
+        "y": 167.0,
+        "width": 154.18,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing Sheet 1 飜1 NGLCengage.com/GW1 tO help you comment 飜1 your partner's sentences. There",
+      "normalized_text": "Editing Sheet 1 飜1 NGLCengage.com/GW1 tO help you comment 飜1 your partner's sentences. There",
+      "position": {
+        "x": 27.71,
+        "y": 171.66,
+        "width": 155.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is a sample in the Appendix. Be sure to offer positive suggestions and comments that will help your",
+      "normalized_text": "is a sample in the Appendix. Be sure to offer positive suggestions and comments that will help your",
+      "position": {
+        "x": 27.71,
+        "y": 176.32,
+        "width": 151.85,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "partner improve hiS or her writing. Consider your partner's comments aS YOu revise your own sentences.",
+      "normalized_text": "partner improve hiS or her writing. Consider your partner's comments aS YOu revise your own sentences.",
+      "position": {
+        "x": 27.71,
+        "y": 180.97,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "28 UNIT 1 • Understanding Sentence Basics",
+      "normalized_text": "28 UNIT 1 • Understanding Sentence Basics",
+      "position": {
+        "x": 9.94,
+        "y": 263.1,
+        "width": 68.1,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_044_01",
+      "type": "photo_or_illustration",
+      "x_mm": 27.28,
+      "y_mm": 8.25,
+      "width_mm": 162.0,
+      "height_mm": 79.37,
+      "coverage_ratio": 0.223
+    }
+  ]
+}

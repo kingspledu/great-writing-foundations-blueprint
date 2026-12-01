@@ -1,0 +1,807 @@
+{
+  "page_id": "PAGE_200",
+  "page_number": 200,
+  "printed_page": 182,
+  "unit_id": "UNIT_009",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 9 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_200.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.132
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "What ls an Opinion Paragraph?",
+      "normalized_text": "What ls an Opinion Paragraph?",
+      "position": {
+        "x": 25.38,
+        "y": 16.29,
+        "width": 114.42,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An opinion paragraph expresses the writer's thoughts and attitiude toward something. The writer",
+      "normalized_text": "An opinion paragraph expresses the writer's thoughts and attitiude toward something. The writer",
+      "position": {
+        "x": 36.38,
+        "y": 29.4,
+        "width": 143.81,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "attempts t0 persuade the reader about a certain point Of view. ln other words, the writer presents an argument",
+      "normalized_text": "attempts t0 persuade the reader about a certain point Of view. ln other words, the writer presents an argument",
+      "position": {
+        "x": 25.38,
+        "y": 34.06,
+        "width": 161.79,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for or against something. This kind ofwriting is also referred t0 as persuasive or argumentauve writing•",
+      "normalized_text": "for or against something. This kind ofwriting is also referred t0 as persuasive or argumentauve writing•",
+      "position": {
+        "x": 25.38,
+        "y": 38.71,
+        "width": 151.85,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Good writers will include 1沁t only opinions but also facts tO support their opinions. For",
+      "normalized_text": "Good writers will include 1沁t only opinions but also facts tO support their opinions. For",
+      "position": {
+        "x": 36.59,
+        "y": 46.33,
+        "width": 136.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "example, if a writer says \"Smoking should not be allowed anywhere;” he or she must give reasons for",
+      "normalized_text": "example, if a writer says \"Smoking should not be allowed anywhere;” he or she must give reasons for",
+      "position": {
+        "x": 25.38,
+        "y": 50.98,
+        "width": 155.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this opinion. One reason could be a fact, such as, \"Over 160,000 people died in the United States last",
+      "normalized_text": "this opinion. One reason could be a fact, such as, \"Over 160,000 people died in the United States last",
+      "position": {
+        "x": 25.38,
+        "y": 55.42,
+        "width": 155.66,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "year because Oflung cancer as a known result Of smoking.\" This fact clearly and strongly supports the",
+      "normalized_text": "year because Oflung cancer as a known result Of smoking.\" This fact clearly and strongly supports the",
+      "position": {
+        "x": 25.38,
+        "y": 60.07,
+        "width": 156.72,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "writer's opinion.",
+      "normalized_text": "writer's opinion.",
+      "position": {
+        "x": 25.38,
+        "y": 65.15,
+        "width": 25.38,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A 뱉0d opinion paragraph:",
+      "normalized_text": "A 뱉0d opinion paragraph:",
+      "position": {
+        "x": 36.38,
+        "y": 72.77,
+        "width": 42.3,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• is Often about a controversial issue",
+      "normalized_text": "• is Often about a controversial issue",
+      "position": {
+        "x": 36.59,
+        "y": 80.38,
+        "width": 56.68,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• grves the writer's opinion or opinions about a topic",
+      "normalized_text": "• grves the writer's opinion or opinions about a topic",
+      "position": {
+        "x": 36.59,
+        "y": 87.15,
+        "width": 82.06,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "explains facts t0 support the writerk opinions",
+      "normalized_text": "explains facts t0 support the writerk opinions",
+      "position": {
+        "x": 39.97,
+        "y": 93.92,
+        "width": 70.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• presents a Strong case that makes the reader think about an issue seriously, perhaps even",
+      "normalized_text": "• presents a Strong case that makes the reader think about an issue seriously, perhaps even",
+      "position": {
+        "x": 36.59,
+        "y": 100.27,
+        "width": 140.22,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "causing the reader tO reconsider hiS or her own opinion about the issue",
+      "normalized_text": "causing the reader tO reconsider hiS or her own opinion about the issue",
+      "position": {
+        "x": 40.18,
+        "y": 105.13,
+        "width": 110.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• considers bOth sides Of an argument (although it gives much more attention tO the writer's side",
+      "normalized_text": "• considers bOth sides Of an argument (although it gives much more attention tO the writer's side",
+      "position": {
+        "x": 36.59,
+        "y": 111.69,
+        "width": 150.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0f the issue)",
+      "normalized_text": "0f the issue)",
+      "position": {
+        "x": 39.97,
+        "y": 116.55,
+        "width": 18.61,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 27.71,
+        "y": 125.86,
+        "width": 22.0,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Studying ExampIe Opinion Paragraphs",
+      "normalized_text": "Studying ExampIe Opinion Paragraphs",
+      "position": {
+        "x": 54.99,
+        "y": 125.01,
+        "width": 85.02,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Discuss the Preview Questions with your classmates. Then read the paragraphs on pages 182-186 and",
+      "normalized_text": "Discuss the Preview Questions with your classmates. Then read the paragraphs on pages 182-186 and",
+      "position": {
+        "x": 25.59,
+        "y": 132.42,
+        "width": 157.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "answer the questions that follow.",
+      "normalized_text": "answer the questions that follow.",
+      "position": {
+        "x": 25.59,
+        "y": 137.28,
+        "width": 50.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Opinion Paragraph 1",
+      "normalized_text": "Opinion Paragraph 1",
+      "position": {
+        "x": 25.59,
+        "y": 151.67,
+        "width": 47.59,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1111S paragraph is about cell phone use while dnving, which has been a topic Of much interest",
+      "normalized_text": "1111S paragraph is about cell phone use while dnving, which has been a topic Of much interest",
+      "position": {
+        "x": 36.59,
+        "y": 157.8,
+        "width": 144.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and debate ⅱ1 many countries for some time.",
+      "normalized_text": "and debate ⅱ1 many countries for some time.",
+      "position": {
+        "x": 25.59,
+        "y": 162.88,
+        "width": 69.16,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions",
+      "normalized_text": "Preview Questions",
+      "position": {
+        "x": 25.59,
+        "y": 172.61,
+        "width": 34.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. DO you think that using a “11 phone while driving is acceptable? Why or why not?",
+      "normalized_text": "1. DO you think that using a “11 phone while driving is acceptable? Why or why not?",
+      "position": {
+        "x": 25.8,
+        "y": 179.17,
+        "width": 132.61,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Should there be laws banning the use 0f phones while driving? Why or why not?",
+      "normalized_text": "2. Should there be laws banning the use 0f phones while driving? Why or why not?",
+      "position": {
+        "x": 25.59,
+        "y": 186.99,
+        "width": 135.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 66",
+      "normalized_text": "ExampIe Paragraph 66",
+      "position": {
+        "x": 25.59,
+        "y": 199.26,
+        "width": 48.01,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Driving and CelI Phones",
+      "normalized_text": "Driving and CelI Phones",
+      "position": {
+        "x": 61.33,
+        "y": 213.01,
+        "width": 49.07,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because cell phones and driving are a deadly mix, I am in favor",
+      "normalized_text": "Because cell phones and driving are a deadly mix, I am in favor",
+      "position": {
+        "x": 41.88,
+        "y": 224.43,
+        "width": 98.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "deadly: dangerous,",
+      "normalized_text": "deadly: dangerous,",
+      "position": {
+        "x": 154.6,
+        "y": 224.22,
+        "width": 26.65,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "able to cause death",
+      "normalized_text": "able to cause death",
+      "position": {
+        "x": 157.77,
+        "y": 228.03,
+        "width": 26.44,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a ban on all “11 phone use by drivers. 'lhe most obvious reason for this",
+      "normalized_text": "a ban on all “11 phone use by drivers. 'lhe most obvious reason for this",
+      "position": {
+        "x": 30.88,
+        "y": 231.41,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "obvious: evident, clear",
+      "normalized_text": "obvious: evident, clear",
+      "position": {
+        "x": 154.6,
+        "y": 234.16,
+        "width": 31.51,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ban is tO save lives. Each year thousands 0f drivers are killed or seriously",
+      "normalized_text": "ban is tO save lives. Each year thousands 0f drivers are killed or seriously",
+      "position": {
+        "x": 30.88,
+        "y": 238.39,
+        "width": 112.51,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "injured because they are talking 예 “11 phones or textmg instead",
+      "normalized_text": "injured because they are talking 예 “11 phones or textmg instead",
+      "position": {
+        "x": 31.09,
+        "y": 245.59,
+        "width": 100.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "watching the road while they are driving. This first reason should be",
+      "normalized_text": "watching the road while they are driving. This first reason should be",
+      "position": {
+        "x": 30.88,
+        "y": 252.57,
+        "width": 105.75,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "182",
+      "normalized_text": "182",
+      "position": {
+        "x": 7.61,
+        "y": 265.89,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 9 • Opinion Paragraphs",
+      "normalized_text": "UNIT 9 • Opinion Paragraphs",
+      "position": {
+        "x": 17.55,
+        "y": 265.47,
+        "width": 43.99,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

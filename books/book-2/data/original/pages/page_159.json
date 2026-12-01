@@ -1,0 +1,224 @@
+{
+  "page_id": "PAGE_159",
+  "page_number": 159,
+  "printed_page": 141,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_159.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.408
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Post-Reading",
+      "normalized_text": "Post-Reading",
+      "position": {
+        "x": 23.48,
+        "y": 123.96,
+        "width": 24.32,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. What is the topic sentence ofthis paragraph?",
+      "normalized_text": "1. What is the topic sentence ofthis paragraph?",
+      "position": {
+        "x": 23.69,
+        "y": 130.73,
+        "width": 74.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. This paragraph discusses three directions for eating tacos. What are they?",
+      "normalized_text": "2. This paragraph discusses three directions for eating tacos. What are they?",
+      "position": {
+        "x": 23.48,
+        "y": 153.99,
+        "width": 118.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "DO not wear expensive clothes because you might spill 5이tle鬱hi|19 on them.",
+      "normalized_text": "DO not wear expensive clothes because you might spill 5이tle鬱hi|19 on them.",
+      "position": {
+        "x": 37.65,
+        "y": 162.67,
+        "width": 137.47,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. DO you think that the writer's tone in this paragraph is serious, angry, or humorous?",
+      "normalized_text": "3. DO you think that the writer's tone in this paragraph is serious, angry, or humorous?",
+      "position": {
+        "x": 23.69,
+        "y": 216.82,
+        "width": 135.14,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Why?",
+      "normalized_text": "Why?",
+      "position": {
+        "x": 59.64,
+        "y": 226.97,
+        "width": 8.88,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. ls there any information that you would like tO add?",
+      "normalized_text": "4. ls there any information that you would like tO add?",
+      "position": {
+        "x": 23.48,
+        "y": 244.53,
+        "width": 85.65,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "141",
+      "normalized_text": "141",
+      "position": {
+        "x": 197.96,
+        "y": 266.74,
+        "width": 5.29,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_159_04",
+      "type": "photo_or_illustration",
+      "x_mm": 56.68,
+      "y_mm": 2.33,
+      "width_mm": 138.95,
+      "height_mm": 82.29,
+      "coverage_ratio": 0.199
+    },
+    {
+      "region_id": "IMG_159_03",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 2.54,
+      "width_mm": 46.11,
+      "height_mm": 114.44,
+      "coverage_ratio": 0.092
+    },
+    {
+      "region_id": "IMG_159_02",
+      "type": "photo_or_illustration",
+      "x_mm": 131.34,
+      "y_mm": 70.65,
+      "width_mm": 51.39,
+      "height_mm": 45.9,
+      "coverage_ratio": 0.041
+    },
+    {
+      "region_id": "IMG_159_01",
+      "type": "photo_or_illustration",
+      "x_mm": 72.54,
+      "y_mm": 88.0,
+      "width_mm": 35.11,
+      "height_mm": 28.77,
+      "coverage_ratio": 0.018
+    }
+  ]
+}

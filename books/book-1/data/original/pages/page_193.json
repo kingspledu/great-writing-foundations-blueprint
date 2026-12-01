@@ -1,0 +1,767 @@
+{
+  "page_id": "PAGE_193",
+  "page_number": 193,
+  "printed_page": 177,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 6 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_193.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.113
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "OriginaI Student Writing",
+      "normalized_text": "OriginaI Student Writing",
+      "position": {
+        "x": 23.05,
+        "y": 12.91,
+        "width": 89.04,
+        "height": 7.83,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 20 •",
+      "normalized_text": "ACTIVITY 20 •",
+      "position": {
+        "x": 24.53,
+        "y": 28.57,
+        "width": 31.72,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Reread the paragraph 011 Carmen Viera in Activity 6 이1 page 161. Then retnew your answers tO Activity",
+      "normalized_text": "Reread the paragraph 011 Carmen Viera in Activity 6 이1 page 161. Then retnew your answers tO Activity",
+      "position": {
+        "x": 22.84,
+        "y": 35.77,
+        "width": 159.89,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "8 이1 page 164. Use the information from Activity 8 tO write about 羽1 event that is going t0 happen t0",
+      "normalized_text": "8 이1 page 164. Use the information from Activity 8 tO write about 羽1 event that is going t0 happen t0",
+      "position": {
+        "x": 22.84,
+        "y": 40.43,
+        "width": 155.45,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you in the future.",
+      "normalized_text": "you in the future.",
+      "position": {
+        "x": 22.63,
+        "y": 44.87,
+        "width": 26.44,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Follow these Steps for writing. Put a check (7) next t0 each step as y飜1 complete it. When ),()11 finish",
+      "normalized_text": "Follow these Steps for writing. Put a check (7) next t0 each step as y飜1 complete it. When ),()11 finish",
+      "position": {
+        "x": 22.84,
+        "y": 52.7,
+        "width": 154.39,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your paragraph, use the checklist that follows 10 edit your work.",
+      "normalized_text": "your paragraph, use the checklist that follows 10 edit your work.",
+      "position": {
+        "x": 22.63,
+        "y": 57.36,
+        "width": 98.34,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 1:",
+      "normalized_text": "STEP 1:",
+      "position": {
+        "x": 39.55,
+        "y": 67.31,
+        "width": 12.06,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln your first sentence, tell wh0 you are and what you are going tO dO in the future.",
+      "normalized_text": "ln your first sentence, tell wh0 you are and what you are going tO dO in the future.",
+      "position": {
+        "x": 53.51,
+        "y": 67.31,
+        "width": 125.84,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 2:",
+      "normalized_text": "STEP 2:",
+      "position": {
+        "x": 39.55,
+        "y": 74.08,
+        "width": 12.06,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln the next two sentences, give more details tO describe what you are going tO dO.",
+      "normalized_text": "ln the next two sentences, give more details tO describe what you are going tO dO.",
+      "position": {
+        "x": 53.51,
+        "y": 73.87,
+        "width": 124.78,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 3:",
+      "normalized_text": "STEP 3:",
+      "position": {
+        "x": 39.55,
+        "y": 80.64,
+        "width": 12.06,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln the next four or five sentences, describe how you are going t0 achieve this goal.",
+      "normalized_text": "ln the next four or five sentences, describe how you are going t0 achieve this goal.",
+      "position": {
+        "x": 53.51,
+        "y": 80.64,
+        "width": 125.63,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 4.",
+      "normalized_text": "STEP 4.",
+      "position": {
+        "x": 39.55,
+        "y": 87.42,
+        "width": 12.06,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• ln the last sentence, tell why it is important for you t0 achieve this goal. (Use the",
+      "normalized_text": "• ln the last sentence, tell why it is important for you t0 achieve this goal. (Use the",
+      "position": {
+        "x": 50.97,
+        "y": 87.42,
+        "width": 126.05,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "word because in the final sentence.)",
+      "normalized_text": "word because in the final sentence.)",
+      "position": {
+        "x": 53.51,
+        "y": 92.07,
+        "width": 54.35,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 5:",
+      "normalized_text": "STEP 5:",
+      "position": {
+        "x": 39.55,
+        "y": 98.85,
+        "width": 12.06,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use time words, such as after and as 500N 46, in some Ofyour sentences in STEP 3.",
+      "normalized_text": "Use time words, such as after and as 500N 46, in some Ofyour sentences in STEP 3.",
+      "position": {
+        "x": 53.51,
+        "y": 98.85,
+        "width": 126.26,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 6:",
+      "normalized_text": "STEP 6:",
+      "position": {
+        "x": 39.55,
+        "y": 105.62,
+        "width": 12.06,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write at least one compound and 011e other complex sentence in your paragraph.",
+      "normalized_text": "Write at least one compound and 011e other complex sentence in your paragraph.",
+      "position": {
+        "x": 53.51,
+        "y": 105.62,
+        "width": 124.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "STEP 7:",
+      "normalized_text": "STEP 7:",
+      "position": {
+        "x": 39.55,
+        "y": 112.18,
+        "width": 12.06,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use at least two of the vocabulary words 1” phrases presented in Activity 17,",
+      "normalized_text": "Use at least two of the vocabulary words 1” phrases presented in Activity 17,",
+      "position": {
+        "x": 53.51,
+        "y": 112.18,
+        "width": 117.38,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "Activity 18, and Activity 19. Underline these words and phrases in your paragraph•",
+      "normalized_text": "Activity 18, and Activity 19. Underline these words and phrases in your paragraph•",
+      "position": {
+        "x": 53.51,
+        "y": 116.84,
+        "width": 127.53,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If YOu need ideas words and phrases, see the Useful Vocabulary for Better Writing on pages 247-249.",
+      "normalized_text": "If YOu need ideas words and phrases, see the Useful Vocabulary for Better Writing on pages 247-249.",
+      "position": {
+        "x": 24.53,
+        "y": 127.85,
+        "width": 153.97,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Checklist",
+      "normalized_text": "Checklist",
+      "position": {
+        "x": 28.97,
+        "y": 140.12,
+        "width": 22.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. 그 1 used be going t0 or will when talking about the future.",
+      "normalized_text": "1. 그 1 used be going t0 or will when talking about the future.",
+      "position": {
+        "x": 22.84,
+        "y": 147.74,
+        "width": 94.33,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. 그 used articles correctly in my sentences.",
+      "normalized_text": "2. 그 used articles correctly in my sentences.",
+      "position": {
+        "x": 22.63,
+        "y": 155.57,
+        "width": 71.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. 그 I used commas correctly.",
+      "normalized_text": "3. 그 I used commas correctly.",
+      "position": {
+        "x": 22.63,
+        "y": 163.19,
+        "width": 48.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. 그 1 checked that each sentence has a subject and a verb—there are no fragments!",
+      "normalized_text": "4. 그 1 checked that each sentence has a subject and a verb—there are no fragments!",
+      "position": {
+        "x": 22.63,
+        "y": 171.02,
+        "width": 130.07,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. 그 I gave myparagraph a title.",
+      "normalized_text": "5. 그 I gave myparagraph a title.",
+      "position": {
+        "x": 22.63,
+        "y": 178.64,
+        "width": 51.39,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 21",
+      "normalized_text": "ACTIVITY 21",
+      "position": {
+        "x": 24.53,
+        "y": 193.46,
+        "width": 24.11,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Peer Editing",
+      "normalized_text": "Peer Editing",
+      "position": {
+        "x": 54.35,
+        "y": 193.25,
+        "width": 26.23,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Exchange papers from Activity 20 with a partner. Read your partner's paragraph. Then use Peer Editing",
+      "normalized_text": "Exchange papers from Activity 20 with a partner. Read your partner's paragraph. Then use Peer Editing",
+      "position": {
+        "x": 22.63,
+        "y": 200.66,
+        "width": 159.04,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sheet 6 011 NGL.Cengage.com/GW1 to help you comment 飜1 your partner's paragraph. Be sure tO Offer",
+      "normalized_text": "Sheet 6 011 NGL.Cengage.com/GW1 to help you comment 飜1 your partner's paragraph. Be sure tO Offer",
+      "position": {
+        "x": 22.63,
+        "y": 205.31,
+        "width": 158.83,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "positive suggestions and comments that will help YOur partner improve hiS or her writing. Consider",
+      "normalized_text": "positive suggestions and comments that will help YOur partner improve hiS or her writing. Consider",
+      "position": {
+        "x": 22.63,
+        "y": 209.97,
+        "width": 153.33,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your partner's comments aS yOu revlse your own paragraph.",
+      "normalized_text": "your partner's comments aS yOu revlse your own paragraph.",
+      "position": {
+        "x": 22.42,
+        "y": 214.42,
+        "width": 92.0,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "177",
+      "normalized_text": "177",
+      "position": {
+        "x": 195.63,
+        "y": 262.89,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

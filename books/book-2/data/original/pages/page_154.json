@@ -1,0 +1,667 @@
+{
+  "page_id": "PAGE_154",
+  "page_number": 154,
+  "printed_page": 136,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Unit 6 Original Student Writing, Peer Editing & Timed Writing.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_154.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.089
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Use at least two 0f the vocabulary words or phrases presented in Activ1ty 10 and Activity 11.",
+      "normalized_text": "• Use at least two 0f the vocabulary words or phrases presented in Activ1ty 10 and Activity 11.",
+      "position": {
+        "x": 36.8,
+        "y": 13.33,
+        "width": 145.51,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline these words and phrases in your paragraph.",
+      "normalized_text": "Underline these words and phrases in your paragraph.",
+      "position": {
+        "x": 40.39,
+        "y": 17.77,
+        "width": 83.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If you need help, study the example definition paragraphs in this unit. Be sure t0 refer",
+      "normalized_text": "If you need help, study the example definition paragraphs in this unit. Be sure t0 refer",
+      "position": {
+        "x": 40.39,
+        "y": 24.54,
+        "width": 139.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "tO the seven steps ⅱ1 the writing process in the Brief WriterS Handbook with Activities on",
+      "normalized_text": "tO the seven steps ⅱ1 the writing process in the Brief WriterS Handbook with Activities on",
+      "position": {
+        "x": 40.39,
+        "y": 28.98,
+        "width": 143.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pages 244-250.",
+      "normalized_text": "pages 244-250.",
+      "position": {
+        "x": 40.39,
+        "y": 34.06,
+        "width": 24.53,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If yOu need ideas for words and phrases, see the Useful Vocabulary for Better Writing on pages 277-281.",
+      "normalized_text": "If yOu need ideas for words and phrases, see the Useful Vocabulary for Better Writing on pages 277-281.",
+      "position": {
+        "x": 27.28,
+        "y": 43.79,
+        "width": 155.02,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 13",
+      "normalized_text": "ACTIVITY 13",
+      "position": {
+        "x": 27.49,
+        "y": 60.71,
+        "width": 24.74,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Peer Editing",
+      "normalized_text": "Peer Editing",
+      "position": {
+        "x": 57.53,
+        "y": 60.5,
+        "width": 26.65,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fxchange papers from Activity 12 with a partner. Read your partne/s paragraph. Then use Peer Editing",
+      "normalized_text": "Fxchange papers from Activity 12 with a partner. Read your partne/s paragraph. Then use Peer Editing",
+      "position": {
+        "x": 25.59,
+        "y": 67.9,
+        "width": 159.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sheet 6 011 NGLCengagecom/GW2 tO help you comment 이1 your partner's paragraph. Be sure to offer",
+      "normalized_text": "Sheet 6 011 NGLCengagecom/GW2 tO help you comment 이1 your partner's paragraph. Be sure to offer",
+      "position": {
+        "x": 25.59,
+        "y": 72.55,
+        "width": 159.89,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "positive suggestions and comments that WIII help your partner improve his or her writing. Consider",
+      "normalized_text": "positive suggestions and comments that WIII help your partner improve his or her writing. Consider",
+      "position": {
+        "x": 25.59,
+        "y": 77.0,
+        "width": 154.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your partneds comments as you revise your own paragraph.",
+      "normalized_text": "your partneds comments as you revise your own paragraph.",
+      "position": {
+        "x": 25.38,
+        "y": 81.65,
+        "width": 92.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AdditionaI Topics for Writing",
+      "normalized_text": "AdditionaI Topics for Writing",
+      "position": {
+        "x": 25.59,
+        "y": 96.88,
+        "width": 74.02,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here are some ideas for definition paragraphs. When you write your paragraph, follow the",
+      "normalized_text": "Here are some ideas for definition paragraphs. When you write your paragraph, follow the",
+      "position": {
+        "x": 36.59,
+        "y": 104.5,
+        "width": 139.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "guidelines in Activity 12.",
+      "normalized_text": "guidelines in Activity 12.",
+      "position": {
+        "x": 25.59,
+        "y": 109.15,
+        "width": 38.49,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PHOTO",
+      "normalized_text": "PHOTO",
+      "position": {
+        "x": 26.44,
+        "y": 123.53,
+        "width": 13.54,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC: LOOk at the phOtO 이1 pages 116-117. Choose an emotion, such as love or jealousy. How does",
+      "normalized_text": "TOPIC: LOOk at the phOtO 이1 pages 116-117. Choose an emotion, such as love or jealousy. How does",
+      "position": {
+        "x": 28.13,
+        "y": 127.98,
+        "width": 158.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the dictionary define the en10ti011? ls it a good emotion or a bad emotion? Who usually feels",
+      "normalized_text": "the dictionary define the en10ti011? ls it a good emotion or a bad emotion? Who usually feels",
+      "position": {
+        "x": 43.14,
+        "y": 132.42,
+        "width": 142.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this emotion and why? Give some examples.",
+      "normalized_text": "this emotion and why? Give some examples.",
+      "position": {
+        "x": 43.14,
+        "y": 137.07,
+        "width": 68.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 2: Choose a scæntific or medical term, such as gravity, tsunami, molecule, appendix, AIDS, or",
+      "normalized_text": "TOPIC 2: Choose a scæntific or medical term, such as gravity, tsunami, molecule, appendix, AIDS, or",
+      "position": {
+        "x": 25.38,
+        "y": 143.84,
+        "width": 157.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pediatrics. What is it? Why is it important?",
+      "normalized_text": "pediatrics. What is it? Why is it important?",
+      "position": {
+        "x": 42.51,
+        "y": 148.49,
+        "width": 66.2,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 3: Write a paragraph in which you define the wordpride. What is it? What is its",
+      "normalized_text": "TOPIC 3: Write a paragraph in which you define the wordpride. What is it? What is its",
+      "position": {
+        "x": 25.38,
+        "y": 155.05,
+        "width": 136.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "purpose? When should people feel pride? Are there any hmitations on when people",
+      "normalized_text": "purpose? When should people feel pride? Are there any hmitations on when people",
+      "position": {
+        "x": 42.72,
+        "y": 159.71,
+        "width": 130.49,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "feel pride?",
+      "normalized_text": "feel pride?",
+      "position": {
+        "x": 42.93,
+        "y": 164.36,
+        "width": 15.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 4: Write about a word or phrase that is borrowed from another language• Fxamples 0f",
+      "normalized_text": "TOPIC 4: Write about a word or phrase that is borrowed from another language• Fxamples 0f",
+      "position": {
+        "x": 25.38,
+        "y": 171.13,
+        "width": 146.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "borrowed words in English are coup détat, siesta, and sushi. What is it? What language does",
+      "normalized_text": "borrowed words in English are coup détat, siesta, and sushi. What is it? What language does",
+      "position": {
+        "x": 42.72,
+        "y": 175.57,
+        "width": 141.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the word or phrase come from? What does the word or phrase mean in that language? How",
+      "normalized_text": "the word or phrase come from? What does the word or phrase mean in that language? How",
+      "position": {
+        "x": 42.72,
+        "y": 180.22,
+        "width": 141.7,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "101핑 has the word or phrase been widely used in English?",
+      "normalized_text": "101핑 has the word or phrase been widely used in English?",
+      "position": {
+        "x": 42.72,
+        "y": 184.88,
+        "width": 88.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 5: What is freedom? Why dO people want it? Should there be limitations 예 freedom? Can",
+      "normalized_text": "TOPIC 5: What is freedom? Why dO people want it? Should there be limitations 예 freedom? Can",
+      "position": {
+        "x": 25.38,
+        "y": 191.43,
+        "width": 153.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "there be limitations? Fxplore the nature 0f freedom.",
+      "normalized_text": "there be limitations? Fxplore the nature 0f freedom.",
+      "position": {
+        "x": 42.72,
+        "y": 196.09,
+        "width": 80.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 6 • Definition Paragraphs",
+      "normalized_text": "UNIT 6 • Definition Paragraphs",
+      "position": {
+        "x": 16.92,
+        "y": 264.84,
+        "width": 46.95,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "136",
+      "normalized_text": "136",
+      "position": {
+        "x": 7.19,
+        "y": 265.05,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

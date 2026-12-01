@@ -1,0 +1,407 @@
+{
+  "page_id": "PAGE_090",
+  "page_number": 90,
+  "printed_page": 72,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_090.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.095
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Supporting Sentences",
+      "normalized_text": "Supporting Sentences",
+      "position": {
+        "x": 26.65,
+        "y": 16.29,
+        "width": 79.31,
+        "height": 7.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Supporting sentences give information that explains and expands the topic Of the paragraph•",
+      "normalized_text": "Supporting sentences give information that explains and expands the topic Of the paragraph•",
+      "position": {
+        "x": 37.22,
+        "y": 29.83,
+        "width": 144.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "They answer questions—who? what? where? when? why? and how?—and give details. G00d writers think",
+      "normalized_text": "They answer questions—who? what? where? when? why? and how?—and give details. G00d writers think",
+      "position": {
+        "x": 26.23,
+        "y": 34.48,
+        "width": 160.95,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Of these questions when they wrrte supporting sentences for the topic sentence•",
+      "normalized_text": "Of these questions when they wrrte supporting sentences for the topic sentence•",
+      "position": {
+        "x": 26.23,
+        "y": 39.13,
+        "width": 122.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 28.34,
+        "y": 53.94,
+        "width": 22.0,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "P『edicting Paragraph Content f『om the Controlling ldea",
+      "normalized_text": "P『edicting Paragraph Content f『om the Controlling ldea",
+      "position": {
+        "x": 55.62,
+        "y": 53.31,
+        "width": 122.45,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read each topic sentence. Circle the main idea. Underline the controlling idea. lhen predict the kind of",
+      "normalized_text": "Read each topic sentence. Circle the main idea. Underline the controlling idea. lhen predict the kind of",
+      "position": {
+        "x": 26.23,
+        "y": 60.92,
+        "width": 160.31,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information you will find in the paragraph.",
+      "normalized_text": "information you will find in the paragraph.",
+      "position": {
+        "x": 26.23,
+        "y": 65.36,
+        "width": 66.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. New York and Boston attract millions of tourists, but I think one 하 the best cities 10 visit on the east COast of",
+      "normalized_text": "1. New York and Boston attract millions of tourists, but I think one 하 the best cities 10 visit on the east COast of",
+      "position": {
+        "x": 26.44,
+        "y": 73.4,
+        "width": 159.89,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the United StateS is Washington, D.C.",
+      "normalized_text": "the United StateS is Washington, D.C.",
+      "position": {
+        "x": 30.88,
+        "y": 78.05,
+        "width": 53.93,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What kind Of information dO you think is in this paragraph?",
+      "normalized_text": "What kind Of information dO you think is in this paragraph?",
+      "position": {
+        "x": 31.3,
+        "y": 85.67,
+        "width": 93.48,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. One Of the people that I most admire is my great-grandmother Carla.",
+      "normalized_text": "2. One Of the people that I most admire is my great-grandmother Carla.",
+      "position": {
+        "x": 26.01,
+        "y": 124.59,
+        "width": 103.84,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What kind information d0 you think is in this paragraph?",
+      "normalized_text": "What kind information d0 you think is in this paragraph?",
+      "position": {
+        "x": 31.3,
+        "y": 132.21,
+        "width": 93.48,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. The Grand Palace is one 0f the most popular t에』디St destinations in Thailand.",
+      "normalized_text": "3. The Grand Palace is one 0f the most popular t에』디St destinations in Thailand.",
+      "position": {
+        "x": 26.01,
+        "y": 173.24,
+        "width": 114.21,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What kind 0f information d0 you think is in this paragraph?",
+      "normalized_text": "What kind 0f information d0 you think is in this paragraph?",
+      "position": {
+        "x": 31.3,
+        "y": 180.86,
+        "width": 93.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "As you “11 see, the topic sentences are all very different. As a result, the supporting sentences",
+      "normalized_text": "As you “11 see, the topic sentences are all very different. As a result, the supporting sentences",
+      "position": {
+        "x": 36.8,
+        "y": 226.13,
+        "width": 144.03,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that you wrlte will depend 예 your t叩ic sentence.",
+      "normalized_text": "that you wrlte will depend 예 your t叩ic sentence.",
+      "position": {
+        "x": 25.8,
+        "y": 230.57,
+        "width": 77.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "72",
+      "normalized_text": "72",
+      "position": {
+        "x": 7.83,
+        "y": 265.47,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 4 • Supporting and Concluding Sentences",
+      "normalized_text": "UNIT 4 • Supporting and Concluding Sentences",
+      "position": {
+        "x": 15.65,
+        "y": 265.47,
+        "width": 71.48,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

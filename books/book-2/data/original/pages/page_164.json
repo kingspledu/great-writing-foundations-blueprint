@@ -1,0 +1,566 @@
+{
+  "page_id": "PAGE_164",
+  "page_number": 164,
+  "printed_page": 146,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_164.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.19
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writer's Note",
+      "normalized_text": "Writer's Note",
+      "position": {
+        "x": 31.3,
+        "y": 15.65,
+        "width": 28.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using N0tecards tO Help You Organize",
+      "normalized_text": "Using N0tecards tO Help You Organize",
+      "position": {
+        "x": 31.3,
+        "y": 23.48,
+        "width": 63.66,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is important that all the Steps in your process paragraph be in the correct order. A simple way",
+      "normalized_text": "lt is important that all the Steps in your process paragraph be in the correct order. A simple way",
+      "position": {
+        "x": 31.09,
+        "y": 29.19,
+        "width": 147.62,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for y이1 t0 organize the steps is t0 write each one 이1 a small card. 끠is organization method will",
+      "normalized_text": "for y이1 t0 organize the steps is t0 write each one 이1 a small card. 끠is organization method will",
+      "position": {
+        "x": 31.09,
+        "y": 33.63,
+        "width": 147.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "allow you tO arrange and rearrange the steps. lt will also help point 0나t any Steps that may be",
+      "normalized_text": "allow you tO arrange and rearrange the steps. lt will also help point 0나t any Steps that may be",
+      "position": {
+        "x": 31.09,
+        "y": 38.29,
+        "width": 142.76,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2",
+      "normalized_text": "ACTIVITY 2",
+      "position": {
+        "x": 27.92,
+        "y": 57.54,
+        "width": 22.21,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sequencing Sentences",
+      "normalized_text": "Sequencing Sentences",
+      "position": {
+        "x": 55.2,
+        "y": 57.32,
+        "width": 48.64,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The following sentences about tennis make up a paragraph. Number them from 1 t0 8 t0 indicate the",
+      "normalized_text": "The following sentences about tennis make up a paragraph. Number them from 1 t0 8 t0 indicate the",
+      "position": {
+        "x": 25.59,
+        "y": 64.73,
+        "width": 155.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "best order. Then underline all the words or phrases that show time order or sequence. (lfyou are not",
+      "normalized_text": "best order. Then underline all the words or phrases that show time order or sequence. (lfyou are not",
+      "position": {
+        "x": 25.59,
+        "y": 69.38,
+        "width": 155.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "familiar with tennis, ask a person whO plays tennis tO explain how tO serve or watch a video clip 0f a",
+      "normalized_text": "familiar with tennis, ask a person whO plays tennis tO explain how tO serve or watch a video clip 0f a",
+      "position": {
+        "x": 25.59,
+        "y": 73.82,
+        "width": 154.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tennis player serving.)",
+      "normalized_text": "tennis player serving.)",
+      "position": {
+        "x": 25.59,
+        "y": 78.48,
+        "width": 34.26,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. Hit the ball intO the small box 011 the opposite side Of the net.",
+      "normalized_text": "a. Hit the ball intO the small box 011 the opposite side Of the net.",
+      "position": {
+        "x": 42.51,
+        "y": 86.3,
+        "width": 99.4,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. After y이1 hit the ball, continue swingmg your racket down and across the front ofyour",
+      "normalized_text": "b. After y이1 hit the ball, continue swingmg your racket down and across the front ofyour",
+      "position": {
+        "x": 42.51,
+        "y": 96.03,
+        "width": 139.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "body.",
+      "normalized_text": "body.",
+      "position": {
+        "x": 47.37,
+        "y": 100.69,
+        "width": 8.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "C• Just before the ball reaches its peak, begin t0 swing your racket forward as high as you can",
+      "normalized_text": "C• Just before the ball reaches its peak, begin t0 swing your racket forward as high as you can",
+      "position": {
+        "x": 42.51,
+        "y": 110.42,
+        "width": 143.6,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "d. First, toss the ball with your left hand about three feet in the air. 'lhe best position for the",
+      "normalized_text": "d. First, toss the ball with your left hand about three feet in the air. 'lhe best position for the",
+      "position": {
+        "x": 42.51,
+        "y": 125.01,
+        "width": 141.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ball is just t0 the right ofyour head.",
+      "normalized_text": "ball is just t0 the right ofyour head.",
+      "position": {
+        "x": 47.37,
+        "y": 129.67,
+        "width": 54.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "e. At the same time, move your racket behind your shoulder with your right hand $0 that",
+      "normalized_text": "e. At the same time, move your racket behind your shoulder with your right hand $0 that",
+      "position": {
+        "x": 42.3,
+        "y": 139.61,
+        "width": 138.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your elbow is pointed toward the sky.",
+      "normalized_text": "your elbow is pointed toward the sky.",
+      "position": {
+        "x": 46.95,
+        "y": 144.05,
+        "width": 57.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "f. After y飜1 have completed the serve, your racket should be near your left knee.",
+      "normalized_text": "f. After y飜1 have completed the serve, your racket should be near your left knee.",
+      "position": {
+        "x": 42.3,
+        "y": 153.99,
+        "width": 124.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "우 Many people think serving in tennis is diffcult, but the following Steps show that it is",
+      "normalized_text": "우 Many people think serving in tennis is diffcult, but the following Steps show that it is",
+      "position": {
+        "x": 42.3,
+        "y": 163.94,
+        "width": 136.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "qtllte easy.",
+      "normalized_text": "qtllte easy.",
+      "position": {
+        "x": 47.16,
+        "y": 169.01,
+        "width": 15.65,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "h. lfyou are left-handed, you should substitute the words left and right in the precedrng",
+      "normalized_text": "h. lfyou are left-handed, you should substitute the words left and right in the precedrng",
+      "position": {
+        "x": 42.09,
+        "y": 178.32,
+        "width": 136.2,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "directions.",
+      "normalized_text": "directions.",
+      "position": {
+        "x": 47.16,
+        "y": 182.97,
+        "width": 16.5,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "9",
+      "normalized_text": "9",
+      "position": {
+        "x": 50.12,
+        "y": 193.34,
+        "width": 2.11,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "146 UNIT 7 • Process Paragraphs",
+      "normalized_text": "146 UNIT 7 • Process Paragraphs",
+      "position": {
+        "x": 6.77,
+        "y": 265.05,
+        "width": 52.45,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_164_02",
+      "type": "photo_or_illustration",
+      "x_mm": 25.59,
+      "y_mm": 13.33,
+      "width_mm": 161.79,
+      "height_mm": 37.86,
+      "coverage_ratio": 0.107
+    },
+    {
+      "region_id": "IMG_164_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.74,
+      "y_mm": 192.92,
+      "width_mm": 161.79,
+      "height_mm": 66.84,
+      "coverage_ratio": 0.188
+    }
+  ]
+}

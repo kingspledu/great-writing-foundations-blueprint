@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_166",
+  "page_number": 166,
+  "printed_page": 148,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_166.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.483
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. LOOk at this sentence from the paragraph: \"The best position for the ball is just t0 the right ofyour",
+      "normalized_text": "4. LOOk at this sentence from the paragraph: \"The best position for the ball is just t0 the right ofyour",
+      "position": {
+        "x": 27.07,
+        "y": 13.54,
+        "width": 156.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "head” Unlike the other sentences, this is not a Step. What is the purpose Of this sentence?",
+      "normalized_text": "head” Unlike the other sentences, this is not a Step. What is the purpose Of this sentence?",
+      "position": {
+        "x": 32.15,
+        "y": 17.98,
+        "width": 137.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Using Commas and Sequence Expressions",
+      "normalized_text": "Using Commas and Sequence Expressions",
+      "position": {
+        "x": 56.68,
+        "y": 63.46,
+        "width": 90.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 5",
+      "normalized_text": "ACTIVITY 5",
+      "position": {
+        "x": 29.4,
+        "y": 63.88,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Transitional words, phrases, and clauses can show chronological order. MO탃 transitional words and",
+      "normalized_text": "Transitional words, phrases, and clauses can show chronological order. MO탃 transitional words and",
+      "position": {
+        "x": 27.07,
+        "y": 70.86,
+        "width": 153.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "clauses are followed by a comma. The following sentences make up a paragraph. Number them from 1",
+      "normalized_text": "clauses are followed by a comma. The following sentences make up a paragraph. Number them from 1",
+      "position": {
+        "x": 27.07,
+        "y": 75.52,
+        "width": 157.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO 10 tO indicate the best order. lhen, add commas where necessary. Hint: Five sentences need commas.",
+      "normalized_text": "tO 10 tO indicate the best order. lhen, add commas where necessary. Hint: Five sentences need commas.",
+      "position": {
+        "x": 27.07,
+        "y": 80.17,
+        "width": 160.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a. First put the water and the plants ⅱ1 the jar.",
+      "normalized_text": "a. First put the water and the plants ⅱ1 the jar.",
+      "position": {
+        "x": 44.2,
+        "y": 87.79,
+        "width": 71.27,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b. One week later check the fish.",
+      "normalized_text": "b. One week later check the fish.",
+      "position": {
+        "x": 43.99,
+        "y": 97.73,
+        "width": 50.97,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "C. 11k factthat the fish is still aliveshowsthatoxygen lfyou lookcarefullyataplant",
+      "normalized_text": "C. 11k factthat the fish is still aliveshowsthatoxygen lfyou lookcarefullyataplant",
+      "position": {
+        "x": 43.99,
+        "y": 107.67,
+        "width": 143.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "stem when it is in sunlight, you can see the tiny bubbles Of oxygen escaping from the plant.",
+      "normalized_text": "stem when it is in sunlight, you can see the tiny bubbles Of oxygen escaping from the plant.",
+      "position": {
+        "x": 48.64,
+        "y": 112.11,
+        "width": 135.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "d. When you d0 this be sure tO leave about an inch ofempty space.",
+      "normalized_text": "d. When you d0 this be sure tO leave about an inch ofempty space.",
+      "position": {
+        "x": 43.99,
+        "y": 122.05,
+        "width": 104.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "148 UNIT 7 • Process Paragraphs",
+      "normalized_text": "148 UNIT 7 • Process Paragraphs",
+      "position": {
+        "x": 8.88,
+        "y": 265.05,
+        "width": 52.03,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_166_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 137.92,
+      "width_mm": 204.72,
+      "height_mm": 135.8,
+      "coverage_ratio": 0.484
+    }
+  ]
+}

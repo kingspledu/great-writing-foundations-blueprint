@@ -1,0 +1,377 @@
+{
+  "page_id": "PAGE_212",
+  "page_number": 212,
+  "printed_page": 196,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_212.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.421
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 11",
+      "normalized_text": "ACTIVITY 11",
+      "position": {
+        "x": 30.24,
+        "y": 13.12,
+        "width": 24.11,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing: Error Correction and Sequencing",
+      "normalized_text": "Editing: Error Correction and Sequencing",
+      "position": {
+        "x": 60.06,
+        "y": 12.06,
+        "width": 90.1,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Correct the capitalization and punctuation mistakes in each sentence. Then put the sentences in the",
+      "normalized_text": "Correct the capitalization and punctuation mistakes in each sentence. Then put the sentences in the",
+      "position": {
+        "x": 28.34,
+        "y": 19.26,
+        "width": 154.18,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "correct order (1 through 9) t0 make a 별)Od paragraph•",
+      "normalized_text": "correct order (1 through 9) t0 make a 별)Od paragraph•",
+      "position": {
+        "x": 28.34,
+        "y": 24.34,
+        "width": 84.17,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 Whilevictoria Falls, lguazu falls, and niagara Falls a11100k different, they have several",
+      "normalized_text": "1 Whilevictoria Falls, lguazu falls, and niagara Falls a11100k different, they have several",
+      "position": {
+        "x": 41.45,
+        "y": 31.75,
+        "width": 141.91,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things in COmmon.",
+      "normalized_text": "things in COmmon.",
+      "position": {
+        "x": 51.18,
+        "y": 37.25,
+        "width": 29.19,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Additionally, Victoria Falls is the border between zambia and zimbabwe.",
+      "normalized_text": "Additionally, Victoria Falls is the border between zambia and zimbabwe.",
+      "position": {
+        "x": 51.39,
+        "y": 46.35,
+        "width": 116.74,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Visitors will 61년 elaborate Bridges and viewmg platforms 011 each side ofall the",
+      "normalized_text": "Visitors will 61년 elaborate Bridges and viewmg platforms 011 each side ofall the",
+      "position": {
+        "x": 51.39,
+        "y": 56.09,
+        "width": 123.3,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "waterfalls",
+      "normalized_text": "waterfalls",
+      "position": {
+        "x": 51.39,
+        "y": 61.59,
+        "width": 14.8,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "it iS interesting 10 know hOW much these waterfalls have in common!",
+      "normalized_text": "it iS interesting 10 know hOW much these waterfalls have in common!",
+      "position": {
+        "x": 51.6,
+        "y": 70.91,
+        "width": 106.17,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For example, least four major waterfalls come together t0 create iguazu Falls.",
+      "normalized_text": "For example, least four major waterfalls come together t0 create iguazu Falls.",
+      "position": {
+        "x": 51.82,
+        "y": 80.64,
+        "width": 121.82,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Finally each waterfall is a major tourist attraction and the countries compete with each",
+      "normalized_text": "Finally each waterfall is a major tourist attraction and the countries compete with each",
+      "position": {
+        "x": 52.03,
+        "y": 90.38,
+        "width": 133.45,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Other tO get the most tourists.",
+      "normalized_text": "Other tO get the most tourists.",
+      "position": {
+        "x": 52.03,
+        "y": 95.67,
+        "width": 45.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "next each large waterfall is made up smaller waterfalls",
+      "normalized_text": "next each large waterfall is made up smaller waterfalls",
+      "position": {
+        "x": 52.03,
+        "y": 105.2,
+        "width": 86.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lguazu Falls belongs t0 both brazil and argentina, and Niagara Falls is shared canada",
+      "normalized_text": "lguazu Falls belongs t0 both brazil and argentina, and Niagara Falls is shared canada",
+      "position": {
+        "x": 52.24,
+        "y": 114.72,
+        "width": 134.51,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and 'lhe United states",
+      "normalized_text": "and 'lhe United states",
+      "position": {
+        "x": 52.24,
+        "y": 120.23,
+        "width": 33.2,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "first each waterfall is owned by two countries",
+      "normalized_text": "first each waterfall is owned by two countries",
+      "position": {
+        "x": 52.45,
+        "y": 129.75,
+        "width": 69.16,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_212_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 142.24,
+      "width_mm": 206.84,
+      "height_mm": 132.5,
+      "coverage_ratio": 0.475
+    }
+  ]
+}

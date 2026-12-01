@@ -1,0 +1,617 @@
+{
+  "page_id": "PAGE_220",
+  "page_number": 220,
+  "printed_page": 202,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_220.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.357
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 28.76,
+        "y": 12.48,
+        "width": 22.21,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Analyzing Example Na『rative Parag『aphs",
+      "normalized_text": "Analyzing Example Na『rative Parag『aphs",
+      "position": {
+        "x": 56.05,
+        "y": 12.06,
+        "width": 90.31,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Discuss the Preview Questions with your classmates. Then read the example paragraphs on",
+      "normalized_text": "Discuss the Preview Questions with your classmates. Then read the example paragraphs on",
+      "position": {
+        "x": 26.44,
+        "y": 19.46,
+        "width": 141.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pages 202-206 and answer the questions that follow.",
+      "normalized_text": "pages 202-206 and answer the questions that follow.",
+      "position": {
+        "x": 26.44,
+        "y": 24.11,
+        "width": 81.21,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Narrative Paragraph 1",
+      "normalized_text": "Narrative Paragraph 1",
+      "position": {
+        "x": 26.65,
+        "y": 33.0,
+        "width": 50.76,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The f0110`Ⅷg paragraph is a personal Story about a time when the writer was scared.",
+      "normalized_text": "The f0110`Ⅷg paragraph is a personal Story about a time when the writer was scared.",
+      "position": {
+        "x": 37.65,
+        "y": 39.56,
+        "width": 130.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Preview Questions",
+      "normalized_text": "Preview Questions",
+      "position": {
+        "x": 26.44,
+        "y": 49.29,
+        "width": 34.47,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Have you ever felt really scared? Describe the situation.",
+      "normalized_text": "1. Have you ever felt really scared? Describe the situation.",
+      "position": {
+        "x": 26.44,
+        "y": 56.06,
+        "width": 90.31,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. What was going on around you durmg the scary event? Give some adjectives that describe the",
+      "normalized_text": "2. What was going on around you durmg the scary event? Give some adjectives that describe the",
+      "position": {
+        "x": 26.44,
+        "y": 64.31,
+        "width": 150.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "surroundmgs.",
+      "normalized_text": "surroundmgs.",
+      "position": {
+        "x": 31.51,
+        "y": 68.75,
+        "width": 21.57,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. How did the situation end?",
+      "normalized_text": "3. How did the situation end?",
+      "position": {
+        "x": 26.44,
+        "y": 77.0,
+        "width": 46.95,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 71",
+      "normalized_text": "ExampIe Paragraph 71",
+      "position": {
+        "x": 23.69,
+        "y": 86.52,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "My Department Store Nightmare",
+      "normalized_text": "My Department Store Nightmare",
+      "position": {
+        "x": 53.3,
+        "y": 100.48,
+        "width": 66.2,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 will never forget the first time I got lOSt in New York City. 1 was",
+      "normalized_text": "1 will never forget the first time I got lOSt in New York City. 1 was",
+      "position": {
+        "x": 42.72,
+        "y": 111.9,
+        "width": 96.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "traveling with my parents during winter vacation. We were in an in",
+      "normalized_text": "traveling with my parents during winter vacation. We were in an in",
+      "position": {
+        "x": 31.51,
+        "y": 118.88,
+        "width": 100.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "large department store, and I was so excited tO see such a huge place.",
+      "normalized_text": "large department store, and I was so excited tO see such a huge place.",
+      "position": {
+        "x": 31.51,
+        "y": 126.07,
+        "width": 102.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Suddenly I turned around tO ask my mom something, but she was gone! I",
+      "normalized_text": "Suddenly I turned around tO ask my mom something, but she was gone! I",
+      "position": {
+        "x": 31.51,
+        "y": 133.05,
+        "width": 110.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "began crying and screaming at the top 0f my lungs. A salesclerk came up tO",
+      "normalized_text": "began crying and screaming at the top 0f my lungs. A salesclerk came up tO",
+      "position": {
+        "x": 31.51,
+        "y": 140.24,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "at the top Of my",
+      "normalized_text": "at the top Of my",
+      "position": {
+        "x": 154.81,
+        "y": 140.67,
+        "width": 24.53,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lungs: very loudly",
+      "normalized_text": "lungs: very loudly",
+      "position": {
+        "x": 158.2,
+        "y": 144.48,
+        "width": 24.32,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "me and asked ifl was OK. She got the public address system and notified",
+      "normalized_text": "me and asked ifl was OK. She got the public address system and notified",
+      "position": {
+        "x": 31.51,
+        "y": 147.22,
+        "width": 114.84,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the customers that a little boywith blue jeans and a red cap was 10닧. TWO",
+      "normalized_text": "the customers that a little boywith blue jeans and a red cap was 10닧. TWO",
+      "position": {
+        "x": 31.51,
+        "y": 154.42,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO notify: 10 9|날e",
+      "normalized_text": "tO notify: 10 9|날e",
+      "position": {
+        "x": 154.81,
+        "y": 155.05,
+        "width": 24.11,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "minutes later, my mom and dad came running toward me. We all cried and",
+      "normalized_text": "minutes later, my mom and dad came running toward me. We all cried and",
+      "position": {
+        "x": 31.51,
+        "y": 161.4,
+        "width": 112.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information",
+      "normalized_text": "information",
+      "position": {
+        "x": 158.2,
+        "y": 158.86,
+        "width": 15.65,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hugged each other. Th1S Story tOOk place 0`℃r 20 years ago, but every time",
+      "normalized_text": "hugged each other. Th1S Story tOOk place 0`℃r 20 years ago, but every time",
+      "position": {
+        "x": 31.3,
+        "y": 168.38,
+        "width": 110.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that see a department Store. I am reminded ofthat terrified litle boy.",
+      "normalized_text": "that see a department Store. I am reminded ofthat terrified litle boy.",
+      "position": {
+        "x": 31.51,
+        "y": 175.57,
+        "width": 104.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "\\ii夐1",
+      "normalized_text": "\\ii夐1",
+      "position": {
+        "x": 138.74,
+        "y": 254.68,
+        "width": 42.93,
+        "height": 16.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "{02 UNIT 10 • Narrative aragraphs",
+      "normalized_text": "{02 UNIT 10 • Narrative aragraphs",
+      "position": {
+        "x": 7.83,
+        "y": 260.18,
+        "width": 57.31,
+        "height": 6.13,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_220_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 184.88,
+      "width_mm": 209.8,
+      "height_mm": 88.84,
+      "coverage_ratio": 0.325
+    }
+  ]
+}

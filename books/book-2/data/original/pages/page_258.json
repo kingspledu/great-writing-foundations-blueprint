@@ -1,0 +1,947 @@
+{
+  "page_id": "PAGE_258",
+  "page_number": 258,
+  "printed_page": 240,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 11 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_258.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.122
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039",
+    "BLOCK_040",
+    "BLOCK_041",
+    "BLOCK_042",
+    "BLOCK_043",
+    "BLOCK_044",
+    "BLOCK_045",
+    "BLOCK_046"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "OriginaI Student Writing: Essay",
+      "normalized_text": "OriginaI Student Writing: Essay",
+      "position": {
+        "x": 26.23,
+        "y": 15.23,
+        "width": 114.42,
+        "height": 7.83,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12",
+      "normalized_text": "ACTIVITY 12",
+      "position": {
+        "x": 27.92,
+        "y": 30.67,
+        "width": 24.74,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Essay Writing Practice",
+      "normalized_text": "Essay Writing Practice",
+      "position": {
+        "x": 58.16,
+        "y": 30.25,
+        "width": 48.01,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write an essay about 이le 0f the topics in this list.",
+      "normalized_text": "Write an essay about 이le 0f the topics in this list.",
+      "position": {
+        "x": 25.8,
+        "y": 37.86,
+        "width": 75.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Narrative Essay:",
+      "normalized_text": "Narrative Essay:",
+      "position": {
+        "x": 37.86,
+        "y": 46.33,
+        "width": 25.17,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tell a story about a time in your life when you learned a valuable lesson.",
+      "normalized_text": "Tell a story about a time in your life when you learned a valuable lesson.",
+      "position": {
+        "x": 71.7,
+        "y": 46.11,
+        "width": 111.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Comparison Essay:",
+      "normalized_text": "Comparison Essay:",
+      "position": {
+        "x": 33.2,
+        "y": 51.82,
+        "width": 29.82,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What are the differences between being an entrepreneur and working for a",
+      "normalized_text": "What are the differences between being an entrepreneur and working for a",
+      "position": {
+        "x": 71.7,
+        "y": 51.82,
+        "width": 112.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "company?",
+      "normalized_text": "company?",
+      "position": {
+        "x": 71.7,
+        "y": 56.69,
+        "width": 15.23,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Cause-Effect Essay:",
+      "normalized_text": "Cause-Effect Essay:",
+      "position": {
+        "x": 32.78,
+        "y": 61.98,
+        "width": 30.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Why dO some people prefer t0 take classes online rather than in",
+      "normalized_text": "Why dO some people prefer t0 take classes online rather than in",
+      "position": {
+        "x": 71.7,
+        "y": 61.98,
+        "width": 98.56,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "traditional classroom setting?",
+      "normalized_text": "traditional classroom setting?",
+      "position": {
+        "x": 71.7,
+        "y": 66.63,
+        "width": 45.68,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Argumentative Essay:",
+      "normalized_text": "Argumentative Essay:",
+      "position": {
+        "x": 28.97,
+        "y": 72.34,
+        "width": 33.84,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Should high schools include physical education in their curriculum or",
+      "normalized_text": "Should high schools include physical education in their curriculum or",
+      "position": {
+        "x": 71.7,
+        "y": 72.34,
+        "width": 108.5,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dev℃te their time t0 teaching only academic subjects?",
+      "normalized_text": "dev℃te their time t0 teaching only academic subjects?",
+      "position": {
+        "x": 71.48,
+        "y": 77.0,
+        "width": 82.69,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Use least t%℃ ofthe vocabulary words or phrases presented ⅱ1 Activity 10 and Activity 11.",
+      "normalized_text": "• Use least t%℃ ofthe vocabulary words or phrases presented ⅱ1 Activity 10 and Activity 11.",
+      "position": {
+        "x": 25.8,
+        "y": 84.82,
+        "width": 145.93,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline these words and phrases in your essay",
+      "normalized_text": "Underline these words and phrases in your essay",
+      "position": {
+        "x": 29.19,
+        "y": 89.48,
+        "width": 76.14,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Be sure t0 follow the steps ofthe writing process in the Brief Handb00k with Activities (see",
+      "normalized_text": "• Be sure t0 follow the steps ofthe writing process in the Brief Handb00k with Activities (see",
+      "position": {
+        "x": 25.8,
+        "y": 96.25,
+        "width": 155.66,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Understanding the Writing Process: The Seven Steps 예 pages 244-250). The most important steps",
+      "normalized_text": "Understanding the Writing Process: The Seven Steps 예 pages 244-250). The most important steps",
+      "position": {
+        "x": 29.19,
+        "y": 100.9,
+        "width": 152.91,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for both paragraphs and essays are:",
+      "normalized_text": "for both paragraphs and essays are:",
+      "position": {
+        "x": 29.19,
+        "y": 105.34,
+        "width": 54.35,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1• choosing 뱉0d topic",
+      "normalized_text": "1• choosing 뱉0d topic",
+      "position": {
+        "x": 41.03,
+        "y": 112.11,
+        "width": 38.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. brainstorming ideas",
+      "normalized_text": "2. brainstorming ideas",
+      "position": {
+        "x": 40.82,
+        "y": 119.94,
+        "width": 36.17,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3• outlming / orgamzing ideas",
+      "normalized_text": "3• outlming / orgamzing ideas",
+      "position": {
+        "x": 40.82,
+        "y": 127.76,
+        "width": 47.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4• wnting the first draft",
+      "normalized_text": "4• wnting the first draft",
+      "position": {
+        "x": 40.82,
+        "y": 135.38,
+        "width": 37.43,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5• getting feedback from a peer",
+      "normalized_text": "5• getting feedback from a peer",
+      "position": {
+        "x": 40.82,
+        "y": 143.21,
+        "width": 49.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "6• revising",
+      "normalized_text": "6• revising",
+      "position": {
+        "x": 40.61,
+        "y": 151.24,
+        "width": 17.55,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. proofreading the final draft",
+      "normalized_text": "7. proofreading the final draft",
+      "position": {
+        "x": 40.82,
+        "y": 158.65,
+        "width": 47.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If you need ideas for words and phrases, see the useful Vocabulary for Better Writing on pages 277-281.",
+      "normalized_text": "If you need ideas for words and phrases, see the useful Vocabulary for Better Writing on pages 277-281.",
+      "position": {
+        "x": 27.71,
+        "y": 166.47,
+        "width": 155.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AdditionaI Topics for Writing",
+      "normalized_text": "AdditionaI Topics for Writing",
+      "position": {
+        "x": 25.38,
+        "y": 177.69,
+        "width": 74.23,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here are some ideas for essays. When you write your essay, follow the guidelines in Activity 12.",
+      "normalized_text": "Here are some ideas for essays. When you write your essay, follow the guidelines in Activity 12.",
+      "position": {
+        "x": 36.38,
+        "y": 185.51,
+        "width": 146.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PHOTO",
+      "normalized_text": "PHOTO",
+      "position": {
+        "x": 26.23,
+        "y": 193.34,
+        "width": 13.75,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC:",
+      "normalized_text": "TOPIC:",
+      "position": {
+        "x": 27.92,
+        "y": 197.78,
+        "width": 12.9,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "LOOk at the ph0t0 on pages 222_223. Write about the effect technology in rural places.",
+      "normalized_text": "LOOk at the ph0t0 on pages 222_223. Write about the effect technology in rural places.",
+      "position": {
+        "x": 42.93,
+        "y": 197.78,
+        "width": 137.68,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 2:",
+      "normalized_text": "TOPIC 2:",
+      "position": {
+        "x": 25.17,
+        "y": 204.55,
+        "width": 15.86,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write about the daily life Of a taxi driver. What dO you think happens during a typical day?",
+      "normalized_text": "Write about the daily life Of a taxi driver. What dO you think happens during a typical day?",
+      "position": {
+        "x": 43.14,
+        "y": 204.34,
+        "width": 140.01,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "What are some Of the joys and challenges?",
+      "normalized_text": "What are some Of the joys and challenges?",
+      "position": {
+        "x": 42.93,
+        "y": 208.99,
+        "width": 65.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 3:",
+      "normalized_text": "TOPIC 3:",
+      "position": {
+        "x": 25.17,
+        "y": 215.76,
+        "width": 15.86,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write about why y飜1 thlnk people are getting married at an older age. What are some Of the",
+      "normalized_text": "Write about why y飜1 thlnk people are getting married at an older age. What are some Of the",
+      "position": {
+        "x": 42.93,
+        "y": 215.76,
+        "width": 142.33,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reasons? What are some ofthe benefits?",
+      "normalized_text": "reasons? What are some ofthe benefits?",
+      "position": {
+        "x": 42.93,
+        "y": 220.41,
+        "width": 61.76,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_039",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_040",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 4:",
+      "normalized_text": "TOPIC 4:",
+      "position": {
+        "x": 25.17,
+        "y": 227.18,
+        "width": 15.65,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_040",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_041",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write about ways and techniques y()11 use t0 prepare for a big exam. HOW dO you plan your",
+      "normalized_text": "Write about ways and techniques y()11 use t0 prepare for a big exam. HOW dO you plan your",
+      "position": {
+        "x": 42.93,
+        "y": 227.18,
+        "width": 140.64,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_041",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_042",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "time? What are your best strategies?",
+      "normalized_text": "time? What are your best strategies?",
+      "position": {
+        "x": 42.93,
+        "y": 231.63,
+        "width": 55.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_042",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_043",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 5:",
+      "normalized_text": "TOPIC 5:",
+      "position": {
+        "x": 25.17,
+        "y": 238.39,
+        "width": 15.65,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_043",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_044",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write about the value 0f competition. What does it provide? How is it beneficial?",
+      "normalized_text": "Write about the value 0f competition. What does it provide? How is it beneficial?",
+      "position": {
+        "x": 42.93,
+        "y": 238.39,
+        "width": 125.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_044",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_045",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "240",
+      "normalized_text": "240",
+      "position": {
+        "x": 6.98,
+        "y": 264.84,
+        "width": 5.71,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_046",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 11 • Paragraphs in an Essay: Putting lt AII Together",
+      "normalized_text": "UNIT 11 • Paragraphs in an Essay: Putting lt AII Together",
+      "position": {
+        "x": 16.71,
+        "y": 264.62,
+        "width": 85.65,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

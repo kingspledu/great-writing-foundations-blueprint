@@ -1,0 +1,817 @@
+{
+  "page_id": "PAGE_254",
+  "page_number": 254,
+  "printed_page": 238,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_254.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.113
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037",
+    "BLOCK_038",
+    "BLOCK_039"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Some geographic locations requlre the, but others dO nOt. Cities, states, countries, continents, and",
+      "normalized_text": "7. Some geographic locations requlre the, but others dO nOt. Cities, states, countries, continents, and",
+      "position": {
+        "x": 28.13,
+        "y": 8.25,
+        "width": 155.45,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lakes do not use the.",
+      "normalized_text": "lakes do not use the.",
+      "position": {
+        "x": 32.78,
+        "y": 13.55,
+        "width": 30.88,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "country name",
+      "normalized_text": "country name",
+      "position": {
+        "x": 56.89,
+        "y": 20.11,
+        "width": 19.67,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lake name",
+      "normalized_text": "lake name",
+      "position": {
+        "x": 101.94,
+        "y": 19.47,
+        "width": 14.59,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sylvie is from Venezuela, She lives near Lake MaracaibO",
+      "normalized_text": "Sylvie is from Venezuela, She lives near Lake MaracaibO",
+      "position": {
+        "x": 39.13,
+        "y": 25.61,
+        "width": 82.9,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "However, ifthe location ends in -S (plural, such as a group 0f islands), or the words united, union,",
+      "normalized_text": "However, ifthe location ends in -S (plural, such as a group 0f islands), or the words united, union,",
+      "position": {
+        "x": 33.42,
+        "y": 33.23,
+        "width": 149.95,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "kingdom, or republic are in the name 0f the country, use the•",
+      "normalized_text": "kingdom, or republic are in the name 0f the country, use the•",
+      "position": {
+        "x": 33.42,
+        "y": 38.1,
+        "width": 92.0,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We are going tO the Bahamas for Our vacation. (The country name ends with -5.)",
+      "normalized_text": "We are going tO the Bahamas for Our vacation. (The country name ends with -5.)",
+      "position": {
+        "x": 39.34,
+        "y": 43.81,
+        "width": 121.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WhO is the president Of the United States? (United is in the cOuntry name.)",
+      "normalized_text": "WhO is the president Of the United States? (United is in the cOuntry name.)",
+      "position": {
+        "x": 39.34,
+        "y": 49.95,
+        "width": 114.21,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Most buildings, bodies ofwater (except lakes), mountain chains, and deserts use the.",
+      "normalized_text": "Most buildings, bodies ofwater (except lakes), mountain chains, and deserts use the.",
+      "position": {
+        "x": 28.76,
+        "y": 55.88,
+        "width": 130.07,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "building name",
+      "normalized_text": "building name",
+      "position": {
+        "x": 41.45,
+        "y": 62.86,
+        "width": 20.51,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The White House is in Washington, DC.",
+      "normalized_text": "The White House is in Washington, DC.",
+      "position": {
+        "x": 39.55,
+        "y": 70.7,
+        "width": 56.89,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ruver name",
+      "normalized_text": "ruver name",
+      "position": {
+        "x": 40.82,
+        "y": 77.68,
+        "width": 14.8,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Amazon is a very long river in South AmeriCa.",
+      "normalized_text": "The Amazon is a very long river in South AmeriCa.",
+      "position": {
+        "x": 39.76,
+        "y": 84.67,
+        "width": 71.48,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "(NO THE)",
+      "normalized_text": "(NO THE)",
+      "position": {
+        "x": 40.82,
+        "y": 91.02,
+        "width": 12.9,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lake name",
+      "normalized_text": "lake name",
+      "position": {
+        "x": 39.97,
+        "y": 95.67,
+        "width": 14.59,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Lake Baikal is a large freshwater lake in Russia.",
+      "normalized_text": "Lake Baikal is a large freshwater lake in Russia.",
+      "position": {
+        "x": 40.18,
+        "y": 103.5,
+        "width": 65.99,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Non-count Nouns",
+      "normalized_text": "Common Non-count Nouns",
+      "position": {
+        "x": 29.4,
+        "y": 115.15,
+        "width": 93.9,
+        "height": 5.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Count nouns can be counted: three dO수, ft`℃ computers, one house, ten tomatoes. A non-count",
+      "normalized_text": "Count nouns can be counted: three dO수, ft`℃ computers, one house, ten tomatoes. A non-count",
+      "position": {
+        "x": 40.18,
+        "y": 123.82,
+        "width": 147.2,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "noun cannot be counted.",
+      "normalized_text": "noun cannot be counted.",
+      "position": {
+        "x": 29.4,
+        "y": 128.9,
+        "width": 38.49,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Common Non-count Nouns",
+      "normalized_text": "Common Non-count Nouns",
+      "position": {
+        "x": 31.09,
+        "y": 138.22,
+        "width": 53.51,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "b니tter, sugar, salt, pepper, SOuP, rice, fish, meat, flour, bread",
+      "normalized_text": "b니tter, sugar, salt, pepper, SOuP, rice, fish, meat, flour, bread",
+      "position": {
+        "x": 67.89,
+        "y": 143.51,
+        "width": 85.44,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FOOd items",
+      "normalized_text": "FOOd items",
+      "position": {
+        "x": 31.3,
+        "y": 144.35,
+        "width": 15.23,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Liquids",
+      "normalized_text": "Liquids",
+      "position": {
+        "x": 31.3,
+        "y": 149.65,
+        "width": 9.52,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "milk, coffee, water, juice, cream",
+      "normalized_text": "milk, coffee, water, juice, cream",
+      "position": {
+        "x": 67.89,
+        "y": 149.22,
+        "width": 44.84,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Academic subjects",
+      "normalized_text": "Academic subjects",
+      "position": {
+        "x": 31.09,
+        "y": 154.94,
+        "width": 26.23,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "English, math, science, music, biology",
+      "normalized_text": "English, math, science, music, biology",
+      "position": {
+        "x": 67.89,
+        "y": 154.51,
+        "width": 53.51,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Abstract ideas",
+      "normalized_text": "Abstract ideas",
+      "position": {
+        "x": 31.3,
+        "y": 160.23,
+        "width": 19.88,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10Ⅴe. honesty, poverty, crime, advice, luck, pain, hate, beauty, humor",
+      "normalized_text": "10Ⅴe. honesty, poverty, crime, advice, luck, pain, hate, beauty, humor",
+      "position": {
+        "x": 67.89,
+        "y": 159.59,
+        "width": 97.29,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Others",
+      "normalized_text": "Others",
+      "position": {
+        "x": 31.3,
+        "y": 165.73,
+        "width": 9.31,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "homework, information, money, furniture. traffic",
+      "normalized_text": "homework, information, money, furniture. traffic",
+      "position": {
+        "x": 68.1,
+        "y": 164.89,
+        "width": 69.37,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Non-count nounS use quantifiers such as much a little.",
+      "normalized_text": "Non-count nounS use quantifiers such as much a little.",
+      "position": {
+        "x": 29.82,
+        "y": 173.14,
+        "width": 90.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "We dO not have muCh time tO finish the assignment.",
+      "normalized_text": "We dO not have muCh time tO finish the assignment.",
+      "position": {
+        "x": 40.82,
+        "y": 180.13,
+        "width": 75.29,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "| drank a little water this morning.",
+      "normalized_text": "| drank a little water this morning.",
+      "position": {
+        "x": 41.03,
+        "y": 186.26,
+        "width": 49.28,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_034",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Count nouns use quantifiers such as many and afew.",
+      "normalized_text": "Count nouns use quantifiers such as many and afew.",
+      "position": {
+        "x": 30.03,
+        "y": 192.61,
+        "width": 81.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_035",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There are many cars in the parking lOt.",
+      "normalized_text": "There are many cars in the parking lOt.",
+      "position": {
+        "x": 40.82,
+        "y": 199.39,
+        "width": 55.62,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_036",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Dayna only has a few dollars in her wallet.",
+      "normalized_text": "Dayna only has a few dollars in her wallet.",
+      "position": {
+        "x": 41.24,
+        "y": 205.53,
+        "width": 60.7,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_037",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_038",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "There is more information 이1 quantifiers 이) page 240 in the Brief WriterS Handbook",
+      "normalized_text": "There is more information 이1 quantifiers 이) page 240 in the Brief WriterS Handbook",
+      "position": {
+        "x": 31.72,
+        "y": 212.93,
+        "width": 122.67,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_038",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_039",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "238 Brief Writer's Handbook",
+      "normalized_text": "238 Brief Writer's Handbook",
+      "position": {
+        "x": 12.69,
+        "y": 262.89,
+        "width": 45.26,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_254_01",
+      "type": "photo_or_illustration",
+      "x_mm": 29.4,
+      "y_mm": 135.89,
+      "width_mm": 146.56,
+      "height_mm": 33.87,
+      "coverage_ratio": 0.086
+    }
+  ]
+}

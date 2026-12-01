@@ -1,0 +1,25 @@
+{
+  "page_id": "PAGE_322",
+  "page_number": 322,
+  "printed_page": 304,
+  "unit_id": "INDEX",
+  "section_id": "SEC_INDEX",
+  "page_type": "index_page",
+  "pedagogical_purpose": "Alphabetical index.",
+  "layout_id": "TPL_INDEX",
+  "source_image": "assets/original_pages/page_322.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.0
+  },
+  "reading_order": [],
+  "text_blocks": [],
+  "image_regions": []
+}

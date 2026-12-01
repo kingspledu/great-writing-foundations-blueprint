@@ -1,0 +1,97 @@
+{
+  "page_id": "PAGE_056",
+  "page_number": 56,
+  "printed_page": 38,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_056.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.382
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Topic C: ldeal TraveI Destinations",
+      "normalized_text": "Topic C: ldeal TraveI Destinations",
+      "position": {
+        "x": 29.19,
+        "y": 10.15,
+        "width": 76.14,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brainstorm area:",
+      "normalized_text": "Brainstorm area:",
+      "position": {
+        "x": 29.19,
+        "y": 18.83,
+        "width": 37.86,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "38 u皿2:*말9言& ,4",
+      "normalized_text": "38 u皿2:*말9言& ,4",
+      "position": {
+        "x": 3.17,
+        "y": 257.43,
+        "width": 55.83,
+        "height": 9.1,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_056_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 166.69,
+      "width_mm": 204.72,
+      "height_mm": 107.03,
+      "coverage_ratio": 0.382
+    }
+  ]
+}

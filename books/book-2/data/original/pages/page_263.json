@@ -1,0 +1,657 @@
+{
+  "page_id": "PAGE_263",
+  "page_number": 263,
+  "printed_page": 245,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_263.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.288
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOW 100k at the steps that Susan went through t0 compose the paragraph that you just read.",
+      "normalized_text": "NOW 100k at the steps that Susan went through t0 compose the paragraph that you just read.",
+      "position": {
+        "x": 33.84,
+        "y": 14.6,
+        "width": 142.12,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Steps in the Writing Process",
+      "normalized_text": "Steps in the Writing Process",
+      "position": {
+        "x": 22.84,
+        "y": 25.6,
+        "width": 81.85,
+        "height": 5.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Step 1: Choose a Topic",
+      "normalized_text": "Step 1: Choose a Topic",
+      "position": {
+        "x": 22.84,
+        "y": 32.58,
+        "width": 52.87,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Susan chose gumbo as her toprc. This is what she wrote about her choice.",
+      "normalized_text": "Susan chose gumbo as her toprc. This is what she wrote about her choice.",
+      "position": {
+        "x": 33.63,
+        "y": 37.86,
+        "width": 113.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "When / fi尸5鬱 5기|v the assignment,J diå not know what tO write about. did",
+      "normalized_text": "When / fi尸5鬱 5기|v the assignment,J diå not know what tO write about. did",
+      "position": {
+        "x": 57.95,
+        "y": 59.23,
+        "width": 121.18,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "nQt ! was be able to finda goodtopic.",
+      "normalized_text": "nQt ! was be able to finda goodtopic.",
+      "position": {
+        "x": 42.51,
+        "y": 64.94,
+        "width": 84.17,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 30.67,
+        "y": 68.96,
+        "width": 4.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FirsC, tried tO think Of something that ! could define. 厖 cou/d not be",
+      "normalized_text": "FirsC, tried tO think Of something that ! could define. 厖 cou/d not be",
+      "position": {
+        "x": 57.53,
+        "y": 70.44,
+        "width": 121.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5에1琵hin亐 that wa$ really simple like television 끼• a Everyone already knows",
+      "normalized_text": "5에1琵hin亐 that wa$ really simple like television 끼• a Everyone already knows",
+      "position": {
+        "x": 42.3,
+        "y": 75.73,
+        "width": 136.62,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "그",
+      "normalized_text": "그",
+      "position": {
+        "x": 38.07,
+        "y": 79.11,
+        "width": 5.08,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "what they ara I thoughV$hat 1 5hou/d choose something that ,7趁$t people might",
+      "normalized_text": "what they ara I thoughV$hat 1 5hou/d choose something that ,7趁$t people might",
+      "position": {
+        "x": 42.51,
+        "y": 81.23,
+        "width": 136.41,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not kt10W",
+      "normalized_text": "not kt10W",
+      "position": {
+        "x": 42.3,
+        "y": 86.73,
+        "width": 15.23,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tried tO think ofgeneral areas like 5PO確5, machinæ, inventions. HOWT",
+      "normalized_text": "tried tO think ofgeneral areas like 5PO確5, machinæ, inventions. HOWT",
+      "position": {
+        "x": 59.01,
+        "y": 92.44,
+        "width": 121.4,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4/64 47956 fOOd 芻5 øeneralarea. Everyone likes f00d",
+      "normalized_text": "4/64 47956 fOOd 芻5 øeneralarea. Everyone likes f00d",
+      "position": {
+        "x": 42.09,
+        "y": 97.73,
+        "width": 93.27,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Then I had tO 79t1d one kinå offood that not everyone knows, For me, Vhat",
+      "normalized_text": "Then I had tO 79t1d one kinå offood that not everyone knows, For me, Vhat",
+      "position": {
+        "x": 57.53,
+        "y": 103.44,
+        "width": 121.4,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "not tOQUiffcultÄdy familyis from Loui5ianarMt1d the#ood in Louisiana i9",
+      "normalized_text": "not tOQUiffcultÄdy familyis from Loui5ianarMt1d the#ood in Louisiana i9",
+      "position": {
+        "x": 50.34,
+        "y": 108.94,
+        "width": 128.8,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0",
+      "normalized_text": "0",
+      "position": {
+        "x": 30.45,
+        "y": 112.75,
+        "width": 4.23,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "cial. lt is not tbe usual food that most Americans eat. 016 Qfthe 닢i5h65 we eat",
+      "normalized_text": "cial. lt is not tbe usual food that most Americans eat. 016 Qfthe 닢i5h65 we eat",
+      "position": {
+        "x": 48.22,
+        "y": 114.44,
+        "width": 130.7,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10t in Louisiana is gumbo, which i$ kind ofthick soupJ$houghVgum&owould be",
+      "normalized_text": "10t in Louisiana is gumbo, which i$ kind ofthick soupJ$houghVgum&owould be",
+      "position": {
+        "x": 44.84,
+        "y": 119.73,
+        "width": 131.12,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "-—goodtopicforadefinition „aragraph novtnanypeopleknowitwanditi$$ort",
+      "normalized_text": "-—goodtopicforadefinition „aragraph novtnanypeopleknowitwanditi$$ort",
+      "position": {
+        "x": 26.23,
+        "y": 123.53,
+        "width": 152.49,
+        "height": 6.77,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Qfeasy for me to writea åefinition for 하,i$ food,",
+      "normalized_text": "Qfeasy for me to writea åefinition for 하,i$ food,",
+      "position": {
+        "x": 42.09,
+        "y": 130.73,
+        "width": 79.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hnother re결so다%atg니다,b이5 a 400d choice forv definition paragraph i5",
+      "normalized_text": "hnother re결so다%atg니다,b이5 a 400d choice forv definition paragraph i5",
+      "position": {
+        "x": 56.89,
+        "y": 136.44,
+        "width": 121.82,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hat know lOt a&out 하1i5 kind of food, 7 know&vtomakejtETknowwhac 舊h乞",
+      "normalized_text": "hat know lOt a&out 하1i5 kind of food, 7 know&vtomakejtETknowwhac 舊h乞",
+      "position": {
+        "x": 43.99,
+        "y": 141.73,
+        "width": 135.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "an41*nowwhatJt&$te5Jikeat i5 m니cfveæjeruwrite about",
+      "normalized_text": "an41*nowwhatJt&$te5Jikeat i5 m니cfveæjeruwrite about",
+      "position": {
+        "x": 69.79,
+        "y": 147.44,
+        "width": 108.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "—someVhing that / know 하1目n about something that ,70t knowaboutu—",
+      "normalized_text": "—someVhing that / know 하1目n about something that ,70t knowaboutu—",
+      "position": {
+        "x": 26.23,
+        "y": 152.94,
+        "width": 146.35,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "#6尸 I //目5 surethat w국5 의Oi,1크 tO&e 『찜 topiG ! wenton Ø the",
+      "normalized_text": "#6尸 I //目5 surethat w국5 의Oi,1크 tO&e 『찜 topiG ! wenton Ø the",
+      "position": {
+        "x": 59.64,
+        "y": 158.44,
+        "width": 119.07,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ext 5套6尸 which i$ &raitl$torming,",
+      "normalized_text": "ext 5套6尸 which i$ &raitl$torming,",
+      "position": {
+        "x": 43.99,
+        "y": 163.94,
+        "width": 53.72,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Susarfr notes about",
+      "normalized_text": "Susarfr notes about",
+      "position": {
+        "x": 152.91,
+        "y": 179.59,
+        "width": 28.55,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "choosing her tOpiC",
+      "normalized_text": "choosing her tOpiC",
+      "position": {
+        "x": 152.7,
+        "y": 183.4,
+        "width": 26.44,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Understanding the Writing Process: TheSeven Steps",
+      "normalized_text": "Understanding the Writing Process: TheSeven Steps",
+      "position": {
+        "x": 115.69,
+        "y": 266.32,
+        "width": 75.93,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "245",
+      "normalized_text": "245",
+      "position": {
+        "x": 196.05,
+        "y": 266.95,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_263_01",
+      "type": "photo_or_illustration",
+      "x_mm": 24.11,
+      "y_mm": 51.19,
+      "width_mm": 156.29,
+      "height_mm": 124.8,
+      "coverage_ratio": 0.34
+    }
+  ]
+}

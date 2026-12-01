@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "cross_page_links": [
+    {
+      "from": "SEC_OPENER.objectives[0]",
+      "to": "SEC_GRAMMAR.subsection_title",
+      "relation": "Grammar objective directly names the Grammar for Writing topic"
+    },
+    {
+      "from": "SEC_OPENER.objectives[1]",
+      "to": "SEC_VOCAB.sound_focus",
+      "relation": "Phonics objective directly specifies the Words to Know vowel sound"
+    },
+    {
+      "from": "SEC_OPENER.objectives[2]",
+      "to": "SEC_WRITING.cloze_paragraph",
+      "relation": "Writing objective aligns with the Writing section paragraph theme"
+    },
+    {
+      "from": "SEC_VOCAB.word_groups",
+      "to": "SEC_SENTENCES.scrambled_items",
+      "relation": "Building Better Sentences recycles >=60% of Words to Know lexis"
+    },
+    {
+      "from": "SEC_GRAMMAR.grammar_table",
+      "to": "SEC_SENTENCES.error_items",
+      "relation": "Error correction targets the exact grammar rules introduced in Grammar for Writing"
+    }
+  ],
+  "book_id": "BOOK_003"
+}

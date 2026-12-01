@@ -1,0 +1,297 @@
+{
+  "page_id": "PAGE_024",
+  "page_number": 24,
+  "printed_page": 8,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_024.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.458
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. Then I add the tuna fish and the mayonnaise•",
+      "normalized_text": "6. Then I add the tuna fish and the mayonnaise•",
+      "position": {
+        "x": 27.49,
+        "y": 10.79,
+        "width": 74.66,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Finally, 1 add some salt and a 10t ofpepper.",
+      "normalized_text": "7. Finally, 1 add some salt and a 10t ofpepper.",
+      "position": {
+        "x": 27.49,
+        "y": 20.74,
+        "width": 71.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Without a doubt, tuna salad is my favorite f00d!",
+      "normalized_text": "8. Without a doubt, tuna salad is my favorite f00d!",
+      "position": {
+        "x": 27.49,
+        "y": 30.69,
+        "width": 78.89,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4",
+      "normalized_text": "ACTIVITY 4",
+      "position": {
+        "x": 30.03,
+        "y": 47.62,
+        "width": 22.0,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscrambling Sentences",
+      "normalized_text": "Unscrambling Sentences",
+      "position": {
+        "x": 56.89,
+        "y": 47.2,
+        "width": 53.51,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words tO make correct sentences.",
+      "normalized_text": "Unscramble the words tO make correct sentences.",
+      "position": {
+        "x": 27.71,
+        "y": 54.82,
+        "width": 76.35,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. in Central America / a small country / Costa Rica / is / .",
+      "normalized_text": "1. in Central America / a small country / Costa Rica / is / .",
+      "position": {
+        "x": 27.92,
+        "y": 62.65,
+        "width": 90.94,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. between Panama / and Nicaragua / lt/ is / .",
+      "normalized_text": "2. between Panama / and Nicaragua / lt/ is / .",
+      "position": {
+        "x": 27.71,
+        "y": 80.22,
+        "width": 71.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. 111is country / between the Pacific Ocean / is / and the Caribbean Sea / .",
+      "normalized_text": "3. 111is country / between the Pacific Ocean / is / and the Caribbean Sea / .",
+      "position": {
+        "x": 27.92,
+        "y": 97.79,
+        "width": 115.69,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. more than four million / is / The p叩ulation / 0f Costa Rica / .",
+      "normalized_text": "4. more than four million / is / The p叩ulation / 0f Costa Rica / .",
+      "position": {
+        "x": 27.92,
+        "y": 115.57,
+        "width": 100.25,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "tJNIi 1 •",
+      "normalized_text": "tJNIi 1 •",
+      "position": {
+        "x": 16.07,
+        "y": 262.25,
+        "width": 13.11,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "lJnderstandin5Sent&nce•gSsiCs'Z •",
+      "normalized_text": "lJnderstandin5Sent&nce•gSsiCs'Z •",
+      "position": {
+        "x": 30.45,
+        "y": 261.83,
+        "width": 52.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "8",
+      "normalized_text": "8",
+      "position": {
+        "x": 10.15,
+        "y": 262.68,
+        "width": 2.11,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_024_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 149.01,
+      "width_mm": 207.26,
+      "height_mm": 125.73,
+      "coverage_ratio": 0.452
+    }
+  ]
+}

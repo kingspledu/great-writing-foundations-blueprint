@@ -1,0 +1,357 @@
+{
+  "page_id": "PAGE_218",
+  "page_number": 218,
+  "printed_page": 200,
+  "unit_id": "UNIT_010",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 10 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_218.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.472
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "What ls a Narrative Paragraph?",
+      "normalized_text": "What ls a Narrative Paragraph?",
+      "position": {
+        "x": 26.44,
+        "y": 13.75,
+        "width": 114.21,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A narrative paragraph tells a Story or relates an event. Narratives have a beginning, a middle,",
+      "normalized_text": "A narrative paragraph tells a Story or relates an event. Narratives have a beginning, a middle,",
+      "position": {
+        "x": 37.43,
+        "y": 27.08,
+        "width": 144.87,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and an end. Any time you go t0 a movie or read a fiction b00k, you are enjoying a narrative. A narrative",
+      "normalized_text": "and an end. Any time you go t0 a movie or read a fiction b00k, you are enjoying a narrative. A narrative",
+      "position": {
+        "x": 26.23,
+        "y": 31.73,
+        "width": 160.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraph can be fun tO write because you often describe an event from your life.",
+      "normalized_text": "paragraph can be fun tO write because you often describe an event from your life.",
+      "position": {
+        "x": 26.23,
+        "y": 36.17,
+        "width": 125.63,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A narrative paragraph:",
+      "normalized_text": "A narrative paragraph:",
+      "position": {
+        "x": 37.22,
+        "y": 44.0,
+        "width": 35.32,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• tells Story",
+      "normalized_text": "• tells Story",
+      "position": {
+        "x": 37.43,
+        "y": 51.82,
+        "width": 21.15,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• yve-S background information in the opening sentence or sentences",
+      "normalized_text": "• yve-S background information in the opening sentence or sentences",
+      "position": {
+        "x": 37.43,
+        "y": 58.59,
+        "width": 108.07,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "has a clear beginning, a middle, and an end",
+      "normalized_text": "has a clear beginning, a middle, and an end",
+      "position": {
+        "x": 40.61,
+        "y": 65.15,
+        "width": 67.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• entertains and informs",
+      "normalized_text": "• entertains and informs",
+      "position": {
+        "x": 37.22,
+        "y": 71.92,
+        "width": 38.91,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• uses descriptive words tO parnt a picture 50 realistic that the reader can almost feel the",
+      "normalized_text": "• uses descriptive words tO parnt a picture 50 realistic that the reader can almost feel the",
+      "position": {
+        "x": 37.22,
+        "y": 78.69,
+        "width": 136.41,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "experience Of witnessing the event live",
+      "normalized_text": "experience Of witnessing the event live",
+      "position": {
+        "x": 40.61,
+        "y": 83.13,
+        "width": 59.64,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Beginning, MiddIe, and End",
+      "normalized_text": "Beginning, MiddIe, and End",
+      "position": {
+        "x": 26.01,
+        "y": 93.92,
+        "width": 71.06,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Every narrative paragraph has a beginning, a middle, and an end. Read this example paragraph",
+      "normalized_text": "Every narrative paragraph has a beginning, a middle, and an end. Read this example paragraph",
+      "position": {
+        "x": 37.01,
+        "y": 101.53,
+        "width": 147.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "from a student whose fear Of public speaking causes her great grief in her speech class. lhen read the",
+      "normalized_text": "from a student whose fear Of public speaking causes her great grief in her speech class. lhen read the",
+      "position": {
+        "x": 26.01,
+        "y": 105.98,
+        "width": 155.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "explanation 0f the partS Of the narrative paragraph that follows.",
+      "normalized_text": "explanation 0f the partS Of the narrative paragraph that follows.",
+      "position": {
+        "x": 25.8,
+        "y": 110.63,
+        "width": 98.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4새4",
+      "normalized_text": "4새4",
+      "position": {
+        "x": 1.69,
+        "y": 128.61,
+        "width": 206.42,
+        "height": 142.15,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_218_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 129.24,
+      "width_mm": 209.8,
+      "height_mm": 144.48,
+      "coverage_ratio": 0.528
+    }
+  ]
+}

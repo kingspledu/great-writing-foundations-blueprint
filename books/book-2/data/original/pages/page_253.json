@@ -1,0 +1,407 @@
+{
+  "page_id": "PAGE_253",
+  "page_number": 253,
+  "printed_page": 235,
+  "unit_id": "UNIT_011",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 11 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_253.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.089
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Putting an Essay Together",
+      "normalized_text": "Putting an Essay Together",
+      "position": {
+        "x": 22.84,
+        "y": 15.02,
+        "width": 94.75,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NOW that you have learned some ofthe basics Of an essay, it is time t0 practice writing one. ln the",
+      "normalized_text": "NOW that you have learned some ofthe basics Of an essay, it is time t0 practice writing one. ln the",
+      "position": {
+        "x": 33.42,
+        "y": 28.35,
+        "width": 150.58,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "following activities, you will work with your classmates t0 produce an essay.",
+      "normalized_text": "following activities, you will work with your classmates t0 produce an essay.",
+      "position": {
+        "x": 22.42,
+        "y": 33.21,
+        "width": 117.38,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 7",
+      "normalized_text": "ACTIVITY 7",
+      "position": {
+        "x": 24.74,
+        "y": 48.23,
+        "width": 22.42,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "B『ainstorming",
+      "normalized_text": "B『ainstorming",
+      "position": {
+        "x": 52.24,
+        "y": 47.81,
+        "width": 31.3,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln this activity, you will brainstorm ideas for an essay that you will write in Activity 8. Read the",
+      "normalized_text": "ln this activity, you will brainstorm ideas for an essay that you will write in Activity 8. Read the",
+      "position": {
+        "x": 22.42,
+        "y": 55.0,
+        "width": 146.99,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "following essay topic. %en follow the Steps below t0 brainstorm ideas about this topic•",
+      "normalized_text": "following essay topic. %en follow the Steps below t0 brainstorm ideas about this topic•",
+      "position": {
+        "x": 22.42,
+        "y": 59.65,
+        "width": 134.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Topic: Living in a big city is better than liⅷ응 in a small town.",
+      "normalized_text": "Topic: Living in a big city is better than liⅷ응 in a small town.",
+      "position": {
+        "x": 22.42,
+        "y": 69.59,
+        "width": 100.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Fo飜1 three groups. Each group must brainstorm and come up with as many reasons as possible why",
+      "normalized_text": "1. Fo飜1 three groups. Each group must brainstorm and come up with as many reasons as possible why",
+      "position": {
+        "x": 22.84,
+        "y": 77.21,
+        "width": 160.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "living in a large city is better than living in a small town.",
+      "normalized_text": "living in a large city is better than living in a small town.",
+      "position": {
+        "x": 27.49,
+        "y": 82.07,
+        "width": 86.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Your groups reasons:",
+      "normalized_text": "Your groups reasons:",
+      "position": {
+        "x": 27.49,
+        "y": 94.77,
+        "width": 32.78,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. Write all your ideas on the board. As a class, vote for the three best reasons. (lhese reasons will",
+      "normalized_text": "2. Write all your ideas on the board. As a class, vote for the three best reasons. (lhese reasons will",
+      "position": {
+        "x": 22.63,
+        "y": 132.42,
+        "width": 152.06,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "become the topic sentences for the essay you will write in Activity 8.) Each group will brainstorm",
+      "normalized_text": "become the topic sentences for the essay you will write in Activity 8.) Each group will brainstorm",
+      "position": {
+        "x": 27.49,
+        "y": 137.28,
+        "width": 150.79,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "examples for one reason. Decide which reason each group will write about. Write them below.",
+      "normalized_text": "examples for one reason. Decide which reason each group will write about. Write them below.",
+      "position": {
+        "x": 27.71,
+        "y": 141.73,
+        "width": 145.51,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Group 1 reason:",
+      "normalized_text": "Group 1 reason:",
+      "position": {
+        "x": 27.71,
+        "y": 154.84,
+        "width": 24.96,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GrOup 2 reason:",
+      "normalized_text": "GrOup 2 reason:",
+      "position": {
+        "x": 27.71,
+        "y": 175.15,
+        "width": 24.96,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Group 3 reason:",
+      "normalized_text": "Group 3 reason:",
+      "position": {
+        "x": 27.92,
+        "y": 195.67,
+        "width": 24.74,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. Brainstorm some examples that support your topic sentence (reason).",
+      "normalized_text": "3. Brainstorm some examples that support your topic sentence (reason).",
+      "position": {
+        "x": 23.05,
+        "y": 213.22,
+        "width": 112.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "235",
+      "normalized_text": "235",
+      "position": {
+        "x": 197.32,
+        "y": 263.99,
+        "width": 5.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

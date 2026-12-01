@@ -1,0 +1,537 @@
+{
+  "page_id": "PAGE_052",
+  "page_number": 52,
+  "printed_page": 34,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 2 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_052.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.231
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Brainstorming",
+      "normalized_text": "Brainstorming",
+      "position": {
+        "x": 26.65,
+        "y": 15.23,
+        "width": 50.97,
+        "height": 7.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "HOW d0 writers find great topics for their paragraphs? One way t0 identify a really good topic for",
+      "normalized_text": "HOW d0 writers find great topics for their paragraphs? One way t0 identify a really good topic for",
+      "position": {
+        "x": 36.8,
+        "y": 28.77,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a paragraphs is brainstorming. Brainstorming is quickly writing down all the thoughts that come intO",
+      "normalized_text": "a paragraphs is brainstorming. Brainstorming is quickly writing down all the thoughts that come intO",
+      "position": {
+        "x": 25.8,
+        "y": 33.21,
+        "width": 158.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your head. 1Ⅵ1라1 you brainstorm, you d0 1沁t think about whether an idea is good or bad or whether",
+      "normalized_text": "your head. 1Ⅵ1라1 you brainstorm, you d0 1沁t think about whether an idea is good or bad or whether",
+      "position": {
+        "x": 25.8,
+        "y": 37.86,
+        "width": 156.08,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your writing is correct. You simply write tO put your ideas 飜1 paper. This process is called brainstorming",
+      "normalized_text": "your writing is correct. You simply write tO put your ideas 飜1 paper. This process is called brainstorming",
+      "position": {
+        "x": 25.8,
+        "y": 42.52,
+        "width": 161.37,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "because it feels like there is a storm in your brain—a storm Of ideas!",
+      "normalized_text": "because it feels like there is a storm in your brain—a storm Of ideas!",
+      "position": {
+        "x": 25.8,
+        "y": 46.96,
+        "width": 104.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lmagine there is a fire in your hotel. What should you do? Study the ideas that one person might",
+      "normalized_text": "lmagine there is a fire in your hotel. What should you do? Study the ideas that one person might",
+      "position": {
+        "x": 36.8,
+        "y": 54.79,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "brainstorm.",
+      "normalized_text": "brainstorm.",
+      "position": {
+        "x": 25.8,
+        "y": 59.44,
+        "width": 18.19,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Run away?",
+      "normalized_text": "Run away?",
+      "position": {
+        "x": 70.64,
+        "y": 78.27,
+        "width": 16.92,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Call fire department?",
+      "normalized_text": "Call fire department?",
+      "position": {
+        "x": 116.74,
+        "y": 80.17,
+        "width": 32.78,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FIRE!",
+      "normalized_text": "FIRE!",
+      "position": {
+        "x": 96.65,
+        "y": 91.38,
+        "width": 15.23,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Shout?",
+      "normalized_text": "Shout?",
+      "position": {
+        "x": 62.81,
+        "y": 93.92,
+        "width": 11.0,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Find hose?",
+      "normalized_text": "Find hose?",
+      "position": {
+        "x": 133.24,
+        "y": 94.98,
+        "width": 16.71,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Get back to house?",
+      "normalized_text": "Get back to house?",
+      "position": {
+        "x": 118.01,
+        "y": 108.09,
+        "width": 30.03,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Get to car?",
+      "normalized_text": "Get to car?",
+      "position": {
+        "x": 68.31,
+        "y": 111.05,
+        "width": 16.92,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brainstorm your ideas!",
+      "normalized_text": "Brainstorm your ideas!",
+      "position": {
+        "x": 55.2,
+        "y": 204.76,
+        "width": 34.05,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Brainstorming Practice",
+      "normalized_text": "Brainstorming Practice",
+      "position": {
+        "x": 55.2,
+        "y": 220.63,
+        "width": 49.91,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 27.92,
+        "y": 221.05,
+        "width": 21.78,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Use this topic and situation t0 practice brainstorming. Work quickly. Do not worry about how good",
+      "normalized_text": "Use this topic and situation t0 practice brainstorming. Work quickly. Do not worry about how good",
+      "position": {
+        "x": 25.59,
+        "y": 228.03,
+        "width": 154.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "each idea is. For now, dO not worry about correct spelling or grammar. Your immedlate goal is tO create",
+      "normalized_text": "each idea is. For now, dO not worry about correct spelling or grammar. Your immedlate goal is tO create",
+      "position": {
+        "x": 25.59,
+        "y": 232.68,
+        "width": 159.89,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a list Of as many ideas as possible in just few minutes.",
+      "normalized_text": "a list Of as many ideas as possible in just few minutes.",
+      "position": {
+        "x": 25.59,
+        "y": 237.34,
+        "width": 84.6,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Next Saturday is your grandmother's birthday. She is going t0 be 88 years old. What will you get",
+      "normalized_text": "Next Saturday is your grandmother's birthday. She is going t0 be 88 years old. What will you get",
+      "position": {
+        "x": 31.72,
+        "y": 247.07,
+        "width": 154.81,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "for her? Make a list Of five suitable birthday gifts for her.",
+      "normalized_text": "for her? Make a list Of five suitable birthday gifts for her.",
+      "position": {
+        "x": 31.72,
+        "y": 251.72,
+        "width": 90.73,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "34",
+      "normalized_text": "34",
+      "position": {
+        "x": 7.4,
+        "y": 264.41,
+        "width": 4.02,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 2 • Developing ldeas for Writing a Paragraph",
+      "normalized_text": "UNIT 2 • Developing ldeas for Writing a Paragraph",
+      "position": {
+        "x": 15.23,
+        "y": 264.2,
+        "width": 75.93,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_052_01",
+      "type": "photo_or_illustration",
+      "x_mm": 58.16,
+      "y_mm": 99.0,
+      "width_mm": 99.4,
+      "height_mm": 104.07,
+      "coverage_ratio": 0.18
+    }
+  ]
+}

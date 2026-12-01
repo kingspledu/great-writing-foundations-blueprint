@@ -1,0 +1,137 @@
+{
+  "page_id": "PAGE_065",
+  "page_number": 65,
+  "printed_page": 47,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 3 right opener with continuation photo and Freewrite.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_065.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.958
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "OBJECTIVES TO learn hOW tO write a topic sentence",
+      "normalized_text": "OBJECTIVES TO learn hOW tO write a topic sentence",
+      "position": {
+        "x": 4.65,
+        "y": 13.96,
+        "width": 96.44,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO use commas in sentences",
+      "normalized_text": "TO use commas in sentences",
+      "position": {
+        "x": 31.51,
+        "y": 19.25,
+        "width": 50.97,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "TO recognize and avoid sentence fragments, run-on sentences, and comma splices.",
+      "normalized_text": "TO recognize and avoid sentence fragments, run-on sentences, and comma splices.",
+      "position": {
+        "x": 31.51,
+        "y": 24.11,
+        "width": 148.89,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Can you write about",
+      "normalized_text": "Can you write about",
+      "position": {
+        "x": 137.26,
+        "y": 258.91,
+        "width": 47.8,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "learning something new?",
+      "normalized_text": "learning something new?",
+      "position": {
+        "x": 137.05,
+        "y": 264.62,
+        "width": 59.22,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_065_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.958
+    }
+  ]
+}

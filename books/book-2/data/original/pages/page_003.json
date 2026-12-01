@@ -1,0 +1,377 @@
+{
+  "page_id": "PAGE_003",
+  "page_number": 3,
+  "printed_page": "iii",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "preface_overview",
+  "pedagogical_purpose": "Front matter overview and series introduction.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_003.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.032
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "GREAT",
+      "normalized_text": "GREAT",
+      "position": {
+        "x": 79.73,
+        "y": 66.42,
+        "width": 43.99,
+        "height": 12.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING 2",
+      "normalized_text": "WRITING 2",
+      "position": {
+        "x": 74.66,
+        "y": 80.8,
+        "width": 53.08,
+        "height": 12.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Great Paragraphs",
+      "normalized_text": "Great Paragraphs",
+      "position": {
+        "x": 73.18,
+        "y": 103.02,
+        "width": 57.1,
+        "height": 6.98,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FOURTH EDITION",
+      "normalized_text": "FOURTH EDITION",
+      "position": {
+        "x": 87.35,
+        "y": 112.75,
+        "width": 27.92,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "KEITH 5. FOLSE",
+      "normalized_text": "KEITH 5. FOLSE",
+      "position": {
+        "x": 81.21,
+        "y": 153.15,
+        "width": 39.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "UNIVERSITY OF CENTRAL FLORIDA",
+      "normalized_text": "UNIVERSITY OF CENTRAL FLORIDA",
+      "position": {
+        "x": 70.43,
+        "y": 159.49,
+        "width": 61.33,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "APRIL MUCHMORE-VOKOUN",
+      "normalized_text": "APRIL MUCHMORE-VOKOUN",
+      "position": {
+        "x": 62.39,
+        "y": 170.7,
+        "width": 76.35,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "HILLSBOROUGH COMMUNITY COLLEGE",
+      "normalized_text": "HILLSBOROUGH COMMUNITY COLLEGE",
+      "position": {
+        "x": 65.99,
+        "y": 177.05,
+        "width": 69.79,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ELENA VESTRI 50LOMON",
+      "normalized_text": "ELENA VESTRI 50LOMON",
+      "position": {
+        "x": 67.25,
+        "y": 188.26,
+        "width": 66.83,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "KHALIFA UNIVERSITY OF SCIENCE, TECHNOLOGY,",
+      "normalized_text": "KHALIFA UNIVERSITY OF SCIENCE, TECHNOLOGY,",
+      "position": {
+        "x": 56.89,
+        "y": 194.61,
+        "width": 87.56,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AND RESEARCH, UAE",
+      "normalized_text": "AND RESEARCH, UAE",
+      "position": {
+        "x": 81.64,
+        "y": 199.9,
+        "width": 37.65,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NATIONAL",
+      "normalized_text": "NATIONAL",
+      "position": {
+        "x": 75.29,
+        "y": 247.07,
+        "width": 15.44,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": ".•젤+ CENGAGE",
+      "normalized_text": ".•젤+ CENGAGE",
+      "position": {
+        "x": 101.52,
+        "y": 248.12,
+        "width": 31.72,
+        "height": 5.29,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "GEOCRAPHIC",
+      "normalized_text": "GEOCRAPHIC",
+      "position": {
+        "x": 74.87,
+        "y": 250.66,
+        "width": 20.09,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "LEARNING",
+      "normalized_text": "LEARNING",
+      "position": {
+        "x": 75.08,
+        "y": 254.26,
+        "width": 15.44,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "l_earning•",
+      "normalized_text": "l_earning•",
+      "position": {
+        "x": 111.24,
+        "y": 253.62,
+        "width": 17.98,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Australia • Canada • MexiCO • Singapore • Spain • United KingdOm • United States",
+      "normalized_text": "Australia • Canada • MexiCO • Singapore • Spain • United KingdOm • United States",
+      "position": {
+        "x": 55.83,
+        "y": 261.24,
+        "width": 88.4,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_003_01",
+      "type": "photo_or_illustration",
+      "x_mm": 74.66,
+      "y_mm": 66.42,
+      "width_mm": 43.14,
+      "height_mm": 26.65,
+      "coverage_ratio": 0.02
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "page_id": "PAGE_101",
+  "page_number": 101,
+  "printed_page": 83,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_101.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.513
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 28",
+      "normalized_text": "ExampIe Paragraph 28",
+      "position": {
+        "x": 137.05,
+        "y": 15.44,
+        "width": 47.8,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underwater Adventure",
+      "normalized_text": "Underwater Adventure",
+      "position": {
+        "x": 59.22,
+        "y": 28.98,
+        "width": 45.68,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Snorkeling can be 011e of the most amazing adventures you",
+      "normalized_text": "Snorkeling can be 011e of the most amazing adventures you",
+      "position": {
+        "x": 39.97,
+        "y": 40.4,
+        "width": 90.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "can ever take partin. 1 Floating 011 the water and watching the fish",
+      "normalized_text": "can ever take partin. 1 Floating 011 the water and watching the fish",
+      "position": {
+        "x": 28.97,
+        "y": 47.17,
+        "width": 105.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "SWim below you iS a unique experience. lt iS normal tO be nervous in",
+      "normalized_text": "SWim below you iS a unique experience. lt iS normal tO be nervous in",
+      "position": {
+        "x": 28.76,
+        "y": 54.36,
+        "width": 106.17,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the beginning, but 01표e you are in the water, the anxiety goes away as",
+      "normalized_text": "the beginning, but 01표e you are in the water, the anxiety goes away as",
+      "position": {
+        "x": 28.76,
+        "y": 61.34,
+        "width": 107.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you 51이`,ly notice the new world around you. Coral reefs are the best",
+      "normalized_text": "you 51이`,ly notice the new world around you. Coral reefs are the best",
+      "position": {
+        "x": 28.76,
+        "y": 68.54,
+        "width": 105.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "places t0 snorkel because hundreds, sometimes thousands, 0f fish and",
+      "normalized_text": "places t0 snorkel because hundreds, sometimes thousands, 0f fish and",
+      "position": {
+        "x": 28.76,
+        "y": 75.52,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "other sea creatures live among thecoral. 2 Depending on where you",
+      "normalized_text": "other sea creatures live among thecoral. 2 Depending on where you",
+      "position": {
+        "x": 28.76,
+        "y": 82.5,
+        "width": 107.44,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "snorkel, you can see tiny squids, turtles, sea cucumbers, lobsters, and",
+      "normalized_text": "snorkel, you can see tiny squids, turtles, sea cucumbers, lobsters, and",
+      "position": {
+        "x": 28.76,
+        "y": 89.69,
+        "width": 106.38,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "other animals. 3 saw a shark the last time I was snorkeling,",
+      "normalized_text": "other animals. 3 saw a shark the last time I was snorkeling,",
+      "position": {
+        "x": 38.28,
+        "y": 96.46,
+        "width": 94.96,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and it really scared me. lt is truly a beautiful sight, 01m that you can",
+      "normalized_text": "and it really scared me. lt is truly a beautiful sight, 01m that you can",
+      "position": {
+        "x": 28.76,
+        "y": 103.86,
+        "width": 103.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "hardly believe is happening. When you are underwater, the world you",
+      "normalized_text": "hardly believe is happening. When you are underwater, the world you",
+      "position": {
+        "x": 28.55,
+        "y": 110.84,
+        "width": 107.86,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "know is blocked out, and the silence makes the overall experience more",
+      "normalized_text": "know is blocked out, and the silence makes the overall experience more",
+      "position": {
+        "x": 28.55,
+        "y": 117.82,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "maycal. lfyou want t0 have one ofthe most beautiful experiences that",
+      "normalized_text": "maycal. lfyou want t0 have one ofthe most beautiful experiences that",
+      "position": {
+        "x": 28.55,
+        "y": 125.01,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "anyone can ever have, you should try snorkeling for a day.",
+      "normalized_text": "anyone can ever have, you should try snorkeling for a day.",
+      "position": {
+        "x": 28.55,
+        "y": 132.21,
+        "width": 89.25,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 190.98,
+        "y": 162.88,
+        "width": 4.44,
+        "height": 7.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "“1 수일한",
+      "normalized_text": "“1 수일한",
+      "position": {
+        "x": 29.82,
+        "y": 206.45,
+        "width": 163.69,
+        "height": 52.04,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "구•",
+      "normalized_text": "구•",
+      "position": {
+        "x": 19.03,
+        "y": 250.87,
+        "width": 5.5,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_101_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 142.15,
+      "width_mm": 204.72,
+      "height_mm": 131.57,
+      "coverage_ratio": 0.469
+    }
+  ]
+}

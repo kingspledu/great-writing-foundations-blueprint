@@ -1,0 +1,347 @@
+{
+  "page_id": "PAGE_281",
+  "page_number": 281,
+  "printed_page": 265,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_281.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.063
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ACTIVITY 8",
+      "normalized_text": "WRITING ACTIVITY 8",
+      "position": {
+        "x": 26.01,
+        "y": 12.7,
+        "width": 41.03,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Changing Past Tense tO Future Tense (Unit 6)",
+      "normalized_text": "Changing Past Tense tO Future Tense (Unit 6)",
+      "position": {
+        "x": 71.91,
+        "y": 13.55,
+        "width": 97.5,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraph, and follow the Steps below t0 create a new paragraph. Write the new paragraph 예",
+      "normalized_text": "Read the paragraph, and follow the Steps below t0 create a new paragraph. Write the new paragraph 예",
+      "position": {
+        "x": 23.9,
+        "y": 19.9,
+        "width": 158.83,
+        "height": 5.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the lines provided.",
+      "normalized_text": "the lines provided.",
+      "position": {
+        "x": 23.9,
+        "y": 24.55,
+        "width": 28.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 82",
+      "normalized_text": "ExampIe Paragraph 82",
+      "position": {
+        "x": 136.41,
+        "y": 38.1,
+        "width": 48.01,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Memorable Vacation",
+      "normalized_text": "A Memorable Vacation",
+      "position": {
+        "x": 58.58,
+        "y": 51.01,
+        "width": 45.68,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lWhen 1 was thirteen years old, my aunt and uncle t00k me 예 a",
+      "normalized_text": "lWhen 1 was thirteen years old, my aunt and uncle t00k me 예 a",
+      "position": {
+        "x": 39.76,
+        "y": 62.23,
+        "width": 99.19,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wonderful vacation. 2We went t0 the Black Hills in South Dakota. 3We",
+      "normalized_text": "wonderful vacation. 2We went t0 the Black Hills in South Dakota. 3We",
+      "position": {
+        "x": 28.76,
+        "y": 69.43,
+        "width": 108.07,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "did lots 0f interesting things. 4We visited Mt. Rushmore and t00k lots Of",
+      "normalized_text": "did lots 0f interesting things. 4We visited Mt. Rushmore and t00k lots Of",
+      "position": {
+        "x": 28.76,
+        "y": 76.41,
+        "width": 110.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PICtures. 5We visited a place tO mine for gold. 60ne night, we even ate",
+      "normalized_text": "PICtures. 5We visited a place tO mine for gold. 60ne night, we even ate",
+      "position": {
+        "x": 28.76,
+        "y": 83.4,
+        "width": 106.8,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "buffalo burgers for dinner. 71t was very exciting. 8! made memories 예",
+      "normalized_text": "buffalo burgers for dinner. 71t was very exciting. 8! made memories 예",
+      "position": {
+        "x": 28.76,
+        "y": 90.59,
+        "width": 107.44,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that trip that 1 will keep for a lifetime.",
+      "normalized_text": "that trip that 1 will keep for a lifetime.",
+      "position": {
+        "x": 28.76,
+        "y": 97.58,
+        "width": 57.53,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. ln Sentence 1, change When was thirteen years old tO When I graduatefrom high school this year.",
+      "normalized_text": "1. ln Sentence 1, change When was thirteen years old tO When I graduatefrom high school this year.",
+      "position": {
+        "x": 23.9,
+        "y": 109.01,
+        "width": 154.6,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2• Change all the verbs in the paragraph t0 begoing t0 + verb.",
+      "normalized_text": "2• Change all the verbs in the paragraph t0 begoing t0 + verb.",
+      "position": {
+        "x": 23.69,
+        "y": 115.57,
+        "width": 94.75,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A MemorabIe Vacation",
+      "normalized_text": "A MemorabIe Vacation",
+      "position": {
+        "x": 80.58,
+        "y": 127.0,
+        "width": 45.68,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Extra Writing Activities 265",
+      "normalized_text": "Extra Writing Activities 265",
+      "position": {
+        "x": 156.72,
+        "y": 264.16,
+        "width": 44.2,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

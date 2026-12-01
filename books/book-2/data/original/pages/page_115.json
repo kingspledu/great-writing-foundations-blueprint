@@ -1,0 +1,767 @@
+{
+  "page_id": "PAGE_115",
+  "page_number": 115,
+  "printed_page": 97,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 5 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_115.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.098
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033",
+    "BLOCK_034",
+    "BLOCK_035",
+    "BLOCK_036",
+    "BLOCK_037"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 33",
+      "normalized_text": "Example Paragraph 33",
+      "position": {
+        "x": 137.47,
+        "y": 15.65,
+        "width": 47.59,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Applying tO a C011ege or University",
+      "normalized_text": "Applying tO a C011ege or University",
+      "position": {
+        "x": 49.07,
+        "y": 28.77,
+        "width": 70.0,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You need tO know that there is a college that can work for every student,",
+      "normalized_text": "You need tO know that there is a college that can work for every student,",
+      "position": {
+        "x": 28.97,
+        "y": 58.17,
+        "width": 111.46,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "whether it is a private college, a State school, a community college, or a",
+      "normalized_text": "whether it is a private college, a State school, a community college, or a",
+      "position": {
+        "x": 28.76,
+        "y": 65.36,
+        "width": 109.13,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "public university. The first step in the application process is tO compile a",
+      "normalized_text": "public university. The first step in the application process is tO compile a",
+      "position": {
+        "x": 28.76,
+        "y": 72.34,
+        "width": 111.67,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO compile: create a list",
+      "normalized_text": "tO compile: create a list",
+      "position": {
+        "x": 151.85,
+        "y": 73.4,
+        "width": 32.78,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "of, collect",
+      "normalized_text": "of, collect",
+      "position": {
+        "x": 155.02,
+        "y": 77.21,
+        "width": 13.11,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "list 0f schools you want t0 apply tO. Take the list and narrow down your",
+      "normalized_text": "list 0f schools you want t0 apply tO. Take the list and narrow down your",
+      "position": {
+        "x": 28.76,
+        "y": 79.32,
+        "width": 111.24,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tO narrow down:",
+      "normalized_text": "tO narrow down:",
+      "position": {
+        "x": 151.64,
+        "y": 83.34,
+        "width": 25.38,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "selections tO a shorter list Of five t0 ten schools, and 61M out the dates that",
+      "normalized_text": "selections tO a shorter list Of five t0 ten schools, and 61M out the dates that",
+      "position": {
+        "x": 28.76,
+        "y": 86.52,
+        "width": 114.21,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "reduce",
+      "normalized_text": "reduce",
+      "position": {
+        "x": 155.02,
+        "y": 87.15,
+        "width": 8.88,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the applications are due. The next step is t0 figure out which academic",
+      "normalized_text": "the applications are due. The next step is t0 figure out which academic",
+      "position": {
+        "x": 28.55,
+        "y": 93.5,
+        "width": 109.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 figure out:",
+      "normalized_text": "t0 figure out:",
+      "position": {
+        "x": 151.64,
+        "y": 94.55,
+        "width": 19.67,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "calculate, determine",
+      "normalized_text": "calculate, determine",
+      "position": {
+        "x": 154.81,
+        "y": 98.57,
+        "width": 27.28,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "records, such as transcripts and test scores, each Of these schools requires",
+      "normalized_text": "records, such as transcripts and test scores, each Of these schools requires",
+      "position": {
+        "x": 28.55,
+        "y": 100.48,
+        "width": 112.94,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Request your records be sent t0 each Of these institutions. You may",
+      "normalized_text": "Request your records be sent t0 each Of these institutions. You may",
+      "position": {
+        "x": 28.55,
+        "y": 107.67,
+        "width": 103.42,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "also be required tO submit letters Of recommendation along with your",
+      "normalized_text": "also be required tO submit letters Of recommendation along with your",
+      "position": {
+        "x": 28.55,
+        "y": 114.65,
+        "width": 108.5,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "to submit: send",
+      "normalized_text": "to submit: send",
+      "position": {
+        "x": 151.43,
+        "y": 115.71,
+        "width": 22.42,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "application. 1he third step is tO fill out the application for the schools 011",
+      "normalized_text": "application. 1he third step is tO fill out the application for the schools 011",
+      "position": {
+        "x": 28.34,
+        "y": 121.84,
+        "width": 111.67,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "your list, most Of which can be found 예 the schools' websites. You will",
+      "normalized_text": "your list, most Of which can be found 예 the schools' websites. You will",
+      "position": {
+        "x": 28.13,
+        "y": 128.82,
+        "width": 109.98,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "also most likely have t0 write an essay for each application. Be sure tO",
+      "normalized_text": "also most likely have t0 write an essay for each application. Be sure tO",
+      "position": {
+        "x": 28.34,
+        "y": 135.8,
+        "width": 107.44,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "likely: probable",
+      "normalized_text": "likely: probable",
+      "position": {
+        "x": 151.43,
+        "y": 136.86,
+        "width": 21.57,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "express yourselfin the essays so the reviewers are able t0 get a feel for",
+      "normalized_text": "express yourselfin the essays so the reviewers are able t0 get a feel for",
+      "position": {
+        "x": 28.34,
+        "y": 142.99,
+        "width": 107.01,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "who you are as an individual. The last Step in the application process is",
+      "normalized_text": "who you are as an individual. The last Step in the application process is",
+      "position": {
+        "x": 28.13,
+        "y": 149.97,
+        "width": 109.13,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10 visit the schools you think you have the best chance attending. Take",
+      "normalized_text": "10 visit the schools you think you have the best chance attending. Take",
+      "position": {
+        "x": 28.13,
+        "y": 156.96,
+        "width": 112.73,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a tour 0f the campuses tO see ifyou can imagine yourself at each school.",
+      "normalized_text": "a tour 0f the campuses tO see ifyou can imagine yourself at each school.",
+      "position": {
+        "x": 28.13,
+        "y": 164.15,
+        "width": 110.82,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lfyou follow these Steps in a timely manner, you should get into a school",
+      "normalized_text": "lfyou follow these Steps in a timely manner, you should get into a school",
+      "position": {
+        "x": 28.13,
+        "y": 171.13,
+        "width": 112.3,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that is right for you.",
+      "normalized_text": "that is right for you.",
+      "position": {
+        "x": 28.13,
+        "y": 178.11,
+        "width": 30.45,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 34",
+      "normalized_text": "ExampIe Paragraph 34",
+      "position": {
+        "x": 135.99,
+        "y": 191.22,
+        "width": 48.01,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lhe Amazing CapiIano Bridge",
+      "normalized_text": "lhe Amazing CapiIano Bridge",
+      "position": {
+        "x": 52.45,
+        "y": 204.34,
+        "width": 60.06,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Capilano Bridge in British Columbia, Canada, is 01W Ofthe world's",
+      "normalized_text": "The Capilano Bridge in British Columbia, Canada, is 01W Ofthe world's",
+      "position": {
+        "x": 27.71,
+        "y": 233.74,
+        "width": 109.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "101평est suspension footbridges. The bridge is 450 feet (137 m) 101핑 and",
+      "normalized_text": "101평est suspension footbridges. The bridge is 450 feet (137 m) 101핑 and",
+      "position": {
+        "x": 27.49,
+        "y": 240.93,
+        "width": 110.19,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_032",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "rises 230 feet (70 m) above the Capilano River. The original WOOd and",
+      "normalized_text": "rises 230 feet (70 m) above the Capilano River. The original WOOd and",
+      "position": {
+        "x": 27.49,
+        "y": 247.91,
+        "width": 107.86,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_033",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_034",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Steep: riSlng Wlth a very",
+      "normalized_text": "Steep: riSlng Wlth a very",
+      "position": {
+        "x": 150.58,
+        "y": 252.36,
+        "width": 32.78,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_035",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "rope bridge was built in 1889 tO help loggers cross the Steep canyon•",
+      "normalized_text": "rope bridge was built in 1889 tO help loggers cross the Steep canyon•",
+      "position": {
+        "x": 27.49,
+        "y": 254.89,
+        "width": 105.11,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_036",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "sharp angle",
+      "normalized_text": "sharp angle",
+      "position": {
+        "x": 153.75,
+        "y": 256.16,
+        "width": 15.65,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_037",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "97",
+      "normalized_text": "97",
+      "position": {
+        "x": 197.74,
+        "y": 265.68,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

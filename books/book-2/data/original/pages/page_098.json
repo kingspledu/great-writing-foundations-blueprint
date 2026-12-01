@@ -1,0 +1,597 @@
+{
+  "page_id": "PAGE_098",
+  "page_number": 98,
+  "printed_page": 80,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_098.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.289
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and fried fish with vinegar chips AII three ofthese use the freshest",
+      "normalized_text": "and fried fish with vinegar chips AII three ofthese use the freshest",
+      "position": {
+        "x": 31.94,
+        "y": 14.6,
+        "width": 103.0,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0f ingredients and taste great. This paragraph will not include any",
+      "normalized_text": "0f ingredients and taste great. This paragraph will not include any",
+      "position": {
+        "x": 31.94,
+        "y": 21.79,
+        "width": 101.52,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "information about the beverages at this restaurant. If you eat a meal",
+      "normalized_text": "information about the beverages at this restaurant. If you eat a meal",
+      "position": {
+        "x": 31.94,
+        "y": 28.77,
+        "width": 104.48,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Fresh Market, I am sure you will 삐매 it tremendously.",
+      "normalized_text": "Fresh Market, I am sure you will 삐매 it tremendously.",
+      "position": {
+        "x": 32.15,
+        "y": 35.75,
+        "width": 85.02,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 25",
+      "normalized_text": "ExampIe Paragraph 25",
+      "position": {
+        "x": 26.65,
+        "y": 49.5,
+        "width": 48.01,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Counting the Continents",
+      "normalized_text": "Counting the Continents",
+      "position": {
+        "x": 61.97,
+        "y": 63.25,
+        "width": 49.7,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The number Of continents should be a simple fact, but the number",
+      "normalized_text": "The number Of continents should be a simple fact, but the number",
+      "position": {
+        "x": 42.93,
+        "y": 74.67,
+        "width": 102.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you identify depends 011 where you live. 111 the United States, students",
+      "normalized_text": "you identify depends 011 where you live. 111 the United States, students",
+      "position": {
+        "x": 31.94,
+        "y": 81.86,
+        "width": 107.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "learn that there are seven continents. These seven are North America,",
+      "normalized_text": "learn that there are seven continents. These seven are North America,",
+      "position": {
+        "x": 31.94,
+        "y": 88.84,
+        "width": 107.44,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "South America, Europe, Africa, Asia, Australia, and Antarctica. ln",
+      "normalized_text": "South America, Europe, Africa, Asia, Australia, and Antarctica. ln",
+      "position": {
+        "x": 31.94,
+        "y": 95.82,
+        "width": 102.36,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Europe, however, students learn that there are 5Ⅸ continents. They learn",
+      "normalized_text": "Europe, however, students learn that there are 5Ⅸ continents. They learn",
+      "position": {
+        "x": 31.94,
+        "y": 103.02,
+        "width": 111.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "that North America and S에t11 America are one continent, which they",
+      "normalized_text": "that North America and S에t11 America are one continent, which they",
+      "position": {
+        "x": 31.94,
+        "y": 110.0,
+        "width": 108.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "call the Americas. Panama is the southern end of North America, but it",
+      "normalized_text": "call the Americas. Panama is the southern end of North America, but it",
+      "position": {
+        "x": 31.94,
+        "y": 117.19,
+        "width": 110.4,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "used t0 be part 0f C010mbia, which is in South America. ln some places,",
+      "normalized_text": "used t0 be part 0f C010mbia, which is in South America. ln some places,",
+      "position": {
+        "x": 31.94,
+        "y": 124.17,
+        "width": 111.67,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Europe and Asia are combined intO 011e continent called Eurasia. ln other",
+      "normalized_text": "Europe and Asia are combined intO 011e continent called Eurasia. ln other",
+      "position": {
+        "x": 31.94,
+        "y": 131.15,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "places, AntarCtiCa is not considered a continent. lt is very interesting that",
+      "normalized_text": "places, AntarCtiCa is not considered a continent. lt is very interesting that",
+      "position": {
+        "x": 31.94,
+        "y": 138.34,
+        "width": 112.73,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "different cultures clearly disagree on the definition 0f a continent and",
+      "normalized_text": "different cultures clearly disagree on the definition 0f a continent and",
+      "position": {
+        "x": 31.94,
+        "y": 145.32,
+        "width": 107.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "therefore the number Of continents on our earth.",
+      "normalized_text": "therefore the number Of continents on our earth.",
+      "position": {
+        "x": 31.94,
+        "y": 152.51,
+        "width": 75.5,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "R C C 0 CE•4 M",
+      "normalized_text": "R C C 0 CE•4 M",
+      "position": {
+        "x": 92.63,
+        "y": 162.46,
+        "width": 27.49,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NORTH",
+      "normalized_text": "NORTH",
+      "position": {
+        "x": 59.43,
+        "y": 184.88,
+        "width": 9.94,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AMERIC",
+      "normalized_text": "AMERIC",
+      "position": {
+        "x": 57.74,
+        "y": 188.9,
+        "width": 11.0,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A F R ( A",
+      "normalized_text": "A F R ( A",
+      "position": {
+        "x": 106.17,
+        "y": 202.86,
+        "width": 14.17,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5 OUTK••",
+      "normalized_text": "5 OUTK••",
+      "position": {
+        "x": 74.87,
+        "y": 214.49,
+        "width": 11.63,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AMERI CA",
+      "normalized_text": "AMERI CA",
+      "position": {
+        "x": 72.54,
+        "y": 218.3,
+        "width": 13.75,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AUSTRALI",
+      "normalized_text": "AUSTRALI",
+      "position": {
+        "x": 155.87,
+        "y": 227.61,
+        "width": 14.38,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "A N TA R (7 ICA",
+      "normalized_text": "A N TA R (7 ICA",
+      "position": {
+        "x": 99.82,
+        "y": 258.07,
+        "width": 25.8,
+        "height": 2.12,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "80",
+      "normalized_text": "80",
+      "position": {
+        "x": 8.67,
+        "y": 266.53,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 4 • Supporting and Concluding Sentences",
+      "normalized_text": "UNIT 4 • Supporting and Concluding Sentences",
+      "position": {
+        "x": 16.5,
+        "y": 266.32,
+        "width": 71.27,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_098_01",
+      "type": "photo_or_illustration",
+      "x_mm": 22.21,
+      "y_mm": 161.4,
+      "width_mm": 167.08,
+      "height_mm": 102.17,
+      "coverage_ratio": 0.297
+    }
+  ]
+}

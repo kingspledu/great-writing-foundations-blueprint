@@ -1,0 +1,226 @@
+{
+  "page_id": "PAGE_021",
+  "page_number": 21,
+  "printed_page": 5,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_021.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.3
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Changing Words into Sentences",
+      "normalized_text": "Changing Words into Sentences",
+      "position": {
+        "x": 51.82,
+        "y": 12.06,
+        "width": 69.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words to make correct sentences.",
+      "normalized_text": "Unscramble the words to make correct sentences.",
+      "position": {
+        "x": 22.63,
+        "y": 19.47,
+        "width": 76.35,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. My Angela / is/ . My is Anqela.",
+      "normalized_text": "1. My Angela / is/ . My is Anqela.",
+      "position": {
+        "x": 22.84,
+        "y": 26.67,
+        "width": 82.69,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. from Kearney, Nebraska / I / am / .",
+      "normalized_text": "2. from Kearney, Nebraska / I / am / .",
+      "position": {
+        "x": 22.84,
+        "y": 37.04,
+        "width": 58.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. in the middle ofthe United States / a small city / Kearney / is / .",
+      "normalized_text": "3. in the middle ofthe United States / a small city / Kearney / is / .",
+      "position": {
+        "x": 22.84,
+        "y": 46.99,
+        "width": 102.36,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. have / two parents / I/ .",
+      "normalized_text": "4. have / two parents / I/ .",
+      "position": {
+        "x": 22.84,
+        "y": 66.89,
+        "width": 41.24,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. have / and ()1로 sister / 1 / three brothers / .",
+      "normalized_text": "5. have / and ()1로 sister / 1 / three brothers / .",
+      "position": {
+        "x": 22.84,
+        "y": 76.83,
+        "width": 69.37,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. liketoride / I / horses/ .",
+      "normalized_text": "6. liketoride / I / horses/ .",
+      "position": {
+        "x": 23.05,
+        "y": 96.52,
+        "width": 41.66,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. in the country / like tohike / 1 / .",
+      "normalized_text": "7. in the country / like tohike / 1 / .",
+      "position": {
+        "x": 23.05,
+        "y": 106.47,
+        "width": 55.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_021_02",
+      "type": "photo_or_illustration",
+      "x_mm": 39.13,
+      "y_mm": 128.9,
+      "width_mm": 170.67,
+      "height_mm": 145.84,
+      "coverage_ratio": 0.432
+    },
+    {
+      "region_id": "IMG_021_01",
+      "type": "photo_or_illustration",
+      "x_mm": 36.59,
+      "y_mm": 251.25,
+      "width_mm": 78.04,
+      "height_mm": 23.49,
+      "coverage_ratio": 0.032
+    }
+  ]
+}

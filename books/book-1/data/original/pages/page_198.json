@@ -1,0 +1,497 @@
+{
+  "page_id": "PAGE_198",
+  "page_number": 198,
+  "printed_page": 182,
+  "unit_id": "UNIT_007",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 7 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_198.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.495
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "The lmportance Of Sentence Variety",
+      "normalized_text": "The lmportance Of Sentence Variety",
+      "position": {
+        "x": 29.4,
+        "y": 13.76,
+        "width": 130.49,
+        "height": 7.83,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lt is important that the sentences in a paragraph have variety. lfthey d0 not, the paragraph can",
+      "normalized_text": "lt is important that the sentences in a paragraph have variety. lfthey d0 not, the paragraph can",
+      "position": {
+        "x": 40.18,
+        "y": 27.3,
+        "width": 146.35,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "be boring tO read• Using compound sentences and complex sentences will make your paragraph more",
+      "normalized_text": "be boring tO read• Using compound sentences and complex sentences will make your paragraph more",
+      "position": {
+        "x": 29.4,
+        "y": 31.96,
+        "width": 157.35,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "interesting than using 01ⅱy simple sentences.",
+      "normalized_text": "interesting than using 01ⅱy simple sentences.",
+      "position": {
+        "x": 29.61,
+        "y": 37.04,
+        "width": 68.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An Exercise: Recognizing Sentence Variety",
+      "normalized_text": "An Exercise: Recognizing Sentence Variety",
+      "position": {
+        "x": 29.61,
+        "y": 45.72,
+        "width": 108.28,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Each of the followrng paragraphs contains similar information about tennis terms. However, one",
+      "normalized_text": "Each of the followrng paragraphs contains similar information about tennis terms. However, one",
+      "position": {
+        "x": 40.61,
+        "y": 53.34,
+        "width": 149.31,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ofthe paragraphs sounds better than the other two. Read the three paragraphs. Which one d0 you think",
+      "normalized_text": "ofthe paragraphs sounds better than the other two. Read the three paragraphs. Which one d0 you think",
+      "position": {
+        "x": 29.82,
+        "y": 57.57,
+        "width": 160.52,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is the best? Why?",
+      "normalized_text": "is the best? Why?",
+      "position": {
+        "x": 29.82,
+        "y": 63.08,
+        "width": 26.23,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 59A",
+      "normalized_text": "ExampIe Paragraph 59A",
+      "position": {
+        "x": 29.82,
+        "y": 76.2,
+        "width": 51.18,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tennis Terms",
+      "normalized_text": "Tennis Terms",
+      "position": {
+        "x": 74.87,
+        "y": 89.96,
+        "width": 26.44,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tennis has many speclal terms Most people d0 not k110`,sy what",
+      "normalized_text": "Tennis has many speclal terms Most people d0 not k110`,sy what",
+      "position": {
+        "x": 46.11,
+        "y": 100.96,
+        "width": 97.07,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "these terms mean. One special word is love. ln tennis, love means",
+      "normalized_text": "these terms mean. One special word is love. ln tennis, love means",
+      "position": {
+        "x": 35.32,
+        "y": 108.37,
+        "width": 100.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\"nothing” or zero:” Another word is deuce. Deuce is a special term.",
+      "normalized_text": "\"nothing” or zero:” Another word is deuce. Deuce is a special term.",
+      "position": {
+        "x": 35.53,
+        "y": 115.36,
+        "width": 103.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Deuce means the score is tied at three points for each player. Another",
+      "normalized_text": "Deuce means the score is tied at three points for each player. Another",
+      "position": {
+        "x": 35.53,
+        "y": 122.34,
+        "width": 106.38,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "term is volley. A volley is a shot. Usually a player runs tO the net tO try",
+      "normalized_text": "term is volley. A volley is a shot. Usually a player runs tO the net tO try",
+      "position": {
+        "x": 35.53,
+        "y": 129.54,
+        "width": 107.01,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "t0 end the point. The player hits the ball before it touches the ground.",
+      "normalized_text": "t0 end the point. The player hits the ball before it touches the ground.",
+      "position": {
+        "x": 35.74,
+        "y": 136.31,
+        "width": 106.59,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "10飇, deuce. and volley are special words.",
+      "normalized_text": "10飇, deuce. and volley are special words.",
+      "position": {
+        "x": 35.53,
+        "y": 143.72,
+        "width": 62.6,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Number of words: 86",
+      "normalized_text": "Number of words: 86",
+      "position": {
+        "x": 35.74,
+        "y": 151.97,
+        "width": 33.84,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Number of sentences: 12",
+      "normalized_text": "Number of sentences: 12",
+      "position": {
+        "x": 81.21,
+        "y": 151.76,
+        "width": 39.34,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4",
+      "normalized_text": "4",
+      "position": {
+        "x": 63.87,
+        "y": 194.73,
+        "width": 1.48,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "182 U T7",
+      "normalized_text": "182 U T7",
+      "position": {
+        "x": 13.75,
+        "y": 263.73,
+        "width": 20.09,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "mplex Sentences with Adjective C",
+      "normalized_text": "mplex Sentences with Adjective C",
+      "position": {
+        "x": 53.51,
+        "y": 263.31,
+        "width": 49.91,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "SeS",
+      "normalized_text": "SeS",
+      "position": {
+        "x": 108.07,
+        "y": 263.95,
+        "width": 4.23,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_198_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.54,
+      "y_mm": 158.75,
+      "width_mm": 207.26,
+      "height_mm": 115.99,
+      "coverage_ratio": 0.417
+    }
+  ]
+}

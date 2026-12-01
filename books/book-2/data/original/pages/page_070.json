@@ -1,0 +1,397 @@
+{
+  "page_id": "PAGE_070",
+  "page_number": 70,
+  "printed_page": 52,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 3 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_070.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.232
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ControIIing ldeas",
+      "normalized_text": "ControIIing ldeas",
+      "position": {
+        "x": 26.01,
+        "y": 14.6,
+        "width": 44.2,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Here are some example topic sentences with controlling ideas. The controlling ideas have been",
+      "normalized_text": "Here are some example topic sentences with controlling ideas. The controlling ideas have been",
+      "position": {
+        "x": 36.8,
+        "y": 21.79,
+        "width": 145.72,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "underlined.",
+      "normalized_text": "underlined.",
+      "position": {
+        "x": 26.01,
+        "y": 26.86,
+        "width": 17.98,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Many lanquaqe students prefer bilingual d'ctlonaries tO monolingual dictionaries.",
+      "normalized_text": "1. Many lanquaqe students prefer bilingual d'ctlonaries tO monolingual dictionaries.",
+      "position": {
+        "x": 26.23,
+        "y": 34.48,
+        "width": 120.13,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Explanation: The reader expects the paragraph t0 explain why this statement is true.",
+      "normalized_text": "Explanation: The reader expects the paragraph t0 explain why this statement is true.",
+      "position": {
+        "x": 30.88,
+        "y": 42.09,
+        "width": 131.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. The best 5%50n for kids is winter.",
+      "normalized_text": "2. The best 5%50n for kids is winter.",
+      "position": {
+        "x": 26.01,
+        "y": 50.13,
+        "width": 52.66,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Explanation: The reader expects the paragraph tO give reasons and examples 0f ,하다, winter is the",
+      "normalized_text": "Explanation: The reader expects the paragraph tO give reasons and examples 0f ,하다, winter is the",
+      "position": {
+        "x": 30.88,
+        "y": 57.54,
+        "width": 151.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "best season for children.",
+      "normalized_text": "best season for children.",
+      "position": {
+        "x": 53.72,
+        "y": 62.19,
+        "width": 37.43,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. People from man,,, different cultures live in LOS Angeles.",
+      "normalized_text": "3. People from man,,, different cultures live in LOS Angeles.",
+      "position": {
+        "x": 26.01,
+        "y": 70.23,
+        "width": 83.96,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Explanation: The reader expects the paragraph t0 include information about various groups Of",
+      "normalized_text": "Explanation: The reader expects the paragraph t0 include information about various groups Of",
+      "position": {
+        "x": 30.88,
+        "y": 77.42,
+        "width": 148.26,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "people wh0 make up the p叩ulation 0f Los Aneeles.",
+      "normalized_text": "people wh0 make up the p叩ulation 0f Los Aneeles.",
+      "position": {
+        "x": 53.72,
+        "y": 82.29,
+        "width": 79.94,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. 50貳er is popular for many reasons.",
+      "normalized_text": "4. 50貳er is popular for many reasons.",
+      "position": {
+        "x": 26.01,
+        "y": 90.32,
+        "width": 55.41,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Explanation: The reader expects the paragraph t0 give a vanety 0f information about soccer and",
+      "normalized_text": "Explanation: The reader expects the paragraph t0 give a vanety 0f information about soccer and",
+      "position": {
+        "x": 30.88,
+        "y": 97.52,
+        "width": 150.37,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "why it is popular around the world.",
+      "normalized_text": "why it is popular around the world.",
+      "position": {
+        "x": 53.93,
+        "y": 102.38,
+        "width": 54.14,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3",
+      "normalized_text": "3",
+      "position": {
+        "x": 184.84,
+        "y": 240.09,
+        "width": 2.11,
+        "height": 5.5,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNlT3 • Topic•Séihté",
+      "normalized_text": "UNlT3 • Topic•Séihté",
+      "position": {
+        "x": 16.07,
+        "y": 264.62,
+        "width": 31.3,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "52",
+      "normalized_text": "52",
+      "position": {
+        "x": 8.25,
+        "y": 266.32,
+        "width": 3.6,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "nces",
+      "normalized_text": "nces",
+      "position": {
+        "x": 47.59,
+        "y": 266.74,
+        "width": 6.34,
+        "height": 1.9,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_070_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.75,
+      "y_mm": 190.17,
+      "width_mm": 204.51,
+      "height_mm": 83.55,
+      "coverage_ratio": 0.298
+    }
+  ]
+}

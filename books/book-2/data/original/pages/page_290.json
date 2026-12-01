@@ -1,0 +1,687 @@
+{
+  "page_id": "PAGE_290",
+  "page_number": 290,
+  "printed_page": 272,
+  "unit_id": "WRITERS_HANDBOOK",
+  "section_id": "SEC_HANDBOOK",
+  "page_type": "handbook_reference",
+  "pedagogical_purpose": "Brief Writer's Handbook reference & editing practice.",
+  "layout_id": "TPL_HANDBOOK_REFERENCE",
+  "source_image": "assets/original_pages/page_290.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.106
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14",
+      "normalized_text": "ACTIVITY 14",
+      "position": {
+        "x": 28.55,
+        "y": 15.65,
+        "width": 24.96,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This paragraph contains seven errors. They are in verb tense (one), articles (two), word forms (three),",
+      "normalized_text": "This paragraph contains seven errors. They are in verb tense (one), articles (two), word forms (three),",
+      "position": {
+        "x": 26.65,
+        "y": 22.0,
+        "width": 157.77,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "and subject-verb agreement (one). Mark these errors and write the corrections.",
+      "normalized_text": "and subject-verb agreement (one). Mark these errors and write the corrections.",
+      "position": {
+        "x": 26.65,
+        "y": 26.65,
+        "width": 122.67,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 100",
+      "normalized_text": "ExampIe Paragraph 100",
+      "position": {
+        "x": 24.11,
+        "y": 39.98,
+        "width": 50.76,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Problems with American Coins",
+      "normalized_text": "Problems with American Coins",
+      "position": {
+        "x": 55.83,
+        "y": 54.15,
+        "width": 62.6,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Many foreigners whO come tO the United States have very hard",
+      "normalized_text": "Many foreigners whO come tO the United States have very hard",
+      "position": {
+        "x": 43.36,
+        "y": 65.57,
+        "width": 97.5,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "time getting used tO America coins. The denominations Of the coins are",
+      "normalized_text": "time getting used tO America coins. The denominations Of the coins are",
+      "position": {
+        "x": 32.15,
+        "y": 71.92,
+        "width": 111.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "one, five, ten, 25, and 50 cents, and 이1e dollar. However, people used",
+      "normalized_text": "one, five, ten, 25, and 50 cents, and 이1e dollar. However, people used",
+      "position": {
+        "x": 32.15,
+        "y": 78.27,
+        "width": 106.59,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "0111y the first four regularly. The smallest c이11 in value is the penny, but",
+      "normalized_text": "0111y the first four regularly. The smallest c이11 in value is the penny, but",
+      "position": {
+        "x": 32.15,
+        "y": 84.61,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "it iS not the smallest COin in size. The quarter iS one-fourth the value Of",
+      "normalized_text": "it iS not the smallest COin in size. The quarter iS one-fourth the value Of",
+      "position": {
+        "x": 32.15,
+        "y": 90.96,
+        "width": 110.4,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a dollar, but it is not one-fourth as big as a dollar. There is a dollar coin,",
+      "normalized_text": "a dollar, but it is not one-fourth as big as a dollar. There is a dollar coin,",
+      "position": {
+        "x": 32.15,
+        "y": 97.3,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "but no one ever use it. ln fact, perhaps the 이규y place t0 find one is at a",
+      "normalized_text": "but no one ever use it. ln fact, perhaps the 이규y place t0 find one is at a",
+      "position": {
+        "x": 32.15,
+        "y": 103.65,
+        "width": 109.55,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "bank. All 0f the coins are silver-colored except for one, the penny. Finally,",
+      "normalized_text": "bank. All 0f the coins are silver-colored except for one, the penny. Finally,",
+      "position": {
+        "x": 32.15,
+        "y": 110.0,
+        "width": 113.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "because value Of each COin iS not clearly written on the COin as it iS in",
+      "normalized_text": "because value Of each COin iS not clearly written on the COin as it iS in",
+      "position": {
+        "x": 32.15,
+        "y": 116.34,
+        "width": 106.59,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "many country, foreigners often experience problems with monetarily",
+      "normalized_text": "many country, foreigners often experience problems with monetarily",
+      "position": {
+        "x": 32.15,
+        "y": 122.69,
+        "width": 107.23,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "transactlons.",
+      "normalized_text": "transactlons.",
+      "position": {
+        "x": 32.15,
+        "y": 129.67,
+        "width": 19.67,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 15",
+      "normalized_text": "ACTIVITY 15",
+      "position": {
+        "x": 28.55,
+        "y": 143.63,
+        "width": 24.53,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "This paragraph contains seven errors. They are in word order (01m), articles (two), preposition (one),",
+      "normalized_text": "This paragraph contains seven errors. They are in word order (01m), articles (two), preposition (one),",
+      "position": {
+        "x": 26.65,
+        "y": 149.97,
+        "width": 156.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "subject-verb agreement (훼le), and verb tense (m℃). Mark these errors and write the corrections.",
+      "normalized_text": "subject-verb agreement (훼le), and verb tense (m℃). Mark these errors and write the corrections.",
+      "position": {
+        "x": 26.65,
+        "y": 154.63,
+        "width": 149.52,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Example Paragraph 101",
+      "normalized_text": "Example Paragraph 101",
+      "position": {
+        "x": 23.9,
+        "y": 167.95,
+        "width": 50.34,
+        "height": 4.65,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An Oasis of Silence",
+      "normalized_text": "An Oasis of Silence",
+      "position": {
+        "x": 67.68,
+        "y": 182.13,
+        "width": 38.28,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Life on this campus can be extremely hectic, $0 when I want the",
+      "normalized_text": "Life on this campus can be extremely hectic, $0 when I want the",
+      "position": {
+        "x": 42.93,
+        "y": 193.55,
+        "width": 99.19,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "solitude, 1 go usually tO the fourth floor Of the library. The fourth floor",
+      "normalized_text": "solitude, 1 go usually tO the fourth floor Of the library. The fourth floor",
+      "position": {
+        "x": 32.15,
+        "y": 200.11,
+        "width": 109.34,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "has nothing but shelves and shelves rare books and obscure periodicals•",
+      "normalized_text": "has nothing but shelves and shelves rare books and obscure periodicals•",
+      "position": {
+        "x": 32.15,
+        "y": 206.45,
+        "width": 114.84,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Because there are 이훼y a few small tables with some rather uncomfortable",
+      "normalized_text": "Because there are 이훼y a few small tables with some rather uncomfortable",
+      "position": {
+        "x": 32.15,
+        "y": 212.8,
+        "width": 113.99,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "wooden chairs and no COPY machines in this floor, few people are staying",
+      "normalized_text": "wooden chairs and no COPY machines in this floor, few people are staying",
+      "position": {
+        "x": 31.94,
+        "y": 218.93,
+        "width": 113.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "here very 101핑. Students search for a bOOk or periodical, found it, and",
+      "normalized_text": "here very 101핑. Students search for a bOOk or periodical, found it, and",
+      "position": {
+        "x": 32.15,
+        "y": 225.49,
+        "width": 107.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "then take it to a more sociable floor to photocopy the pages or simply",
+      "normalized_text": "then take it to a more sociable floor to photocopy the pages or simply",
+      "position": {
+        "x": 32.15,
+        "y": 231.84,
+        "width": 107.65,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "browse through the articles. One Of my best friends have told me that",
+      "normalized_text": "browse through the articles. One Of my best friends have told me that",
+      "position": {
+        "x": 31.94,
+        "y": 238.18,
+        "width": 107.86,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "he does not like this floor that is SO special t0 me. For him, it is a lonely",
+      "normalized_text": "he does not like this floor that is SO special t0 me. For him, it is a lonely",
+      "position": {
+        "x": 32.15,
+        "y": 244.53,
+        "width": 110.4,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "place For me, however, it is oasis ofsilence in a land ofturmoil, a place",
+      "normalized_text": "place For me, however, it is oasis ofsilence in a land ofturmoil, a place",
+      "position": {
+        "x": 32.15,
+        "y": 250.87,
+        "width": 110.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "where I can read, think, and write in peace•",
+      "normalized_text": "where I can read, think, and write in peace•",
+      "position": {
+        "x": 32.15,
+        "y": 257.22,
+        "width": 66.83,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "272 Brief Writer's Handbook with Activities",
+      "normalized_text": "272 Brief Writer's Handbook with Activities",
+      "position": {
+        "x": 8.46,
+        "y": 265.47,
+        "width": 67.89,
+        "height": 2.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

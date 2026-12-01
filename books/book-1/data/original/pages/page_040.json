@@ -1,0 +1,447 @@
+{
+  "page_id": "PAGE_040",
+  "page_number": 40,
+  "printed_page": 24,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_040.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.081
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. How big is this country?",
+      "normalized_text": "4. How big is this country?",
+      "position": {
+        "x": 44.2,
+        "y": 11.22,
+        "width": 42.72,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. What is the capital (퓨 this country?",
+      "normalized_text": "5. What is the capital (퓨 this country?",
+      "position": {
+        "x": 44.41,
+        "y": 21.17,
+        "width": 58.79,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. What is 이le famous mOnument or important place in this country?",
+      "normalized_text": "6. What is 이le famous mOnument or important place in this country?",
+      "position": {
+        "x": 44.41,
+        "y": 31.11,
+        "width": 109.13,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Briefly describe this monument or place",
+      "normalized_text": "7. Briefly describe this monument or place",
+      "position": {
+        "x": 44.41,
+        "y": 50.8,
+        "width": 66.83,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. What dO you k110W about food in this country?",
+      "normalized_text": "8. What dO you k110W about food in this country?",
+      "position": {
+        "x": 44.41,
+        "y": 70.7,
+        "width": 77.62,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "If you need ideas 좋or words and phrases, see the Useful Vocabulary for Better Writing on pages 247-249.",
+      "normalized_text": "If you need ideas 좋or words and phrases, see the Useful Vocabulary for Better Writing on pages 247-249.",
+      "position": {
+        "x": 29.82,
+        "y": 91.65,
+        "width": 154.39,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "CheckIist",
+      "normalized_text": "CheckIist",
+      "position": {
+        "x": 34.05,
+        "y": 100.96,
+        "width": 22.84,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. 그 1 checked that each sentence has a subject and a verb.",
+      "normalized_text": "1. 그 1 checked that each sentence has a subject and a verb.",
+      "position": {
+        "x": 27.92,
+        "y": 108.37,
+        "width": 91.58,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. 그 I used correct capitahzation and end punctuation.",
+      "normalized_text": "2. 그 I used correct capitahzation and end punctuation.",
+      "position": {
+        "x": 27.71,
+        "y": 116.2,
+        "width": 86.71,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. 그 used at, 0,1, and in correctly.",
+      "normalized_text": "3. 그 used at, 0,1, and in correctly.",
+      "position": {
+        "x": 27.71,
+        "y": 124.04,
+        "width": 55.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. checked the spelling 0f at least three misspelled words in a dictionary.",
+      "normalized_text": "4. checked the spelling 0f at least three misspelled words in a dictionary.",
+      "position": {
+        "x": 27.71,
+        "y": 131.87,
+        "width": 119.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Editing Your Writing",
+      "normalized_text": "Editing Your Writing",
+      "position": {
+        "x": 28.34,
+        "y": 149.01,
+        "width": 73.6,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GOOd writers need editors tO help them make their writing correct. A good editor checks the",
+      "normalized_text": "GOOd writers need editors tO help them make their writing correct. A good editor checks the",
+      "position": {
+        "x": 38.91,
+        "y": 160.86,
+        "width": 140.01,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "grammar, spelling, and punctuation. A good editor also makes sure the writing is clear and easy tO",
+      "normalized_text": "grammar, spelling, and punctuation. A good editor also makes sure the writing is clear and easy tO",
+      "position": {
+        "x": 27.92,
+        "y": 165.52,
+        "width": 148.47,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "understand.",
+      "normalized_text": "understand.",
+      "position": {
+        "x": 27.92,
+        "y": 169.97,
+        "width": 17.98,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For your writing in this b00k, there should be two editors:",
+      "normalized_text": "For your writing in this b00k, there should be two editors:",
+      "position": {
+        "x": 38.91,
+        "y": 177.8,
+        "width": 89.25,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Y이1. After y飜1 finish your writing, you WIII check your 0`Ⅵ1 work for mistakes.",
+      "normalized_text": "1. Y이1. After y飜1 finish your writing, you WIII check your 0`Ⅵ1 work for mistakes.",
+      "position": {
+        "x": 39.13,
+        "y": 185.42,
+        "width": 125.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. A classmate. After you have edited your writing, a classmate will read your work and help you",
+      "normalized_text": "2. A classmate. After you have edited your writing, a classmate will read your work and help you",
+      "position": {
+        "x": 38.91,
+        "y": 193.25,
+        "width": 149.1,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "find ways t0 make it better.",
+      "normalized_text": "find ways t0 make it better.",
+      "position": {
+        "x": 43.99,
+        "y": 197.91,
+        "width": 41.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "24",
+      "normalized_text": "24",
+      "position": {
+        "x": 9.94,
+        "y": 263.1,
+        "width": 4.02,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 1 • understanding Sentence Basics",
+      "normalized_text": "UNIT 1 • understanding Sentence Basics",
+      "position": {
+        "x": 17.77,
+        "y": 263.1,
+        "width": 60.49,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

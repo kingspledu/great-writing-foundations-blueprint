@@ -1,0 +1,367 @@
+{
+  "page_id": "PAGE_280",
+  "page_number": 280,
+  "printed_page": 264,
+  "unit_id": "APPENDICES",
+  "section_id": "SEC_APPENDICES",
+  "page_type": "appendix_practice",
+  "pedagogical_purpose": "Appendix: Building Better Sentences & Peer Editing.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_280.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.067
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING ACTIVITY 7",
+      "normalized_text": "WRITING ACTIVITY 7",
+      "position": {
+        "x": 30.45,
+        "y": 13.76,
+        "width": 41.24,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "P『acticing Past Tense Verbs (Unit 4)",
+      "normalized_text": "P『acticing Past Tense Verbs (Unit 4)",
+      "position": {
+        "x": 76.77,
+        "y": 13.76,
+        "width": 76.77,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read the paragraph, and f이10`s,r the steps below t0 create a new paragraph. Write the new paragraph on",
+      "normalized_text": "Read the paragraph, and f이10`s,r the steps below t0 create a new paragraph. Write the new paragraph on",
+      "position": {
+        "x": 28.34,
+        "y": 20.74,
+        "width": 159.25,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the lines provided.",
+      "normalized_text": "the lines provided.",
+      "position": {
+        "x": 28.34,
+        "y": 25.82,
+        "width": 28.55,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExampIe Paragraph 81",
+      "normalized_text": "ExampIe Paragraph 81",
+      "position": {
+        "x": 28.34,
+        "y": 37.25,
+        "width": 47.37,
+        "height": 4.66,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Life on the Farm",
+      "normalized_text": "Life on the Farm",
+      "position": {
+        "x": 70.43,
+        "y": 50.8,
+        "width": 32.99,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lMy grandpa is a very busy farmer. 2Every day, he gets up at four",
+      "normalized_text": "lMy grandpa is a very busy farmer. 2Every day, he gets up at four",
+      "position": {
+        "x": 45.05,
+        "y": 62.23,
+        "width": 98.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "&lock in the morning. 3He eats breakfast. 4Then he goes out tO the barn.",
+      "normalized_text": "&lock in the morning. 3He eats breakfast. 4Then he goes out tO the barn.",
+      "position": {
+        "x": 34.05,
+        "y": 69.43,
+        "width": 111.03,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5There he feeds and milks the COWS. 6When he finishes, he feeds the rest",
+      "normalized_text": "5There he feeds and milks the COWS. 6When he finishes, he feeds the rest",
+      "position": {
+        "x": 34.05,
+        "y": 76.41,
+        "width": 109.76,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "of the animals. 7Then he works in the cornfields until noon. 8He eats a",
+      "normalized_text": "of the animals. 7Then he works in the cornfields until noon. 8He eats a",
+      "position": {
+        "x": 34.05,
+        "y": 83.18,
+        "width": 107.44,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "fast lunch. 9After that, he worlts in the fields again. 101n the evening, he",
+      "normalized_text": "fast lunch. 9After that, he worlts in the fields again. 101n the evening, he",
+      "position": {
+        "x": 34.26,
+        "y": 90.38,
+        "width": 107.86,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "eats dinner. llThen he feeds the animals 01W last time. 12Grandpa finally",
+      "normalized_text": "eats dinner. llThen he feeds the animals 01W last time. 12Grandpa finally",
+      "position": {
+        "x": 34.26,
+        "y": 97.58,
+        "width": 109.98,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "goes t0 bed at around nine otlock. 13He certainly does a lot in 01W day!",
+      "normalized_text": "goes t0 bed at around nine otlock. 13He certainly does a lot in 01W day!",
+      "position": {
+        "x": 34.26,
+        "y": 104.56,
+        "width": 107.65,
+        "height": 4.44,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. ln Sentence 2, change every day tO yesterday.",
+      "normalized_text": "1. ln Sentence 2, change every day tO yesterday.",
+      "position": {
+        "x": 29.61,
+        "y": 116.84,
+        "width": 72.96,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. ln Sentences 2_13, change all the verbs tO simple past tense. Be careful 0f irregular verbs!",
+      "normalized_text": "2. ln Sentences 2_13, change all the verbs tO simple past tense. Be careful 0f irregular verbs!",
+      "position": {
+        "x": 29.61,
+        "y": 123.4,
+        "width": 141.28,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Life on the Farm",
+      "normalized_text": "Life on the Farm",
+      "position": {
+        "x": 93.06,
+        "y": 134.2,
+        "width": 32.99,
+        "height": 3.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "264 Appendix 2",
+      "normalized_text": "264 Appendix 2",
+      "position": {
+        "x": 12.06,
+        "y": 263.95,
+        "width": 26.23,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

@@ -1,0 +1,547 @@
+{
+  "page_id": "PAGE_114",
+  "page_number": 114,
+  "printed_page": 96,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Unit 5 Grammar for Writing rules and structured tables.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_114.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.122
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Review",
+      "normalized_text": "Review",
+      "position": {
+        "x": 26.44,
+        "y": 14.81,
+        "width": 26.44,
+        "height": 5.92,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln the past four units, y飜1 have learned about the paragraph. Let's take a moment 10 review what",
+      "normalized_text": "ln the past four units, y飜1 have learned about the paragraph. Let's take a moment 10 review what",
+      "position": {
+        "x": 37.22,
+        "y": 28.35,
+        "width": 148.89,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "you have learned.",
+      "normalized_text": "you have learned.",
+      "position": {
+        "x": 26.01,
+        "y": 33.0,
+        "width": 27.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Features Of a Paragraph",
+      "normalized_text": "Features Of a Paragraph",
+      "position": {
+        "x": 26.44,
+        "y": 44.0,
+        "width": 60.91,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lhese are the four main features Of a paragraph:",
+      "normalized_text": "lhese are the four main features Of a paragraph:",
+      "position": {
+        "x": 37.01,
+        "y": 51.61,
+        "width": 73.81,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ A paragraph has topic sentence with a controlling idea•",
+      "normalized_text": "/ A paragraph has topic sentence with a controlling idea•",
+      "position": {
+        "x": 37.01,
+        "y": 59.23,
+        "width": 92.63,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ AII ofthe sentences in the paragraph relate tO the main idea.",
+      "normalized_text": "/ AII ofthe sentences in the paragraph relate tO the main idea.",
+      "position": {
+        "x": 37.01,
+        "y": 67.06,
+        "width": 97.92,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ 1he first line 0f a paragraph is indented.",
+      "normalized_text": "/ 1he first line 0f a paragraph is indented.",
+      "position": {
+        "x": 37.01,
+        "y": 74.67,
+        "width": 66.62,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ 'lhe concluding sentence brings the paragraph t0 a 10인cal ending•",
+      "normalized_text": "/ 'lhe concluding sentence brings the paragraph t0 a 10인cal ending•",
+      "position": {
+        "x": 37.01,
+        "y": 82.5,
+        "width": 106.59,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Grammar for Writing Review",
+      "normalized_text": "Grammar for Writing Review",
+      "position": {
+        "x": 26.23,
+        "y": 93.71,
+        "width": 74.23,
+        "height": 5.08,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "You have pracuced these elements grammar and punctuation:",
+      "normalized_text": "You have pracuced these elements grammar and punctuation:",
+      "position": {
+        "x": 37.01,
+        "y": 101.53,
+        "width": 99.61,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ subject-verb agreement",
+      "normalized_text": "/ subject-verb agreement",
+      "position": {
+        "x": 37.01,
+        "y": 108.94,
+        "width": 41.45,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ verb tenses",
+      "normalized_text": "/ verb tenses",
+      "position": {
+        "x": 37.01,
+        "y": 116.76,
+        "width": 22.21,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ capitahzation, comma usage. and end punctuation",
+      "normalized_text": "/ capitahzation, comma usage. and end punctuation",
+      "position": {
+        "x": 37.01,
+        "y": 124.59,
+        "width": 83.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ sentences, fragments, run-on sentences, and comma splices",
+      "normalized_text": "/ sentences, fragments, run-on sentences, and comma splices",
+      "position": {
+        "x": 37.01,
+        "y": 132.21,
+        "width": 97.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "/ pronouns",
+      "normalized_text": "/ pronouns",
+      "position": {
+        "x": 37.01,
+        "y": 140.03,
+        "width": 20.09,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln this unit, you will continue t0 practice this mformation through more activities and original",
+      "normalized_text": "ln this unit, you will continue t0 practice this mformation through more activities and original",
+      "position": {
+        "x": 37.22,
+        "y": 147.86,
+        "width": 146.35,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "writing•",
+      "normalized_text": "writing•",
+      "position": {
+        "x": 26.23,
+        "y": 152.94,
+        "width": 12.06,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Working with the Structure Of a Paragraph",
+      "normalized_text": "Working with the Structure Of a Paragraph",
+      "position": {
+        "x": 26.23,
+        "y": 171.13,
+        "width": 155.87,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lfyou understand how the parts 0f a paragraph are arranged, you will be able tO write better",
+      "normalized_text": "lfyou understand how the parts 0f a paragraph are arranged, you will be able tO write better",
+      "position": {
+        "x": 37.22,
+        "y": 185.09,
+        "width": 142.12,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "paragraphs. The activities in this section review the structure 0f a paragraph•",
+      "normalized_text": "paragraphs. The activities in this section review the structure 0f a paragraph•",
+      "position": {
+        "x": 26.23,
+        "y": 189.74,
+        "width": 118.22,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 1",
+      "normalized_text": "ACTIVITY 1",
+      "position": {
+        "x": 28.34,
+        "y": 204.55,
+        "width": 21.78,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Writing Topic Sentences",
+      "normalized_text": "Writing Topic Sentences",
+      "position": {
+        "x": 55.41,
+        "y": 204.13,
+        "width": 52.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Read each paragraph on pages 97_99 and wrlte a topic sentence for each one. topic sentence states",
+      "normalized_text": "Read each paragraph on pages 97_99 and wrlte a topic sentence for each one. topic sentence states",
+      "position": {
+        "x": 26.23,
+        "y": 211.53,
+        "width": 158.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "the topic and the controlling idea. Remember tO indent and add appropriate end punctuation.",
+      "normalized_text": "the topic and the controlling idea. Remember tO indent and add appropriate end punctuation.",
+      "position": {
+        "x": 26.23,
+        "y": 216.18,
+        "width": 145.08,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "96 UNIT 5 • Paragraph Review",
+      "normalized_text": "96 UNIT 5 • Paragraph Review",
+      "position": {
+        "x": 8.25,
+        "y": 263.99,
+        "width": 49.07,
+        "height": 3.38,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

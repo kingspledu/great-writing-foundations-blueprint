@@ -1,0 +1,667 @@
+{
+  "page_id": "PAGE_045",
+  "page_number": 45,
+  "printed_page": 29,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 1 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_045.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.103
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "JournaI Writing",
+      "normalized_text": "JournaI Writing",
+      "position": {
+        "x": 23.69,
+        "y": 13.12,
+        "width": 55.83,
+        "height": 7.41,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TO imprOve yOur writing, it iS important tO write as much as you can and aS Often aS YOu",
+      "normalized_text": "TO imprOve yOur writing, it iS important tO write as much as you can and aS Often aS YOu",
+      "position": {
+        "x": 34.68,
+        "y": 27.52,
+        "width": 135.78,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Benefit Of Practice",
+      "normalized_text": "The Benefit Of Practice",
+      "position": {
+        "x": 23.69,
+        "y": 38.73,
+        "width": 57.53,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "'lhink about people who play a sport like tennis well. 'lhey have t0 2므드브드트• lt d0쑈 not matter if",
+      "normalized_text": "'lhink about people who play a sport like tennis well. 'lhey have t0 2므드브드트• lt d0쑈 not matter if",
+      "position": {
+        "x": 34.68,
+        "y": 46.35,
+        "width": 148.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "they hit the ball the wrong way at first. The most important thing is tO hit the ball again and again. This",
+      "normalized_text": "they hit the ball the wrong way at first. The most important thing is tO hit the ball again and again. This",
+      "position": {
+        "x": 23.69,
+        "y": 51.01,
+        "width": 158.83,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is how people get better at tennis.",
+      "normalized_text": "is how people get better at tennis.",
+      "position": {
+        "x": 23.9,
+        "y": 55.67,
+        "width": 50.97,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln some ways, you are like a tennis player. YO나 want 10 be a 竪)0d writer. Reading books about how t0",
+      "normalized_text": "ln some ways, you are like a tennis player. YO나 want 10 be a 竪)0d writer. Reading books about how t0",
+      "position": {
+        "x": 34.9,
+        "y": 63.29,
+        "width": 149.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "write WIII help you, but one ofthe best ways t0 become a good writer in English is t0 write, write, 훼1d wrtte!",
+      "normalized_text": "write WIII help you, but one ofthe best ways t0 become a good writer in English is t0 write, write, 훼1d wrtte!",
+      "position": {
+        "x": 23.69,
+        "y": 67.94,
+        "width": 159.46,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Practice in a 』ournal",
+      "normalized_text": "Practice in a 』ournal",
+      "position": {
+        "x": 23.9,
+        "y": 78.95,
+        "width": 50.97,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "An excellent way tO practice is t0 write in a journal. A journal is a notebook in which you write",
+      "normalized_text": "An excellent way tO practice is t0 write in a journal. A journal is a notebook in which you write",
+      "position": {
+        "x": 34.9,
+        "y": 86.78,
+        "width": 147.2,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "things regularly",
+      "normalized_text": "things regularly",
+      "position": {
+        "x": 23.9,
+        "y": 91.23,
+        "width": 24.74,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ln a journal:",
+      "normalized_text": "ln a journal:",
+      "position": {
+        "x": 35.11,
+        "y": 99.06,
+        "width": 18.61,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Y011 d10쬬e a specific topic and write about it.",
+      "normalized_text": "• Y011 d10쬬e a specific topic and write about it.",
+      "position": {
+        "x": 35.11,
+        "y": 106.89,
+        "width": 73.6,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Y011 write tO express your ideas about the topic SO that readers can understand what yOu mean.",
+      "normalized_text": "• Y011 write tO express your ideas about the topic SO that readers can understand what yOu mean.",
+      "position": {
+        "x": 35.11,
+        "y": 113.66,
+        "width": 149.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• The topics can be general or specific. Some examples are:",
+      "normalized_text": "• The topics can be general or specific. Some examples are:",
+      "position": {
+        "x": 35.11,
+        "y": 120.23,
+        "width": 90.73,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "General Topics: sportS, swimming, fOOd, bOOks, travel, fashion, music",
+      "normalized_text": "General Topics: sportS, swimming, fOOd, bOOks, travel, fashion, music",
+      "position": {
+        "x": 42.93,
+        "y": 127.0,
+        "width": 104.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Specific Topics: my favorite sport, why I am a vegetarian, my first airplane trip",
+      "normalized_text": "Specific Topics: my favorite sport, why I am a vegetarian, my first airplane trip",
+      "position": {
+        "x": 42.72,
+        "y": 133.77,
+        "width": 115.9,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Y•(,11 write more about your thoughts and feelings than about facts and \"correct” information.",
+      "normalized_text": "• Y•(,11 write more about your thoughts and feelings than about facts and \"correct” information.",
+      "position": {
+        "x": 35.32,
+        "y": 140.33,
+        "width": 145.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "For example, ifyou write about a city, d0 not take information from a book. lnstead, write",
+      "normalized_text": "For example, ifyou write about a city, d0 not take information from a book. lnstead, write",
+      "position": {
+        "x": 38.7,
+        "y": 144.99,
+        "width": 138.1,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "about why you want tO visit that city 아 about the first time you visited it.",
+      "normalized_text": "about why you want tO visit that city 아 about the first time you visited it.",
+      "position": {
+        "x": 38.7,
+        "y": 149.65,
+        "width": 111.88,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• You Often use informal language•",
+      "normalized_text": "• You Often use informal language•",
+      "position": {
+        "x": 35.32,
+        "y": 156.42,
+        "width": 53.72,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Teacher Response",
+      "normalized_text": "Teacher Response",
+      "position": {
+        "x": 24.11,
+        "y": 166.37,
+        "width": 44.62,
+        "height": 4.87,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Your teacher will read your journal from time to time. Here is how a journal usually works:",
+      "normalized_text": "Your teacher will read your journal from time to time. Here is how a journal usually works:",
+      "position": {
+        "x": 35.11,
+        "y": 173.99,
+        "width": 140.01,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• You write about a tOpic in your jOurnal. YOur teacher reads your writing.",
+      "normalized_text": "• You write about a tOpic in your jOurnal. YOur teacher reads your writing.",
+      "position": {
+        "x": 35.32,
+        "y": 181.82,
+        "width": 114.42,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• teacher write some comments journal. communication iS like a",
+      "normalized_text": "• teacher write some comments journal. communication iS like a",
+      "position": {
+        "x": 35.32,
+        "y": 188.38,
+        "width": 134.72,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "conversation between the writer (you) and the reader (your teacher).",
+      "normalized_text": "conversation between the writer (you) and the reader (your teacher).",
+      "position": {
+        "x": 38.7,
+        "y": 193.04,
+        "width": 105.75,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• Your teacher might make ()11e or two comments about the language, especially ifyou repeat the",
+      "normalized_text": "• Your teacher might make ()11e or two comments about the language, especially ifyou repeat the",
+      "position": {
+        "x": 35.53,
+        "y": 199.81,
+        "width": 149.31,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "same mistake. However, your teacher will 1臥)t mark a11 of the mistakes.",
+      "normalized_text": "same mistake. However, your teacher will 1臥)t mark a11 of the mistakes.",
+      "position": {
+        "x": 38.91,
+        "y": 204.26,
+        "width": 108.28,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "• lfyou have any questions, you “11 ask your teacher your journal. For example, ifyou want t0",
+      "normalized_text": "• lfyou have any questions, you “11 ask your teacher your journal. For example, ifyou want t0",
+      "position": {
+        "x": 35.53,
+        "y": 211.03,
+        "width": 142.33,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "know if you used a grammar point or a vocabulary word correctly, you can write a question in your",
+      "normalized_text": "know if you used a grammar point or a vocabulary word correctly, you can write a question in your",
+      "position": {
+        "x": 38.7,
+        "y": 215.69,
+        "width": 145.08,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "journal.",
+      "normalized_text": "journal.",
+      "position": {
+        "x": 38.49,
+        "y": 220.34,
+        "width": 11.63,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "29",
+      "normalized_text": "29",
+      "position": {
+        "x": 199.65,
+        "y": 262.25,
+        "width": 3.81,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

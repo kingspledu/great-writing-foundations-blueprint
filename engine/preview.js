@@ -11,7 +11,7 @@ window.BlueprintPreview = (function () {
       return;
     }
     const pNum = parseInt(target.page_id.replace("PAGE_", ""), 10);
-    const origImg = `assets/original_pages/page_${String(pNum).padStart(3, "0")}.jpg`;
+    const origImg = window.BlueprintLoader.resolvePath(`assets/original_pages/page_${String(pNum).padStart(3, "0")}.jpg`);
     const renderedHtml = window.BlueprintRenderer.renderPage(target);
 
     containerEl.innerHTML = `

@@ -72,6 +72,53 @@ html, body {
   margin-top: 3px;
 }
 
+.book-switcher {
+  padding: 12px 12px 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.book-switcher-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #94a3b8;
+  margin-bottom: 7px;
+  padding-left: 4px;
+}
+.book-pill-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.book-pill-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #e2e8f0;
+  padding: 7px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.15s;
+}
+.book-pill-btn:hover {
+  background: rgba(255,255,255,0.12);
+}
+.book-pill-btn.active {
+  background: var(--accent);
+  border-color: rgba(255,255,255,0.35);
+  color: #ffffff;
+}
+.book-pill-meta {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  opacity: 0.85;
+}
+
 .nav-list {
   padding: 10px;
   display: flex;

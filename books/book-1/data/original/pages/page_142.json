@@ -1,0 +1,427 @@
+{
+  "page_id": "PAGE_142",
+  "page_number": 142,
+  "printed_page": 126,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 4 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_142.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.045
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 3: Write about a movie you saw or a b00k you read. Did you like it? Who was your favorite",
+      "normalized_text": "TOPIC 3: Write about a movie you saw or a b00k you read. Did you like it? Who was your favorite",
+      "position": {
+        "x": 29.82,
+        "y": 11.01,
+        "width": 154.39,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "character? What was the story about? Did the author have a message for the audience 0f",
+      "normalized_text": "character? What was the story about? Did the author have a message for the audience 0f",
+      "position": {
+        "x": 47.8,
+        "y": 15.66,
+        "width": 136.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this bOOk Or mOVie?",
+      "normalized_text": "this bOOk Or mOVie?",
+      "position": {
+        "x": 47.8,
+        "y": 20.53,
+        "width": 30.67,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 4: Write about what you did last weekend. Where did y飜1 go? WhO did you 3) with? Did you",
+      "normalized_text": "TOPIC 4: Write about what you did last weekend. Where did y飜1 go? WhO did you 3) with? Did you",
+      "position": {
+        "x": 29.82,
+        "y": 27.09,
+        "width": 158.41,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "enjoy it? Why or why not?",
+      "normalized_text": "enjoy it? Why or why not?",
+      "position": {
+        "x": 48.01,
+        "y": 31.75,
+        "width": 40.39,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 5: Write about a person you used tO know. WhO was this person? Where did you meet this",
+      "normalized_text": "TOPIC 5: Write about a person you used tO know. WhO was this person? Where did you meet this",
+      "position": {
+        "x": 30.03,
+        "y": 38.31,
+        "width": 153.75,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pe仆()11? What was special about this person?",
+      "normalized_text": "pe仆()11? What was special about this person?",
+      "position": {
+        "x": 48.01,
+        "y": 43.18,
+        "width": 68.95,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 6: Write about an important event ⅲ your life. HOW old were you? What happened? Why is",
+      "normalized_text": "TOPIC 6: Write about an important event ⅲ your life. HOW old were you? What happened? Why is",
+      "position": {
+        "x": 30.03,
+        "y": 49.74,
+        "width": 155.24,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "this event important tO ?",
+      "normalized_text": "this event important tO ?",
+      "position": {
+        "x": 48.01,
+        "y": 54.61,
+        "width": 43.78,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 7: Describe a holiday that you and your family spent together. What was the occasion? Which",
+      "normalized_text": "TOPIC 7: Describe a holiday that you and your family spent together. What was the occasion? Which",
+      "position": {
+        "x": 30.03,
+        "y": 60.96,
+        "width": 159.04,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "family members were there? What did you do?",
+      "normalized_text": "family members were there? What did you do?",
+      "position": {
+        "x": 48.22,
+        "y": 65.83,
+        "width": 71.91,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 8: Write about something embarrassing that happened t0 you. 110w old were y飜1? What",
+      "normalized_text": "TOPIC 8: Write about something embarrassing that happened t0 you. 110w old were y飜1? What",
+      "position": {
+        "x": 30.24,
+        "y": 72.39,
+        "width": 150.16,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "happened? Why were you embarrassed? WhO saw this happen? HOW did you feel",
+      "normalized_text": "happened? Why were you embarrassed? WhO saw this happen? HOW did you feel",
+      "position": {
+        "x": 48.22,
+        "y": 77.05,
+        "width": 124.99,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "afterwards?",
+      "normalized_text": "afterwards?",
+      "position": {
+        "x": 48.22,
+        "y": 81.7,
+        "width": 17.55,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 9: Write about a day you spent outdoors. What did you do? Where did y飜1 뱉? Wh0 did y飜1",
+      "normalized_text": "TOPIC 9: Write about a day you spent outdoors. What did you do? Where did y飜1 뱉? Wh0 did y飜1",
+      "position": {
+        "x": 30.24,
+        "y": 88.26,
+        "width": 157.14,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "go with? What specific activities did you do? HOW was the weather?",
+      "normalized_text": "go with? What specific activities did you do? HOW was the weather?",
+      "position": {
+        "x": 48.22,
+        "y": 92.92,
+        "width": 104.05,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TOPIC 10: Describe a pet you had in the past. What was the pet's name? What kind 0f animal was it?",
+      "normalized_text": "TOPIC 10: Describe a pet you had in the past. What was the pet's name? What kind 0f animal was it?",
+      "position": {
+        "x": 28.34,
+        "y": 99.69,
+        "width": 158.2,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "HOW 1이lg did you have this pet? Why did you like (or dislike) this pet?",
+      "normalized_text": "HOW 1이lg did you have this pet? Why did you like (or dislike) this pet?",
+      "position": {
+        "x": 48.43,
+        "y": 104.35,
+        "width": 108.71,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "126",
+      "normalized_text": "126",
+      "position": {
+        "x": 11.21,
+        "y": 263.1,
+        "width": 5.5,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 4 • Writing about the Past",
+      "normalized_text": "UNIT 4 • Writing about the Past",
+      "position": {
+        "x": 20.73,
+        "y": 263.1,
+        "width": 48.01,
+        "height": 3.17,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

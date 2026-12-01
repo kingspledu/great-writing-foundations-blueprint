@@ -1,0 +1,117 @@
+{
+  "page_id": "PAGE_189",
+  "page_number": 189,
+  "printed_page": 173,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_PRACTICE",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Unit 6 guided writing, model paragraphs, and practice activities.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_189.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 274.74,
+    "width_pt": 594.7,
+    "height_pt": 778.8
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.213
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. John wants t0 go tO the movies. ROb and lheo want t0 go home.",
+      "normalized_text": "3. John wants t0 go tO the movies. ROb and lheo want t0 go home.",
+      "position": {
+        "x": 23.26,
+        "y": 10.58,
+        "width": 103.63,
+        "height": 4.02,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. lived in Lahore when 1 was a child. Lahore is in Pakistan.",
+      "normalized_text": "4. lived in Lahore when 1 was a child. Lahore is in Pakistan.",
+      "position": {
+        "x": 23.26,
+        "y": 44.03,
+        "width": 94.75,
+        "height": 2.96,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. Elizabeth will 1표)t ride roller coasters. Roller coasters are t00 scary.",
+      "normalized_text": "5. Elizabeth will 1표)t ride roller coasters. Roller coasters are t00 scary.",
+      "position": {
+        "x": 23.48,
+        "y": 77.26,
+        "width": 107.23,
+        "height": 3.81,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "173",
+      "normalized_text": "173",
+      "position": {
+        "x": 197.11,
+        "y": 262.68,
+        "width": 5.5,
+        "height": 2.33,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_189_01",
+      "type": "photo_or_illustration",
+      "x_mm": 2.96,
+      "y_mm": 128.27,
+      "width_mm": 206.84,
+      "height_mm": 146.47,
+      "coverage_ratio": 0.526
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "page_id": "PAGE_134",
+  "page_number": 134,
+  "printed_page": 116,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 6 left opener with hero photograph and objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_134.jpg",
+  "dimensions": {
+    "width_mm": 209.8,
+    "height_mm": 273.72,
+    "width_pt": 594.7,
+    "height_pt": 775.9
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.96
+  },
+  "reading_order": [],
+  "text_blocks": [],
+  "image_regions": [
+    {
+      "region_id": "IMG_134_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.8,
+      "height_mm": 273.72,
+      "coverage_ratio": 0.96
+    }
+  ]
+}
