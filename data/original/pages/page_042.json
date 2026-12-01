@@ -1,0 +1,177 @@
+{
+  "page_id": "PAGE_042",
+  "page_number": 42,
+  "printed_page": 30,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 3 left opener with hero photo and 3 core learning objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_042.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.909
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "3 The Simple Présent",
+      "normalized_text": "3 The Simple Présent",
+      "position": {
+        "x": 29.45,
+        "y": 24.88,
+        "width": 111.04,
+        "height": 12.52,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": ".소!뇨",
+      "normalized_text": ".소!뇨",
+      "position": {
+        "x": 63.48,
+        "y": 158.08,
+        "width": 12.86,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "4싀배~;무'",
+      "normalized_text": "4싀배~;무'",
+      "position": {
+        "x": 134.91,
+        "y": 169.25,
+        "width": 72.11,
+        "height": 16.76,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "OB』 ECTIVES • Write sentences with the simple present",
+      "normalized_text": "OB』 ECTIVES • Write sentences with the simple present",
+      "position": {
+        "x": 28.95,
+        "y": 241.52,
+        "width": 111.21,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• SpeII common words with the sound Of i in fish",
+      "normalized_text": "• SpeII common words with the sound Of i in fish",
+      "position": {
+        "x": 64.83,
+        "y": 247.28,
+        "width": 87.85,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Write about a daily routine",
+      "normalized_text": "• Write about a daily routine",
+      "position": {
+        "x": 64.83,
+        "y": 253.03,
+        "width": 50.11,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "30",
+      "normalized_text": "30",
+      "position": {
+        "x": 9.14,
+        "y": 274.19,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_042_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.909
+    }
+  ]
+}

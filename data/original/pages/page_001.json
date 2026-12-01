@@ -1,0 +1,217 @@
+{
+  "page_id": "PAGE_001",
+  "page_number": 1,
+  "printed_page": "i",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "cover_title",
+  "pedagogical_purpose": "Title page establishing series identity, level, edition, author, and publisher.",
+  "layout_id": "TPL_COVER_TITLE",
+  "source_image": "assets/original_pages/page_001.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.085
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Foundations",
+      "normalized_text": "Foundations",
+      "position": {
+        "x": 96.15,
+        "y": 28.1,
+        "width": 87.01,
+        "height": 13.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GREAT",
+      "normalized_text": "GREAT",
+      "position": {
+        "x": 51.46,
+        "y": 81.24,
+        "width": 105.63,
+        "height": 55.52,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRIIING",
+      "normalized_text": "WRIIING",
+      "position": {
+        "x": 51.46,
+        "y": 138.11,
+        "width": 104.27,
+        "height": 40.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FIFTH EDITION",
+      "normalized_text": "FIFTH EDITION",
+      "position": {
+        "x": 162.16,
+        "y": 227.65,
+        "width": 30.64,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Keith S. Folse",
+      "normalized_text": "Keith S. Folse",
+      "position": {
+        "x": 168.6,
+        "y": 232.55,
+        "width": 24.38,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "NATIONAL",
+      "normalized_text": "NATIONAL",
+      "position": {
+        "x": 32.84,
+        "y": 247.28,
+        "width": 21.67,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "GEOGRAPHIC",
+      "normalized_text": "GEOGRAPHIC",
+      "position": {
+        "x": 32.5,
+        "y": 252.36,
+        "width": 28.1,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "L E A R N I N G",
+      "normalized_text": "L E A R N I N G",
+      "position": {
+        "x": 24.54,
+        "y": 259.63,
+        "width": 34.36,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "Australia • 호a기1 • MexiCO • Slngapore • United Kingdom • United States",
+      "normalized_text": "Australia • 호a기1 • MexiCO • Slngapore • United Kingdom • United States",
+      "position": {
+        "x": 23.02,
+        "y": 270.47,
+        "width": 83.79,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_001_01",
+      "type": "photo_or_illustration",
+      "x_mm": 51.46,
+      "y_mm": 81.58,
+      "width_mm": 89.55,
+      "height_mm": 96.98,
+      "coverage_ratio": 0.139
+    }
+  ]
+}

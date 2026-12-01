@@ -1,0 +1,344 @@
+{
+  "page_id": "PAGE_009",
+  "page_number": 9,
+  "printed_page": "ix",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "preface_overview",
+  "pedagogical_purpose": "Series pedagogy overview and instructional guide for teachers and learners.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_009.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.197
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "PART 2: Building Better Vocabulary and Spe11ing contains word lists representing targeted",
+      "normalized_text": "PART 2: Building Better Vocabulary and Spe11ing contains word lists representing targeted",
+      "position": {
+        "x": 25.39,
+        "y": 20.82,
+        "width": 157.76,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "vowel sounds to help beginning learners 1ⅵt11 spelling.",
+      "normalized_text": "vowel sounds to help beginning learners 1ⅵt11 spelling.",
+      "position": {
+        "x": 24.88,
+        "y": 26.23,
+        "width": 91.41,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "gUlL이NG BETTER VOCABULARY",
+      "normalized_text": "gUlL이NG BETTER VOCABULARY",
+      "position": {
+        "x": 31.99,
+        "y": 36.56,
+        "width": 28.44,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "AN NG",
+      "normalized_text": "AN NG",
+      "position": {
+        "x": 31.82,
+        "y": 38.25,
+        "width": 13.2,
+        "height": 1.52,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "\" 7,711E&&닣퐈트",
+      "normalized_text": "\" 7,711E&&닣퐈트",
+      "position": {
+        "x": 29.12,
+        "y": 81.92,
+        "width": 29.96,
+        "height": 6.6,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PART 3: BuiIding Better Sentences with Vocabulary focuses students on sentence-level",
+      "normalized_text": "PART 3: BuiIding Better Sentences with Vocabulary focuses students on sentence-level",
+      "position": {
+        "x": 24.04,
+        "y": 107.14,
+        "width": 152.01,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Work tO ensure more accurate writing.",
+      "normalized_text": "Work tO ensure more accurate writing.",
+      "position": {
+        "x": 23.7,
+        "y": 112.38,
+        "width": 63.99,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "BLIILDING aETTER SENTENCES",
+      "normalized_text": "BLIILDING aETTER SENTENCES",
+      "position": {
+        "x": 30.64,
+        "y": 122.88,
+        "width": 27.42,
+        "height": 1.69,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WITH VOCABULARY",
+      "normalized_text": "WITH VOCABULARY",
+      "position": {
+        "x": 30.64,
+        "y": 124.57,
+        "width": 17.27,
+        "height": 1.52,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "~누•뿐렛까齡",
+      "normalized_text": "~누•뿐렛까齡",
+      "position": {
+        "x": 46.89,
+        "y": 170.44,
+        "width": 25.56,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "PART 4: Writing contextualizes model sentences within paragraph and prepares students",
+      "normalized_text": "PART 4: Writing contextualizes model sentences within paragraph and prepares students",
+      "position": {
+        "x": 22.68,
+        "y": 192.78,
+        "width": 156.24,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for the 血al writing task.",
+      "normalized_text": "for the 血al writing task.",
+      "position": {
+        "x": 22.51,
+        "y": 198.03,
+        "width": 42.15,
+        "height": 4.74,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WRITING",
+      "normalized_text": "WRITING",
+      "position": {
+        "x": 29.45,
+        "y": 208.18,
+        "width": 7.79,
+        "height": 1.35,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "ix",
+      "normalized_text": "ix",
+      "position": {
+        "x": 194.67,
+        "y": 271.65,
+        "width": 2.88,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_009_04",
+      "type": "photo_or_illustration",
+      "x_mm": 23.87,
+      "y_mm": 55.85,
+      "width_mm": 51.8,
+      "height_mm": 44.34,
+      "coverage_ratio": 0.037
+    },
+    {
+      "region_id": "IMG_009_03",
+      "type": "photo_or_illustration",
+      "x_mm": 22.85,
+      "y_mm": 160.28,
+      "width_mm": 51.8,
+      "height_mm": 26.74,
+      "coverage_ratio": 0.022
+    },
+    {
+      "region_id": "IMG_009_02",
+      "type": "photo_or_illustration",
+      "x_mm": 80.24,
+      "y_mm": 237.63,
+      "width_mm": 45.7,
+      "height_mm": 25.05,
+      "coverage_ratio": 0.018
+    },
+    {
+      "region_id": "IMG_009_01",
+      "type": "photo_or_illustration",
+      "x_mm": 21.5,
+      "y_mm": 240.68,
+      "width_mm": 52.14,
+      "height_mm": 30.8,
+      "coverage_ratio": 0.026
+    }
+  ]
+}

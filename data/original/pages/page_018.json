@@ -1,0 +1,117 @@
+{
+  "page_id": "PAGE_018",
+  "page_number": 18,
+  "printed_page": 6,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 1.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_018.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.076
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 2 Writing sentences",
+      "normalized_text": "ACTIVITY 2 Writing sentences",
+      "position": {
+        "x": 28.61,
+        "y": 21.66,
+        "width": 70.59,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Match sentence or question from Activity 1 with the correct picture.",
+      "normalized_text": "Match sentence or question from Activity 1 with the correct picture.",
+      "position": {
+        "x": 28.61,
+        "y": 29.96,
+        "width": 113.75,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A watermelon is areen and red.",
+      "normalized_text": "A watermelon is areen and red.",
+      "position": {
+        "x": 108.0,
+        "y": 46.38,
+        "width": 49.94,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "6 UNIT 1 • Sentences",
+      "normalized_text": "6 UNIT 1 • Sentences",
+      "position": {
+        "x": 7.79,
+        "y": 274.02,
+        "width": 33.52,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_018_01",
+      "type": "photo_or_illustration",
+      "x_mm": 47.4,
+      "y_mm": 43.67,
+      "width_mm": 43.33,
+      "height_mm": 22.0,
+      "coverage_ratio": 0.015
+    }
+  ]
+}

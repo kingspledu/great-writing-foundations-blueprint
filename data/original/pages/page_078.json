@@ -1,0 +1,447 @@
+{
+  "page_id": "PAGE_078",
+  "page_number": 78,
+  "printed_page": 66,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 5.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_078.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.042
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. My car is in the shop. (needs repair)",
+      "normalized_text": "5. My car is in the shop. (needs repair)",
+      "position": {
+        "x": 30.64,
+        "y": 25.73,
+        "width": 66.02,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. My glasses are missing. (are not on the table)",
+      "normalized_text": "6. My glasses are missing. (are not on the table)",
+      "position": {
+        "x": 30.64,
+        "y": 41.13,
+        "width": 77.7,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. My friends like chocolate. (this chocolate cake is for)",
+      "normalized_text": "7. My friends like chocolate. (this chocolate cake is for)",
+      "position": {
+        "x": 30.47,
+        "y": 56.53,
+        "width": 90.56,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. 1 like ice cream. (is delicious)",
+      "normalized_text": "8. 1 like ice cream. (is delicious)",
+      "position": {
+        "x": 30.47,
+        "y": 71.93,
+        "width": 52.14,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. That computer is expensive. (you do not need)",
+      "normalized_text": "9. That computer is expensive. (you do not need)",
+      "position": {
+        "x": 30.47,
+        "y": 87.33,
+        "width": 80.24,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Lucas needs this check. (please take it to)",
+      "normalized_text": "10. Lucas needs this check. (please take it to)",
+      "position": {
+        "x": 28.95,
+        "y": 102.74,
+        "width": 73.63,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 4 Writing sentences",
+      "normalized_text": "ACTIVITY 4 Writing sentences",
+      "position": {
+        "x": 28.78,
+        "y": 123.05,
+        "width": 70.59,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Divide the line ofwords intO tWO sentences. Use correct capital letters and punctuation.",
+      "normalized_text": "Divide the line ofwords intO tWO sentences. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 28.78,
+        "y": 131.34,
+        "width": 142.53,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Underline the subject pronouns. DoubIe underline any object pronouns.",
+      "normalized_text": "Underline the subject pronouns. DoubIe underline any object pronouns.",
+      "position": {
+        "x": 28.61,
+        "y": 136.08,
+        "width": 118.15,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. jia is from china she speaks chinese",
+      "normalized_text": "1. jia is from china she speaks chinese",
+      "position": {
+        "x": 30.64,
+        "y": 147.08,
+        "width": 62.12,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Jia is from China. ~ 5匹aks Chinese.",
+      "normalized_text": "Jia is from China. ~ 5匹aks Chinese.",
+      "position": {
+        "x": 37.24,
+        "y": 153.51,
+        "width": 61.79,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. the teacher wants tO talk tO juliO and me he needs tO talk tO us SO()11",
+      "normalized_text": "2. the teacher wants tO talk tO juliO and me he needs tO talk tO us SO()11",
+      "position": {
+        "x": 30.3,
+        "y": 162.48,
+        "width": 114.94,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The teacher wants tO talk 龜0 Julio and me. 1터e needs to talk to 500t1.",
+      "normalized_text": "The teacher wants tO talk 龜0 Julio and me. 1터e needs to talk to 500t1.",
+      "position": {
+        "x": 37.07,
+        "y": 168.58,
+        "width": 116.29,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. the woman bakes bread for the neighbors she loves to bake it for them",
+      "normalized_text": "3. the woman bakes bread for the neighbors she loves to bake it for them",
+      "position": {
+        "x": 30.3,
+        "y": 177.89,
+        "width": 119.34,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. this math class has twenty students in it they are from five countries",
+      "normalized_text": "4. this math class has twenty students in it they are from five countries",
+      "position": {
+        "x": 30.13,
+        "y": 193.29,
+        "width": 115.78,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. my friends and i play soccer every saturday we are pretty good at it",
+      "normalized_text": "5. my friends and i play soccer every saturday we are pretty good at it",
+      "position": {
+        "x": 30.13,
+        "y": 208.69,
+        "width": 113.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. two of the students come from japan they are brothers",
+      "normalized_text": "6. two of the students come from japan they are brothers",
+      "position": {
+        "x": 30.13,
+        "y": 223.92,
+        "width": 93.44,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. emily and i study english at smith college we like it very much",
+      "normalized_text": "7. emily and i study english at smith college we like it very much",
+      "position": {
+        "x": 30.13,
+        "y": 239.32,
+        "width": 106.47,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. carlos speaks spanish and english well they are easy for him",
+      "normalized_text": "8. carlos speaks spanish and english well they are easy for him",
+      "position": {
+        "x": 30.13,
+        "y": 254.73,
+        "width": 101.9,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "66",
+      "normalized_text": "66",
+      "position": {
+        "x": 8.13,
+        "y": 277.91,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 5 • Pronouns",
+      "normalized_text": "UNIT 5 • Pronouns",
+      "position": {
+        "x": 15.74,
+        "y": 277.91,
+        "width": 26.24,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

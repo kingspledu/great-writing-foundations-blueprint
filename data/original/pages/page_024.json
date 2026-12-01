@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_024",
+  "page_number": 24,
+  "printed_page": 12,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Synthesize grammar and vocabulary via scrambled sentences and error correction.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_024.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.039
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER SENTENCES WITH VOCABULARY",
+      "normalized_text": "BUILDING BETTER SENTENCES WITH VOCABULARY",
+      "position": {
+        "x": 28.0,
+        "y": 22.0,
+        "width": 145.0,
+        "height": 15.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 12 | Scrambled sentences",
+      "normalized_text": "ACTIVITY 12 | Scrambled sentences",
+      "position": {
+        "x": 28.0,
+        "y": 46.0,
+        "width": 100.0,
+        "height": 6.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "activity_1_header",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "instruction",
+      "content_type": "instruction",
+      "original_text": "Unscramble the words and phrases to write correct sentences. Use correct capital letters and punctuation.",
+      "normalized_text": "Unscramble the words and phrases to write correct sentences. Use correct capital letters and punctuation.",
+      "position": {
+        "x": 28.0,
+        "y": 54.0,
+        "width": 155.0,
+        "height": 10.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "slot_id": "activity_1_directions",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "scrambled_sentences",
+      "content_type": "exercise",
+      "original_text": "1. my name / alex / is\n2. a student / i / am\n3. i / English / study\n4. is not / so good / my English\n5. i like / my English class / very much",
+      "normalized_text": "1. my name / alex / is 2. a student / i / am 3. i / English / study 4. is not / so good / my English 5. i like / my English class / very much",
+      "position": {
+        "x": 28.0,
+        "y": 69.0,
+        "width": 155.0,
+        "height": 74.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "scrambled_items",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 13 | Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 13 | Finding and correcting mistakes",
+      "position": {
+        "x": 28.0,
+        "y": 149.0,
+        "width": 115.0,
+        "height": 6.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "activity_2_header",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "instruction",
+      "content_type": "instruction",
+      "original_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes in that sentence. Then write the sentences correctly.",
+      "normalized_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes in that sentence. Then write the sentences correctly.",
+      "position": {
+        "x": 28.0,
+        "y": 158.0,
+        "width": 155.0,
+        "height": 10.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "slot_id": "activity_2_directions",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "error_correction",
+      "content_type": "exercise",
+      "original_text": "1. Mi favorite food salad. (2) -> My favorite food is salad.\n2. I lik salad with tomatoes (2)\n3. i also like tuna salad (2)\n4. tuna salad is very good. (1)\n5. tuna salad with Apples is good. (2)\n6. I like salad a lot (1)",
+      "normalized_text": "1. Mi favorite food salad. (2) -> My favorite food is salad. 2. I lik salad with tomatoes (2) 3. i also like tuna salad (2) 4. tuna salad is very good. (1) 5. tuna salad with Apples is good. (2) 6. I like salad a lot (1)",
+      "position": {
+        "x": 28.0,
+        "y": 172.0,
+        "width": 155.0,
+        "height": 88.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "error_items",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "12   UNIT 1 • Sentences",
+      "normalized_text": "12 UNIT 1 • Sentences",
+      "position": {
+        "x": 8.0,
+        "y": 276.0,
+        "width": 45.0,
+        "height": 5.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "running_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_024_01",
+      "type": "photo_or_illustration",
+      "x_mm": 29.12,
+      "y_mm": 18.28,
+      "width_mm": 180.78,
+      "height_mm": 20.99,
+      "coverage_ratio": 0.061
+    }
+  ]
+}

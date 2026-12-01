@@ -1,0 +1,455 @@
+{
+  "page_id": "PAGE_010",
+  "page_number": 10,
+  "printed_page": "x",
+  "unit_id": "FRONT_MATTER",
+  "section_id": "SEC_FRONT",
+  "page_type": "preface_overview",
+  "pedagogical_purpose": "Series pedagogy overview and instructional guide for teachers and learners.",
+  "layout_id": "TPL_FRONT_MATTER",
+  "source_image": "assets/original_pages/page_010.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.283
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "SUPPORT FOR INSTRUCTORS",
+      "normalized_text": "SUPPORT FOR INSTRUCTORS",
+      "position": {
+        "x": 27.59,
+        "y": 21.5,
+        "width": 140.67,
+        "height": 7.62,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "AND STUDENTS",
+      "normalized_text": "AND STUDENTS",
+      "position": {
+        "x": 27.42,
+        "y": 32.5,
+        "width": 73.8,
+        "height": 7.11,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FOR INSTRUCTORS",
+      "normalized_text": "FOR INSTRUCTORS",
+      "position": {
+        "x": 27.42,
+        "y": 51.28,
+        "width": 41.13,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Class『oom P『esentation",
+      "normalized_text": "The Class『oom P『esentation",
+      "position": {
+        "x": 141.68,
+        "y": 59.75,
+        "width": 43.0,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1 Paragraphs",
+      "normalized_text": "1 Paragraphs",
+      "position": {
+        "x": 34.19,
+        "y": 61.27,
+        "width": 18.11,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "TO이 brings the classroom tO life",
+      "normalized_text": "TO이 brings the classroom tO life",
+      "position": {
+        "x": 141.68,
+        "y": 63.64,
+        "width": 43.67,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "by including all Student 300k",
+      "normalized_text": "by including all Student 300k",
+      "position": {
+        "x": 141.85,
+        "y": 67.53,
+        "width": 39.44,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "pages, answers, and games tO",
+      "normalized_text": "pages, answers, and games tO",
+      "position": {
+        "x": 142.02,
+        "y": 71.43,
+        "width": 40.8,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "practice vocabulary.",
+      "normalized_text": "practice vocabulary.",
+      "position": {
+        "x": 142.02,
+        "y": 75.32,
+        "width": 26.41,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Assessment: ExamView allows",
+      "normalized_text": "Assessment: ExamView allows",
+      "position": {
+        "x": 142.02,
+        "y": 85.13,
+        "width": 45.2,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lnstructors tO create custom",
+      "normalized_text": "lnstructors tO create custom",
+      "position": {
+        "x": 142.19,
+        "y": 89.37,
+        "width": 37.58,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "tests and quizzes in mlnutes.",
+      "normalized_text": "tests and quizzes in mlnutes.",
+      "position": {
+        "x": 142.02,
+        "y": 92.92,
+        "width": 38.43,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ExamView and Ready tO GO",
+      "normalized_text": "ExamView and Ready tO GO",
+      "position": {
+        "x": 142.19,
+        "y": 96.81,
+        "width": 41.13,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Tests are available online at the",
+      "normalized_text": "Tests are available online at the",
+      "position": {
+        "x": 142.02,
+        "y": 100.71,
+        "width": 42.66,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "teacher companion website fOr",
+      "normalized_text": "teacher companion website fOr",
+      "position": {
+        "x": 142.19,
+        "y": 104.6,
+        "width": 41.64,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "ease Of use.",
+      "normalized_text": "ease Of use.",
+      "position": {
+        "x": 142.19,
+        "y": 108.66,
+        "width": 16.08,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "FOR STUDENTS",
+      "normalized_text": "FOR STUDENTS",
+      "position": {
+        "x": 27.25,
+        "y": 155.88,
+        "width": 33.18,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1",
+      "normalized_text": "1",
+      "position": {
+        "x": 79.22,
+        "y": 171.79,
+        "width": 2.71,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "The Online WorkbOOk provides additional practice",
+      "normalized_text": "The Online WorkbOOk provides additional practice",
+      "position": {
+        "x": 28.1,
+        "y": 247.96,
+        "width": 71.43,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in vocabulary, grammar, and writlng.",
+      "normalized_text": "in vocabulary, grammar, and writlng.",
+      "position": {
+        "x": 28.27,
+        "y": 252.02,
+        "width": 47.74,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_010_03",
+      "type": "photo_or_illustration",
+      "x_mm": 27.08,
+      "y_mm": 21.66,
+      "width_mm": 141.34,
+      "height_mm": 21.66,
+      "coverage_ratio": 0.049
+    },
+    {
+      "region_id": "IMG_010_02",
+      "type": "photo_or_illustration",
+      "x_mm": 27.08,
+      "y_mm": 50.1,
+      "width_mm": 156.41,
+      "height_mm": 87.84,
+      "coverage_ratio": 0.22
+    },
+    {
+      "region_id": "IMG_010_01",
+      "type": "photo_or_illustration",
+      "x_mm": 29.12,
+      "y_mm": 165.87,
+      "width_mm": 53.15,
+      "height_mm": 56.36,
+      "coverage_ratio": 0.048
+    }
+  ]
+}

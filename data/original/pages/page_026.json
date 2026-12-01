@@ -1,0 +1,197 @@
+{
+  "page_id": "PAGE_026",
+  "page_number": 26,
+  "printed_page": 14,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_cloze",
+  "pedagogical_purpose": "Scaffolded word-bank paragraph completion and model photo for Unit 1.",
+  "layout_id": "TPL_WRITING_CLOZE",
+  "source_image": "assets/original_pages/page_026.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.473
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "WRITING",
+      "normalized_text": "WRITING",
+      "position": {
+        "x": 28.0,
+        "y": 25.0,
+        "width": 55.0,
+        "height": 9.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 15 | Completing a paragraph",
+      "normalized_text": "ACTIVITY 15 | Completing a paragraph",
+      "position": {
+        "x": 28.0,
+        "y": 42.0,
+        "width": 105.0,
+        "height": 6.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "activity_header",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "instruction",
+      "content_type": "instruction",
+      "original_text": "Complete the paragraph with words from the box. Circle the letters that need to be capital letters. Add a period at the end of each sentence. Then copy the sentences on a separate piece of paper.",
+      "normalized_text": "Complete the paragraph with words from the box. Circle the letters that need to be capital letters. Add a period at the end of each sentence. Then copy the sentences on a separate piece of paper.",
+      "position": {
+        "x": 28.0,
+        "y": 50.0,
+        "width": 155.0,
+        "height": 15.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "slot_id": "directions",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "word_bank",
+      "content_type": "vocabulary",
+      "original_text": "and | happy | I | two | child | have | name | years",
+      "normalized_text": "and | happy | I | two | child | have | name | years",
+      "position": {
+        "x": 29.0,
+        "y": 70.0,
+        "width": 156.0,
+        "height": 12.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "slot_id": "word_bank",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "paragraph_title",
+      "content_type": "heading",
+      "original_text": "My Information",
+      "normalized_text": "My Information",
+      "position": {
+        "x": 85.0,
+        "y": 95.0,
+        "width": 45.0,
+        "height": 6.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "paragraph_title",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "cloze_paragraph",
+      "content_type": "writing",
+      "original_text": "1 my ________ is anna sanders 2 ________ have a big family 3 i have ________ brothers 4 i also ________ two sisters 5 i am the oldest ________ 6 i am twenty-two ________ old 7 i love my brothers ________ sisters a lot 8 we are a very ________ family",
+      "normalized_text": "1 my ________ is anna sanders 2 ________ have a big family 3 i have ________ brothers 4 i also ________ two sisters 5 i am the oldest ________ 6 i am twenty-two ________ old 7 i love my brothers ________ sisters a lot 8 we are a very ________ family",
+      "position": {
+        "x": 29.0,
+        "y": 107.0,
+        "width": 156.0,
+        "height": 34.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "cloze_paragraph",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "Three generations of a Bahraini family",
+      "normalized_text": "Three generations of a Bahraini family",
+      "position": {
+        "x": 128.0,
+        "y": 152.0,
+        "width": 68.0,
+        "height": 5.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "photo_caption",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "14   UNIT 1 • Sentences",
+      "normalized_text": "14 UNIT 1 • Sentences",
+      "position": {
+        "x": 8.0,
+        "y": 276.0,
+        "width": 45.0,
+        "height": 5.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "running_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_026_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 148.77,
+      "width_mm": 209.9,
+      "height_mm": 137.6,
+      "coverage_ratio": 0.463
+    }
+  ]
+}

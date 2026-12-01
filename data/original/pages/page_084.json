@@ -1,0 +1,687 @@
+{
+  "page_id": "PAGE_084",
+  "page_number": 84,
+  "printed_page": 72,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 5 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_084.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.032
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020",
+    "BLOCK_021",
+    "BLOCK_022",
+    "BLOCK_023",
+    "BLOCK_024",
+    "BLOCK_025",
+    "BLOCK_026",
+    "BLOCK_027",
+    "BLOCK_028",
+    "BLOCK_029",
+    "BLOCK_030",
+    "BLOCK_031",
+    "BLOCK_032",
+    "BLOCK_033"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. He take care ofthe garden and pets. (1)",
+      "normalized_text": "5. He take care ofthe garden and pets. (1)",
+      "position": {
+        "x": 30.3,
+        "y": 24.2,
+        "width": 69.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. My grandparents live in california. (1)",
+      "normalized_text": "6. My grandparents live in california. (1)",
+      "position": {
+        "x": 30.3,
+        "y": 42.48,
+        "width": 66.69,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. Like their house very much. (1)",
+      "normalized_text": "7. Like their house very much. (1)",
+      "position": {
+        "x": 30.3,
+        "y": 60.59,
+        "width": 56.2,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. We visit they alot. (1)",
+      "normalized_text": "8. We visit they alot. (1)",
+      "position": {
+        "x": 30.3,
+        "y": 75.99,
+        "width": 41.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14 | Writing sentences With vocabulary in context",
+      "normalized_text": "ACTIVITY 14 | Writing sentences With vocabulary in context",
+      "position": {
+        "x": 28.44,
+        "y": 96.14,
+        "width": 135.76,
+        "height": 6.09,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Complete each sentence with the correct word from the box. Then copy the sentences with",
+      "normalized_text": "Complete each sentence with the correct word from the box. Then copy the sentences with",
+      "position": {
+        "x": 28.61,
+        "y": 104.94,
+        "width": 147.78,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "correct capital letters and punctuation.",
+      "normalized_text": "correct capital letters and punctuation.",
+      "position": {
+        "x": 28.61,
+        "y": 109.85,
+        "width": 63.14,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "about",
+      "normalized_text": "about",
+      "position": {
+        "x": 32.16,
+        "y": 121.02,
+        "width": 8.29,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "famous",
+      "normalized_text": "famous",
+      "position": {
+        "x": 62.97,
+        "y": 121.02,
+        "width": 10.66,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "lunch",
+      "normalized_text": "lunch",
+      "position": {
+        "x": 93.27,
+        "y": 121.19,
+        "width": 7.45,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "trouble",
+      "normalized_text": "trouble",
+      "position": {
+        "x": 155.56,
+        "y": 121.35,
+        "width": 9.99,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "money",
+      "normalized_text": "money",
+      "position": {
+        "x": 124.08,
+        "y": 122.03,
+        "width": 9.48,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "enough",
+      "normalized_text": "enough",
+      "position": {
+        "x": 32.16,
+        "y": 126.43,
+        "width": 10.83,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "fun",
+      "normalized_text": "fun",
+      "position": {
+        "x": 62.97,
+        "y": 126.43,
+        "width": 4.57,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Monday",
+      "normalized_text": "Monday",
+      "position": {
+        "x": 93.27,
+        "y": 126.6,
+        "width": 11.34,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "together",
+      "normalized_text": "together",
+      "position": {
+        "x": 123.91,
+        "y": 126.77,
+        "width": 12.36,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "LIP",
+      "normalized_text": "LIP",
+      "position": {
+        "x": 155.73,
+        "y": 127.45,
+        "width": 3.39,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. pushthe",
+      "normalized_text": "1. pushthe",
+      "position": {
+        "x": 30.3,
+        "y": 137.26,
+        "width": 19.13,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "button in the elevator tO go tO the tOP 十100r",
+      "normalized_text": "button in the elevator tO go tO the tOP 十100r",
+      "position": {
+        "x": 84.47,
+        "y": 137.43,
+        "width": 70.25,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. this bookis",
+      "normalized_text": "2. this bookis",
+      "position": {
+        "x": 30.13,
+        "y": 155.54,
+        "width": 23.87,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_020",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_021",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a young girl in japan",
+      "normalized_text": "a young girl in japan",
+      "position": {
+        "x": 89.21,
+        "y": 155.71,
+        "width": 33.18,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_021",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_022",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. my family eats dinner",
+      "normalized_text": "3. my family eats dinner",
+      "position": {
+        "x": 30.13,
+        "y": 173.65,
+        "width": 40.46,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_022",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_023",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "every night",
+      "normalized_text": "every night",
+      "position": {
+        "x": 105.63,
+        "y": 173.99,
+        "width": 18.28,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_023",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_024",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 29.96,
+        "y": 192.1,
+        "width": 3.05,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_024",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_025",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "is the day after sunday",
+      "normalized_text": "is the day after sunday",
+      "position": {
+        "x": 69.23,
+        "y": 191.93,
+        "width": 36.39,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_025",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_026",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. we usually eat a big salad for",
+      "normalized_text": "5. we usually eat a big salad for",
+      "position": {
+        "x": 29.96,
+        "y": 210.21,
+        "width": 51.63,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_026",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_027",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. switzerland is",
+      "normalized_text": "6. switzerland is",
+      "position": {
+        "x": 29.96,
+        "y": 228.32,
+        "width": 27.42,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_027",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_028",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "for cold winter weather, watches, and chocolate",
+      "normalized_text": "for cold winter weather, watches, and chocolate",
+      "position": {
+        "x": 92.59,
+        "y": 228.49,
+        "width": 76.68,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_028",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_029",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. how much",
+      "normalized_text": "7. how much",
+      "position": {
+        "x": 29.79,
+        "y": 246.6,
+        "width": 22.51,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_029",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_030",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "dO those shoes COSt",
+      "normalized_text": "dO those shoes COSt",
+      "position": {
+        "x": 87.51,
+        "y": 246.6,
+        "width": 31.32,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_030",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_031",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. this party is really",
+      "normalized_text": "8. this party is really",
+      "position": {
+        "x": 29.79,
+        "y": 261.84,
+        "width": 34.19,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_031",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_032",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "72",
+      "normalized_text": "72",
+      "position": {
+        "x": 7.79,
+        "y": 276.56,
+        "width": 3.39,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_033",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 5 • Pronouns",
+      "normalized_text": "UNIT 5 • Pronouns",
+      "position": {
+        "x": 15.4,
+        "y": 276.56,
+        "width": 26.24,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

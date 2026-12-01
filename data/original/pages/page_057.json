@@ -1,0 +1,307 @@
+{
+  "page_id": "PAGE_057",
+  "page_number": 57,
+  "printed_page": 45,
+  "unit_id": "UNIT_003",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 3 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_057.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.026
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "ACTIVITY 쭴6 | Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 쭴6 | Finding and correcting mistakes",
+      "position": {
+        "x": 24.38,
+        "y": 22.0,
+        "width": 105.63,
+        "height": 6.26,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "slot_subsection_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "normalized_text": "Circle the mistake(s) in each sentence. The number in parentheses ( ) is the number of mistakes",
+      "position": {
+        "x": 24.54,
+        "y": 30.8,
+        "width": 155.06,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in that sentence. Then write the sentences correctly.",
+      "normalized_text": "in that sentence. Then write the sentences correctly.",
+      "position": {
+        "x": 24.38,
+        "y": 35.54,
+        "width": 84.3,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. 1 am from mexico. (1)",
+      "normalized_text": "1. 1 am from mexico. (1)",
+      "position": {
+        "x": 26.24,
+        "y": 46.71,
+        "width": 40.46,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. My favorit holiday is New Year's. (1)",
+      "normalized_text": "2. My favorit holiday is New Year's. (1)",
+      "position": {
+        "x": 25.9,
+        "y": 64.99,
+        "width": 64.32,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. We celebrate it at Midnight 011 December 31. (1)",
+      "normalized_text": "3. We celebrate it at Midnight 011 December 31. (1)",
+      "position": {
+        "x": 25.9,
+        "y": 83.27,
+        "width": 84.98,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. We are eat 12 grapes in one minute. (1)",
+      "normalized_text": "4. We are eat 12 grapes in one minute. (1)",
+      "position": {
+        "x": 25.73,
+        "y": 101.55,
+        "width": 69.23,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. We eat 01교 grape for each month ofthe year (1)",
+      "normalized_text": "5. We eat 01교 grape for each month ofthe year (1)",
+      "position": {
+        "x": 25.73,
+        "y": 119.83,
+        "width": 83.28,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. We wishes for 12 good things for the new year. (1)",
+      "normalized_text": "6. We wishes for 12 good things for the new year. (1)",
+      "position": {
+        "x": 25.56,
+        "y": 137.94,
+        "width": 87.18,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. My famili and I eat a really big dinner together. (1)",
+      "normalized_text": "7. My famili and I eat a really big dinner together. (1)",
+      "position": {
+        "x": 25.56,
+        "y": 155.88,
+        "width": 88.02,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Sometimes we eat Turkey. (1)",
+      "normalized_text": "8. Sometimes we eat Turkey. (1)",
+      "position": {
+        "x": 25.39,
+        "y": 174.16,
+        "width": 53.15,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. Sometimes we eats a special Mexican food called mole. (1)",
+      "normalized_text": "9. Sometimes we eats a special Mexican food called mole. (1)",
+      "position": {
+        "x": 25.39,
+        "y": 192.44,
+        "width": 99.36,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. My family and 1 not leave our house on this important day. (1)",
+      "normalized_text": "10. My family and 1 not leave our house on this important day. (1)",
+      "position": {
+        "x": 23.87,
+        "y": 210.55,
+        "width": 108.17,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "45",
+      "normalized_text": "45",
+      "position": {
+        "x": 197.04,
+        "y": 276.05,
+        "width": 3.72,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

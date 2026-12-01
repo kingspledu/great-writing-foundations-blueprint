@@ -1,0 +1,157 @@
+{
+  "page_id": "PAGE_029",
+  "page_number": 29,
+  "printed_page": 17,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 2 right opener with continuation photo, caption, and Freewrite prompt.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_029.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.886
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "Students work together",
+      "normalized_text": "Students work together",
+      "position": {
+        "x": 137.96,
+        "y": 213.94,
+        "width": 39.95,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "on a science class project",
+      "normalized_text": "on a science class project",
+      "position": {
+        "x": 137.96,
+        "y": 218.34,
+        "width": 43.84,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "in Bah『ain.",
+      "normalized_text": "in Bah『ain.",
+      "position": {
+        "x": 138.13,
+        "y": 222.74,
+        "width": 17.94,
+        "height": 2.71,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "FREEWRITE",
+      "normalized_text": "FREEWRITE",
+      "position": {
+        "x": 24.54,
+        "y": 243.05,
+        "width": 26.24,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "| Write about what makes a 900d classroom partner.",
+      "normalized_text": "| Write about what makes a 900d classroom partner.",
+      "position": {
+        "x": 56.2,
+        "y": 243.39,
+        "width": 87.85,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "17",
+      "normalized_text": "17",
+      "position": {
+        "x": 199.07,
+        "y": 275.54,
+        "width": 3.22,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_029_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.886
+    }
+  ]
+}

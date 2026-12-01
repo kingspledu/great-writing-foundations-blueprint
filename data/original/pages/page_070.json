@@ -1,0 +1,377 @@
+{
+  "page_id": "PAGE_070",
+  "page_number": 70,
+  "printed_page": 58,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_workshop",
+  "pedagogical_purpose": "Synthesize grammar and vocabulary via scrambled sentences and error correction.",
+  "layout_id": "TPL_SENTENCES_WORKSHOP",
+  "source_image": "assets/original_pages/page_070.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.374
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER SENTENCES",
+      "normalized_text": "BUILDING BETTER SENTENCES",
+      "position": {
+        "x": 29.96,
+        "y": 23.19,
+        "width": 113.75,
+        "height": 5.75,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "WITH VOCABULARY",
+      "normalized_text": "WITH VOCABULARY",
+      "position": {
+        "x": 29.45,
+        "y": 30.3,
+        "width": 71.77,
+        "height": 5.42,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 14 | Scrambled sentences",
+      "normalized_text": "ACTIVITY 14 | Scrambled sentences",
+      "position": {
+        "x": 29.28,
+        "y": 45.36,
+        "width": 81.76,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Unscramble the words phrases to write sentences. Use correct capital letters and",
+      "normalized_text": "Unscramble the words phrases to write sentences. Use correct capital letters and",
+      "position": {
+        "x": 29.28,
+        "y": 54.33,
+        "width": 137.11,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "punctuation.",
+      "normalized_text": "punctuation.",
+      "position": {
+        "x": 29.28,
+        "y": 59.24,
+        "width": 21.16,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "1.",
+      "normalized_text": "1.",
+      "position": {
+        "x": 31.15,
+        "y": 70.41,
+        "width": 2.88,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "name / amina / iS",
+      "normalized_text": "name / amina / iS",
+      "position": {
+        "x": 42.66,
+        "y": 70.24,
+        "width": 27.93,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "2• from senegal/ i/ am",
+      "normalized_text": "2• from senegal/ i/ am",
+      "position": {
+        "x": 30.81,
+        "y": 85.64,
+        "width": 39.1,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "3.",
+      "normalized_text": "3.",
+      "position": {
+        "x": 30.81,
+        "y": 101.21,
+        "width": 3.05,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in west africa / senegal / is / a country",
+      "normalized_text": "in west africa / senegal / is / a country",
+      "position": {
+        "x": 36.22,
+        "y": 101.04,
+        "width": 61.62,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "4.",
+      "normalized_text": "4.",
+      "position": {
+        "x": 30.64,
+        "y": 116.62,
+        "width": 3.22,
+        "height": 2.88,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "a c0H1111011 name for girls / amina / iS / in my country",
+      "normalized_text": "a c0H1111011 name for girls / amina / iS / in my country",
+      "position": {
+        "x": 36.22,
+        "y": 116.45,
+        "width": 86.5,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "5• in my country / can understand / many people / more than two languages",
+      "normalized_text": "5• in my country / can understand / many people / more than two languages",
+      "position": {
+        "x": 30.64,
+        "y": 131.85,
+        "width": 124.76,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. french and wolof/ can speak / i",
+      "normalized_text": "6. french and wolof/ can speak / i",
+      "position": {
+        "x": 30.64,
+        "y": 147.08,
+        "width": 56.54,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "7• i/ english / can also understand",
+      "normalized_text": "7• i/ english / can also understand",
+      "position": {
+        "x": 30.47,
+        "y": 162.48,
+        "width": 57.21,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Dakar is the capital Of Senegal.",
+      "normalized_text": "Dakar is the capital Of Senegal.",
+      "position": {
+        "x": 29.12,
+        "y": 184.15,
+        "width": 52.98,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "58 UNIT Nouns",
+      "normalized_text": "58 UNIT Nouns",
+      "position": {
+        "x": 8.13,
+        "y": 275.04,
+        "width": 29.62,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_070_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 180.26,
+      "width_mm": 209.9,
+      "height_mm": 106.8,
+      "coverage_ratio": 0.36
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "page_id": "PAGE_021",
+  "page_number": 21,
+  "printed_page": 9,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_VOCAB",
+  "page_type": "vocabulary_grid",
+  "pedagogical_purpose": "Introduce Unit 1 phonics focus (a in cat) with 3-column Words to Know grid.",
+  "layout_id": "TPL_VOCAB_GRID",
+  "source_image": "assets/original_pages/page_021.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.046
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "BUILDING BETTER VOCABULARY AND SPELLING",
+      "normalized_text": "BUILDING BETTER VOCABULARY AND SPELLING",
+      "position": {
+        "x": 26.0,
+        "y": 29.0,
+        "width": 145.0,
+        "height": 16.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "Words with the Sound of a in Cat*",
+      "normalized_text": "Words with the Sound of a in Cat*",
+      "position": {
+        "x": 26.0,
+        "y": 55.0,
+        "width": 100.0,
+        "height": 7.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "sound_focus",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6 | Which words do you know?",
+      "normalized_text": "ACTIVITY 6 | Which words do you know?",
+      "position": {
+        "x": 26.0,
+        "y": 67.0,
+        "width": 110.0,
+        "height": 6.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "activity_title",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "instruction",
+      "content_type": "instruction",
+      "original_text": "Read the words with the sound of a in cat. Follow the directions.\n1. Notice the spelling patterns.\n2. Check (✓) the words you know.\n3. Look up new words in a dictionary.\n4. Write the meanings in your notebook.",
+      "normalized_text": "Read the words with the sound of a in cat. Follow the directions. 1. Notice the spelling patterns. 2. Check (✓) the words you know. 3. Look up new words in a dictionary. 4. Write the meanings in your notebook.",
+      "position": {
+        "x": 26.0,
+        "y": 75.0,
+        "width": 110.0,
+        "height": 34.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_INSTRUCTION",
+      "slot_id": "directions",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "vocabulary_grid",
+      "content_type": "vocabulary",
+      "original_text": "WORDS TO KNOW\nGROUP 1: Words spelled with a — add, after, am, and, animal, answer, apple [AW], ask, at, bad, bag, banana, bank, bath, black, can, cat, class, examples, family, fast, flag, glass, hand, happen, happy, has, have, January, language, last, man, map, math, nap, sad, salad, taxi, thank, that, travel, understand\nGROUP 2: Words spelled with au — aunt, laugh",
+      "normalized_text": "WORDS TO KNOW GROUP 1: Words spelled with a — add, after, am, and, animal, answer, apple [AW], ask, at, bad, bag, banana, bank, bath, black, can, cat, class, examples, family, fast, flag, glass, hand, happen, happy, has, have, January, language, last, man, map, math, nap, sad, salad, taxi, thank, that, travel, understand GROUP 2: Words spelled with au — aunt, laugh",
+      "position": {
+        "x": 26.0,
+        "y": 114.0,
+        "width": 157.0,
+        "height": 122.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_VOCAB_WORD",
+      "slot_id": "word_groups",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "footnote",
+      "content_type": "footnote",
+      "original_text": "*List is from: Spelling Vocabulary List © 2013 Keith Folse",
+      "normalized_text": "*List is from: Spelling Vocabulary List © 2013 Keith Folse",
+      "position": {
+        "x": 26.0,
+        "y": 238.0,
+        "width": 95.0,
+        "height": 5.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "9",
+      "normalized_text": "9",
+      "position": {
+        "x": 199.0,
+        "y": 276.0,
+        "width": 6.0,
+        "height": 5.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": "printed_page",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_021_01",
+      "type": "photo_or_illustration",
+      "x_mm": 25.22,
+      "y_mm": 113.57,
+      "width_mm": 36.56,
+      "height_mm": 121.35,
+      "coverage_ratio": 0.071
+    }
+  ]
+}

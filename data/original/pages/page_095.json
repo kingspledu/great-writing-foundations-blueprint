@@ -1,0 +1,367 @@
+{
+  "page_id": "PAGE_095",
+  "page_number": 95,
+  "printed_page": 83,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 6.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_095.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.035
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 6 USing nouns as adjectives",
+      "normalized_text": "ACTIVITY 6 USing nouns as adjectives",
+      "position": {
+        "x": 23.02,
+        "y": 23.19,
+        "width": 89.21,
+        "height": 5.59,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Combine the sentences. Use a noun from the second sentence tO describe a noun in the first",
+      "normalized_text": "Combine the sentences. Use a noun from the second sentence tO describe a noun in the first",
+      "position": {
+        "x": 23.02,
+        "y": 31.31,
+        "width": 149.3,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "sentence. Use correctword order and word form. Follow the example.",
+      "normalized_text": "sentence. Use correctword order and word form. Follow the example.",
+      "position": {
+        "x": 23.02,
+        "y": 36.22,
+        "width": 112.91,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. PIease make a salad. The main ingredient should be potatoes.",
+      "normalized_text": "1. PIease make a salad. The main ingredient should be potatoes.",
+      "position": {
+        "x": 24.88,
+        "y": 47.39,
+        "width": 104.1,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Please make a potato salad.",
+      "normalized_text": "Please make a potato salad.",
+      "position": {
+        "x": 31.48,
+        "y": 54.33,
+        "width": 45.87,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. My teacher can answer this question. The question iS about math.",
+      "normalized_text": "2. My teacher can answer this question. The question iS about math.",
+      "position": {
+        "x": 24.54,
+        "y": 65.67,
+        "width": 111.55,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. These forks are reusable. The forks are made of plastic.",
+      "normalized_text": "3. These forks are reusable. The forks are made of plastic.",
+      "position": {
+        "x": 24.54,
+        "y": 83.78,
+        "width": 93.95,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. 1 have an important afternoon appointment. The appointment is on Tuesday.",
+      "normalized_text": "4. 1 have an important afternoon appointment. The appointment is on Tuesday.",
+      "position": {
+        "x": 24.38,
+        "y": 102.06,
+        "width": 129.83,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. need some shoes. The shoes are for tennis.",
+      "normalized_text": "5. need some shoes. The shoes are for tennis.",
+      "position": {
+        "x": 24.38,
+        "y": 120.34,
+        "width": 76.51,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. I walk tO the station every morning. The station iS for buses.",
+      "normalized_text": "6. I walk tO the station every morning. The station iS for buses.",
+      "position": {
+        "x": 24.38,
+        "y": 138.62,
+        "width": 102.92,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. This is a book. The book is about history.",
+      "normalized_text": "7. This is a book. The book is about history.",
+      "position": {
+        "x": 24.21,
+        "y": 156.73,
+        "width": 72.62,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. Let's meet at the shop. The shop sells coffee.",
+      "normalized_text": "8. Let's meet at the shop. The shop sells coffee.",
+      "position": {
+        "x": 24.21,
+        "y": 175.01,
+        "width": 77.87,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "9. We have an exam tomorrow. The exam is for practice.",
+      "normalized_text": "9. We have an exam tomorrow. The exam is for practice.",
+      "position": {
+        "x": 24.21,
+        "y": 193.12,
+        "width": 92.42,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "10. Please come tO the meeting. The meeting is in the morning.",
+      "normalized_text": "10. Please come tO the meeting. The meeting is in the morning.",
+      "position": {
+        "x": 22.68,
+        "y": 211.23,
+        "width": 104.27,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "11. Their garden is big. The garden has vegetables.",
+      "normalized_text": "11. Their garden is big. The garden has vegetables.",
+      "position": {
+        "x": 22.51,
+        "y": 229.34,
+        "width": 83.11,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "12. Their garden is pretty. The garden has flowers.",
+      "normalized_text": "12. Their garden is pretty. The garden has flowers.",
+      "position": {
+        "x": 22.51,
+        "y": 247.45,
+        "width": 82.44,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "83",
+      "normalized_text": "83",
+      "position": {
+        "x": 196.02,
+        "y": 276.05,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": []
+}

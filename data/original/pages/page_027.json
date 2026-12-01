@@ -1,0 +1,437 @@
+{
+  "page_id": "PAGE_027",
+  "page_number": 27,
+  "printed_page": 15,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_WRITING",
+  "page_type": "writing_production",
+  "pedagogical_purpose": "Independent paragraph writing, peer editing, additional topics, and test prep for Unit 1.",
+  "layout_id": "TPL_WRITING_PRODUCTION",
+  "source_image": "assets/original_pages/page_027.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.311
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012",
+    "BLOCK_013",
+    "BLOCK_014",
+    "BLOCK_015",
+    "BLOCK_016",
+    "BLOCK_017",
+    "BLOCK_018",
+    "BLOCK_019",
+    "BLOCK_020"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 16 Guided writing",
+      "normalized_text": "ACTIVITY 16 Guided writing",
+      "position": {
+        "x": 25.05,
+        "y": 26.07,
+        "width": 65.0,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write the paragraph from Activity 15 again, but make the changes listed below.",
+      "normalized_text": "Write the paragraph from Activity 15 again, but make the changes listed below.",
+      "position": {
+        "x": 24.88,
+        "y": 34.02,
+        "width": 129.16,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 1 :",
+      "normalized_text": "Sentence 1 :",
+      "position": {
+        "x": 25.22,
+        "y": 44.68,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change Anna tO David.",
+      "normalized_text": "Change Anna tO David.",
+      "position": {
+        "x": 50.78,
+        "y": 44.51,
+        "width": 38.43,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change t叨0 brothers to one brother.",
+      "normalized_text": "Change t叨0 brothers to one brother.",
+      "position": {
+        "x": 50.78,
+        "y": 50.78,
+        "width": 55.69,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 3:",
+      "normalized_text": "Sentence 3:",
+      "position": {
+        "x": 25.39,
+        "y": 50.95,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 4:",
+      "normalized_text": "Sentence 4:",
+      "position": {
+        "x": 25.39,
+        "y": 57.04,
+        "width": 18.62,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change tuo to three.",
+      "normalized_text": "Change tuo to three.",
+      "position": {
+        "x": 50.95,
+        "y": 56.87,
+        "width": 33.01,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 5:",
+      "normalized_text": "Sentence 5:",
+      "position": {
+        "x": 25.39,
+        "y": 63.13,
+        "width": 18.62,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change oldest tO youngest•",
+      "normalized_text": "Change oldest tO youngest•",
+      "position": {
+        "x": 50.95,
+        "y": 63.13,
+        "width": 40.96,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 6:",
+      "normalized_text": "Sentence 6:",
+      "position": {
+        "x": 25.39,
+        "y": 69.56,
+        "width": 18.62,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change tuenty-tuo tofifteen.",
+      "normalized_text": "Change tuenty-tuo tofifteen.",
+      "position": {
+        "x": 50.95,
+        "y": 69.22,
+        "width": 48.07,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_012",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_013",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Sentence 7:",
+      "normalized_text": "Sentence 7:",
+      "position": {
+        "x": 25.39,
+        "y": 75.66,
+        "width": 18.62,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_013",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_014",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Change brothers to brother.",
+      "normalized_text": "Change brothers to brother.",
+      "position": {
+        "x": 50.95,
+        "y": 75.49,
+        "width": 42.49,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_014",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_015",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 17 Writing sentences",
+      "normalized_text": "ACTIVITY 17 Writing sentences",
+      "position": {
+        "x": 25.73,
+        "y": 167.56,
+        "width": 73.47,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_015",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_016",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Write five to ten sentences on a separate piece ofpaper. Write about you your family. For",
+      "normalized_text": "Write five to ten sentences on a separate piece ofpaper. Write about you your family. For",
+      "position": {
+        "x": 25.56,
+        "y": 175.18,
+        "width": 151.84,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_016",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_017",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "help, you can f0110`v the examples in Activity 15 and Activity 16.",
+      "normalized_text": "help, you can f0110`v the examples in Activity 15 and Activity 16.",
+      "position": {
+        "x": 25.73,
+        "y": 180.26,
+        "width": 104.95,
+        "height": 4.57,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_017",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_018",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A teenager having dinner",
+      "normalized_text": "A teenager having dinner",
+      "position": {
+        "x": 98.52,
+        "y": 194.47,
+        "width": 42.66,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_018",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_019",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "with her parents",
+      "normalized_text": "with her parents",
+      "position": {
+        "x": 98.52,
+        "y": 199.04,
+        "width": 27.42,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_019",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_020",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "15",
+      "normalized_text": "15",
+      "position": {
+        "x": 200.59,
+        "y": 277.58,
+        "width": 3.05,
+        "height": 2.2,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_027_01",
+      "type": "photo_or_illustration",
+      "x_mm": 25.9,
+      "y_mm": 189.39,
+      "width_mm": 184.0,
+      "height_mm": 99.69,
+      "coverage_ratio": 0.294
+    }
+  ]
+}

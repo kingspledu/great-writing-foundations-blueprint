@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "book_title": "Great Writing Foundations (5th Edition)",
+  "total_pages": 256,
+  "pagination_rule": "pdf_page = printed_page + 12 (for pages 14-256)",
+  "macro_sections": [
+    {
+      "id": "FRONT_MATTER",
+      "label": "Front Matter",
+      "pdf_range": [
+        1,
+        13
+      ],
+      "page_count": 13
+    },
+    {
+      "id": "CORE_UNITS",
+      "label": "14 Instructional Units",
+      "pdf_range": [
+        14,
+        237
+      ],
+      "page_count": 224
+    },
+    {
+      "id": "WRITERS_HANDBOOK",
+      "label": "Writer's Handbook",
+      "pdf_range": [
+        238,
+        253
+      ],
+      "page_count": 16
+    },
+    {
+      "id": "INDEX",
+      "label": "Index",
+      "pdf_range": [
+        254,
+        256
+      ],
+      "page_count": 3
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UNIT_001",
+      "unit_number": 1,
+      "title": "Sentences",
+      "pdf_range": [
+        14,
+        27
+      ],
+      "printed_range": [
+        2,
+        15
+      ],
+      "page_count": 14,
+      "phonics": "a in cat",
+      "grammar_focus": "What Is a Sentence?"
+    },
+    {
+      "unit_id": "UNIT_002",
+      "unit_number": 2,
+      "title": "The Simple Present of Be",
+      "pdf_range": [
+        28,
+        41
+      ],
+      "printed_range": [
+        16,
+        29
+      ],
+      "page_count": 14,
+      "phonics": "e in bed",
+      "grammar_focus": "The Verb Be: Affirmative, Negative, Patterns"
+    },
+    {
+      "unit_id": "UNIT_003",
+      "unit_number": 3,
+      "title": "The Simple Present",
+      "pdf_range": [
+        42,
+        59
+      ],
+      "printed_range": [
+        30,
+        47
+      ],
+      "page_count": 18,
+      "phonics": "i in fish",
+      "grammar_focus": "Simple Present Affirmative, -s Form, Irregular, Negative"
+    },
+    {
+      "unit_id": "UNIT_004",
+      "unit_number": 4,
+      "title": "Nouns",
+      "pdf_range": [
+        60,
+        73
+      ],
+      "printed_range": [
+        48,
+        61
+      ],
+      "page_count": 14,
+      "phonics": "o in hot",
+      "grammar_focus": "What Is a Noun?, Singular/Plural, Proper Nouns"
+    },
+    {
+      "unit_id": "UNIT_005",
+      "unit_number": 5,
+      "title": "Pronouns",
+      "pdf_range": [
+        74,
+        85
+      ],
+      "printed_range": [
+        62,
+        73
+      ],
+      "page_count": 12,
+      "phonics": "u in cup",
+      "grammar_focus": "What Is a Pronoun?"
+    },
+    {
+      "unit_id": "UNIT_006",
+      "unit_number": 6,
+      "title": "Adjectives",
+      "pdf_range": [
+        86,
+        103
+      ],
+      "printed_range": [
+        74,
+        91
+      ],
+      "page_count": 18,
+      "phonics": "a in cake",
+      "grammar_focus": "Descriptive, Possessive, Demonstrative, Nouns as Adjectives"
+    },
+    {
+      "unit_id": "UNIT_007",
+      "unit_number": 7,
+      "title": "The Conjunction And",
+      "pdf_range": [
+        104,
+        119
+      ],
+      "printed_range": [
+        92,
+        107
+      ],
+      "page_count": 16,
+      "phonics": "e in eat",
+      "grammar_focus": "The Conjunction And, Using And in a List"
+    },
+    {
+      "unit_id": "UNIT_008",
+      "unit_number": 8,
+      "title": "Articles",
+      "pdf_range": [
+        120,
+        137
+      ],
+      "printed_range": [
+        108,
+        125
+      ],
+      "page_count": 18,
+      "phonics": "i in rice",
+      "grammar_focus": "Count/Non-Count, A/An, The, Zero Article with Places"
+    },
+    {
+      "unit_id": "UNIT_009",
+      "unit_number": 9,
+      "title": "Prepositions",
+      "pdf_range": [
+        138,
+        155
+      ],
+      "printed_range": [
+        126,
+        143
+      ],
+      "page_count": 18,
+      "phonics": "o in hello",
+      "grammar_focus": "Prepositional Phrases of Time & Place, Combinations"
+    },
+    {
+      "unit_id": "UNIT_010",
+      "unit_number": 10,
+      "title": "Simple and Compound Sentences",
+      "pdf_range": [
+        156,
+        171
+      ],
+      "printed_range": [
+        144,
+        159
+      ],
+      "page_count": 16,
+      "phonics": "oo in school",
+      "grammar_focus": "Simple vs. Compound Sentences, Commas with And"
+    },
+    {
+      "unit_id": "UNIT_011",
+      "unit_number": 11,
+      "title": "The Simple Past",
+      "pdf_range": [
+        172,
+        189
+      ],
+      "printed_range": [
+        160,
+        177
+      ],
+      "page_count": 18,
+      "phonics": "aw in straw",
+      "grammar_focus": "Simple Past Affirmative, Time Phrases, Irregular, Negative"
+    },
+    {
+      "unit_id": "UNIT_012",
+      "unit_number": 12,
+      "title": "Complex Sentences",
+      "pdf_range": [
+        190,
+        207
+      ],
+      "printed_range": [
+        178,
+        195
+      ],
+      "page_count": 18,
+      "phonics": "u in wood",
+      "grammar_focus": "Word Order, Because, After/Before/When, If"
+    },
+    {
+      "unit_id": "UNIT_013",
+      "unit_number": 13,
+      "title": "Adverbs",
+      "pdf_range": [
+        208,
+        223
+      ],
+      "printed_range": [
+        196,
+        211
+      ],
+      "page_count": 16,
+      "phonics": "ow in flower",
+      "grammar_focus": "Place, Time, Manner, Frequency, Degree Adverbs"
+    },
+    {
+      "unit_id": "UNIT_014",
+      "unit_number": 14,
+      "title": "The Present Progressive",
+      "pdf_range": [
+        224,
+        237
+      ],
+      "printed_range": [
+        212,
+        225
+      ],
+      "page_count": 14,
+      "phonics": "oy in boy",
+      "grammar_focus": "Present Progressive, -ing Spelling, Present Time Phrases"
+    }
+  ],
+  "page_type_distribution": {
+    "cover_title": 1,
+    "copyright_credits": 2,
+    "table_of_contents": 4,
+    "preface_overview": 6,
+    "unit_opener_left": 14,
+    "unit_opener_right": 14,
+    "grammar_intro": 14,
+    "grammar_activity": 71,
+    "vocabulary_grid": 14,
+    "vocabulary_activity": 40,
+    "sentences_workshop": 14,
+    "sentences_activity": 19,
+    "writing_cloze": 14,
+    "writing_production": 10,
+    "handbook_reference": 16,
+    "index_page": 3
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "page_id": "PAGE_092",
+  "page_number": 92,
+  "printed_page": 80,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_activity",
+  "pedagogical_purpose": "Controlled and guided grammar practice activities for Unit 6.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_092.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.373
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. My father works in an office. (big)",
+      "normalized_text": "5. My father works in an office. (big)",
+      "position": {
+        "x": 31.15,
+        "y": 25.39,
+        "width": 60.77,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. My sister has ajob. (new)",
+      "normalized_text": "6. My sister has ajob. (new)",
+      "position": {
+        "x": 31.15,
+        "y": 55.85,
+        "width": 46.55,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. My father and my sister have pets. (interesting)",
+      "normalized_text": "7. My father and my sister have pets. (interesting)",
+      "position": {
+        "x": 31.15,
+        "y": 86.49,
+        "width": 81.42,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "8. We live in a house. (small)",
+      "normalized_text": "8. We live in a house. (small)",
+      "position": {
+        "x": 30.98,
+        "y": 117.12,
+        "width": 47.9,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A house in BaIi, lndonesia",
+      "normalized_text": "A house in BaIi, lndonesia",
+      "position": {
+        "x": 89.04,
+        "y": 158.59,
+        "width": 44.01,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "80",
+      "normalized_text": "80",
+      "position": {
+        "x": 8.46,
+        "y": 277.58,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "UNIT 6 • Adj6ctives",
+      "normalized_text": "UNIT 6 • Adj6ctives",
+      "position": {
+        "x": 16.08,
+        "y": 277.41,
+        "width": 27.25,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_092_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 154.87,
+      "width_mm": 186.03,
+      "height_mm": 134.05,
+      "coverage_ratio": 0.4
+    }
+  ]
+}

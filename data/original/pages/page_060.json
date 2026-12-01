@@ -1,0 +1,57 @@
+{
+  "page_id": "PAGE_060",
+  "page_number": 60,
+  "printed_page": 48,
+  "unit_id": "UNIT_004",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 4 left opener with hero photo and 3 core learning objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_060.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.91
+  },
+  "reading_order": [
+    "BLOCK_001"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "1\\책 `望$뙤,",
+      "normalized_text": "1\\책 `望$뙤,",
+      "position": {
+        "x": 36.56,
+        "y": 147.59,
+        "width": 167.92,
+        "height": 41.97,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_060_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.91
+    }
+  ]
+}

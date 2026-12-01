@@ -1,0 +1,277 @@
+{
+  "page_id": "PAGE_039",
+  "page_number": 39,
+  "printed_page": 27,
+  "unit_id": "UNIT_002",
+  "section_id": "SEC_SENTENCES",
+  "page_type": "sentences_activity",
+  "pedagogical_purpose": "Guided sentence writing using Unit 2 vocabulary.",
+  "layout_id": "TPL_GRAMMAR_ACTIVITY",
+  "source_image": "assets/original_pages/page_039.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.309
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007",
+    "BLOCK_008",
+    "BLOCK_009",
+    "BLOCK_010",
+    "BLOCK_011",
+    "BLOCK_012"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "activity_header",
+      "content_type": "activity",
+      "original_text": "ACTIVITY 13 Finding and correcting mistakes",
+      "normalized_text": "ACTIVITY 13 Finding and correcting mistakes",
+      "position": {
+        "x": 25.22,
+        "y": 23.36,
+        "width": 105.63,
+        "height": 5.25,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_ACTIVITY_HEADER",
+      "slot_id": "slot_activity_header_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "Circ1e the mistake(s) in each sentence. The number in parentheses ( ) is the number ofmistakes",
+      "normalized_text": "Circ1e the mistake(s) in each sentence. The number in parentheses ( ) is the number ofmistakes",
+      "position": {
+        "x": 25.56,
+        "y": 31.31,
+        "width": 155.06,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "in that sentence. Then write the sentences correctly.",
+      "normalized_text": "in that sentence. Then write the sentences correctly.",
+      "position": {
+        "x": 25.39,
+        "y": 36.39,
+        "width": 84.47,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_003",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "1. Ecuador are a beautiful country in South america. (2)",
+      "normalized_text": "1. Ecuador are a beautiful country in South america. (2)",
+      "position": {
+        "x": 27.25,
+        "y": 47.39,
+        "width": 91.41,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "2. The name Ecuador is means equator. (1)",
+      "normalized_text": "2. The name Ecuador is means equator. (1)",
+      "position": {
+        "x": 27.08,
+        "y": 65.67,
+        "width": 70.42,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "3. About 15 milli이1 people live in ecuador. (1)",
+      "normalized_text": "3. About 15 milli이1 people live in ecuador. (1)",
+      "position": {
+        "x": 27.25,
+        "y": 83.95,
+        "width": 75.83,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "4. Three big cities in Ecuador are guayquil, quito, and cuenca. (3)",
+      "normalized_text": "4. Three big cities in Ecuador are guayquil, quito, and cuenca. (3)",
+      "position": {
+        "x": 27.08,
+        "y": 102.06,
+        "width": 106.64,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_008",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "5. many tourists come to Ecuador each year (2)",
+      "normalized_text": "5. many tourists come to Ecuador each year (2)",
+      "position": {
+        "x": 27.25,
+        "y": 120.34,
+        "width": 77.7,
+        "height": 4.23,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_008",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_009",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "6. These tourists come tO see the beautiful Mountains. (1)",
+      "normalized_text": "6. These tourists come tO see the beautiful Mountains. (1)",
+      "position": {
+        "x": 27.42,
+        "y": 138.45,
+        "width": 95.13,
+        "height": 3.89,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_009",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_010",
+      "component_type": "exercise_item",
+      "content_type": "exercise",
+      "original_text": "7. These tourists also come to see the animals 011 the galapagos lslands. (1)",
+      "normalized_text": "7. These tourists also come to see the animals 011 the galapagos lslands. (1)",
+      "position": {
+        "x": 27.42,
+        "y": 156.56,
+        "width": 122.22,
+        "height": 4.4,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_EXERCISE_ITEM",
+      "slot_id": "slot_exercise_item_010",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_011",
+      "component_type": "body_text",
+      "content_type": "body",
+      "original_text": "A Galapagos Land lguana",
+      "normalized_text": "A Galapagos Land lguana",
+      "position": {
+        "x": 146.42,
+        "y": 190.75,
+        "width": 43.16,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "slot_body_text_011",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_012",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "127",
+      "normalized_text": "127",
+      "position": {
+        "x": 198.05,
+        "y": 274.87,
+        "width": 5.08,
+        "height": 2.54,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_039_01",
+      "type": "photo_or_illustration",
+      "x_mm": 25.39,
+      "y_mm": 186.01,
+      "width_mm": 184.51,
+      "height_mm": 100.37,
+      "coverage_ratio": 0.297
+    }
+  ]
+}

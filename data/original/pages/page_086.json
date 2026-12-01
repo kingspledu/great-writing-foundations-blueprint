@@ -1,0 +1,177 @@
+{
+  "page_id": "PAGE_086",
+  "page_number": 86,
+  "printed_page": 74,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_left",
+  "pedagogical_purpose": "Unit 6 left opener with hero photo and 3 core learning objectives.",
+  "layout_id": "TPL_UNIT_OPENER_LEFT",
+  "source_image": "assets/original_pages/page_086.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.821
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "6",
+      "normalized_text": "6",
+      "position": {
+        "x": 28.61,
+        "y": 26.07,
+        "width": 7.62,
+        "height": 8.63,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Adj",
+      "normalized_text": "Adj",
+      "position": {
+        "x": 44.35,
+        "y": 26.07,
+        "width": 17.1,
+        "height": 12.19,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "OBJECTIVES",
+      "normalized_text": "OBJECTIVES",
+      "position": {
+        "x": 28.1,
+        "y": 242.54,
+        "width": 29.12,
+        "height": 3.55,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Use descriptive, possessive, and demonstrative adjectives",
+      "normalized_text": "• Use descriptive, possessive, and demonstrative adjectives",
+      "position": {
+        "x": 63.99,
+        "y": 242.88,
+        "width": 107.49,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_004",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• lJse nouns adjectives",
+      "normalized_text": "• lJse nouns adjectives",
+      "position": {
+        "x": 63.99,
+        "y": 248.46,
+        "width": 46.72,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_005",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• SpeII common words with the sound Of a in cake",
+      "normalized_text": "• SpeII common words with the sound Of a in cake",
+      "position": {
+        "x": 63.99,
+        "y": 254.05,
+        "width": 91.41,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_006",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "opener_text",
+      "content_type": "objective",
+      "original_text": "• Write about places around the world",
+      "normalized_text": "• Write about places around the world",
+      "position": {
+        "x": 63.99,
+        "y": 259.8,
+        "width": 68.56,
+        "height": 4.06,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": "slot_opener_text_007",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_086_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.821
+    }
+  ]
+}

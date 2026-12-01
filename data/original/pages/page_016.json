@@ -1,0 +1,186 @@
+{
+  "page_id": "PAGE_016",
+  "page_number": 16,
+  "printed_page": 4,
+  "unit_id": "UNIT_001",
+  "section_id": "SEC_GRAMMAR",
+  "page_type": "grammar_intro",
+  "pedagogical_purpose": "Introduce Unit 1 core grammar rule (What Is a Sentence?) with structured table and feature photo.",
+  "layout_id": "TPL_GRAMMAR_INTRO",
+  "source_image": "assets/original_pages/page_016.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": false,
+    "non_white_ratio": 0.487
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004",
+    "BLOCK_005",
+    "BLOCK_006",
+    "BLOCK_007"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "section_title",
+      "content_type": "heading",
+      "original_text": "GRAMMAR FOR WRITING",
+      "normalized_text": "GRAMMAR FOR WRITING",
+      "position": {
+        "x": 28.0,
+        "y": 22.0,
+        "width": 120.0,
+        "height": 10.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SECTION_TITLE",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "subsection_title",
+      "content_type": "heading",
+      "original_text": "What Is a Sentence?",
+      "normalized_text": "What Is a Sentence?",
+      "position": {
+        "x": 28.0,
+        "y": 38.0,
+        "width": 90.0,
+        "height": 7.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_SUBSECTION_TITLE",
+      "slot_id": "subsection_title",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "grammar_explanation",
+      "content_type": "grammar",
+      "original_text": "A sentence is a group of words that\n• has a complete idea\n• has a subject—the person or thing that does or is something\n• has a verb—the word that tells what the subject does or is\nThe subject is usually near the beginning of a sentence. The verb is usually in the middle of a sentence after the subject.",
+      "normalized_text": "A sentence is a group of words that • has a complete idea • has a subject—the person or thing that does or is something • has a verb—the word that tells what the subject does or is The subject is usually near the beginning of a sentence. The verb is usually in the middle of a sentence after the subject.",
+      "position": {
+        "x": 28.0,
+        "y": 46.0,
+        "width": 155.0,
+        "height": 38.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "grammar_rule_1",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "grammar_table",
+      "content_type": "table",
+      "original_text": "SENTENCE | SUBJECT | VERB\nI understand Arabic and Spanish. | I | understand\nMy friend reads quickly. | My friend | reads\nThat cat is black. | That cat | is",
+      "normalized_text": "SENTENCE | SUBJECT | VERB I understand Arabic and Spanish. | I | understand My friend reads quickly. | My friend | reads That cat is black. | That cat | is",
+      "position": {
+        "x": 28.0,
+        "y": 87.0,
+        "width": 157.0,
+        "height": 28.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_TABLE_CELL",
+      "slot_id": "grammar_table_1",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_005",
+      "component_type": "grammar_explanation",
+      "content_type": "grammar",
+      "original_text": "All sentences begin with a capital letter (M not m). A statement ends with a period (.). A question ends with a question mark (?). Periods and question marks are types of punctuation.\nMy last name is Anderson. (statement)\nWhat is your last name? (question)",
+      "normalized_text": "All sentences begin with a capital letter (M not m). A statement ends with a period (.). A question ends with a question mark (?). Periods and question marks are types of punctuation. My last name is Anderson. (statement) What is your last name? (question)",
+      "position": {
+        "x": 28.0,
+        "y": 119.0,
+        "width": 155.0,
+        "height": 28.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_GRAMMAR_BODY",
+      "slot_id": "grammar_rule_2",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_006",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "Tristram Stuart is a National Geographic Explorer. He fights against food waste.",
+      "normalized_text": "Tristram Stuart is a National Geographic Explorer. He fights against food waste.",
+      "position": {
+        "x": 65.0,
+        "y": 157.0,
+        "width": 68.0,
+        "height": 14.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "photo_caption",
+      "is_fixed": false,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    },
+    {
+      "block_id": "BLOCK_007",
+      "component_type": "running_footer",
+      "content_type": "footer",
+      "original_text": "4   UNIT 1 • Sentences",
+      "normalized_text": "4 UNIT 1 • Sentences",
+      "position": {
+        "x": 8.0,
+        "y": 274.0,
+        "width": 45.0,
+        "height": 5.0,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_FOOTER",
+      "slot_id": "running_footer",
+      "is_fixed": true,
+      "ocr_corrected": true,
+      "confidence": 0.99
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_016_02",
+      "type": "photo_or_illustration",
+      "x_mm": 28.44,
+      "y_mm": 87.0,
+      "width_mm": 156.41,
+      "height_mm": 25.9,
+      "coverage_ratio": 0.065
+    },
+    {
+      "region_id": "IMG_016_01",
+      "type": "photo_or_illustration",
+      "x_mm": 0.0,
+      "y_mm": 153.85,
+      "width_mm": 209.9,
+      "height_mm": 132.19,
+      "coverage_ratio": 0.445
+    }
+  ]
+}

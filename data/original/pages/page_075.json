@@ -1,0 +1,117 @@
+{
+  "page_id": "PAGE_075",
+  "page_number": 75,
+  "printed_page": 63,
+  "unit_id": "UNIT_005",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 5 right opener with continuation photo, caption, and Freewrite prompt.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_075.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.647
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "Chinese ast『onauts dO survival t『aining in the Badain",
+      "normalized_text": "Chinese ast『onauts dO survival t『aining in the Badain",
+      "position": {
+        "x": 92.25,
+        "y": 58.22,
+        "width": 89.04,
+        "height": 3.72,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "unit_title",
+      "content_type": "heading",
+      "original_text": "』aran Desert in northwest China's Gansu Province.",
+      "normalized_text": "』aran Desert in northwest China's Gansu Province.",
+      "position": {
+        "x": 92.09,
+        "y": 62.62,
+        "width": 84.47,
+        "height": 3.39,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_UNIT_TITLE",
+      "slot_id": "slot_unit_title_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "FREEWRITE | Write aboutan exciting job•",
+      "normalized_text": "FREEWRITE | Write aboutan exciting job•",
+      "position": {
+        "x": 24.38,
+        "y": 242.03,
+        "width": 80.41,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "63",
+      "normalized_text": "63",
+      "position": {
+        "x": 198.22,
+        "y": 276.05,
+        "width": 3.55,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_075_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.647
+    }
+  ]
+}

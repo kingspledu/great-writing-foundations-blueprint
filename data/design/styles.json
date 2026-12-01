@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "styles": {
+    "STYLE_UNIT_NUMBER": { "typography": "TYPE_UNIT_NUM", "color": "#FFFFFF", "align": "left" },
+    "STYLE_UNIT_TITLE": { "typography": "TYPE_UNIT_TITLE", "color": "#FFFFFF", "align": "left" },
+    "STYLE_SECTION_TITLE": { "typography": "TYPE_SECTION_H1", "color": "#3B6E8C", "align": "left", "border_bottom": "0.3mm solid #B8C5CE" },
+    "STYLE_SUBSECTION_TITLE": { "typography": "TYPE_SUBSECTION_H2", "color": "#3B6E8C", "align": "left" },
+    "STYLE_ACTIVITY_HEADER": { "typography": "TYPE_ACTIVITY_LABEL", "color": "#7D6E6B", "align": "left" },
+    "STYLE_INSTRUCTION": { "typography": "TYPE_BODY_SERIF", "color": "#2B2B2B", "align": "left" },
+    "STYLE_GRAMMAR_BODY": { "typography": "TYPE_BODY_SERIF", "color": "#2B2B2B", "align": "left" },
+    "STYLE_TABLE_HEADER": { "typography": "TYPE_TABLE_HEADER", "color": "#FFFFFF", "background": "#3B6E8C", "align": "left" },
+    "STYLE_TABLE_CELL": { "typography": "TYPE_TABLE_CELL", "color": "#2B2B2B", "background": "#FFFFFF", "border": "0.25mm solid #9AAAB5" },
+    "STYLE_VOCAB_WORD": { "typography": "TYPE_BODY_SANS", "color": "#2B2B2B", "align": "left" },
+    "STYLE_EXERCISE_ITEM": { "typography": "TYPE_BODY_SERIF", "color": "#2B2B2B", "align": "left" },
+    "STYLE_MODEL_ANSWER": { "typography": "TYPE_BODY_SANS", "color": "#2C82A0", "font_style": "italic", "align": "left" },
+    "STYLE_CAPTION": { "typography": "TYPE_CAPTION_LIGHT", "color": "#FFFFFF", "align": "left" },
+    "STYLE_OBJECTIVES": { "typography": "TYPE_BODY_SANS", "color": "#FFFFFF", "background": "rgba(54,42,30,0.88)" },
+    "STYLE_FOOTER": { "typography": "TYPE_FOOTER", "color": "#4A4A4A", "align": "left" },
+    "STYLE_PAGE_NUMBER": { "typography": "TYPE_FOOTER", "color": "#2B2B2B", "font_weight": 700 }
+  }
+}

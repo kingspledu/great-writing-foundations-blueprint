@@ -1,0 +1,117 @@
+{
+  "page_id": "PAGE_087",
+  "page_number": 87,
+  "printed_page": 75,
+  "unit_id": "UNIT_006",
+  "section_id": "SEC_OPENER",
+  "page_type": "unit_opener_right",
+  "pedagogical_purpose": "Unit 6 right opener with continuation photo, caption, and Freewrite prompt.",
+  "layout_id": "TPL_UNIT_OPENER_RIGHT",
+  "source_image": "assets/original_pages/page_087.jpg",
+  "dimensions": {
+    "width_mm": 209.9,
+    "height_mm": 297.04,
+    "width_pt": 595.0,
+    "height_pt": 842.0
+  },
+  "visual_flags": {
+    "has_top_bar": false,
+    "is_full_bleed": true,
+    "non_white_ratio": 0.911
+  },
+  "reading_order": [
+    "BLOCK_001",
+    "BLOCK_002",
+    "BLOCK_003",
+    "BLOCK_004"
+  ],
+  "text_blocks": [
+    {
+      "block_id": "BLOCK_001",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "MOUnt Bromo iS an active",
+      "normalized_text": "MOUnt Bromo iS an active",
+      "position": {
+        "x": 128.82,
+        "y": 104.26,
+        "width": 43.16,
+        "height": 3.05,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_001",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_002",
+      "component_type": "photo_caption",
+      "content_type": "caption",
+      "original_text": "volcano in Java, lndonesia.",
+      "normalized_text": "volcano in Java, lndonesia.",
+      "position": {
+        "x": 128.65,
+        "y": 108.83,
+        "width": 44.86,
+        "height": 3.22,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_CAPTION",
+      "slot_id": "slot_photo_caption_002",
+      "is_fixed": false,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_003",
+      "component_type": "opener_label",
+      "content_type": "label",
+      "original_text": "FREEWRITE | Write about place you want tO visit.",
+      "normalized_text": "FREEWRITE | Write about place you want tO visit.",
+      "position": {
+        "x": 23.7,
+        "y": 242.03,
+        "width": 96.15,
+        "height": 4.91,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_OBJECTIVES",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    },
+    {
+      "block_id": "BLOCK_004",
+      "component_type": "page_number",
+      "content_type": "folio",
+      "original_text": "75",
+      "normalized_text": "75",
+      "position": {
+        "x": 197.54,
+        "y": 276.05,
+        "width": 3.39,
+        "height": 2.37,
+        "unit": "mm"
+      },
+      "style_id": "STYLE_PAGE_NUMBER",
+      "slot_id": null,
+      "is_fixed": true,
+      "ocr_corrected": false,
+      "confidence": 0.88
+    }
+  ],
+  "image_regions": [
+    {
+      "region_id": "IMG_087_01",
+      "type": "full_bleed_photo",
+      "x_mm": 0.0,
+      "y_mm": 0.0,
+      "width_mm": 209.9,
+      "height_mm": 297.04,
+      "coverage_ratio": 0.911
+    }
+  ]
+}

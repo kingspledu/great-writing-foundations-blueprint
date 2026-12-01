@@ -1,0 +1,343 @@
+/* ============================================================
+   GREAT WRITING FOUNDATIONS (5th Ed.) — CANONICAL EDITION CSS
+   Fixed 210mm x 297mm A4 Print/Web Blueprint Stylesheet
+   ============================================================ */
+
+:root {
+  --gw-teal: #3B6E8C;
+  --gw-teal-dark: #1F5E78;
+  --gw-blue-accent: #3D6EB5;
+  --gw-taupe: #7D6E6B;
+  --gw-aw-green: #6B8E78;
+  --gw-handwriting: #2C82A0;
+  --gw-overlay: rgba(54, 42, 30, 0.88);
+  --gw-ink: #2B2B2B;
+  --gw-ink-muted: #595959;
+  --gw-border: #B8C5CE;
+  --gw-table-border: #9AAAB5;
+  --gw-line: #9A9A9A;
+  --gw-font-sans: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --gw-font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+}
+
+.gw-page {
+  position: relative;
+  width: 210mm;
+  height: 297mm;
+  background: #ffffff;
+  color: var(--gw-ink);
+  font-family: var(--gw-font-serif);
+  box-sizing: border-box;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.16);
+}
+
+.gw-top-bar {
+  position: absolute;
+  top: 8mm;
+  left: 0;
+  right: 0;
+  height: 4.5mm;
+  background: var(--gw-teal);
+}
+
+.gw-content {
+  position: relative;
+  padding: 20mm 25mm 18mm 25mm;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.gw-section-h1 {
+  font-family: var(--gw-font-sans);
+  font-size: 18pt;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gw-teal);
+  margin: 0 0 3mm 0;
+  padding-bottom: 2.5mm;
+  border-bottom: 0.3mm solid var(--gw-border);
+  line-height: 1.18;
+}
+
+.gw-subsection-h2 {
+  font-family: var(--gw-font-sans);
+  font-size: 13.5pt;
+  font-weight: 400;
+  color: var(--gw-teal);
+  margin: 4mm 0 2.5mm 0;
+}
+
+.gw-activity-header {
+  font-family: var(--gw-font-sans);
+  font-size: 10.5pt;
+  color: var(--gw-taupe);
+  margin: 5mm 0 2mm 0;
+  display: flex;
+  align-items: baseline;
+  gap: 2mm;
+}
+
+.gw-activity-header .gw-act-num {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.gw-activity-header .gw-act-sep {
+  opacity: 0.7;
+}
+
+.gw-activity-header .gw-act-title {
+  font-size: 11.5pt;
+  font-weight: 400;
+}
+
+.gw-body-serif {
+  font-family: var(--gw-font-serif);
+  font-size: 10.5pt;
+  line-height: 1.45;
+  margin: 0 0 3mm 0;
+}
+
+.gw-grammar-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4mm 0 5mm 0;
+  font-family: var(--gw-font-sans);
+  font-size: 9pt;
+}
+
+.gw-grammar-table th {
+  background: var(--gw-teal);
+  color: #ffffff;
+  text-align: left;
+  text-transform: uppercase;
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 2.2mm 3mm;
+  border: 0.25mm solid var(--gw-teal);
+}
+
+.gw-grammar-table td {
+  padding: 2.2mm 3mm;
+  border: 0.25mm solid var(--gw-table-border);
+  color: var(--gw-ink);
+}
+
+.gw-vocab-box {
+  border: 0.3mm solid var(--gw-border);
+  border-left: 1.2mm solid var(--gw-aw-green);
+  padding: 4mm 5mm;
+  margin-top: 4mm;
+  font-family: var(--gw-font-sans);
+  font-size: 9.2pt;
+}
+
+.gw-vocab-box-title {
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--gw-aw-green);
+  letter-spacing: 0.04em;
+  margin-bottom: 3mm;
+}
+
+.gw-vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8mm 5mm;
+}
+
+.gw-vocab-item {
+  display: flex;
+  align-items: center;
+  gap: 2mm;
+}
+
+.gw-checkbox {
+  display: inline-block;
+  width: 3mm;
+  height: 3mm;
+  border: 0.3mm solid #7a8a94;
+  flex-shrink: 0;
+}
+
+.gw-aw-badge {
+  display: inline-block;
+  background: var(--gw-aw-green);
+  color: #ffffff;
+  font-size: 6.5pt;
+  font-weight: 700;
+  padding: 0.3mm 1.2mm;
+  border-radius: 0.6mm;
+  letter-spacing: 0.03em;
+}
+
+.gw-exercise-item {
+  margin: 3.5mm 0;
+  font-size: 10.5pt;
+  line-height: 1.4;
+}
+
+.gw-writing-line {
+  border-bottom: 0.25mm solid var(--gw-line);
+  height: 7.5mm;
+  margin-top: 1mm;
+  margin-left: 5mm;
+}
+
+.gw-model-answer {
+  font-family: var(--gw-font-sans);
+  font-style: italic;
+  color: var(--gw-handwriting);
+  font-size: 9.8pt;
+  margin-left: 5mm;
+  padding-top: 1.5mm;
+  border-bottom: 0.25mm solid var(--gw-line);
+}
+
+.gw-word-bank {
+  border: 0.3mm solid var(--gw-border);
+  padding: 3mm 4mm;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2mm 4mm;
+  font-family: var(--gw-font-sans);
+  font-size: 9.2pt;
+  margin: 4mm 0 6mm 0;
+}
+
+.gw-para-title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 11.5pt;
+  margin: 3mm 0 4mm 0;
+}
+
+.gw-cloze-para {
+  font-size: 10.5pt;
+  line-height: 2.1;
+  text-indent: 8mm;
+}
+
+.gw-blank {
+  display: inline-block;
+  width: 28mm;
+  border-bottom: 0.25mm solid var(--gw-line);
+  margin: 0 1mm;
+}
+
+.gw-feature-photo-box {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  height: 122mm;
+  background: linear-gradient(135deg, #1b3b4b 0%, #2c5f78 48%, #407c6b 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 6mm 14mm;
+  box-sizing: border-box;
+  color: #ffffff;
+}
+
+.gw-feature-caption {
+  font-family: var(--gw-font-sans);
+  font-size: 8.8pt;
+  font-weight: 700;
+  max-width: 72mm;
+  line-height: 1.35;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.gw-opener-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, #102a43 0%, #1d4e68 55%, #2f6f7e 100%);
+  color: #ffffff;
+}
+
+.gw-opener-titlebar {
+  position: absolute;
+  top: 22mm;
+  left: 24mm;
+  display: flex;
+  align-items: center;
+  gap: 4mm;
+}
+
+.gw-opener-num {
+  font-family: var(--gw-font-sans);
+  font-size: 28pt;
+  font-weight: 800;
+}
+
+.gw-opener-pipe {
+  width: 0.4mm;
+  height: 12mm;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.gw-opener-title {
+  font-family: var(--gw-font-serif);
+  font-size: 28pt;
+  font-weight: 400;
+}
+
+.gw-opener-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  height: 52mm;
+  background: var(--gw-overlay);
+  padding: 8mm 24mm;
+  box-sizing: border-box;
+  display: flex;
+  gap: 8mm;
+  color: #ffffff;
+  font-family: var(--gw-font-sans);
+}
+
+.gw-opener-label {
+  font-size: 10pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  min-width: 28mm;
+}
+
+.gw-opener-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 10pt;
+  line-height: 1.65;
+}
+
+.gw-footer {
+  position: absolute;
+  bottom: 10mm;
+  left: 25mm;
+  right: 25mm;
+  font-family: var(--gw-font-sans);
+  font-size: 8pt;
+  font-weight: 600;
+  color: #4A4A4A;
+  display: flex;
+  justify-content: space-between;
+}
+
+.gw-footer.inverse {
+  color: #ffffff;
+  z-index: 5;
+}
+
+@media print {
+  .gw-page {
+    box-shadow: none;
+    page-break-after: always;
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "BOOK_001",
+  "templates": [
+    {
+      "layout_id": "TPL_COVER_TITLE",
+      "name": "Cover / Title Page",
+      "count": 1,
+      "zones": [
+        "level_badge",
+        "main_title",
+        "edition_author",
+        "publisher_logo"
+      ]
+    },
+    {
+      "layout_id": "TPL_FRONT_MATTER",
+      "name": "Front Matter (TOC / Credits / Preface)",
+      "count": 12,
+      "zones": [
+        "top_bar",
+        "section_header",
+        "main_body",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_UNIT_OPENER_LEFT",
+      "name": "Unit Opener Left (Full-Bleed + Objectives)",
+      "count": 14,
+      "zones": [
+        "full_bleed_photo",
+        "unit_title_overlay",
+        "objectives_band",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_UNIT_OPENER_RIGHT",
+      "name": "Unit Opener Right (Full-Bleed + Freewrite)",
+      "count": 14,
+      "zones": [
+        "full_bleed_photo",
+        "photo_caption",
+        "freewrite_band",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_GRAMMAR_INTRO",
+      "name": "Grammar for Writing Intro + Feature Photo",
+      "count": 14,
+      "zones": [
+        "top_bar",
+        "section_header",
+        "grammar_explanation",
+        "grammar_table",
+        "bottom_photo_band",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_GRAMMAR_ACTIVITY",
+      "name": "Practice Activity Page",
+      "count": 130,
+      "zones": [
+        "activity_header",
+        "instruction",
+        "exercise_items",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_VOCAB_GRID",
+      "name": "Building Better Vocabulary (Words to Know Grid)",
+      "count": 14,
+      "zones": [
+        "top_bar",
+        "section_header",
+        "sound_focus",
+        "anchor_photo",
+        "vocab_3col_box",
+        "footnote",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_SENTENCES_WORKSHOP",
+      "name": "Building Better Sentences Workshop",
+      "count": 14,
+      "zones": [
+        "top_bar",
+        "section_header",
+        "scrambled_sentences",
+        "error_correction",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_WRITING_CLOZE",
+      "name": "Writing Cloze Paragraph + Editorial Photo",
+      "count": 14,
+      "zones": [
+        "top_bar",
+        "section_header",
+        "word_bank",
+        "cloze_paragraph",
+        "bottom_photo_band",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_WRITING_PRODUCTION",
+      "name": "Writing Production, Peer Editing & Test Prep",
+      "count": 10,
+      "zones": [
+        "activity_header",
+        "peer_editing_box",
+        "additional_topics",
+        "test_prep_box",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_HANDBOOK_REFERENCE",
+      "name": "Writer's Handbook Reference",
+      "count": 16,
+      "zones": [
+        "top_bar",
+        "section_header",
+        "reference_tables",
+        "footer"
+      ]
+    },
+    {
+      "layout_id": "TPL_INDEX",
+      "name": "Two-Column Alphabetical Index",
+      "count": 3,
+      "zones": [
+        "top_bar",
+        "section_header",
+        "two_column_index",
+        "footer"
+      ]
+    }
+  ]
+}
